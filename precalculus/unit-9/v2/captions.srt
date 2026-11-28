@@ -1,0 +1,958 @@
+1
+00:00:00,000 --> 00:00:04,747
+In this lesson, we'll define parabolas
+geometrically, using a focus and a
+
+2
+00:00:04,747 --> 00:00:05,397
+directrix.
+
+3
+00:00:06,533 --> 00:00:11,536
+A parabola is every point that is the same
+distance from a fixed point, the focus,
+
+4
+00:00:11,536 --> 00:00:13,488
+and a fixed line, the directrix.
+
+5
+00:00:13,938 --> 00:00:15,815
+The vertex sits halfway between them.
+
+6
+00:00:16,933 --> 00:00:22,416
+With vertex at the origin opening up, the
+equation is x squared equals four p y.
+
+7
+00:00:22,866 --> 00:00:28,662
+p is the distance from the vertex to the
+focus. Opening sideways, it's y squared
+
+8
+00:00:28,662 --> 00:00:29,821
+equals four p x.
+
+9
+00:00:30,967 --> 00:00:35,831
+For x squared equals twelve y, four p
+equals twelve, so p equals three.
+
+10
+00:00:36,281 --> 00:00:41,038
+The focus is zero, three and the directrix
+is y equals negative three.
+
+11
+00:00:42,167 --> 00:00:47,757
+A parabola has vertex two, negative one
+and focus two, one. Then p equals two,
+
+12
+00:00:47,757 --> 00:00:48,545
+opening up.
+
+13
+00:00:48,995 --> 00:00:53,454
+The equation is x minus two squared equals
+eight times y plus one.
+
+14
+00:00:54,600 --> 00:00:59,607
+Every ray coming in parallel to the axis
+reflects off the parabola straight through
+
+15
+00:00:59,607 --> 00:01:00,211
+the focus.
+
+16
+00:01:00,661 --> 00:01:04,181
+That's why satellite dishes and car
+headlights are parabolic.
+
+17
+00:01:05,300 --> 00:01:09,503
+Your turn. Find the focus of y squared
+equals negative eight x.
+
+18
+00:01:09,953 --> 00:01:11,403
+Pause the video and try it.
+
+19
+00:01:11,853 --> 00:01:17,427
+Four p equals negative eight, so p is
+negative two. The focus is negative two,
+
+20
+00:01:17,427 --> 00:01:17,784
+zero.
+
+21
+00:01:18,933 --> 00:01:23,901
+Let's find the vertex, focus and directrix
+of a shifted parabola, then write an
+
+22
+00:01:23,901 --> 00:01:26,165
+equation from a focus and directrix.
+
+23
+00:01:27,600 --> 00:01:33,455
+Find the vertex, focus and directrix of y
+minus two, squared, equals eight times x
+
+24
+00:01:33,455 --> 00:01:38,811
+plus one. Then write the equation of the
+parabola with focus zero, four and
+
+25
+00:01:38,811 --> 00:01:41,168
+directrix y equals negative four.
+
+26
+00:01:42,300 --> 00:01:48,248
+y is squared, so the parabola opens
+sideways. Match the form y minus k squared
+
+27
+00:01:48,248 --> 00:01:53,052
+equals four p times x minus h. The vertex
+is negative one, two.
+
+28
+00:01:54,200 --> 00:01:58,911
+Four p is eight, so p is two. It's
+positive, so the parabola opens to the
+
+29
+00:01:58,911 --> 00:01:59,298
+right.
+
+30
+00:02:00,433 --> 00:02:04,593
+The focus is p units from the vertex,
+inside the curve: one, two.
+
+31
+00:02:05,733 --> 00:02:11,088
+The directrix is p units the other way:
+the vertical line x equals negative three.
+
+32
+00:02:12,233 --> 00:02:17,783
+For part b, the vertex is halfway between
+the focus and the directrix: the origin.
+
+33
+00:02:17,783 --> 00:02:22,046
+The distance p is four, and the focus is
+above, so it opens up.
+
+34
+00:02:23,166 --> 00:02:29,033
+An upward parabola is x squared equals
+four p y. So x squared equals sixteen y.
+
+35
+00:02:30,166 --> 00:02:35,906
+The first parabola has vertex negative
+one, two, focus one, two and directrix x
+
+36
+00:02:35,906 --> 00:02:40,556
+equals negative three. The second is x
+squared equals sixteen y.
+
+37
+00:02:41,700 --> 00:02:47,059
+Watch out. The squared variable tells you
+the direction: y squared opens sideways, x
+
+38
+00:02:47,059 --> 00:02:51,908
+squared opens up or down. The focus is
+inside the curve and the directrix is
+
+39
+00:02:51,908 --> 00:02:55,353
+outside. And the vertex is always midway
+between them.
+
+40
+00:02:56,500 --> 00:03:01,720
+Your turn. Find the focus of y squared
+equals twenty x. Pause the video and try
+
+41
+00:03:01,720 --> 00:03:01,918
+it.
+
+42
+00:03:06,466 --> 00:03:11,757
+Four p is twenty, so p is five. It opens
+right, so the focus is five, zero.
+
+43
+00:03:12,900 --> 00:03:15,993
+In this lesson, we'll study ellipses, the
+stretched circles.
+
+44
+00:03:17,300 --> 00:03:22,335
+An ellipse is every point whose distances
+to two foci add up to the same total.
+
+45
+00:03:22,785 --> 00:03:26,177
+Tie a string to two pins and trace around
+them with a pencil.
+
+46
+00:03:27,300 --> 00:03:32,744
+Centered at the origin, the equation is x
+squared over a squared plus y squared over
+
+47
+00:03:32,744 --> 00:03:34,105
+b squared equals one.
+
+48
+00:03:34,555 --> 00:03:37,841
+a is half the long axis and b is half the
+short axis.
+
+49
+00:03:38,967 --> 00:03:44,268
+The foci are c units from the center,
+where c squared equals a squared minus b
+
+50
+00:03:44,268 --> 00:03:44,812
+squared.
+
+51
+00:03:45,262 --> 00:03:50,908
+For x squared over twenty five plus y
+squared over nine equals one, c squared is
+
+52
+00:03:50,908 --> 00:03:54,649
+sixteen, so the foci are at plus or minus
+four, zero.
+
+53
+00:03:55,767 --> 00:04:01,249
+Complete the square to find the center.
+Four x squared plus y squared minus
+
+54
+00:04:01,249 --> 00:04:04,684
+sixteen x plus two y plus thirteen equals
+zero.
+
+55
+00:04:05,134 --> 00:04:11,075
+It becomes x minus two squared over one
+plus y plus one squared over four equals
+
+56
+00:04:11,075 --> 00:04:14,862
+one: center two, negative one, vertical
+major axis.
+
+57
+00:04:16,000 --> 00:04:20,224
+Eccentricity e equals c over a measures
+how stretched the ellipse is.
+
+58
+00:04:20,674 --> 00:04:26,178
+Near zero, it's almost a circle. Earth's
+orbit has e about point zero one seven.
+
+59
+00:04:27,300 --> 00:04:32,808
+Your turn. Find the vertices of x squared
+over sixteen plus y squared over thirty
+
+60
+00:04:32,808 --> 00:04:33,828
+six equals one.
+
+61
+00:04:34,278 --> 00:04:35,729
+Pause the video and try it.
+
+62
+00:04:36,179 --> 00:04:41,640
+The bigger denominator is under y, so the
+vertices are zero, plus or minus six.
+
+63
+00:04:42,766 --> 00:04:46,670
+Here's a worked example of completing the
+square to analyze an ellipse.
+
+64
+00:04:48,099 --> 00:04:54,622
+Find the centre, vertices and foci of nine
+x squared plus twenty five y squared minus
+
+65
+00:04:54,622 --> 00:04:59,150
+thirty six x plus fifty y minus one sixty
+four equals zero.
+
+66
+00:05:00,299 --> 00:05:05,347
+Group the x terms and y terms, move the
+constant over, and factor out nine and
+
+67
+00:05:05,347 --> 00:05:06,123
+twenty five.
+
+68
+00:05:07,266 --> 00:05:12,527
+Complete each square. Adding four inside
+the first bracket really adds thirty six.
+
+69
+00:05:12,527 --> 00:05:15,927
+Adding one inside the second really adds
+twenty five.
+
+70
+00:05:17,066 --> 00:05:22,446
+Now we have nine times x minus two
+squared, plus twenty five times y plus one
+
+71
+00:05:22,446 --> 00:05:24,682
+squared, equals two twenty five.
+
+72
+00:05:25,799 --> 00:05:30,751
+Divide by two twenty five to get one on
+the right. The centre is two, negative
+
+73
+00:05:30,751 --> 00:05:31,005
+one.
+
+74
+00:05:32,133 --> 00:05:37,590
+The bigger number is under x, so the major
+axis is horizontal with a equal to five.
+
+75
+00:05:37,590 --> 00:05:40,943
+The vertices are five left and right of
+the centre.
+
+76
+00:05:42,066 --> 00:05:47,277
+For an ellipse, c squared is a squared
+minus b squared: sixteen. So c is four,
+
+77
+00:05:47,277 --> 00:05:50,685
+and the foci are four left and right of
+the centre.
+
+78
+00:05:51,833 --> 00:05:57,068
+The centre is two, negative one. The
+vertices are negative three, negative one
+
+79
+00:05:57,068 --> 00:06:01,968
+and seven, negative one. The foci are
+negative two, negative one and six,
+
+80
+00:06:01,968 --> 00:06:02,841
+negative one.
+
+81
+00:06:03,966 --> 00:06:08,463
+Watch out. When you complete the square
+inside a bracket, what you add is
+
+82
+00:06:08,463 --> 00:06:13,453
+multiplied by the coefficient outside. a
+is always the larger of the two. And for
+
+83
+00:06:13,453 --> 00:06:16,595
+an ellipse, c squared is a squared minus b
+squared.
+
+84
+00:06:17,733 --> 00:06:23,487
+Your turn. Find the foci of x squared over
+twenty five plus y squared over sixteen
+
+85
+00:06:23,487 --> 00:06:26,223
+equals one. Pause the video and try it.
+
+86
+00:06:29,766 --> 00:06:36,266
+c squared is twenty five minus sixteen,
+nine. So the foci are at plus and minus
+
+87
+00:06:36,266 --> 00:06:37,102
+three, zero.
+
+88
+00:06:38,233 --> 00:06:42,244
+In this lesson, we'll study hyperbolas,
+the conics with two branches.
+
+89
+00:06:43,366 --> 00:06:48,764
+A hyperbola is every point whose distances
+to two foci differ by the same amount.
+
+90
+00:06:49,214 --> 00:06:52,542
+It has two separate branches, opening away
+from each other.
+
+91
+00:06:53,666 --> 00:06:59,032
+Centered at the origin and opening left
+and right, the equation is x squared over
+
+92
+00:06:59,032 --> 00:07:02,477
+a squared minus y squared over b squared
+equals one.
+
+93
+00:07:02,927 --> 00:07:05,572
+The vertices are at plus or minus a, zero.
+
+94
+00:07:06,700 --> 00:07:10,966
+The asymptotes are y equals plus or minus
+b over a times x.
+
+95
+00:07:11,416 --> 00:07:16,110
+Draw a box with sides two a and two b; the
+diagonals are the asymptotes.
+
+96
+00:07:17,233 --> 00:07:20,774
+For hyperbolas, c squared equals a squared
+plus b squared.
+
+97
+00:07:21,224 --> 00:07:27,403
+For x squared over nine minus y squared
+over sixteen equals one, c is five, so the
+
+98
+00:07:27,403 --> 00:07:33,431
+foci are at plus or minus five, zero.
+Asymptotes are y equals plus or minus four
+
+99
+00:07:33,431 --> 00:07:34,110
+thirds x.
+
+100
+00:07:35,233 --> 00:07:38,966
+If the y term comes first, the hyperbola
+opens up and down.
+
+101
+00:07:39,416 --> 00:07:45,746
+y squared over four minus x squared equals
+one has vertices zero, plus or minus two
+
+102
+00:07:45,746 --> 00:07:49,102
+and asymptotes y equals plus or minus two
+x.
+
+103
+00:07:49,233 --> 00:07:56,013
+Your turn. Find the foci of x squared over
+sixteen minus y squared over nine equals
+
+104
+00:07:56,013 --> 00:07:56,292
+one.
+
+105
+00:07:56,742 --> 00:07:58,192
+Pause the video and try it.
+
+106
+00:07:58,642 --> 00:08:03,229
+c squared is twenty five, so the foci are
+at plus or minus five, zero.
+
+107
+00:08:04,366 --> 00:08:08,355
+Let's find the vertices, foci and
+asymptotes of a hyperbola.
+
+108
+00:08:09,799 --> 00:08:15,629
+Find the vertices, foci and asymptotes of
+x squared over sixteen minus y squared
+
+109
+00:08:15,629 --> 00:08:17,159
+over nine equals one.
+
+110
+00:08:18,299 --> 00:08:23,270
+The x squared term is the positive one, so
+the hyperbola opens left and right.
+
+111
+00:08:24,399 --> 00:08:29,600
+a squared is under the positive term:
+sixteen, so a is four. b squared is nine,
+
+112
+00:08:29,600 --> 00:08:30,522
+so b is three.
+
+113
+00:08:31,666 --> 00:08:37,003
+The vertices are a units from the centre
+along the x axis: plus and minus four,
+
+114
+00:08:37,003 --> 00:08:37,341
+zero.
+
+115
+00:08:38,466 --> 00:08:43,970
+For a hyperbola, c squared is a squared
+plus b squared: twenty five. So c is five.
+
+116
+00:08:45,099 --> 00:08:49,153
+The foci are at plus and minus five, zero,
+beyond the vertices.
+
+117
+00:08:50,299 --> 00:08:56,228
+The asymptotes are y equals plus or minus
+b over a times x: plus or minus three
+
+118
+00:08:56,228 --> 00:09:00,731
+fourths x. The branches hug these lines
+far from the centre.
+
+119
+00:09:01,866 --> 00:09:07,372
+The vertices are plus and minus four,
+zero. The foci are plus and minus five,
+
+120
+00:09:07,372 --> 00:09:12,234
+zero. And the asymptotes are y equals plus
+or minus three fourths x.
+
+121
+00:09:12,366 --> 00:09:18,452
+Watch out. For a hyperbola, c squared is a
+squared plus b squared, while the ellipse
+
+122
+00:09:18,452 --> 00:09:23,053
+uses minus. a squared is under the
+positive term, even when it's the smaller
+
+123
+00:09:23,053 --> 00:09:26,443
+number. And sketch the central box and
+asymptotes first.
+
+124
+00:09:27,566 --> 00:09:32,730
+Your turn. Find the asymptotes of y
+squared over nine minus x squared over
+
+125
+00:09:32,730 --> 00:09:35,801
+four equals one. Pause the video and try
+it.
+
+126
+00:09:40,333 --> 00:09:46,225
+It opens up and down with a equal to three
+and b equal to two. The asymptotes are y
+
+127
+00:09:46,225 --> 00:09:48,781
+equals plus or minus three halves x.
+
+128
+00:09:49,900 --> 00:09:54,380
+In this lesson, we'll identify a conic
+just by looking at its equation.
+
+129
+00:09:55,500 --> 00:10:01,696
+Every conic can be written A x squared
+plus C y squared plus D x plus E y plus F
+
+130
+00:10:01,696 --> 00:10:02,625
+equals zero.
+
+131
+00:10:03,075 --> 00:10:07,193
+The coefficients A and C, on the squared
+terms, tell you which one it is.
+
+132
+00:10:08,333 --> 00:10:10,040
+If A equals C, it's a circle.
+
+133
+00:10:10,490 --> 00:10:15,792
+x squared plus y squared minus six x plus
+four y equals three is a circle.
+
+134
+00:10:15,792 --> 00:10:20,879
+Completing the square gives center three,
+negative two and radius four.
+
+135
+00:10:22,000 --> 00:10:24,795
+If only one variable is squared, it's a
+parabola.
+
+136
+00:10:25,245 --> 00:10:31,069
+y squared minus four x plus two y equals
+seven is a parabola that opens sideways.
+
+137
+00:10:32,200 --> 00:10:37,396
+If A and C have the same sign but differ,
+it's an ellipse. Opposite signs give a
+
+138
+00:10:37,396 --> 00:10:38,045
+hyperbola.
+
+139
+00:10:38,495 --> 00:10:44,412
+Four x squared plus nine y squared equals
+thirty six is an ellipse. Four x squared
+
+140
+00:10:44,412 --> 00:10:48,309
+minus nine y squared equals thirty six is
+a hyperbola.
+
+141
+00:10:49,433 --> 00:10:53,657
+Try these. Two x squared plus two y
+squared equals eight: a circle.
+
+142
+00:10:54,107 --> 00:11:00,447
+x squared minus y squared plus four y
+equals zero: a hyperbola. Three y squared
+
+143
+00:11:00,447 --> 00:11:02,854
+plus x equals six: a parabola.
+
+144
+00:11:04,000 --> 00:11:09,568
+Your turn. Identify five x squared plus y
+squared minus ten x equals zero.
+
+145
+00:11:10,018 --> 00:11:11,469
+Pause the video and try it.
+
+146
+00:11:11,919 --> 00:11:15,289
+Both squared, same sign, different
+coefficients: an ellipse.
+
+147
+00:11:16,433 --> 00:11:21,105
+Here's a worked example of identifying
+four conics straight from their equations.
+
+148
+00:11:22,533 --> 00:11:27,547
+Identify each conic: x squared plus y
+squared minus six x plus four y minus
+
+149
+00:11:27,547 --> 00:11:32,494
+three equals zero. Four x squared plus
+nine y squared equals thirty six. x
+
+150
+00:11:32,494 --> 00:11:37,642
+squared minus four y squared equals
+sixteen. And y squared minus four x minus
+
+151
+00:11:37,642 --> 00:11:39,514
+two y plus nine equals zero.
+
+152
+00:11:40,633 --> 00:11:45,959
+With no x y term, the coefficients of x
+squared and y squared, A and C, tell you
+
+153
+00:11:45,959 --> 00:11:46,692
+everything.
+
+154
+00:11:47,833 --> 00:11:53,244
+In part a, A and C are equal, so it's a
+circle. Completing the square gives centre
+
+155
+00:11:53,244 --> 00:11:55,620
+three, negative two and radius four.
+
+156
+00:11:56,766 --> 00:12:01,874
+In part b, A and C have the same sign but
+are different, so it's an ellipse.
+
+157
+00:12:01,874 --> 00:12:07,250
+Dividing by thirty six gives x squared
+over nine plus y squared over four equals
+
+158
+00:12:07,250 --> 00:12:07,518
+one.
+
+159
+00:12:08,666 --> 00:12:11,866
+In part c, the signs are opposite, so it's
+a hyperbola.
+
+160
+00:12:13,000 --> 00:12:16,050
+In part d, only y is squared, so it's a
+parabola.
+
+161
+00:12:17,200 --> 00:12:22,748
+Completing the square in part d gives y
+minus one squared equals four times x
+
+162
+00:12:22,748 --> 00:12:26,928
+minus two: a parabola opening right, with
+vertex two, one.
+
+163
+00:12:28,066 --> 00:12:31,821
+The conics are a circle, an ellipse, a
+hyperbola and a parabola.
+
+164
+00:12:32,966 --> 00:12:38,239
+Watch out. Equal coefficients give a
+circle. The same sign but unequal gives an
+
+165
+00:12:38,239 --> 00:12:43,246
+ellipse. Opposite signs give a hyperbola.
+And only one squared term gives a
+
+166
+00:12:43,246 --> 00:12:43,846
+parabola.
+
+167
+00:12:44,966 --> 00:12:50,760
+Your turn. Identify two x squared minus
+three y squared plus x equals five. Pause
+
+168
+00:12:50,760 --> 00:12:52,262
+the video and try it.
+
+169
+00:12:56,800 --> 00:13:00,106
+The squared terms have opposite signs, so
+it's a hyperbola.
+
+170
+00:13:01,233 --> 00:13:06,461
+Let's finish Unit Nine with two science
+museum exhibits that rely on the foci of
+
+171
+00:13:06,461 --> 00:13:07,441
+conic sections.
+
+172
+00:13:08,866 --> 00:13:12,886
+A satellite dish is a parabola one hundred
+twenty centimeters wide and thirty
+
+173
+00:13:12,886 --> 00:13:16,750
+centimeters deep. Where should the
+receiver go? Then, a whispering gallery
+
+174
+00:13:16,750 --> 00:13:20,718
+has a semi elliptical ceiling, twenty
+meters long and six meters high at the
+
+175
+00:13:20,718 --> 00:13:24,947
+centre. Where should two people stand to
+hear each other's whispers? And how high
+
+176
+00:13:24,947 --> 00:13:27,192
+is the ceiling five meters from the
+centre?
+
+177
+00:13:28,333 --> 00:13:32,789
+Put the dish's vertex at the origin,
+opening upward. The rim is sixty
+
+178
+00:13:32,789 --> 00:13:37,762
+centimeters out and thirty up, so the
+point sixty, thirty is on the parabola.
+
+179
+00:13:38,900 --> 00:13:43,316
+Plug it in: thirty six hundred equals one
+twenty p. So p is thirty.
+
+180
+00:13:44,433 --> 00:13:49,784
+Incoming signals all reflect to the focus.
+So the receiver goes thirty centimeters
+
+181
+00:13:49,784 --> 00:13:52,198
+above the vertex, level with the rim.
+
+182
+00:13:53,333 --> 00:13:58,097
+For the gallery, put the centre of the
+floor at the origin. a is half the length,
+
+183
+00:13:58,097 --> 00:13:59,626
+ten. b is the height, six.
+
+184
+00:14:00,766 --> 00:14:05,246
+c squared is one hundred minus thirty six,
+sixty four. So c is eight.
+
+185
+00:14:06,366 --> 00:14:11,289
+Sound from one focus reflects off the
+ceiling to the other focus. So they should
+
+186
+00:14:11,289 --> 00:14:15,966
+stand eight meters either side of the
+centre, two meters from each end wall.
+
+187
+00:14:17,100 --> 00:14:22,419
+For the height at five meters from the
+centre, solve the ellipse for y. Six times
+
+188
+00:14:22,419 --> 00:14:27,148
+the square root of zero point seven five
+is about five point two meters.
+
+189
+00:14:28,266 --> 00:14:33,317
+The receiver goes thirty centimeters above
+the dish's vertex. The two people stand
+
+190
+00:14:33,317 --> 00:14:38,183
+eight meters either side of the centre.
+And the ceiling is about five point two
+
+191
+00:14:38,183 --> 00:14:40,832
+meters high at five meters from the
+centre.
+
+192
+00:14:41,966 --> 00:14:47,569
+Watch out. Choose coordinates that put the
+vertex or centre at the origin. A parabola
+
+193
+00:14:47,569 --> 00:14:53,040
+reflects incoming rays to its focus. And
+an ellipse reflects rays from one focus to
+
+194
+00:14:53,040 --> 00:14:53,700
+the other.
+
+195
+00:14:54,833 --> 00:14:59,992
+Your turn. A dish is eighty centimeters
+wide and twenty centimeters deep. How far
+
+196
+00:14:59,992 --> 00:15:03,622
+is the focus from the vertex? Pause the
+video and try it.
+
+197
+00:15:08,166 --> 00:15:13,685
+The rim point is forty, twenty. Sixteen
+hundred equals eighty p, so p is twenty
+
+198
+00:15:13,685 --> 00:15:14,524
+centimeters.
+
+199
+00:15:15,666 --> 00:15:20,500
+That completes this unit. Next up:
+Pre-calculus, Unit 10: Sequences, Series
+
+200
+00:15:20,500 --> 00:15:25,720
+and Probability. If this helped, subscribe
+to School STEM, Explained, and turn on
+
+201
+00:15:25,720 --> 00:15:27,976
+notifications so you don't miss it.
+

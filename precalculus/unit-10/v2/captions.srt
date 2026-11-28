@@ -1,0 +1,990 @@
+1
+00:00:00,000 --> 00:00:04,501
+In this lesson, we'll review sequences and
+the notation for adding their terms.
+
+2
+00:00:05,633 --> 00:00:11,087
+An explicit formula gives any term
+directly. a sub n equals n squared plus
+
+3
+00:00:11,087 --> 00:00:13,740
+one gives two, five, ten, seventeen.
+
+4
+00:00:14,190 --> 00:00:19,075
+Arithmetic sequences are linear in n;
+geometric ones are exponential.
+
+5
+00:00:20,200 --> 00:00:25,187
+A recursive formula gives each term from
+earlier ones. The Fibonacci sequence
+
+6
+00:00:25,187 --> 00:00:29,203
+starts one, one, and each term is the sum
+of the previous two.
+
+7
+00:00:29,653 --> 00:00:31,914
+One, one, two, three, five, eight,
+thirteen.
+
+8
+00:00:33,033 --> 00:00:37,023
+Find a formula for one half, two thirds,
+three fourths, four fifths.
+
+9
+00:00:37,473 --> 00:00:43,083
+The top is n and the bottom is n plus one,
+so a sub n equals n over n plus one.
+
+10
+00:00:44,233 --> 00:00:49,574
+The sum from k equals one to five of k
+squared is one plus four plus nine plus
+
+11
+00:00:49,574 --> 00:00:52,724
+sixteen plus twenty five, which is fifty
+five.
+
+12
+00:00:53,174 --> 00:00:58,219
+Sums split: the sum of a plus b is the sum
+of a plus the sum of b, and constants
+
+13
+00:00:58,219 --> 00:00:58,913
+factor out.
+
+14
+00:01:00,033 --> 00:01:05,665
+Two useful formulas: the sum of k from one
+to n is n times n plus one over two.
+
+15
+00:01:06,115 --> 00:01:11,959
+The sum of k squared is n times n plus one
+times two n plus one, over six. For n
+
+16
+00:01:11,959 --> 00:01:15,246
+equals ten, that's three hundred eighty
+five.
+
+17
+00:01:16,367 --> 00:01:20,847
+Your turn. Evaluate the sum from k equals
+one to twenty of three k.
+
+18
+00:01:21,297 --> 00:01:22,747
+Pause the video and try it.
+
+19
+00:01:23,197 --> 00:01:27,656
+Three times twenty times twenty one over
+two, which is six hundred thirty.
+
+20
+00:01:28,800 --> 00:01:34,051
+Let's write out terms from an explicit
+rule and a recursive rule, then evaluate a
+
+21
+00:01:34,051 --> 00:01:35,477
+sum in sigma notation.
+
+22
+00:01:36,900 --> 00:01:41,732
+Write the first four terms of a n equals
+negative one to the n, times n squared,
+
+23
+00:01:41,732 --> 00:01:46,503
+over n plus one. Write the first four
+terms of the sequence with a one equal to
+
+24
+00:01:46,503 --> 00:01:51,214
+three and a n equal to two times the
+previous term minus one. And evaluate the
+
+25
+00:01:51,214 --> 00:01:54,415
+sum from k equals one to five of k squared
+minus one.
+
+26
+00:01:55,533 --> 00:02:00,494
+For an explicit rule, just plug in n. We
+get negative one half, four thirds,
+
+27
+00:02:00,494 --> 00:02:03,235
+negative nine fourths, and sixteen fifths.
+
+28
+00:02:04,367 --> 00:02:09,831
+The factor negative one to the n makes the
+signs alternate: negative for odd n,
+
+29
+00:02:09,831 --> 00:02:11,215
+positive for even n.
+
+30
+00:02:12,333 --> 00:02:18,264
+For a recursive rule, each term comes from
+the one before. Two times three minus one
+
+31
+00:02:18,264 --> 00:02:21,229
+is five. Two times five minus one is nine.
+
+32
+00:02:22,367 --> 00:02:28,383
+Two times nine minus one is seventeen. The
+sequence is three, five, nine, seventeen.
+
+33
+00:02:29,500 --> 00:02:34,727
+For the sum, plug in k from one to five:
+zero, three, eight, fifteen, twenty four.
+
+34
+00:02:35,867 --> 00:02:36,997
+They add to fifty.
+
+35
+00:02:38,133 --> 00:02:43,254
+The answers are negative one half, four
+thirds, negative nine fourths, sixteen
+
+36
+00:02:43,254 --> 00:02:47,456
+fifths; then three, five, nine, seventeen;
+and the sum is fifty.
+
+37
+00:02:48,600 --> 00:02:53,863
+Watch out. An explicit rule lets you jump
+straight to any term. A recursive rule
+
+38
+00:02:53,863 --> 00:02:58,666
+needs the previous term. And sigma
+notation just means plug in each index
+
+39
+00:02:58,666 --> 00:02:59,587
+value and add.
+
+40
+00:03:00,733 --> 00:03:06,312
+Your turn. Evaluate the sum from k equals
+one to four of three k. Pause the video
+
+41
+00:03:06,312 --> 00:03:07,069
+and try it.
+
+42
+00:03:11,600 --> 00:03:14,395
+Three plus six plus nine plus twelve is
+thirty.
+
+43
+00:03:15,533 --> 00:03:20,581
+In this lesson, we'll learn mathematical
+induction, a way to prove a statement for
+
+44
+00:03:20,581 --> 00:03:21,997
+every positive integer.
+
+45
+00:03:23,133 --> 00:03:28,072
+Think of dominoes. If the first one falls,
+and each falling domino knocks over the
+
+46
+00:03:28,072 --> 00:03:29,277
+next, they all fall.
+
+47
+00:03:29,727 --> 00:03:33,994
+Induction proves the first case, then
+shows each case implies the next.
+
+48
+00:03:35,133 --> 00:03:41,122
+Let's prove one plus three plus five, up
+to two n minus one, equals n squared. Base
+
+49
+00:03:41,122 --> 00:03:42,493
+case: n equals one.
+
+50
+00:03:42,943 --> 00:03:46,442
+The left side is one and the right side is
+one squared. True.
+
+51
+00:03:47,566 --> 00:03:53,155
+Inductive step: assume it's true for n
+equals k, so the sum up to two k minus one
+
+52
+00:03:53,155 --> 00:03:54,052
+is k squared.
+
+53
+00:03:54,502 --> 00:04:00,370
+Add the next odd number, two k plus one,
+to both sides: the sum becomes k squared
+
+54
+00:04:00,370 --> 00:04:01,819
+plus two k plus one.
+
+55
+00:04:02,966 --> 00:04:06,828
+And k squared plus two k plus one is k
+plus one squared.
+
+56
+00:04:07,278 --> 00:04:12,846
+That's the statement for n equals k plus
+one. So by induction, it holds for all n.
+
+57
+00:04:13,966 --> 00:04:19,258
+Prove that two to the n is greater than n
+for all n. Base case: two is greater than
+
+58
+00:04:19,258 --> 00:04:19,513
+one.
+
+59
+00:04:19,963 --> 00:04:25,408
+If two to the k is greater than k, then
+two to the k plus one is greater than two
+
+60
+00:04:25,408 --> 00:04:27,963
+k, which is at least k plus one. Done.
+
+61
+00:04:29,100 --> 00:04:33,914
+Your turn. What's the base case for
+proving the sum of the first n integers
+
+62
+00:04:33,914 --> 00:04:36,161
+equals n times n plus one over two?
+
+63
+00:04:36,611 --> 00:04:38,062
+Pause the video and try it.
+
+64
+00:04:38,512 --> 00:04:43,604
+n equals one: the left side is one, and
+the right side is one times two over two,
+
+65
+00:04:43,604 --> 00:04:44,421
+which is one.
+
+66
+00:04:45,566 --> 00:04:49,726
+Here's a worked example of a complete
+proof by mathematical induction.
+
+67
+00:04:51,166 --> 00:04:56,661
+Prove that for every positive integer n,
+the sum of the first n odd numbers, one
+
+68
+00:04:56,661 --> 00:05:00,851
+plus three plus five up to two n minus
+one, equals n squared.
+
+69
+00:05:01,999 --> 00:05:07,136
+Step one is the base case. For n equals
+one, the left side is one and the right
+
+70
+00:05:07,136 --> 00:05:08,826
+side is one squared. True.
+
+71
+00:05:09,966 --> 00:05:15,065
+Step two: assume the statement is true for
+some k. That's the inductive hypothesis.
+
+72
+00:05:16,199 --> 00:05:21,655
+We need to show it's then true for k plus
+one. The next odd number is two k plus
+
+73
+00:05:21,655 --> 00:05:24,519
+one, and the target is k plus one squared.
+
+74
+00:05:25,666 --> 00:05:30,404
+Look at the left side. Everything except
+the last term equals k squared, by our
+
+75
+00:05:30,404 --> 00:05:31,063
+assumption.
+
+76
+00:05:32,199 --> 00:05:37,692
+So the left side is k squared plus two k
+plus one, which factors as k plus one
+
+77
+00:05:37,692 --> 00:05:40,157
+squared. That's exactly the target.
+
+78
+00:05:41,299 --> 00:05:46,441
+It's true for one, and being true for any
+k makes it true for k plus one. Like
+
+79
+00:05:46,441 --> 00:05:50,067
+falling dominoes, it's true for every
+positive integer.
+
+80
+00:05:51,199 --> 00:05:56,021
+By mathematical induction, the sum of the
+first n odd numbers is n squared.
+
+81
+00:05:57,166 --> 00:06:01,803
+Watch out. Induction has two parts, and
+you need both: the base case and the
+
+82
+00:06:01,803 --> 00:06:06,623
+inductive step. You must actually use the
+hypothesis in the inductive step. And
+
+83
+00:06:06,623 --> 00:06:09,795
+write down the goal for k plus one before
+you start.
+
+84
+00:06:10,933 --> 00:06:16,232
+Your turn. For the statement two plus four
+up to two n equals n times n plus one,
+
+85
+00:06:16,232 --> 00:06:20,746
+what algebra finishes the inductive step?
+Pause the video and try it.
+
+86
+00:06:25,266 --> 00:06:31,703
+Add the next term, two times k plus one,
+to k times k plus one. Factor out k plus
+
+87
+00:06:31,703 --> 00:06:34,802
+one to get k plus one times k plus two.
+
+88
+00:06:35,933 --> 00:06:40,884
+In this lesson, we'll expand powers like a
+plus b to the fifth without multiplying it
+
+89
+00:06:40,884 --> 00:06:41,117
+out.
+
+90
+00:06:42,266 --> 00:06:46,960
+Pascal's triangle starts with one. Each
+entry is the sum of the two above it.
+
+91
+00:06:47,410 --> 00:06:49,756
+Row four is one, four, six, four, one.
+
+92
+00:06:50,900 --> 00:06:57,362
+These are binomial coefficients, n choose
+k, equal to n factorial over k factorial
+
+93
+00:06:57,362 --> 00:06:59,412
+times n minus k factorial.
+
+94
+00:06:59,862 --> 00:07:01,206
+Four choose two is six.
+
+95
+00:07:02,333 --> 00:07:08,431
+The binomial theorem: a plus b to the n
+equals the sum of n choose k times a to
+
+96
+00:07:08,431 --> 00:07:10,824
+the n minus k times b to the k.
+
+97
+00:07:11,274 --> 00:07:14,175
+The powers of a go down while the powers
+of b go up.
+
+98
+00:07:15,300 --> 00:07:17,028
+Expand x plus two cubed.
+
+99
+00:07:17,478 --> 00:07:23,148
+x cubed, plus three x squared times two,
+plus three x times four, plus eight: x
+
+100
+00:07:23,148 --> 00:07:26,736
+cubed plus six x squared plus twelve x
+plus eight.
+
+101
+00:07:27,866 --> 00:07:31,642
+Find the x to the fourth term of two x
+minus one, to the seventh.
+
+102
+00:07:32,092 --> 00:07:37,250
+That needs k equals three: seven choose
+three times two x to the fourth times
+
+103
+00:07:37,250 --> 00:07:42,676
+negative one cubed. That's thirty five
+times sixteen times negative one: negative
+
+104
+00:07:42,676 --> 00:07:45,020
+five hundred sixty x to the fourth.
+
+105
+00:07:46,166 --> 00:07:50,753
+Your turn. Find the coefficient of x
+squared in x plus three, to the fifth.
+
+106
+00:07:51,203 --> 00:07:52,654
+Pause the video and try it.
+
+107
+00:07:53,104 --> 00:07:58,480
+Five choose three times three cubed, which
+is ten times twenty seven, or two hundred
+
+108
+00:07:58,480 --> 00:07:58,992
+seventy.
+
+109
+00:08:00,133 --> 00:08:05,567
+Let's expand a binomial with the binomial
+theorem, then pick out a single term from
+
+110
+00:08:05,567 --> 00:08:06,810
+a larger expansion.
+
+111
+00:08:08,233 --> 00:08:13,888
+Expand two x minus one to the fourth. Then
+find the x cubed term of x plus three to
+
+112
+00:08:13,888 --> 00:08:14,569
+the fifth.
+
+113
+00:08:15,700 --> 00:08:21,206
+The coefficients for a fourth power come
+from row four of Pascal's triangle: one,
+
+114
+00:08:21,206 --> 00:08:22,633
+four, six, four, one.
+
+115
+00:08:23,766 --> 00:08:29,007
+The powers of two x count down from four,
+and the powers of negative one count up
+
+116
+00:08:29,007 --> 00:08:29,654
+from zero.
+
+117
+00:08:30,800 --> 00:08:35,980
+Simplify each term: sixteen x to the
+fourth, minus thirty two x cubed, plus
+
+118
+00:08:35,980 --> 00:08:39,226
+twenty four x squared, minus eight x, plus
+one.
+
+119
+00:08:40,366 --> 00:08:45,852
+For part b, the general term is five
+choose k, times x to the five minus k,
+
+120
+00:08:45,852 --> 00:08:49,582
+times three to the k. We want x cubed, so
+k is two.
+
+121
+00:08:50,700 --> 00:08:53,473
+Five choose two is ten, and three squared
+is nine.
+
+122
+00:08:54,600 --> 00:08:56,242
+The term is ninety x cubed.
+
+123
+00:08:57,366 --> 00:09:03,229
+The expansion is sixteen x to the fourth
+minus thirty two x cubed plus twenty four
+
+124
+00:09:03,229 --> 00:09:08,948
+x squared minus eight x plus one. And the
+x cubed term of the second is ninety x
+
+125
+00:09:08,948 --> 00:09:09,377
+cubed.
+
+126
+00:09:10,500 --> 00:09:15,623
+Watch out. Raise the whole term to the
+power: two x to the fourth is sixteen x to
+
+127
+00:09:15,623 --> 00:09:20,366
+the fourth. A minus sign in the binomial
+makes the signs alternate. And the
+
+128
+00:09:20,366 --> 00:09:23,022
+exponents in each term always add up to n.
+
+129
+00:09:24,166 --> 00:09:29,189
+Your turn. Find the coefficient of x
+squared in x plus two to the fourth. Pause
+
+130
+00:09:29,189 --> 00:09:30,524
+the video and try it.
+
+131
+00:09:35,066 --> 00:09:39,824
+Four choose two is six, and two squared is
+four. The coefficient is twenty four.
+
+132
+00:09:40,966 --> 00:09:45,239
+In this lesson, we'll pull together
+counting and probability, ready for
+
+133
+00:09:45,239 --> 00:09:46,683
+calculus and statistics.
+
+134
+00:09:47,833 --> 00:09:52,057
+Permutations count ordered arrangements;
+combinations count groups.
+
+135
+00:09:52,507 --> 00:09:57,029
+Seven P three is two hundred ten. Seven
+choose three is thirty five.
+
+136
+00:09:58,166 --> 00:10:03,034
+A committee of four is chosen from six
+women and five men. What's the chance it's
+
+137
+00:10:03,034 --> 00:10:03,755
+two of each?
+
+138
+00:10:04,205 --> 00:10:09,641
+Six choose two times five choose two, over
+eleven choose four: one fifty over three
+
+139
+00:10:09,641 --> 00:10:11,736
+thirty, which is five elevenths.
+
+140
+00:10:12,866 --> 00:10:19,349
+The binomial probability of exactly k
+successes in n tries is n choose k times p
+
+141
+00:10:19,349 --> 00:10:22,914
+to the k times one minus p to the n minus
+k.
+
+142
+00:10:23,364 --> 00:10:28,772
+Exactly two heads in five flips: ten times
+one half to the fifth, which is ten thirty
+
+143
+00:10:28,772 --> 00:10:30,553
+seconds, or five sixteenths.
+
+144
+00:10:31,699 --> 00:10:35,902
+Expected value is the sum of each outcome
+times its probability.
+
+145
+00:10:36,352 --> 00:10:41,857
+A game pays ten dollars with probability
+one fifth and nothing otherwise, and costs
+
+146
+00:10:41,857 --> 00:10:47,296
+three dollars to play. The expected value
+is two minus three, negative one dollar.
+
+147
+00:10:48,433 --> 00:10:50,395
+For at least one, use the complement.
+
+148
+00:10:50,845 --> 00:10:56,161
+Rolling at least one six in four rolls:
+one minus five sixths to the fourth, about
+
+149
+00:10:56,161 --> 00:10:57,523
+point five one eight.
+
+150
+00:10:58,666 --> 00:11:03,140
+Your turn. A test has ten true-false
+questions. What's the probability of
+
+151
+00:11:03,140 --> 00:11:04,917
+guessing exactly eight right?
+
+152
+00:11:05,367 --> 00:11:06,817
+Pause the video and try it.
+
+153
+00:11:07,267 --> 00:11:12,579
+Ten choose eight over two to the tenth:
+forty five over one thousand twenty four,
+
+154
+00:11:12,579 --> 00:11:14,350
+about point zero four four.
+
+155
+00:11:15,500 --> 00:11:19,506
+Here's a worked example that counts
+choices, then turns counts into
+
+156
+00:11:19,506 --> 00:11:20,343
+probabilities.
+
+157
+00:11:21,767 --> 00:11:26,280
+A pizza has one of three crusts, one of
+four sauces, and two different toppings
+
+158
+00:11:26,280 --> 00:11:30,794
+chosen from eight. How many pizzas are
+possible? What is the probability that a
+
+159
+00:11:30,794 --> 00:11:35,022
+random one has both pepperoni and
+mushrooms? And if a fair coin is flipped
+
+160
+00:11:35,022 --> 00:11:38,279
+five times, what is the probability of
+exactly two heads?
+
+161
+00:11:39,400 --> 00:11:43,795
+The toppings are a group of two from
+eight, so use a combination: twenty eight.
+
+162
+00:11:44,933 --> 00:11:50,132
+Multiply the choices: three crusts times
+four sauces times twenty eight topping
+
+163
+00:11:50,132 --> 00:11:52,699
+pairs. Three hundred thirty six pizzas.
+
+164
+00:11:53,833 --> 00:11:58,952
+Only one of the twenty eight topping pairs
+is pepperoni and mushrooms. The crust and
+
+165
+00:11:58,952 --> 00:12:02,729
+sauce don't matter. So the probability is
+one in twenty eight.
+
+166
+00:12:03,867 --> 00:12:08,699
+For the coin, each flip has two results,
+so five flips give thirty two equally
+
+167
+00:12:08,699 --> 00:12:09,691
+likely outcomes.
+
+168
+00:12:10,833 --> 00:12:14,993
+Choose which two of the five flips are
+heads: five choose two, ten ways.
+
+169
+00:12:16,133 --> 00:12:20,016
+The probability is ten over thirty two,
+which is five sixteenths.
+
+170
+00:12:21,133 --> 00:12:26,573
+There are three hundred thirty six pizzas.
+The probability of pepperoni and mushrooms
+
+171
+00:12:26,573 --> 00:12:31,181
+is one in twenty eight. And the
+probability of exactly two heads is five
+
+172
+00:12:31,181 --> 00:12:31,885
+sixteenths.
+
+173
+00:12:33,033 --> 00:12:38,422
+Watch out. Independent choices multiply.
+Groups use combinations, and ordered lists
+
+174
+00:12:38,422 --> 00:12:43,226
+use permutations. And probability is
+favourable over total, as long as the
+
+175
+00:12:43,226 --> 00:12:45,044
+outcomes are equally likely.
+
+176
+00:12:46,167 --> 00:12:51,491
+Your turn. A fair coin is flipped three
+times. Find the probability of exactly one
+
+177
+00:12:51,491 --> 00:12:53,633
+head. Pause the video and try it.
+
+178
+00:12:58,167 --> 00:13:02,540
+There are eight outcomes, and three of
+them have exactly one head. Three eighths.
+
+179
+00:13:03,666 --> 00:13:08,852
+Let's finish Unit Ten with a basketball
+problem that uses the binomial theorem,
+
+180
+00:13:08,852 --> 00:13:10,493
+probability and a series.
+
+181
+00:13:11,933 --> 00:13:16,399
+A player makes eighty percent of her free
+throws, and she takes four shots. Find the
+
+182
+00:13:16,399 --> 00:13:20,653
+probability of exactly three makes, and of
+at least three makes. Explain why the
+
+183
+00:13:20,653 --> 00:13:25,014
+probabilities of zero through four makes
+add to one. Finally, she practises twenty
+
+184
+00:13:25,014 --> 00:13:29,108
+shots on day one and adds five more each
+day. How many shots does she take in
+
+185
+00:13:29,108 --> 00:13:29,746
+thirty days?
+
+186
+00:13:30,866 --> 00:13:36,083
+For exactly three makes, choose which
+three of the four shots go in: four ways.
+
+187
+00:13:36,083 --> 00:13:41,234
+Each such pattern has probability zero
+point eight cubed times zero point two.
+
+188
+00:13:42,366 --> 00:13:48,648
+Four times zero point five one two times
+zero point two is zero point four zero
+
+189
+00:13:48,648 --> 00:13:49,363
+nine six.
+
+190
+00:13:50,499 --> 00:13:56,066
+For at least three, we also need all four:
+zero point eight to the fourth, which is
+
+191
+00:13:56,066 --> 00:13:58,414
+also zero point four zero nine six.
+
+192
+00:13:59,533 --> 00:14:03,501
+Add them: about zero point eight two, or
+an eighty two percent chance.
+
+193
+00:14:04,633 --> 00:14:09,872
+The five probabilities are exactly the
+terms of the binomial expansion of zero
+
+194
+00:14:09,872 --> 00:14:15,043
+point eight plus zero point two, to the
+fourth. And one to the fourth is one.
+
+195
+00:14:16,166 --> 00:14:21,209
+The practice plan is an arithmetic
+sequence. On day thirty she takes twenty
+
+196
+00:14:21,209 --> 00:14:24,571
+plus twenty nine times five: one sixty
+five shots.
+
+197
+00:14:25,699 --> 00:14:30,580
+The total is thirty times the first plus
+the last, over two: two thousand seven
+
+198
+00:14:30,580 --> 00:14:32,249
+hundred seventy five shots.
+
+199
+00:14:33,366 --> 00:14:38,194
+The chance of exactly three makes is about
+forty one percent, and of at least three
+
+200
+00:14:38,194 --> 00:14:42,440
+is about eighty two percent. The
+probabilities add to one by the binomial
+
+201
+00:14:42,440 --> 00:14:46,977
+theorem. And she takes two thousand seven
+hundred seventy five practice shots.
+
+202
+00:14:48,099 --> 00:14:53,389
+Watch out. A binomial probability is n
+choose k, times p to the k, times one
+
+203
+00:14:53,389 --> 00:14:58,749
+minus p to the n minus k. At least means
+adding several cases. And a constant
+
+204
+00:14:58,749 --> 00:15:01,881
+increase each day makes an arithmetic
+series.
+
+205
+00:15:02,999 --> 00:15:08,093
+Your turn. For the same player, find the
+probability of exactly two makes in four
+
+206
+00:15:08,093 --> 00:15:10,231
+shots. Pause the video and try it.
+
+207
+00:15:14,766 --> 00:15:21,109
+Four choose two is six. Six times zero
+point six four times zero point zero four
+
+208
+00:15:21,109 --> 00:15:23,726
+is zero point one five three six.
+
+209
+00:15:24,866 --> 00:15:29,503
+That completes this unit. Next up:
+Pre-calculus, Unit 11: Introduction to
+
+210
+00:15:29,503 --> 00:15:34,077
+Limits. If this helped, subscribe to
+School STEM, Explained, and turn on
+
+211
+00:15:34,077 --> 00:15:36,301
+notifications so you don't miss it.
+

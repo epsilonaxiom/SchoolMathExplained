@@ -1,0 +1,982 @@
+1
+00:00:00,000 --> 00:00:05,051
+In this final pre-calculus unit, we'll
+meet the idea that starts calculus: the
+
+2
+00:00:05,051 --> 00:00:05,440
+limit.
+
+3
+00:00:06,567 --> 00:00:12,887
+The limit of f of x as x approaches a is
+the value f of x gets close to, as x gets
+
+4
+00:00:12,887 --> 00:00:13,735
+close to a.
+
+5
+00:00:14,185 --> 00:00:18,131
+What happens exactly at a doesn't matter,
+only what happens nearby.
+
+6
+00:00:19,267 --> 00:00:25,403
+Take f of x equals x squared minus one
+over x minus one. It's undefined at one.
+
+7
+00:00:25,403 --> 00:00:26,413
+Make a table.
+
+8
+00:00:26,863 --> 00:00:32,363
+At point nine, one point nine. At point
+nine nine, one point nine nine. At one
+
+9
+00:00:32,363 --> 00:00:36,101
+point zero one, two point zero one. The
+limit is two.
+
+10
+00:00:37,233 --> 00:00:41,927
+On a graph, trace toward x equals a from
+both sides and see where the heights head.
+
+11
+00:00:42,377 --> 00:00:47,444
+A hole at one, two still has limit two,
+even if f of one is something else, or
+
+12
+00:00:47,444 --> 00:00:48,094
+undefined.
+
+13
+00:00:49,233 --> 00:00:55,033
+A one-sided limit approaches from just one
+direction. The left limit uses x less than
+
+14
+00:00:55,033 --> 00:00:57,831
+a; the right limit uses x greater than a.
+
+15
+00:00:58,281 --> 00:01:02,569
+The two-sided limit exists only if both
+one-sided limits agree.
+
+16
+00:01:03,700 --> 00:01:08,312
+For a jump, like a step function, the left
+and right limits differ, so the limit
+
+17
+00:01:08,312 --> 00:01:09,119
+doesn't exist.
+
+18
+00:01:09,569 --> 00:01:15,225
+One over x squared near zero grows without
+bound, so that limit doesn't exist either;
+
+19
+00:01:15,225 --> 00:01:16,822
+we write it as infinity.
+
+20
+00:01:17,967 --> 00:01:22,413
+Your turn. If the limit from the left is
+three and the limit from the right is
+
+21
+00:01:22,413 --> 00:01:24,921
+three, but f of a is five, what's the
+limit?
+
+22
+00:01:25,371 --> 00:01:26,822
+Pause the video and try it.
+
+23
+00:01:27,272 --> 00:01:30,515
+The limit is three. The function's value
+at a doesn't affect it.
+
+24
+00:01:31,633 --> 00:01:36,134
+Let's estimate one limit from a table, and
+see another limit that doesn't exist.
+
+25
+00:01:37,566 --> 00:01:42,903
+Estimate the limit as x approaches two of
+x squared minus four, over x minus two,
+
+26
+00:01:42,903 --> 00:01:48,109
+with a table. Then, for the piecewise
+function g, which is x plus one when x is
+
+27
+00:01:48,109 --> 00:01:53,182
+less than one and four minus x otherwise,
+find the limit as x approaches one.
+
+28
+00:01:54,300 --> 00:01:59,730
+Plugging in two gives zero over zero,
+which is undefined. But a limit asks what
+
+29
+00:01:59,730 --> 00:02:01,724
+happens near two, not at two.
+
+30
+00:02:02,866 --> 00:02:07,868
+Approach from the left. At one point nine
+the value is three point nine. At one
+
+31
+00:02:07,868 --> 00:02:12,680
+point nine nine it's three point nine
+nine. Then three point nine nine nine.
+
+32
+00:02:13,800 --> 00:02:18,898
+From the right: four point one, four point
+zero one, four point zero zero one.
+
+33
+00:02:20,033 --> 00:02:24,841
+Both sides close in on four. So the limit
+is four, even though the function has a
+
+34
+00:02:24,841 --> 00:02:25,494
+hole there.
+
+35
+00:02:25,633 --> 00:02:32,178
+For g, check each side with its own rule.
+From the left, x plus one approaches two.
+
+36
+00:02:32,178 --> 00:02:35,252
+From the right, four minus x approaches
+three.
+
+37
+00:02:36,400 --> 00:02:41,906
+The two sides disagree, so the limit does
+not exist. The graph jumps at x equals
+
+38
+00:02:41,906 --> 00:02:42,181
+one.
+
+39
+00:02:43,300 --> 00:02:47,670
+The first limit is four. The second does
+not exist, because the left and right
+
+40
+00:02:47,670 --> 00:02:48,846
+limits are different.
+
+41
+00:02:49,966 --> 00:02:54,955
+Watch out. A limit describes what happens
+near the point, not at it. Always check
+
+42
+00:02:54,955 --> 00:02:59,758
+both sides. And if the left and right
+limits differ, the limit does not exist.
+
+43
+00:03:00,900 --> 00:03:06,247
+Your turn. For the same function g, find
+the limit as x approaches three. Pause the
+
+44
+00:03:06,247 --> 00:03:07,342
+video and try it.
+
+45
+00:03:11,866 --> 00:03:16,005
+Near three, g is four minus x on both
+sides. The limit is one.
+
+46
+00:03:17,133 --> 00:03:21,698
+In this lesson, we'll compute limits
+exactly with algebra instead of tables.
+
+47
+00:03:22,833 --> 00:03:26,310
+For polynomials and most nice functions,
+just substitute.
+
+48
+00:03:26,760 --> 00:03:32,212
+The limit as x approaches two of x squared
+plus three x is four plus six, which is
+
+49
+00:03:32,212 --> 00:03:32,478
+ten.
+
+50
+00:03:33,600 --> 00:03:39,367
+If substitution gives zero over zero,
+simplify first. The limit as x approaches
+
+51
+00:03:39,367 --> 00:03:42,944
+three of x squared minus nine over x minus
+three.
+
+52
+00:03:43,394 --> 00:03:48,407
+Factor to x plus three times x minus
+three, cancel, and substitute: six.
+
+53
+00:03:49,533 --> 00:03:54,799
+With square roots, multiply by the
+conjugate. The limit as x approaches zero
+
+54
+00:03:54,799 --> 00:03:58,749
+of the square root of x plus four, minus
+two, all over x.
+
+55
+00:03:59,199 --> 00:04:04,856
+Multiply top and bottom by the square root
+of x plus four plus two. The top becomes
+
+56
+00:04:04,856 --> 00:04:07,583
+x, which cancels, leaving one over four.
+
+57
+00:04:08,733 --> 00:04:14,842
+With complex fractions, combine first. The
+limit as x approaches zero of one over x
+
+58
+00:04:14,842 --> 00:04:17,565
+plus two, minus one half, all over x.
+
+59
+00:04:18,015 --> 00:04:24,193
+The top becomes negative x over two times
+x plus two. Divide by x: negative one over
+
+60
+00:04:24,193 --> 00:04:28,532
+two times x plus two, which approaches
+negative one fourth.
+
+61
+00:04:29,666 --> 00:04:32,994
+For a piecewise function, check each side
+with its own rule.
+
+62
+00:04:33,444 --> 00:04:39,037
+If f is x plus one for x less than two and
+x squared minus one for x at least two,
+
+63
+00:04:39,037 --> 00:04:42,106
+both sides give three, so the limit is
+three.
+
+64
+00:04:43,233 --> 00:04:48,857
+Your turn. Find the limit as x approaches
+negative one of x squared plus three x
+
+65
+00:04:48,857 --> 00:04:50,614
+plus two over x plus one.
+
+66
+00:04:51,064 --> 00:04:52,515
+Pause the video and try it.
+
+67
+00:04:52,965 --> 00:04:57,637
+Factor: x plus one times x plus two.
+Cancel, and substitute: one.
+
+68
+00:04:58,766 --> 00:05:03,758
+Here's a worked example of two algebraic
+tricks for limits that give zero over
+
+69
+00:05:03,758 --> 00:05:04,078
+zero.
+
+70
+00:05:05,499 --> 00:05:10,918
+Evaluate the limit as x approaches
+negative two of x squared plus five x plus
+
+71
+00:05:10,918 --> 00:05:16,617
+six, over x plus two. Then the limit as x
+approaches zero of the square root of x
+
+72
+00:05:16,617 --> 00:05:18,939
+plus four, minus two, all over x.
+
+73
+00:05:20,066 --> 00:05:25,294
+Always try plugging in first. Here we get
+zero over zero, an indeterminate form.
+
+74
+00:05:25,294 --> 00:05:27,319
+That means more work is needed.
+
+75
+00:05:28,466 --> 00:05:34,160
+Factor the top: x plus two times x plus
+three. Cancel x plus two, which is fine
+
+76
+00:05:34,160 --> 00:05:37,981
+because x is only near negative two, not
+equal to it.
+
+77
+00:05:39,099 --> 00:05:42,065
+Now substitute: negative two plus three is
+one.
+
+78
+00:05:43,199 --> 00:05:48,973
+Part b also gives zero over zero. With a
+square root, multiply top and bottom by
+
+79
+00:05:48,973 --> 00:05:49,983
+the conjugate.
+
+80
+00:05:51,133 --> 00:05:56,571
+The top becomes x plus four minus four,
+which is just x. Cancel it with the x on
+
+81
+00:05:56,571 --> 00:05:57,319
+the bottom.
+
+82
+00:05:58,466 --> 00:06:03,181
+Now substitute zero: one over two plus
+two. The limit is one fourth.
+
+83
+00:06:04,299 --> 00:06:06,113
+The limits are one, and one fourth.
+
+84
+00:06:07,233 --> 00:06:12,857
+Watch out. Always try direct substitution
+first. Zero over zero means keep working,
+
+85
+00:06:12,857 --> 00:06:17,804
+not that there's no limit. For
+polynomials, factor. For square roots, use
+
+86
+00:06:17,804 --> 00:06:18,753
+the conjugate.
+
+87
+00:06:19,899 --> 00:06:25,126
+Your turn. Evaluate the limit as x
+approaches one of x squared minus one,
+
+88
+00:06:25,126 --> 00:06:28,347
+over x minus one. Pause the video and try
+it.
+
+89
+00:06:32,866 --> 00:06:37,745
+Factor the top and cancel x minus one.
+What's left is x plus one, which
+
+90
+00:06:37,745 --> 00:06:38,775
+approaches two.
+
+91
+00:06:39,900 --> 00:06:44,551
+In this lesson, we'll ask what happens to
+a function as x grows without bound.
+
+92
+00:06:45,700 --> 00:06:49,647
+The limit as x approaches infinity of one
+over x is zero.
+
+93
+00:06:50,097 --> 00:06:52,785
+As x gets huge, one over x gets tiny.
+
+94
+00:06:53,933 --> 00:06:58,743
+For rational functions, divide every term
+by the highest power of x in the
+
+95
+00:06:58,743 --> 00:06:59,523
+denominator.
+
+96
+00:06:59,973 --> 00:07:05,501
+Three x squared plus x over two x squared
+minus five: divide by x squared to get
+
+97
+00:07:05,501 --> 00:07:11,030
+three plus one over x, over two minus five
+over x squared. That approaches three
+
+98
+00:07:11,030 --> 00:07:11,514
+halves.
+
+99
+00:07:12,633 --> 00:07:17,464
+Bottom degree bigger: the limit is zero.
+Same degree: the ratio of leading
+
+100
+00:07:17,464 --> 00:07:21,316
+coefficients. Top bigger: the function
+grows without bound.
+
+101
+00:07:21,766 --> 00:07:24,667
+Five x over x squared plus one goes to
+zero.
+
+102
+00:07:25,800 --> 00:07:31,820
+e to the negative x approaches zero as x
+goes to infinity. e to the x grows faster
+
+103
+00:07:31,820 --> 00:07:33,288
+than any polynomial.
+
+104
+00:07:33,738 --> 00:07:36,959
+So x to the tenth over e to the x
+approaches zero.
+
+105
+00:07:38,100 --> 00:07:41,961
+A finite limit at infinity means a
+horizontal asymptote.
+
+106
+00:07:42,411 --> 00:07:48,012
+The logistic function one hundred over one
+plus e to the negative x approaches one
+
+107
+00:07:48,012 --> 00:07:51,222
+hundred: y equals one hundred is its
+asymptote.
+
+108
+00:07:52,367 --> 00:07:58,518
+Your turn. Find the limit as x approaches
+infinity of four x cubed minus x over two
+
+109
+00:07:58,518 --> 00:07:59,556
+minus x cubed.
+
+110
+00:08:00,006 --> 00:08:01,457
+Pause the video and try it.
+
+111
+00:08:01,907 --> 00:08:05,747
+Same degree: four over negative one, which
+is negative four.
+
+112
+00:08:06,866 --> 00:08:12,139
+Let's find the limit at infinity of three
+rational functions, one for each possible
+
+113
+00:08:12,139 --> 00:08:12,647
+outcome.
+
+114
+00:08:14,066 --> 00:08:19,314
+Evaluate the limit as x approaches
+infinity of three x squared minus five
+
+115
+00:08:19,314 --> 00:08:25,136
+over two x squared plus x; of four x plus
+one over x squared plus three; and of x
+
+116
+00:08:25,136 --> 00:08:27,293
+cubed over x squared plus one.
+
+117
+00:08:28,433 --> 00:08:33,252
+For part a, divide every term by the
+highest power in the denominator, x
+
+118
+00:08:33,252 --> 00:08:33,787
+squared.
+
+119
+00:08:34,933 --> 00:08:40,420
+As x grows, five over x squared and one
+over x both shrink to zero. What's left is
+
+120
+00:08:40,420 --> 00:08:41,290
+three halves.
+
+121
+00:08:42,433 --> 00:08:44,929
+For part b, divide by x squared again.
+
+122
+00:08:46,066 --> 00:08:51,666
+The top goes to zero and the bottom goes
+to one. The limit is zero. The denominator
+
+123
+00:08:51,666 --> 00:08:53,959
+has the higher degree, so it wins.
+
+124
+00:08:55,099 --> 00:08:58,662
+For part c, dividing by x squared leaves x
+on top.
+
+125
+00:08:59,799 --> 00:09:04,424
+The top grows without bound while the
+bottom approaches one. So the function
+
+126
+00:09:04,424 --> 00:09:07,223
+goes to infinity, and there's no finite
+limit.
+
+127
+00:09:08,366 --> 00:09:11,097
+The limits are three halves, zero, and
+infinity.
+
+128
+00:09:12,233 --> 00:09:16,339
+Watch out. When the degrees match, the
+limit is the ratio of leading
+
+129
+00:09:16,339 --> 00:09:21,170
+coefficients. When the bottom has the
+higher degree, the limit is zero. And when
+
+130
+00:09:21,170 --> 00:09:26,243
+the top has the higher degree, there's no
+finite limit. These limits are exactly the
+
+131
+00:09:26,243 --> 00:09:27,571
+horizontal asymptotes.
+
+132
+00:09:28,699 --> 00:09:34,187
+Your turn. Evaluate the limit as x
+approaches infinity of five x minus two,
+
+133
+00:09:34,187 --> 00:09:37,553
+over x plus seven. Pause the video and try
+it.
+
+134
+00:09:42,099 --> 00:09:46,899
+The degrees match, so the limit is the
+ratio of leading coefficients: five.
+
+135
+00:09:48,033 --> 00:09:53,349
+In this last lesson of pre-calculus, we'll
+use limits to find the slope of a curve at
+
+136
+00:09:53,349 --> 00:09:56,289
+a single point. That's the doorway to
+calculus.
+
+137
+00:09:57,433 --> 00:10:02,183
+A secant line through two points on a
+curve has a slope we can compute. Slide
+
+138
+00:10:02,183 --> 00:10:04,281
+the second point toward the first.
+
+139
+00:10:04,731 --> 00:10:09,315
+The secant lines approach the tangent
+line, the line that just touches the curve
+
+140
+00:10:09,315 --> 00:10:09,659
+there.
+
+141
+00:10:10,800 --> 00:10:16,794
+The slope of the secant from a to a plus h
+is f of a plus h minus f of a, over h.
+
+142
+00:10:17,244 --> 00:10:20,892
+The tangent slope is the limit of that as
+h approaches zero.
+
+143
+00:10:22,033 --> 00:10:27,657
+For f of x equals x squared at a equals
+three: three plus h squared minus nine,
+
+144
+00:10:27,657 --> 00:10:28,156
+over h.
+
+145
+00:10:28,606 --> 00:10:34,724
+That's six h plus h squared over h, which
+is six plus h. As h goes to zero, the
+
+146
+00:10:34,724 --> 00:10:35,731
+slope is six.
+
+147
+00:10:36,866 --> 00:10:40,194
+The tangent line passes through three,
+nine with slope six.
+
+148
+00:10:40,644 --> 00:10:46,575
+y minus nine equals six times x minus
+three, or y equals six x minus nine.
+
+149
+00:10:47,700 --> 00:10:52,244
+If s of t is position, the same limit
+gives instantaneous velocity.
+
+150
+00:10:52,694 --> 00:10:58,405
+A ball's height is s of t equals negative
+sixteen t squared plus sixty four t. At t
+
+151
+00:10:58,405 --> 00:11:03,771
+equals one, the limit gives thirty two
+feet per second. That's the derivative,
+
+152
+00:11:03,771 --> 00:11:05,216
+the star of calculus.
+
+153
+00:11:06,366 --> 00:11:11,358
+Your turn. Find the slope of y equals x
+squared at x equals negative two.
+
+154
+00:11:11,808 --> 00:11:13,259
+Pause the video and try it.
+
+155
+00:11:13,709 --> 00:11:16,845
+The pattern gives two a, so the slope is
+negative four.
+
+156
+00:11:17,966 --> 00:11:22,659
+Here's a worked example of finding the
+slope of a tangent line using a limit.
+
+157
+00:11:24,099 --> 00:11:29,607
+Find the slope and the equation of the
+tangent line to f of x equals x squared at
+
+158
+00:11:29,607 --> 00:11:30,627
+x equals three.
+
+159
+00:11:31,766 --> 00:11:36,950
+Start with a secant line through the
+points at three and at three plus h. Its
+
+160
+00:11:36,950 --> 00:11:39,105
+slope is the change in f over h.
+
+161
+00:11:40,233 --> 00:11:45,971
+Expand three plus h squared: nine plus six
+h plus h squared. The nines cancel.
+
+162
+00:11:47,099 --> 00:11:51,622
+Factor h out of the top and cancel. The
+secant slope is six plus h.
+
+163
+00:11:52,766 --> 00:11:57,883
+Now let h shrink to zero, so the second
+point slides into the first. The slope
+
+164
+00:11:57,883 --> 00:11:58,867
+approaches six.
+
+165
+00:11:59,999 --> 00:12:02,303
+The tangent line passes through three,
+nine.
+
+166
+00:12:03,433 --> 00:12:09,863
+Use point slope form: y minus nine equals
+six times x minus three. That simplifies
+
+167
+00:12:09,863 --> 00:12:12,137
+to y equals six x minus nine.
+
+168
+00:12:13,266 --> 00:12:19,090
+The slope of the tangent line is six, and
+its equation is y equals six x minus nine.
+
+169
+00:12:20,233 --> 00:12:25,239
+Watch out. Simplify until the h in the
+denominator cancels, and only then let h
+
+170
+00:12:25,239 --> 00:12:30,561
+go to zero. Remember the middle term when
+you expand. And this limit has a name: the
+
+171
+00:12:30,561 --> 00:12:33,033
+derivative. It's the heart of calculus.
+
+172
+00:12:34,166 --> 00:12:39,647
+Your turn. Find the slope of the tangent
+to f of x equals x squared at x equals
+
+173
+00:12:39,647 --> 00:12:41,867
+one. Pause the video and try it.
+
+174
+00:12:46,399 --> 00:12:50,282
+The secant slope simplifies to two plus h,
+which approaches two.
+
+175
+00:12:51,400 --> 00:12:56,546
+Let's finish Pre-calculus with the problem
+that leads straight into calculus: finding
+
+176
+00:12:56,546 --> 00:12:57,757
+speed at an instant.
+
+177
+00:12:59,200 --> 00:13:03,150
+For the first few seconds, a skydiver has
+fallen four point nine t squared meters
+
+178
+00:13:03,150 --> 00:13:07,002
+after t seconds. Find the average speed
+from two seconds to two plus h seconds,
+
+179
+00:13:07,002 --> 00:13:10,318
+for h equal to one, zero point one and
+zero point zero one. Find the
+
+180
+00:13:10,318 --> 00:13:14,316
+instantaneous speed at two seconds with a
+limit. Find the speed at any time a. And
+
+181
+00:13:14,316 --> 00:13:18,266
+with air resistance, the speed is closer
+to fifty t over t plus five. What is the
+
+182
+00:13:18,266 --> 00:13:18,997
+terminal speed?
+
+183
+00:13:20,133 --> 00:13:26,060
+Average speed is distance over time. s of
+two is nineteen point six, so the average
+
+184
+00:13:26,060 --> 00:13:32,059
+speed is four point nine times two plus h
+squared, minus nineteen point six, over h.
+
+185
+00:13:33,200 --> 00:13:38,941
+Expand and simplify. The nineteen point
+sixes cancel, and dividing by h leaves
+
+186
+00:13:38,941 --> 00:13:42,032
+nineteen point six plus four point nine h.
+
+187
+00:13:43,167 --> 00:13:49,111
+For h equals one, that's twenty four point
+five. For zero point one, twenty point
+
+188
+00:13:49,111 --> 00:13:54,688
+zero nine. For zero point zero one,
+nineteen point six four nine. The values
+
+189
+00:13:54,688 --> 00:13:56,009
+are settling down.
+
+190
+00:13:57,133 --> 00:14:02,593
+Let h go to zero. The instantaneous speed
+at two seconds is nineteen point six
+
+191
+00:14:02,593 --> 00:14:03,853
+meters per second.
+
+192
+00:14:05,000 --> 00:14:10,204
+Repeat with a instead of two. The average
+speed is nine point eight a plus four
+
+193
+00:14:10,204 --> 00:14:15,672
+point nine h, which approaches nine point
+eight a. So the speed at any time is nine
+
+194
+00:14:15,672 --> 00:14:16,989
+point eight times t.
+
+195
+00:14:18,133 --> 00:14:24,024
+For the terminal speed, take the limit as
+t goes to infinity. Divide top and bottom
+
+196
+00:14:24,024 --> 00:14:28,565
+by t. Five over t goes to zero, leaving
+fifty meters per second.
+
+197
+00:14:29,700 --> 00:14:34,634
+The average speeds approach nineteen point
+six meters per second, which is the
+
+198
+00:14:34,634 --> 00:14:39,630
+instantaneous speed at two seconds. In
+general the speed is nine point eight t.
+
+199
+00:14:39,630 --> 00:14:44,121
+And with air resistance, the terminal
+speed is fifty meters per second.
+
+200
+00:14:45,267 --> 00:14:50,560
+Watch out. Average speed uses two moments
+in time, while instantaneous speed is a
+
+201
+00:14:50,560 --> 00:14:55,723
+limit. Cancel h before letting it go to
+zero. And a limit at infinity gives the
+
+202
+00:14:55,723 --> 00:14:58,664
+long run value. That's where calculus
+begins.
+
+203
+00:14:59,800 --> 00:15:05,381
+Your turn. Using v equals nine point eight
+t, how fast is the skydiver falling at
+
+204
+00:15:05,381 --> 00:15:09,997
+three seconds, ignoring air resistance?
+Pause the video and try it.
+
+205
+00:15:14,533 --> 00:15:18,907
+Nine point eight times three is twenty
+nine point four meters per second.
+
+206
+00:15:20,033 --> 00:15:24,925
+That completes this unit. Next up:
+Calculus, Unit 1: Limits and Continuity.
+
+207
+00:15:24,925 --> 00:15:30,209
+If this helped, subscribe to School STEM,
+Explained, and turn on notifications so
+
+208
+00:15:30,209 --> 00:15:31,383
+you don't miss it.
+
