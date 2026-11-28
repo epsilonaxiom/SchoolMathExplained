@@ -1,0 +1,1246 @@
+1
+00:00:00,000 --> 00:00:05,185
+Welcome to Unit Six of Algebra Two:
+rational expressions and functions. We
+
+2
+00:00:05,185 --> 00:00:06,656
+start by simplifying.
+
+3
+00:00:07,800 --> 00:00:12,237
+A rational expression is a fraction whose
+top and bottom are polynomials.
+
+4
+00:00:12,687 --> 00:00:17,381
+For example, x squared minus nine, over x
+squared plus x minus six.
+
+5
+00:00:18,500 --> 00:00:22,532
+The denominator can't be zero, so some x
+values are excluded.
+
+6
+00:00:22,982 --> 00:00:29,319
+x squared plus x minus six is x plus three
+times x minus two. So x can't be negative
+
+7
+00:00:29,319 --> 00:00:30,299
+three or two.
+
+8
+00:00:31,433 --> 00:00:35,657
+To simplify, factor the top and bottom,
+then cancel common factors.
+
+9
+00:00:36,107 --> 00:00:41,941
+The top is x plus three times x minus
+three. Cancel x plus three, and you get x
+
+10
+00:00:41,941 --> 00:00:45,707
+minus three, over x minus two. The
+exclusions stay.
+
+11
+00:00:46,833 --> 00:00:51,463
+Watch for opposites. Two minus x is
+negative one times x minus two.
+
+12
+00:00:51,913 --> 00:00:56,307
+So x minus two, over two minus x,
+simplifies to negative one.
+
+13
+00:00:57,433 --> 00:00:59,503
+Only cancel factors, never terms.
+
+14
+00:00:59,953 --> 00:01:05,445
+In x plus five over five, you can't cancel
+the fives, because five is added on top,
+
+15
+00:01:05,445 --> 00:01:06,438
+not multiplied.
+
+16
+00:01:07,567 --> 00:01:12,580
+Your turn. Simplify x squared minus four
+x, over x squared minus sixteen.
+
+17
+00:01:13,030 --> 00:01:14,481
+Pause the video and try it.
+
+18
+00:01:14,931 --> 00:01:21,015
+The top is x times x minus four, and the
+bottom is x plus four times x minus four.
+
+19
+00:01:21,015 --> 00:01:26,877
+So the answer is x over x plus four, with
+x not equal to four or negative four.
+
+20
+00:01:27,000 --> 00:01:28,000
+Next time, we'll multiply and divide
+rational expressions. If this helped,
+
+21
+00:01:28,000 --> 00:01:32,117
+Let's simplify a rational expression and
+state its excluded values.
+
+22
+00:01:33,567 --> 00:01:39,042
+Simplify x squared minus nine, over x
+squared plus x minus six, and state the
+
+23
+00:01:39,042 --> 00:01:40,180
+excluded values.
+
+24
+00:01:41,300 --> 00:01:45,972
+Factor the top. It's a difference of
+squares: x minus three times x plus three.
+
+25
+00:01:47,100 --> 00:01:50,471
+Factor the bottom: x plus three times x
+minus two.
+
+26
+00:01:51,600 --> 00:01:56,760
+Before cancelling, find the excluded
+values. The original denominator is zero
+
+27
+00:01:56,760 --> 00:01:58,704
+at negative three and at two.
+
+28
+00:01:59,833 --> 00:02:02,436
+Now cancel the common factor, x plus
+three.
+
+29
+00:02:03,567 --> 00:02:06,575
+What's left is x minus three over x minus
+two.
+
+30
+00:02:07,700 --> 00:02:13,879
+The simplified form is x minus three over
+x minus two, with x not equal to negative
+
+31
+00:02:13,879 --> 00:02:14,847
+three or two.
+
+32
+00:02:15,967 --> 00:02:20,821
+Watch out. Always factor first. You can
+cancel factors, but never individual
+
+33
+00:02:20,821 --> 00:02:25,483
+terms. And take the excluded values from
+the original denominator, before
+
+34
+00:02:25,483 --> 00:02:26,185
+cancelling.
+
+35
+00:02:27,333 --> 00:02:32,720
+Your turn. Simplify two x squared minus
+eight, over x squared minus four x plus
+
+36
+00:02:32,720 --> 00:02:34,971
+four. Pause the video and try it.
+
+37
+00:02:39,500 --> 00:02:45,209
+The top is two times x minus two times x
+plus two. The bottom is x minus two
+
+38
+00:02:45,209 --> 00:02:51,068
+squared. Cancel one factor: two times x
+plus two, over x minus two, with x not
+
+39
+00:02:51,068 --> 00:02:52,044
+equal to two.
+
+40
+00:02:53,166 --> 00:02:57,704
+Multiplying and dividing rational
+expressions works like fractions, with
+
+41
+00:02:57,704 --> 00:02:58,713
+factoring first.
+
+42
+00:02:59,833 --> 00:03:05,187
+To multiply, factor everything, cancel
+common factors, then multiply what's left.
+
+43
+00:03:06,333 --> 00:03:12,655
+Multiply x squared minus one over x plus
+two, times three x plus six over x minus
+
+44
+00:03:12,655 --> 00:03:12,967
+one.
+
+45
+00:03:13,417 --> 00:03:20,077
+Factor: x plus one times x minus one over
+x plus two, times three times x plus two
+
+46
+00:03:20,077 --> 00:03:26,980
+over x minus one. Cancel x minus one and x
+plus two. The answer is three times x plus
+
+47
+00:03:26,980 --> 00:03:27,305
+one.
+
+48
+00:03:28,433 --> 00:03:32,273
+To divide, multiply by the reciprocal of
+the second expression.
+
+49
+00:03:32,723 --> 00:03:33,875
+Keep, change, flip.
+
+50
+00:03:34,999 --> 00:03:40,333
+Divide x squared minus nine over two x, by
+x plus three over four x squared.
+
+51
+00:03:40,783 --> 00:03:46,655
+Flip and multiply: x plus three times x
+minus three over two x, times four x
+
+52
+00:03:46,655 --> 00:03:52,217
+squared over x plus three. That simplifies
+to two x times x minus three.
+
+53
+00:03:53,366 --> 00:03:57,398
+Exclusions come from every denominator,
+including the one you flipped.
+
+54
+00:03:57,848 --> 00:04:00,259
+Here x can't be zero or negative three.
+
+55
+00:04:01,399 --> 00:04:07,198
+Your turn. Multiply x over x plus five,
+times x squared minus twenty-five over x
+
+56
+00:04:07,198 --> 00:04:07,778
+squared.
+
+57
+00:04:08,228 --> 00:04:09,679
+Pause the video and try it.
+
+58
+00:04:10,129 --> 00:04:12,433
+Cancel to get x minus five over x.
+
+59
+00:04:13,566 --> 00:04:17,129
+Here's a worked example of dividing two
+rational expressions.
+
+60
+00:04:18,666 --> 00:04:24,745
+Simplify x squared minus four over x
+squared plus five x plus six, divided by x
+
+61
+00:04:24,745 --> 00:04:27,669
+squared minus two x over x plus three.
+
+62
+00:04:28,799 --> 00:04:33,279
+Dividing means multiplying by the
+reciprocal. Flip the second fraction.
+
+63
+00:04:34,399 --> 00:04:40,034
+Factor every piece. x squared minus four,
+x squared plus five x plus six, and x
+
+64
+00:04:40,034 --> 00:04:41,461
+squared minus two x.
+
+65
+00:04:42,599 --> 00:04:48,295
+Cancel x plus two, x plus three, and x
+minus two. Each appears once on top and
+
+66
+00:04:48,295 --> 00:04:49,682
+once on the bottom.
+
+67
+00:04:50,799 --> 00:04:55,365
+Everything on top cancelled, leaving one.
+On the bottom, only x remains.
+
+68
+00:04:56,499 --> 00:05:02,001
+The excluded values are every number that
+made any denominator zero, including the
+
+69
+00:05:02,001 --> 00:05:05,758
+flipped one: negative three, negative two,
+zero and two.
+
+70
+00:05:06,899 --> 00:05:08,499
+The quotient is one over x.
+
+71
+00:05:09,633 --> 00:05:15,139
+Watch out. Flip only the second fraction.
+Factor before you multiply, never after.
+
+72
+00:05:15,139 --> 00:05:19,638
+And when everything on top cancels, the
+numerator is one, not zero.
+
+73
+00:05:20,766 --> 00:05:26,588
+Your turn. Simplify x squared minus one
+over x, times x squared over x plus one.
+
+74
+00:05:26,588 --> 00:05:28,553
+Pause the video and try it.
+
+75
+00:05:33,099 --> 00:05:39,933
+Factor the top as x minus one times x plus
+one. Cancel x plus one, and one x. The
+
+76
+00:05:39,933 --> 00:05:42,465
+answer is x times x minus one.
+
+77
+00:05:43,600 --> 00:05:48,187
+Adding rational expressions needs a common
+denominator, just like fractions.
+
+78
+00:05:49,333 --> 00:05:51,979
+With the same denominator, add the
+numerators.
+
+79
+00:05:52,429 --> 00:05:55,565
+Three over x plus five over x is eight
+over x.
+
+80
+00:05:56,700 --> 00:06:01,244
+Otherwise, find the least common
+denominator: every factor, each to its
+
+81
+00:06:01,244 --> 00:06:02,140
+highest power.
+
+82
+00:06:02,590 --> 00:06:08,709
+For one over x squared and one over x
+times x plus one, the LCD is x squared
+
+83
+00:06:08,709 --> 00:06:10,078
+times x plus one.
+
+84
+00:06:11,200 --> 00:06:14,699
+Add two over x plus one, and three over x
+minus two.
+
+85
+00:06:15,149 --> 00:06:22,138
+The LCD is x plus one times x minus two.
+Rewrite: two times x minus two, plus three
+
+86
+00:06:22,138 --> 00:06:24,749
+times x plus one, over the LCD.
+
+87
+00:06:25,199 --> 00:06:32,024
+The top is five x minus one. So the sum is
+five x minus one, over x plus one times x
+
+88
+00:06:32,024 --> 00:06:32,836
+minus two.
+
+89
+00:06:33,967 --> 00:06:38,105
+When subtracting, the minus sign applies
+to the whole second numerator.
+
+90
+00:06:38,555 --> 00:06:44,813
+x over x minus three, minus three over x
+minus three, is x minus three over x minus
+
+91
+00:06:44,813 --> 00:06:46,321
+three, which is one.
+
+92
+00:06:47,467 --> 00:06:50,176
+Always factor the result and cancel if you
+can.
+
+93
+00:06:51,300 --> 00:06:54,692
+Your turn. Add one over x, plus two over x
+plus one.
+
+94
+00:06:55,142 --> 00:06:56,593
+Pause the video and try it.
+
+95
+00:06:57,043 --> 00:07:03,617
+The LCD is x times x plus one. The top is
+x plus one plus two x, so the answer is
+
+96
+00:07:03,617 --> 00:07:07,027
+three x plus one, over x times x plus one.
+
+97
+00:07:08,166 --> 00:07:11,558
+Let's add two rational expressions with
+different denominators.
+
+98
+00:07:13,266 --> 00:07:17,767
+Add three over x minus two, plus two x
+over x squared minus four.
+
+99
+00:07:18,899 --> 00:07:24,403
+Factor the denominators. x squared minus
+four is x minus two times x plus two.
+
+100
+00:07:25,533 --> 00:07:29,735
+The least common denominator is x minus
+two times x plus two.
+
+101
+00:07:30,866 --> 00:07:36,500
+The first fraction is missing x plus two,
+so multiply its top and bottom by x plus
+
+102
+00:07:36,500 --> 00:07:36,775
+two.
+
+103
+00:07:37,899 --> 00:07:40,865
+Now add the numerators over the common
+denominator.
+
+104
+00:07:41,999 --> 00:07:46,885
+Combine like terms: five x plus six. It
+doesn't factor, so nothing cancels.
+
+105
+00:07:48,033 --> 00:07:52,534
+The sum is five x plus six, over x minus
+two times x plus two.
+
+106
+00:07:53,666 --> 00:07:59,051
+Watch out. Factor the denominators first
+to find the smallest common denominator.
+
+107
+00:07:59,051 --> 00:08:03,638
+Multiply both top and bottom by the
+missing factor. And never add the
+
+108
+00:08:03,638 --> 00:08:05,101
+denominators together.
+
+109
+00:08:06,233 --> 00:08:11,702
+Your turn. Subtract one over x plus one
+from one over x. Pause the video and try
+
+110
+00:08:11,702 --> 00:08:11,907
+it.
+
+111
+00:08:16,433 --> 00:08:23,009
+The common denominator is x times x plus
+one. The top is x plus one, minus x, which
+
+112
+00:08:23,009 --> 00:08:26,971
+is one. The answer is one over x times x
+plus one.
+
+113
+00:08:28,100 --> 00:08:31,855
+In this lesson, we'll solve equations with
+rational expressions.
+
+114
+00:08:33,000 --> 00:08:37,978
+Multiply both sides by the LCD. That
+clears every fraction, leaving a
+
+115
+00:08:37,978 --> 00:08:39,421
+polynomial equation.
+
+116
+00:08:40,567 --> 00:08:43,873
+Solve x over three plus x over four equals
+seven.
+
+117
+00:08:44,323 --> 00:08:50,083
+Multiply by twelve: four x plus three x
+equals eighty-four. So x equals twelve.
+
+118
+00:08:51,200 --> 00:08:56,256
+Solve x over x minus three equals three
+over x minus three, plus two.
+
+119
+00:08:56,706 --> 00:09:02,924
+Multiply by x minus three: x equals three
+plus two times x minus three, which is two
+
+120
+00:09:02,924 --> 00:09:05,367
+x minus three. So x equals three.
+
+121
+00:09:05,817 --> 00:09:11,420
+But x equals three makes the denominator
+zero. It's an extraneous solution, so this
+
+122
+00:09:11,420 --> 00:09:14,052
+equation has no solution. Always check.
+
+123
+00:09:15,200 --> 00:09:18,315
+When each side is a single fraction,
+cross-multiply.
+
+124
+00:09:18,765 --> 00:09:25,085
+Three over x plus one equals two over x.
+So three x equals two x plus two, and x
+
+125
+00:09:25,085 --> 00:09:25,954
+equals two.
+
+126
+00:09:27,100 --> 00:09:32,676
+Work problems use rates. One pipe fills a
+tank in three hours, another in six.
+
+127
+00:09:32,676 --> 00:09:36,465
+Together: one third plus one sixth equals
+one over t.
+
+128
+00:09:36,915 --> 00:09:42,377
+Multiply by six t: two t plus t equals
+six. So t equals two hours.
+
+129
+00:09:43,500 --> 00:09:47,489
+Your turn. Solve five over x equals three
+over x minus two.
+
+130
+00:09:47,939 --> 00:09:49,390
+Pause the video and try it.
+
+131
+00:09:49,840 --> 00:09:55,931
+Cross-multiply: five x minus ten equals
+three x. So x equals five. Check: neither
+
+132
+00:09:55,931 --> 00:09:57,435
+denominator is zero.
+
+133
+00:09:58,566 --> 00:10:03,402
+Here's a worked example of a rational
+equation where one answer has to be thrown
+
+134
+00:10:03,402 --> 00:10:03,643
+out.
+
+135
+00:10:05,066 --> 00:10:10,421
+Solve one over x minus two, plus one,
+equals four over x squared minus four.
+
+136
+00:10:10,566 --> 00:10:17,388
+The common denominator is x minus two
+times x plus two. So x cannot be two or
+
+137
+00:10:17,388 --> 00:10:18,371
+negative two.
+
+138
+00:10:19,499 --> 00:10:24,460
+Multiply every term by the common
+denominator. The first term leaves x plus
+
+139
+00:10:24,460 --> 00:10:29,355
+two, the one becomes x squared minus four,
+and the right side leaves four.
+
+140
+00:10:30,499 --> 00:10:35,406
+Collect everything on one side: x squared
+plus x minus six equals zero.
+
+141
+00:10:36,533 --> 00:10:39,199
+Factor: x plus three times x minus two.
+
+142
+00:10:40,333 --> 00:10:42,594
+The candidates are negative three and two.
+
+143
+00:10:43,733 --> 00:10:49,005
+But two is an excluded value. It makes the
+original denominators zero, so it's
+
+144
+00:10:49,005 --> 00:10:49,749
+extraneous.
+
+145
+00:10:50,866 --> 00:10:53,789
+The only solution is x equals negative
+three.
+
+146
+00:10:54,933 --> 00:11:00,181
+Watch out. Write down the excluded values
+before you start. Multiply every term by
+
+147
+00:11:00,181 --> 00:11:05,173
+the common denominator, including the
+plain numbers. And check every candidate
+
+148
+00:11:05,173 --> 00:11:06,773
+in the original equation.
+
+149
+00:11:07,899 --> 00:11:13,147
+Your turn. Solve two over x plus one half
+equals one. Pause the video and try it.
+
+150
+00:11:17,666 --> 00:11:23,405
+Multiply by two x: four plus x equals two
+x. So x equals four, and it checks.
+
+151
+00:11:24,533 --> 00:11:29,298
+Rational functions have graphs that
+approach lines called asymptotes. In this
+
+152
+00:11:29,298 --> 00:11:30,784
+lesson, we'll find them.
+
+153
+00:11:31,933 --> 00:11:37,604
+The parent y equals one over x has two
+branches. It approaches the x axis and the
+
+154
+00:11:37,604 --> 00:11:39,634
+y axis without touching them.
+
+155
+00:11:40,084 --> 00:11:41,855
+Those axes are its asymptotes.
+
+156
+00:11:43,000 --> 00:11:47,309
+A vertical asymptote occurs where the
+simplified denominator is zero.
+
+157
+00:11:47,759 --> 00:11:52,388
+For f of x equals two x over x minus
+three, it's x equals three.
+
+158
+00:11:53,533 --> 00:11:58,628
+For the horizontal asymptote, compare
+degrees. If the bottom degree is bigger,
+
+159
+00:11:58,628 --> 00:11:59,869
+it's y equals zero.
+
+160
+00:12:00,319 --> 00:12:05,871
+If the degrees are equal, it's the ratio
+of leading coefficients. For two x over x
+
+161
+00:12:05,871 --> 00:12:08,106
+minus three, that's y equals two.
+
+162
+00:12:09,233 --> 00:12:15,179
+Sketch f of x equals two x over x minus
+three. Draw the dashed lines x equals
+
+163
+00:12:15,179 --> 00:12:16,956
+three and y equals two.
+
+164
+00:12:17,406 --> 00:12:21,622
+Plot a few points on each side, then draw
+the two branches approaching the
+
+165
+00:12:21,622 --> 00:12:22,248
+asymptotes.
+
+166
+00:12:23,366 --> 00:12:29,397
+The x intercept is where the top is zero:
+x equals zero. The y intercept is f of
+
+167
+00:12:29,397 --> 00:12:31,281
+zero, which is also zero.
+
+168
+00:12:31,731 --> 00:12:33,800
+So the graph passes through the origin.
+
+169
+00:12:34,933 --> 00:12:40,672
+Your turn. Find the asymptotes of f of x
+equals three over x plus one, plus two.
+
+170
+00:12:41,122 --> 00:12:42,572
+Pause the video and try it.
+
+171
+00:12:43,022 --> 00:12:47,332
+Vertical: x equals negative one.
+Horizontal: y equals two.
+
+172
+00:12:48,466 --> 00:12:52,879
+Let's find the asymptotes and intercepts
+of a rational function, ready for
+
+173
+00:12:52,879 --> 00:12:53,415
+graphing.
+
+174
+00:12:54,833 --> 00:13:00,728
+Find the asymptotes and intercepts of f of
+x equals two x minus four, over x plus
+
+175
+00:13:00,728 --> 00:13:01,019
+one.
+
+176
+00:13:02,166 --> 00:13:07,460
+The vertical asymptote is where the bottom
+is zero and the top is not: x equals
+
+177
+00:13:07,460 --> 00:13:08,331
+negative one.
+
+178
+00:13:08,466 --> 00:13:15,120
+Top and bottom have the same degree, so
+the horizontal asymptote is the ratio of
+
+179
+00:13:15,120 --> 00:13:17,594
+leading coefficients: y equals two.
+
+180
+00:13:18,733 --> 00:13:22,317
+The x intercept is where the top is zero:
+x equals two.
+
+181
+00:13:23,466 --> 00:13:26,495
+For the y intercept, plug in zero:
+negative four.
+
+182
+00:13:27,633 --> 00:13:32,964
+Test one point on the other side of the
+asymptote. f of negative two is eight, so
+
+183
+00:13:32,964 --> 00:13:35,334
+that branch sits above y equals two.
+
+184
+00:13:35,466 --> 00:13:41,815
+The vertical asymptote is x equals
+negative one, the horizontal asymptote is
+
+185
+00:13:41,815 --> 00:13:46,813
+y equals two, and the intercepts are two,
+zero and zero, negative four.
+
+186
+00:13:47,933 --> 00:13:52,942
+Watch out. Vertical asymptotes come from
+zeros of the bottom. When the degrees
+
+187
+00:13:52,942 --> 00:13:57,759
+match, the horizontal asymptote is the
+ratio of leading coefficients. And x
+
+188
+00:13:57,759 --> 00:14:00,199
+intercepts come from zeros of the top.
+
+189
+00:14:01,333 --> 00:14:07,134
+Your turn. Find the asymptotes of g of x
+equals three over x minus two. Pause the
+
+190
+00:14:07,134 --> 00:14:08,351
+video and try it.
+
+191
+00:14:12,899 --> 00:14:18,482
+The vertical asymptote is x equals two.
+The bottom has the higher degree, so the
+
+192
+00:14:18,482 --> 00:14:21,134
+horizontal asymptote is y equals zero.
+
+193
+00:14:22,266 --> 00:14:27,332
+In this last lesson of Unit Six, we'll
+handle two special features of rational
+
+194
+00:14:27,332 --> 00:14:29,605
+graphs: holes and slant asymptotes.
+
+195
+00:14:30,733 --> 00:14:35,416
+If a factor cancels from the top and
+bottom, the graph has a hole there instead
+
+196
+00:14:35,416 --> 00:14:36,365
+of an asymptote.
+
+197
+00:14:36,815 --> 00:14:42,916
+x squared minus four over x minus two
+simplifies to x plus two, with x not equal
+
+198
+00:14:42,916 --> 00:14:43,449
+to two.
+
+199
+00:14:44,599 --> 00:14:48,589
+To find the hole, plug the excluded x into
+the simplified form.
+
+200
+00:14:49,039 --> 00:14:54,564
+x plus two at x equals two is four. So
+there's an open circle at two comma four.
+
+201
+00:14:55,699 --> 00:14:59,979
+When the top's degree is exactly one more
+than the bottom's, there's a slant
+
+202
+00:14:59,979 --> 00:15:00,542
+asymptote.
+
+203
+00:15:00,992 --> 00:15:05,941
+For x squared plus one over x, the graph
+approaches the line y equals x.
+
+204
+00:15:07,066 --> 00:15:11,375
+Find it by dividing. Take x squared plus
+three, over x minus one.
+
+205
+00:15:11,825 --> 00:15:17,446
+Long division gives x plus one, with
+remainder four. So the slant asymptote is
+
+206
+00:15:17,446 --> 00:15:18,887
+y equals x plus one.
+
+207
+00:15:20,033 --> 00:15:25,266
+The checklist: factor and cancel to find
+holes. The remaining zeros of the bottom
+
+208
+00:15:25,266 --> 00:15:26,817
+are vertical asymptotes.
+
+209
+00:15:27,267 --> 00:15:32,346
+Compare degrees for horizontal or slant
+asymptotes. Then find intercepts and
+
+210
+00:15:32,346 --> 00:15:32,813
+sketch.
+
+211
+00:15:33,933 --> 00:15:40,060
+Your turn. Find the hole of f of x equals
+x squared minus x minus six, over x minus
+
+212
+00:15:40,060 --> 00:15:40,503
+three.
+
+213
+00:15:40,953 --> 00:15:42,404
+Pause the video and try it.
+
+214
+00:15:42,854 --> 00:15:48,102
+It simplifies to x plus two, with a hole
+at x equals three, y equals five.
+
+215
+00:15:49,233 --> 00:15:54,118
+Here's a worked example with a hole in one
+graph and a slant asymptote in another.
+
+216
+00:15:55,566 --> 00:16:01,519
+Part a: find the hole in g of x equals x
+squared plus x minus six, over x squared
+
+217
+00:16:01,519 --> 00:16:07,105
+minus four. Part b: find the slant
+asymptote of h of x equals x squared plus
+
+218
+00:16:07,105 --> 00:16:09,604
+three x plus one, over x plus one.
+
+219
+00:16:10,733 --> 00:16:17,316
+Factor g. The top is x plus three times x
+minus two. The bottom is x minus two times
+
+220
+00:16:17,316 --> 00:16:18,178
+x plus two.
+
+221
+00:16:19,300 --> 00:16:24,718
+The factor x minus two cancels, so there's
+a hole at x equals two, not an asymptote.
+
+222
+00:16:25,866 --> 00:16:31,264
+Plug two into the simplified form: five
+fourths. The hole is at two, five fourths.
+
+223
+00:16:32,400 --> 00:16:36,282
+For h, the top's degree is one more than
+the bottom's, so divide.
+
+224
+00:16:37,400 --> 00:16:40,856
+The quotient is x plus two, with remainder
+negative one.
+
+225
+00:16:42,000 --> 00:16:47,185
+Far from the origin the remainder term
+shrinks to zero, so the graph hugs the
+
+226
+00:16:47,185 --> 00:16:48,869
+line y equals x plus two.
+
+227
+00:16:50,000 --> 00:16:55,912
+g has a hole at two, five fourths, and h
+has the slant asymptote y equals x plus
+
+228
+00:16:55,912 --> 00:16:56,208
+two.
+
+229
+00:16:57,333 --> 00:17:02,414
+Watch out. A factor that cancels gives a
+hole. A factor left in the bottom gives a
+
+230
+00:17:02,414 --> 00:17:07,247
+vertical asymptote. A slant asymptote
+appears when the top's degree is exactly
+
+231
+00:17:07,247 --> 00:17:09,664
+one more, and you ignore the remainder.
+
+232
+00:17:10,800 --> 00:17:16,255
+Your turn. Find the slant asymptote of x
+squared plus one, over x. Pause the video
+
+233
+00:17:16,255 --> 00:17:16,986
+and try it.
+
+234
+00:17:21,533 --> 00:17:27,890
+Divide each term by x: x plus one over x.
+The slant asymptote is y equals x.
+
+235
+00:17:29,033 --> 00:17:33,456
+Let's finish Unit Six with a small
+business problem that uses rational
+
+236
+00:17:33,456 --> 00:17:35,604
+functions and a rational equation.
+
+237
+00:17:36,033 --> 00:17:41,035
+A club sells custom water bottles. Setup
+costs six hundred dollars, and each bottle
+
+238
+00:17:41,035 --> 00:17:44,700
+costs two dollars to make. Write the
+average cost per bottle and find it for
+
+239
+00:17:44,700 --> 00:17:48,509
+one hundred bottles. Find how many bottles
+bring the average cost down to three
+
+240
+00:17:48,509 --> 00:17:52,270
+dollars fifty. Explain the horizontal
+asymptote. Finally, one printer finishes
+
+241
+00:17:52,270 --> 00:17:55,934
+the order in six hours and another in
+three. How long do they take together?
+
+242
+00:17:57,066 --> 00:18:02,407
+The total cost is two x plus six hundred.
+Divide by x bottles to get the average
+
+243
+00:18:02,407 --> 00:18:02,741
+cost.
+
+244
+00:18:03,866 --> 00:18:08,173
+For one hundred bottles, that's eight
+hundred over one hundred: eight dollars
+
+245
+00:18:08,173 --> 00:18:08,453
+each.
+
+246
+00:18:09,600 --> 00:18:13,397
+For part b, set the average cost equal to
+three point five.
+
+247
+00:18:14,533 --> 00:18:20,873
+Multiply both sides by x: two x plus six
+hundred equals three point five x. So one
+
+248
+00:18:20,873 --> 00:18:24,816
+point five x is six hundred, and x is four
+hundred.
+
+249
+00:18:25,933 --> 00:18:31,049
+Top and bottom have the same degree, so
+the horizontal asymptote is y equals two.
+
+250
+00:18:31,049 --> 00:18:36,417
+The average cost gets closer and closer to
+two dollars, but never reaches it, because
+
+251
+00:18:36,417 --> 00:18:38,690
+the setup cost is always shared out.
+
+252
+00:18:39,833 --> 00:18:45,533
+For part d, add the work rates. One sixth
+of the job per hour plus one third per
+
+253
+00:18:45,533 --> 00:18:47,172
+hour equals one over t.
+
+254
+00:18:48,300 --> 00:18:52,012
+One sixth plus one third is one half. So t
+is two hours.
+
+255
+00:18:53,133 --> 00:18:57,825
+One hundred bottles cost eight dollars
+each on average. Four hundred bottles
+
+256
+00:18:57,825 --> 00:19:02,454
+bring that down to three fifty. The
+average approaches two dollars. And the
+
+257
+00:19:02,454 --> 00:19:04,738
+two printers together take two hours.
+
+258
+00:19:05,866 --> 00:19:10,780
+Watch out. Average cost is total cost
+divided by quantity. A horizontal
+
+259
+00:19:10,780 --> 00:19:16,523
+asymptote describes the long run. And in
+work problems you add the rates, never the
+
+260
+00:19:16,523 --> 00:19:16,938
+times.
+
+261
+00:19:18,066 --> 00:19:23,110
+Your turn. Setup costs nine hundred
+dollars and each item costs four dollars.
+
+262
+00:19:23,110 --> 00:19:28,285
+How many items make the average cost seven
+dollars? Pause the video and try it.
+
+263
+00:19:32,833 --> 00:19:38,578
+Four x plus nine hundred equals seven x.
+Three x is nine hundred, so x is three
+
+264
+00:19:38,578 --> 00:19:39,596
+hundred items.
+
+265
+00:19:40,733 --> 00:19:46,208
+That completes this unit. Next up: Algebra
+II, Unit 7: Radical Functions. If this
+
+266
+00:19:46,208 --> 00:19:51,143
+helped, subscribe to School STEM,
+Explained, and turn on notifications so
+
+267
+00:19:51,143 --> 00:19:52,360
+you don't miss it.
+

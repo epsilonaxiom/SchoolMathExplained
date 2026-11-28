@@ -1,0 +1,842 @@
+1
+00:00:00,000 --> 00:00:05,915
+Welcome to Unit Seven of Algebra Two:
+radical functions. We start with nth roots
+
+2
+00:00:05,915 --> 00:00:07,616
+and rational exponents.
+
+3
+00:00:08,733 --> 00:00:12,808
+The nth root of a is a number that, raised
+to the n, gives a.
+
+4
+00:00:13,258 --> 00:00:17,690
+The cube root of sixty-four is four,
+because four cubed is sixty-four. The
+
+5
+00:00:17,690 --> 00:00:19,786
+fourth root of eighty-one is three.
+
+6
+00:00:20,933 --> 00:00:26,053
+Odd roots of negatives are fine: the cube
+root of negative eight is negative two.
+
+7
+00:00:26,503 --> 00:00:31,805
+Even roots of negatives aren't real
+numbers. And for even n, the root of x to
+
+8
+00:00:31,805 --> 00:00:34,077
+the n is the absolute value of x.
+
+9
+00:00:35,200 --> 00:00:41,272
+A rational exponent combines a root and a
+power: a to the m over n is the nth root
+
+10
+00:00:41,272 --> 00:00:42,901
+of a, raised to the m.
+
+11
+00:00:43,351 --> 00:00:48,003
+So thirty-two to the three fifths is the
+fifth root of thirty-two, which is two,
+
+12
+00:00:48,003 --> 00:00:49,282
+cubed, which is eight.
+
+13
+00:00:50,400 --> 00:00:52,235
+All the exponent rules still work.
+
+14
+00:00:52,685 --> 00:00:58,462
+x to the one half times x to the one third
+is x to the five sixths. And x to the two
+
+15
+00:00:58,462 --> 00:01:00,663
+thirds, all cubed, is x squared.
+
+16
+00:01:01,800 --> 00:01:06,685
+You can move between forms. The cube root
+of x squared is x to the two thirds.
+
+17
+00:01:07,135 --> 00:01:11,850
+And y to the negative three fourths is one
+over the fourth root of y cubed.
+
+18
+00:01:12,000 --> 00:01:16,499
+Your turn. Evaluate sixteen to the
+negative three fourths.
+
+19
+00:01:16,949 --> 00:01:18,399
+Pause the video and try it.
+
+20
+00:01:18,849 --> 00:01:23,635
+The fourth root of sixteen is two, and two
+cubed is eight. The negative exponent
+
+21
+00:01:23,635 --> 00:01:24,652
+gives one eighth.
+
+22
+00:01:25,800 --> 00:01:29,747
+Let's evaluate and simplify expressions
+with rational exponents.
+
+23
+00:01:31,167 --> 00:01:36,544
+Evaluate twenty seven to the two thirds,
+sixteen to the negative three fourths, and
+
+24
+00:01:36,544 --> 00:01:39,913
+simplify x to the one half times x to the
+one third.
+
+25
+00:01:41,033 --> 00:01:45,765
+The denominator is the root and the
+numerator is the power. So take the cube
+
+26
+00:01:45,765 --> 00:01:47,881
+root of twenty seven, then square.
+
+27
+00:01:49,000 --> 00:01:52,605
+The cube root of twenty seven is three,
+and three squared is nine.
+
+28
+00:01:53,733 --> 00:01:58,555
+A negative exponent means reciprocal: one
+over sixteen to the three fourths.
+
+29
+00:01:59,700 --> 00:02:04,384
+The fourth root of sixteen is two, and two
+cubed is eight. So the answer is one
+
+30
+00:02:04,384 --> 00:02:04,799
+eighth.
+
+31
+00:02:05,933 --> 00:02:08,963
+For part c, the bases match, so add the
+exponents.
+
+32
+00:02:10,100 --> 00:02:14,473
+One half plus one third is five sixths. So
+it's x to the five sixths.
+
+33
+00:02:15,600 --> 00:02:18,864
+The answers are nine, one eighth, and x to
+the five sixths.
+
+34
+00:02:20,000 --> 00:02:24,705
+Watch out. In a fractional exponent, the
+bottom is the root and the top is the
+
+35
+00:02:24,705 --> 00:02:29,349
+power. Take the root first to keep the
+numbers small. And a negative exponent
+
+36
+00:02:29,349 --> 00:02:31,883
+gives a reciprocal, not a negative number.
+
+37
+00:02:33,000 --> 00:02:37,651
+Your turn. Evaluate thirty two to the
+three fifths. Pause the video and try it.
+
+38
+00:02:42,200 --> 00:02:45,379
+The fifth root of thirty two is two, and
+two cubed is eight.
+
+39
+00:02:46,500 --> 00:02:51,849
+In this lesson, we'll simplify radicals of
+any index, and add, multiply and divide
+
+40
+00:02:51,849 --> 00:02:52,175
+them.
+
+41
+00:02:53,300 --> 00:02:56,095
+Look for factors that are perfect nth
+powers.
+
+42
+00:02:56,545 --> 00:03:01,574
+The cube root of fifty-four is the cube
+root of twenty-seven times two, which is
+
+43
+00:03:01,574 --> 00:03:03,649
+three times the cube root of two.
+
+44
+00:03:04,767 --> 00:03:08,735
+Radicals with the same index multiply and
+divide under one root.
+
+45
+00:03:09,185 --> 00:03:14,715
+The cube root of four times the cube root
+of ten is the cube root of forty, which is
+
+46
+00:03:14,715 --> 00:03:16,822
+two times the cube root of five.
+
+47
+00:03:17,967 --> 00:03:21,252
+Add only like radicals: same index, same
+radicand.
+
+48
+00:03:21,702 --> 00:03:26,609
+Two cube root of three plus five cube root
+of three is seven cube root of three.
+
+49
+00:03:27,733 --> 00:03:32,427
+To rationalize a binomial denominator,
+multiply by its conjugate.
+
+50
+00:03:32,877 --> 00:03:38,091
+Four over three minus root five: multiply
+by three plus root five. The bottom
+
+51
+00:03:38,091 --> 00:03:43,373
+becomes nine minus five, which is four. So
+the answer is three plus root five.
+
+52
+00:03:43,500 --> 00:03:48,831
+For a cube root in the denominator,
+multiply to make a perfect cube.
+
+53
+00:03:49,281 --> 00:03:54,844
+One over the cube root of two: multiply by
+the cube root of four over itself. The
+
+54
+00:03:54,844 --> 00:03:57,729
+answer is the cube root of four, over two.
+
+55
+00:03:58,867 --> 00:04:02,685
+Your turn. Simplify the cube root of
+eighty-one x to the fourth.
+
+56
+00:04:03,135 --> 00:04:04,586
+Pause the video and try it.
+
+57
+00:04:05,036 --> 00:04:10,698
+Eighty-one x to the fourth is twenty-seven
+x cubed times three x. So it's three x
+
+58
+00:04:10,698 --> 00:04:12,865
+times the cube root of three x.
+
+59
+00:04:14,000 --> 00:04:18,949
+Here's a worked example of combining
+radicals and rationalizing a denominator.
+
+60
+00:04:20,367 --> 00:04:26,001
+Simplify root fifty plus three root eight
+minus root eighteen. Then rationalize six
+
+61
+00:04:26,001 --> 00:04:27,087
+over root three.
+
+62
+00:04:28,233 --> 00:04:33,930
+Pull out the largest perfect square. Fifty
+is twenty five times two, so root fifty is
+
+63
+00:04:33,930 --> 00:04:34,868
+five root two.
+
+64
+00:04:36,000 --> 00:04:41,132
+Eight is four times two, so root eight is
+two root two. Times three, that's six root
+
+65
+00:04:41,132 --> 00:04:41,376
+two.
+
+66
+00:04:42,500 --> 00:04:46,212
+Eighteen is nine times two, so root
+eighteen is three root two.
+
+67
+00:04:47,333 --> 00:04:52,261
+Now they're all like radicals. Five plus
+six minus three is eight. Eight root two.
+
+68
+00:04:53,400 --> 00:04:58,392
+For part b, multiply top and bottom by
+root three. The bottom becomes three.
+
+69
+00:04:59,533 --> 00:05:02,499
+Six over three is two. The answer is two
+root three.
+
+70
+00:05:03,633 --> 00:05:06,257
+The answers are eight root two, and two
+root three.
+
+71
+00:05:07,400 --> 00:05:12,905
+Watch out. Simplify each radical before
+you try to combine. Only like radicals can
+
+72
+00:05:12,905 --> 00:05:16,000
+be added. And root a plus root b is not
+the root of a plus b.
+
+73
+00:05:18,133 --> 00:05:23,339
+Your turn. Simplify root twelve plus root
+twenty seven. Pause the video and try it.
+
+74
+00:05:27,867 --> 00:05:32,960
+Root twelve is two root three. Root twenty
+seven is three root three. Together, five
+
+75
+00:05:32,960 --> 00:05:33,627
+root three.
+
+76
+00:05:34,766 --> 00:05:39,210
+In this lesson, we'll solve equations with
+radicals, and learn why checking is
+
+77
+00:05:39,210 --> 00:05:39,779
+essential.
+
+78
+00:05:40,899 --> 00:05:44,782
+Isolate the radical, then raise both sides
+to the index's power.
+
+79
+00:05:45,232 --> 00:05:49,285
+For square roots, square both sides. For
+cube roots, cube both sides.
+
+80
+00:05:50,433 --> 00:05:54,187
+Solve the square root of x plus three,
+plus two, equals seven.
+
+81
+00:05:54,637 --> 00:05:59,847
+Isolate: the root of x plus three equals
+five. Square: x plus three equals
+
+82
+00:05:59,847 --> 00:06:02,381
+twenty-five, so x equals twenty-two.
+
+83
+00:06:03,499 --> 00:06:08,961
+Squaring can create extraneous solutions.
+Solve the root of x plus six equals x.
+
+84
+00:06:09,411 --> 00:06:15,872
+Square: x plus six equals x squared, so x
+squared minus x minus six equals zero. x
+
+85
+00:06:15,872 --> 00:06:18,157
+equals three or negative two.
+
+86
+00:06:18,607 --> 00:06:23,756
+Check negative two: the root of four is
+two, not negative two. So only x equals
+
+87
+00:06:23,756 --> 00:06:24,538
+three works.
+
+88
+00:06:25,666 --> 00:06:30,359
+With two radicals, isolate one, square,
+then isolate the other and square again.
+
+89
+00:06:30,809 --> 00:06:36,510
+The root of x plus five equals one plus
+the root of x gives x equals four. Check:
+
+90
+00:06:36,510 --> 00:06:39,044
+three equals one plus two. It works.
+
+91
+00:06:40,166 --> 00:06:44,091
+For rational exponents, raise both sides
+to the reciprocal power.
+
+92
+00:06:44,541 --> 00:06:50,231
+x to the two thirds equals nine: raise to
+the three halves. x equals plus or minus
+
+93
+00:06:50,231 --> 00:06:51,133
+twenty-seven.
+
+94
+00:06:52,266 --> 00:06:56,170
+Your turn. Solve the cube root of two x
+minus one equals three.
+
+95
+00:06:56,620 --> 00:06:58,071
+Pause the video and try it.
+
+96
+00:06:58,521 --> 00:07:04,003
+Cube both sides: two x minus one equals
+twenty-seven. So x equals fourteen.
+
+97
+00:07:05,133 --> 00:07:08,994
+Let's solve a radical equation and catch
+an extraneous solution.
+
+98
+00:07:10,433 --> 00:07:14,017
+Solve the square root of x plus seven
+equals x plus one.
+
+99
+00:07:15,166 --> 00:07:18,260
+The radical is already alone, so square
+both sides.
+
+100
+00:07:19,400 --> 00:07:24,898
+The left is x plus seven. The right is x
+squared plus two x plus one. Don't forget
+
+101
+00:07:24,898 --> 00:07:25,970
+the middle term.
+
+102
+00:07:27,100 --> 00:07:31,814
+Move everything to one side: x squared
+plus x minus six equals zero.
+
+103
+00:07:32,933 --> 00:07:38,394
+Factor: x plus three times x minus two.
+The candidates are negative three and two.
+
+104
+00:07:39,533 --> 00:07:43,288
+Check two. Root nine is three, and two
+plus one is three. It works.
+
+105
+00:07:44,433 --> 00:07:49,424
+Check negative three. Root four is two,
+but the right side is negative two. That
+
+106
+00:07:49,424 --> 00:07:51,046
+fails, so it's extraneous.
+
+107
+00:07:52,166 --> 00:07:54,406
+The only solution is x equals two.
+
+108
+00:07:55,533 --> 00:08:00,141
+Watch out. Isolate the radical before you
+square. Square the whole binomial,
+
+109
+00:08:00,141 --> 00:08:04,811
+including the middle term. And squaring
+can create extra solutions, so always
+
+110
+00:08:04,811 --> 00:08:06,690
+check in the original equation.
+
+111
+00:08:07,833 --> 00:08:13,017
+Your turn. Solve the square root of two x
+minus one equals three. Pause the video
+
+112
+00:08:13,017 --> 00:08:13,721
+and try it.
+
+113
+00:08:18,266 --> 00:08:23,557
+Square both sides: two x minus one equals
+nine. So x is five, and it checks.
+
+114
+00:08:24,700 --> 00:08:29,543
+In this last lesson of Unit Seven, we'll
+graph square root and cube root functions.
+
+115
+00:08:30,667 --> 00:08:36,222
+y equals root x starts at the origin and
+passes through one comma one, four comma
+
+116
+00:08:36,222 --> 00:08:38,005
+two, and nine comma three.
+
+117
+00:08:38,455 --> 00:08:40,226
+It rises more and more slowly.
+
+118
+00:08:41,367 --> 00:08:46,959
+The same transformations apply. y equals
+two root of x minus one, plus three,
+
+119
+00:08:46,959 --> 00:08:50,881
+starts at one comma three, and rises twice
+as steeply.
+
+120
+00:08:51,331 --> 00:08:53,358
+A negative in front flips it downward.
+
+121
+00:08:54,500 --> 00:08:59,885
+y equals the cube root of x passes through
+negative eight comma negative two,
+
+122
+00:08:59,885 --> 00:09:05,060
+negative one comma negative one, zero, one
+comma one, and eight comma two.
+
+123
+00:09:05,510 --> 00:09:09,435
+It extends in both directions, and
+flattens out near the origin.
+
+124
+00:09:10,567 --> 00:09:15,772
+The domain of a square root function is
+where the inside is at least zero. For
+
+125
+00:09:15,772 --> 00:09:18,375
+root of x minus one, x is at least one.
+
+126
+00:09:18,825 --> 00:09:22,921
+Cube root functions have all real numbers
+as their domain and range.
+
+127
+00:09:24,067 --> 00:09:29,635
+The square root function is the inverse of
+y equals x squared, with x at least zero.
+
+128
+00:09:30,085 --> 00:09:33,541
+Their graphs are reflections across the
+line y equals x.
+
+129
+00:09:34,667 --> 00:09:40,111
+Your turn. Find the domain, range and
+starting point of y equals negative root
+
+130
+00:09:40,111 --> 00:09:41,856
+of x plus four, plus one.
+
+131
+00:09:42,306 --> 00:09:43,757
+Pause the video and try it.
+
+132
+00:09:44,207 --> 00:09:49,976
+It starts at negative four comma one.
+Domain: x at least negative four. Range: y
+
+133
+00:09:49,976 --> 00:09:50,841
+at most one.
+
+134
+00:09:51,966 --> 00:09:55,998
+Here's a worked example of graphing a
+square root function using shifts.
+
+135
+00:09:57,433 --> 00:10:03,093
+Describe the graph of y equals the square
+root of x minus two, plus one. Give the
+
+136
+00:10:03,093 --> 00:10:04,281
+domain and range.
+
+137
+00:10:05,399 --> 00:10:10,174
+Start from the parent function, y equals
+root x, which begins at the origin and
+
+138
+00:10:10,174 --> 00:10:11,565
+curves up to the right.
+
+139
+00:10:12,699 --> 00:10:18,331
+Inside, x minus two shifts the graph right
+two. Outside, plus one shifts it up one.
+
+140
+00:10:19,466 --> 00:10:22,773
+So the starting point moves from the
+origin to two, one.
+
+141
+00:10:23,899 --> 00:10:30,097
+Pick x values that give perfect squares
+inside. At x equals three, y is two. At x
+
+142
+00:10:30,097 --> 00:10:31,857
+equals six, y is three.
+
+143
+00:10:32,999 --> 00:10:37,543
+For the domain, the inside must be at
+least zero. So x is at least two.
+
+144
+00:10:38,666 --> 00:10:41,546
+The root is never negative, so y is at
+least one.
+
+145
+00:10:42,666 --> 00:10:48,067
+The graph starts at two, one and rises to
+the right. The domain is x at least two,
+
+146
+00:10:48,067 --> 00:10:50,175
+and the range is y at least one.
+
+147
+00:10:51,299 --> 00:10:56,400
+Watch out. A shift inside the root goes
+the opposite way: x minus two moves right.
+
+148
+00:10:56,400 --> 00:11:01,500
+Plot the starting point first, then choose
+x values that make perfect squares. And
+
+149
+00:11:01,500 --> 00:11:05,294
+for the domain, set the inside greater
+than or equal to zero.
+
+150
+00:11:06,433 --> 00:11:12,133
+Your turn. Give the domain and range of y
+equals negative root of x plus four. Pause
+
+151
+00:11:12,133 --> 00:11:13,558
+the video and try it.
+
+152
+00:11:18,099 --> 00:11:23,927
+The inside needs x at least negative four.
+The negative sign flips the graph down, so
+
+153
+00:11:23,927 --> 00:11:25,161
+y is at most zero.
+
+154
+00:11:26,300 --> 00:11:31,015
+Let's finish Unit Seven with a real
+formula: how far away the horizon is.
+
+155
+00:11:32,433 --> 00:11:37,083
+From a height of h feet, the distance to
+the horizon in miles is about the square
+
+156
+00:11:37,083 --> 00:11:41,502
+root of one point five h. How far can a
+lifeguard see from a twenty four foot
+
+157
+00:11:41,502 --> 00:11:46,209
+tower? How high must you be to see twelve
+miles? And to see twice as far, how many
+
+158
+00:11:46,209 --> 00:11:47,644
+times higher must you be?
+
+159
+00:11:48,767 --> 00:11:54,100
+For part a, plug in twenty four. One point
+five times twenty four is thirty six.
+
+160
+00:11:55,233 --> 00:11:58,796
+Root thirty six is six. The lifeguard can
+see six miles.
+
+161
+00:11:59,933 --> 00:12:04,392
+For part b, set d equal to twelve. Now
+it's a radical equation.
+
+162
+00:12:05,533 --> 00:12:09,480
+Square both sides: one forty four equals
+one point five h.
+
+163
+00:12:10,600 --> 00:12:13,971
+Divide by one point five: h is ninety six
+feet.
+
+164
+00:12:15,100 --> 00:12:20,089
+For part c, double d. Moving the two
+inside the root turns it into four. So the
+
+165
+00:12:20,089 --> 00:12:21,479
+height must be four h.
+
+166
+00:12:22,600 --> 00:12:27,549
+That matches what we found. Going from
+twenty four feet to ninety six feet, four
+
+167
+00:12:27,549 --> 00:12:31,261
+times higher, doubled the distance from
+six to twelve miles.
+
+168
+00:12:32,400 --> 00:12:37,483
+The lifeguard sees six miles. You need
+ninety six feet to see twelve miles. And
+
+169
+00:12:37,483 --> 00:12:40,571
+seeing twice as far takes four times the
+height.
+
+170
+00:12:41,700 --> 00:12:46,563
+Watch out. To solve for something under a
+root, square both sides. A number that
+
+171
+00:12:46,563 --> 00:12:51,304
+moves inside a square root gets squared.
+And check your answer in the original
+
+172
+00:12:51,304 --> 00:12:51,791
+formula.
+
+173
+00:12:52,933 --> 00:12:57,988
+Your turn. Using the same formula, how far
+can you see from one hundred fifty feet?
+
+174
+00:12:57,988 --> 00:12:59,632
+Pause the video and try it.
+
+175
+00:13:04,167 --> 00:13:09,543
+One point five times one fifty is two
+twenty five. Its square root is fifteen.
+
+176
+00:13:09,543 --> 00:13:11,335
+You can see fifteen miles.
+
+177
+00:13:12,467 --> 00:13:17,860
+That completes this unit. Next up: Algebra
+II, Unit 8: Exponential and Logarithmic
+
+178
+00:13:17,860 --> 00:13:22,794
+Functions. If this helped, subscribe to
+School STEM, Explained, and turn on
+
+179
+00:13:22,794 --> 00:13:25,096
+notifications so you don't miss it.
+
