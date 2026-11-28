@@ -1225,7 +1225,214 @@ The error is at most the tenth term, which
 is one tenth.
 
 261
-00:19:13,166 --> 00:19:17,966
-Next up: The Ratio Test. If this helped,
-subscribe to School STEM, Explained.
+00:19:13,166 --> 00:19:18,672
+In this lesson, a BC topic, we'll learn
+the ratio test, perfect for factorials and
+
+262
+00:19:18,672 --> 00:19:19,545
+exponentials.
+
+263
+00:19:20,666 --> 00:19:25,850
+Find L, the limit of the absolute value of
+a sub n plus one over a sub n.
+
+264
+00:19:26,300 --> 00:19:31,832
+If L is less than one, the series
+converges absolutely. If L is greater than
+
+265
+00:19:31,832 --> 00:19:36,199
+one, it diverges. If L equals one, the
+test is inconclusive.
+
+266
+00:19:37,333 --> 00:19:43,142
+The sum of two to the n over n factorial.
+The ratio is two over n plus one, which
+
+267
+00:19:43,142 --> 00:19:44,074
+goes to zero.
+
+268
+00:19:44,524 --> 00:19:46,935
+Zero is less than one, so it converges.
+
+269
+00:19:48,066 --> 00:19:53,832
+The sum of n squared over three to the n.
+The ratio is n plus one over n, squared,
+
+270
+00:19:53,832 --> 00:19:54,957
+times one third.
+
+271
+00:19:55,407 --> 00:19:57,668
+That goes to one third, so it converges.
+
+272
+00:19:58,799 --> 00:20:01,338
+For any p-series, the ratio goes to one.
+
+273
+00:20:01,788 --> 00:20:05,756
+So the ratio test can't decide them; use
+the p rule instead.
+
+274
+00:20:06,899 --> 00:20:13,099
+Factorials or exponentials: ratio test.
+Powers of n: p-series or comparison.
+
+275
+00:20:13,099 --> 00:20:16,606
+Alternating signs: alternating series
+test.
+
+276
+00:20:17,056 --> 00:20:19,488
+Always start with the nth term test.
+
+277
+00:20:20,633 --> 00:20:25,667
+Your turn. Use the ratio test on the sum
+of n factorial over five to the n.
+
+278
+00:20:26,117 --> 00:20:27,568
+Pause the video and try it.
+
+279
+00:20:28,018 --> 00:20:33,202
+The ratio is n plus one over five, which
+goes to infinity. It diverges.
+
+280
+00:20:34,333 --> 00:20:38,728
+Let's run the ratio test on four series,
+including one where it fails.
+
+281
+00:20:40,166 --> 00:20:46,112
+Use the ratio test on each series: n over
+three to the n. Two to the n over n
+
+282
+00:20:46,112 --> 00:20:51,132
+factorial. n factorial over ten to the n.
+And one over n squared.
+
+283
+00:20:52,266 --> 00:20:57,710
+The ratio test looks at the limit of the
+next term divided by the current one. Less
+
+284
+00:20:57,710 --> 00:21:03,022
+than one means convergent. Greater than
+one means divergent. Exactly one means no
+
+285
+00:21:03,022 --> 00:21:03,744
+conclusion.
+
+286
+00:21:04,866 --> 00:21:10,434
+For part a, multiply the next term by the
+reciprocal of the current term. The powers
+
+287
+00:21:10,434 --> 00:21:15,737
+of three leave one third, and n plus one
+over n approaches one. The limit is one
+
+288
+00:21:15,737 --> 00:21:17,261
+third, so it converges.
+
+289
+00:21:18,400 --> 00:21:24,707
+For part b, n plus one factorial is n plus
+one times n factorial. So the ratio is two
+
+290
+00:21:24,707 --> 00:21:28,640
+over n plus one, which approaches zero. It
+converges.
+
+291
+00:21:29,766 --> 00:21:35,229
+For part c, the ratio is n plus one over
+ten, which grows without bound. It
+
+292
+00:21:35,229 --> 00:21:39,089
+diverges. Factorials eventually beat any
+exponential.
+
+293
+00:21:40,233 --> 00:21:44,478
+For part d, the ratio approaches one. The
+test is inconclusive.
+
+294
+00:21:45,600 --> 00:21:50,594
+We know from the p series test that it
+converges. The ratio test just can't see
+
+295
+00:21:50,594 --> 00:21:50,784
+it.
+
+296
+00:21:51,933 --> 00:21:56,978
+The first two converge and the third
+diverges. For the fourth, the ratio test
+
+297
+00:21:56,978 --> 00:22:00,189
+is inconclusive, though the series does
+converge.
+
+298
+00:22:00,333 --> 00:22:06,560
+Watch out. The ratio test is best for
+factorials and exponentials. It's useless
+
+299
+00:22:06,560 --> 00:22:12,051
+for p series and rational terms, where the
+limit is always one. And remember that n
+
+300
+00:22:12,051 --> 00:22:15,690
+plus one factorial over n factorial is
+just n plus one.
+
+301
+00:22:16,833 --> 00:22:22,424
+Your turn. Use the ratio test on the sum
+of five to the n over n factorial. Pause
+
+302
+00:22:22,424 --> 00:22:23,873
+the video and try it.
+
+303
+00:22:28,400 --> 00:22:34,074
+The ratio is five over n plus one, which
+approaches zero. The series converges.
+
+304
+00:22:35,200 --> 00:22:40,016
+Next up: Absolute and Conditional
+Convergence. If this helped, subscribe to
+
+305
+00:22:40,016 --> 00:22:41,493
+School STEM, Explained.
 
