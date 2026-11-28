@@ -1,0 +1,786 @@
+1
+00:00:00,000 --> 00:00:04,822
+Welcome to Unit Four of Algebra Two:
+complex numbers. We start with a new
+
+2
+00:00:04,822 --> 00:00:05,483
+number, i.
+
+3
+00:00:06,600 --> 00:00:12,176
+No real number squared gives negative one.
+So x squared equals negative one has no
+
+4
+00:00:12,176 --> 00:00:13,128
+real solution.
+
+5
+00:00:13,578 --> 00:00:16,522
+Mathematicians invented a number to fill
+that gap.
+
+6
+00:00:17,667 --> 00:00:22,509
+The imaginary unit i is defined so that i
+squared equals negative one.
+
+7
+00:00:22,959 --> 00:00:26,074
+In other words, i is the square root of
+negative one.
+
+8
+00:00:27,200 --> 00:00:32,489
+Now we can take square roots of negatives.
+The square root of negative nine is the
+
+9
+00:00:32,489 --> 00:00:35,456
+square root of nine times i, which is
+three i.
+
+10
+00:00:35,906 --> 00:00:39,362
+The square root of negative twelve is two
+root three times i.
+
+11
+00:00:40,500 --> 00:00:45,727
+Powers of i repeat in a cycle of four: i,
+negative one, negative i, one.
+
+12
+00:00:46,177 --> 00:00:51,222
+To find i to the twenty-third, divide
+twenty-three by four. The remainder is
+
+13
+00:00:51,222 --> 00:00:54,475
+three, so it equals i cubed, which is
+negative i.
+
+14
+00:00:55,600 --> 00:01:01,140
+A complex number has the form a plus b i,
+where a is the real part and b is the
+
+15
+00:01:01,140 --> 00:01:02,192
+imaginary part.
+
+16
+00:01:02,642 --> 00:01:06,013
+Every real number is complex, with b equal
+to zero.
+
+17
+00:01:07,133 --> 00:01:11,443
+Your turn. Simplify the square root of
+negative fifty, and i to the tenth.
+
+18
+00:01:11,893 --> 00:01:13,343
+Pause the video and try it.
+
+19
+00:01:13,793 --> 00:01:18,902
+The square root of negative fifty is five
+root two times i. i to the tenth has
+
+20
+00:01:18,902 --> 00:01:21,260
+remainder two, so it's negative one.
+
+21
+00:01:22,400 --> 00:01:26,283
+Let's simplify square roots of negatives
+and large powers of i.
+
+22
+00:01:27,700 --> 00:01:32,892
+Simplify the square root of negative forty
+eight, i to the forty third, and root
+
+23
+00:01:32,892 --> 00:01:35,423
+negative four times root negative nine.
+
+24
+00:01:36,567 --> 00:01:41,276
+Pull out i first: root negative forty
+eight is i root forty eight, and forty
+
+25
+00:01:41,276 --> 00:01:43,073
+eight is sixteen times three.
+
+26
+00:01:44,200 --> 00:01:45,587
+That's four i root three.
+
+27
+00:01:46,733 --> 00:01:52,280
+Powers of i repeat every four. Forty three
+divided by four leaves remainder three.
+
+28
+00:01:53,400 --> 00:01:57,688
+So i to the forty third equals i cubed,
+which is negative i.
+
+29
+00:01:58,833 --> 00:02:03,740
+For part c, convert to i first: two i
+times three i is six i squared.
+
+30
+00:02:04,867 --> 00:02:10,008
+And i squared is negative one, so the
+answer is negative six, not positive six.
+
+31
+00:02:11,133 --> 00:02:15,357
+The answers are four i root three,
+negative i, and negative six.
+
+32
+00:02:16,500 --> 00:02:21,613
+Watch out. Write the square root of a
+negative as i times a root before doing
+
+33
+00:02:21,613 --> 00:02:27,124
+anything else. Powers of i cycle through
+i, negative one, negative i, one. And root
+
+34
+00:02:27,124 --> 00:02:31,241
+negative four times root negative nine is
+not root thirty six.
+
+35
+00:02:32,367 --> 00:02:37,785
+Your turn. Simplify i to the one hundred
+second plus root negative fifty. Pause the
+
+36
+00:02:37,785 --> 00:02:38,895
+video and try it.
+
+37
+00:02:43,433 --> 00:02:49,307
+One oh two leaves remainder two, so that's
+negative one. Root negative fifty is five
+
+38
+00:02:49,307 --> 00:02:53,503
+i root two. The answer is negative one
+plus five i root two.
+
+39
+00:02:54,633 --> 00:03:00,406
+Complex numbers follow the same rules as
+algebra, with one extra fact: i squared is
+
+40
+00:03:00,406 --> 00:03:01,310
+negative one.
+
+41
+00:03:02,433 --> 00:03:06,785
+To add or subtract, combine the real parts
+and the imaginary parts.
+
+42
+00:03:07,235 --> 00:03:11,438
+Three plus two i, plus one minus five i,
+is four minus three i.
+
+43
+00:03:12,566 --> 00:03:15,425
+To multiply, distribute, just like
+binomials.
+
+44
+00:03:15,875 --> 00:03:21,593
+Two plus three i, times four minus i, is
+eight minus two i plus twelve i minus
+
+45
+00:03:21,593 --> 00:03:22,766
+three i squared.
+
+46
+00:03:23,900 --> 00:03:28,998
+Replace i squared with negative one: minus
+three i squared becomes plus three.
+
+47
+00:03:29,448 --> 00:03:31,774
+So the product is eleven plus ten i.
+
+48
+00:03:32,900 --> 00:03:35,972
+Complex numbers can be plotted in the
+complex plane.
+
+49
+00:03:36,422 --> 00:03:42,047
+The real part goes on the horizontal axis,
+and the imaginary part on the vertical
+
+50
+00:03:42,047 --> 00:03:45,659
+axis. Three plus two i is the point three
+comma two.
+
+51
+00:03:46,800 --> 00:03:51,839
+Careful: the square root of negative four
+times the square root of negative nine is
+
+52
+00:03:51,839 --> 00:03:53,904
+not the square root of thirty-six.
+
+53
+00:03:54,354 --> 00:03:59,629
+Write them as two i and three i first.
+Their product is six i squared, which is
+
+54
+00:03:59,629 --> 00:04:00,498
+negative six.
+
+55
+00:04:00,633 --> 00:04:05,281
+Your turn. Multiply one plus two i by
+three minus i.
+
+56
+00:04:05,731 --> 00:04:07,182
+Pause the video and try it.
+
+57
+00:04:07,632 --> 00:04:12,666
+Three minus i plus six i minus two i
+squared. That's five plus five i.
+
+58
+00:04:13,800 --> 00:04:18,920
+Here's a worked example of multiplying
+complex numbers and writing the result in
+
+59
+00:04:18,920 --> 00:04:19,816
+standard form.
+
+60
+00:04:21,233 --> 00:04:27,661
+Simplify three minus two i times four plus
+five i, minus one minus i squared. Write
+
+61
+00:04:27,661 --> 00:04:28,977
+it as a plus b i.
+
+62
+00:04:30,100 --> 00:04:35,518
+Multiply the first product with FOIL:
+twelve plus fifteen i minus eight i minus
+
+63
+00:04:35,518 --> 00:04:36,479
+ten i squared.
+
+64
+00:04:37,600 --> 00:04:43,170
+Since i squared is negative one, minus ten
+i squared is plus ten. That's twenty two
+
+65
+00:04:43,170 --> 00:04:44,043
+plus seven i.
+
+66
+00:04:45,167 --> 00:04:49,049
+Now square one minus i: one minus two i
+plus i squared.
+
+67
+00:04:50,167 --> 00:04:52,215
+That simplifies to negative two i.
+
+68
+00:04:53,333 --> 00:04:58,261
+Subtract: twenty two plus seven i plus two
+i is twenty two plus nine i.
+
+69
+00:04:59,400 --> 00:05:01,661
+The result is twenty two plus nine i.
+
+70
+00:05:01,800 --> 00:05:08,161
+Watch out. Replace i squared with negative
+one as soon as it appears. Keep real and
+
+71
+00:05:08,161 --> 00:05:12,229
+imaginary parts separate. And watch the
+signs when subtracting.
+
+72
+00:05:13,367 --> 00:05:19,041
+Your turn. Simplify two plus i times two
+minus three i. Pause the video and try it.
+
+73
+00:05:23,567 --> 00:05:29,595
+Four minus six i plus two i minus three i
+squared. That's four minus four i plus
+
+74
+00:05:29,595 --> 00:05:31,780
+three, or seven minus four i.
+
+75
+00:05:32,900 --> 00:05:37,551
+Dividing by a complex number needs a
+special partner, called the conjugate.
+
+76
+00:05:38,700 --> 00:05:44,777
+The conjugate of a plus b i is a minus b
+i. You just flip the sign of the imaginary
+
+77
+00:05:44,777 --> 00:05:45,143
+part.
+
+78
+00:05:45,593 --> 00:05:49,369
+The conjugate of three plus four i is
+three minus four i.
+
+79
+00:05:50,500 --> 00:05:54,596
+Multiplying a number by its conjugate
+always gives a real number.
+
+80
+00:05:55,046 --> 00:06:01,060
+Three plus four i times three minus four i
+is nine minus sixteen i squared, which is
+
+81
+00:06:01,060 --> 00:06:03,494
+nine plus sixteen, or twenty-five.
+
+82
+00:06:04,633 --> 00:06:09,497
+To divide, multiply the top and bottom by
+the conjugate of the denominator.
+
+83
+00:06:09,947 --> 00:06:15,558
+Two plus i, over three minus i: multiply
+by three plus i over three plus i.
+
+84
+00:06:16,008 --> 00:06:21,515
+The top becomes six plus five i plus i
+squared, which is five plus five i. The
+
+85
+00:06:21,515 --> 00:06:22,856
+bottom becomes ten.
+
+86
+00:06:24,000 --> 00:06:26,517
+So the answer is one half plus one half i.
+
+87
+00:06:26,967 --> 00:06:32,751
+Here's another: five over two i. Multiply
+by negative i over negative i to get
+
+88
+00:06:32,751 --> 00:06:34,605
+negative five i over two.
+
+89
+00:06:35,733 --> 00:06:40,491
+Always write the answer in a plus b i
+form, with no i in the denominator.
+
+90
+00:06:41,633 --> 00:06:44,940
+Your turn. Divide four plus two i by one
+plus i.
+
+91
+00:06:45,390 --> 00:06:46,841
+Pause the video and try it.
+
+92
+00:06:47,291 --> 00:06:53,136
+Multiply by one minus i. The top is four
+minus four i plus two i minus two i
+
+93
+00:06:53,136 --> 00:06:58,597
+squared, which is six minus two i. The
+bottom is two. So three minus i.
+
+94
+00:06:59,733 --> 00:07:02,762
+Let's divide complex numbers using the
+conjugate.
+
+95
+00:07:04,833 --> 00:07:09,206
+Write five plus i over two minus three i
+in a plus b i form.
+
+96
+00:07:10,333 --> 00:07:13,810
+The conjugate of the denominator is two
+plus three i.
+
+97
+00:07:14,933 --> 00:07:17,770
+Multiply the top and bottom by the
+conjugate.
+
+98
+00:07:18,900 --> 00:07:24,391
+The top: ten plus fifteen i plus two i
+plus three i squared, which is seven plus
+
+99
+00:07:24,391 --> 00:07:25,214
+seventeen i.
+
+100
+00:07:26,333 --> 00:07:29,042
+The bottom: four plus nine, thirteen. It's
+real!
+
+101
+00:07:30,166 --> 00:07:32,513
+Split into real and imaginary parts.
+
+102
+00:07:33,633 --> 00:07:37,281
+The quotient is seven thirteenths plus
+seventeen thirteenths i.
+
+103
+00:07:38,400 --> 00:07:44,135
+Watch out. Multiply by the conjugate over
+itself, which is just one. A number times
+
+104
+00:07:44,135 --> 00:07:50,009
+its conjugate is a squared plus b squared,
+always real. And write the final answer in
+
+105
+00:07:50,009 --> 00:07:51,114
+a plus b i form.
+
+106
+00:07:52,233 --> 00:07:56,777
+Your turn. Simplify four over one plus i.
+Pause the video and try it.
+
+107
+00:08:01,300 --> 00:08:07,422
+Multiply by one minus i: four times one
+minus i, over two. That's two minus two i.
+
+108
+00:08:08,566 --> 00:08:13,335
+Now every quadratic equation has
+solutions. In this last lesson of Unit
+
+109
+00:08:13,335 --> 00:08:15,350
+Four, we'll find complex ones.
+
+110
+00:08:16,499 --> 00:08:20,361
+When the discriminant is negative, the
+parabola misses the x axis.
+
+111
+00:08:20,811 --> 00:08:24,117
+There are no real solutions, but there are
+two complex ones.
+
+112
+00:08:25,266 --> 00:08:28,743
+Solve x squared minus two x plus five
+equals zero.
+
+113
+00:08:29,193 --> 00:08:34,453
+The discriminant is four minus twenty,
+which is negative sixteen. Its square root
+
+114
+00:08:34,453 --> 00:08:35,103
+is four i.
+
+115
+00:08:35,553 --> 00:08:41,995
+So x equals two plus or minus four i, over
+two: one plus two i, or one minus two i.
+
+116
+00:08:43,133 --> 00:08:48,464
+Notice the solutions are conjugates.
+Complex solutions of real quadratics
+
+117
+00:08:48,464 --> 00:08:50,727
+always come in conjugate pairs.
+
+118
+00:08:51,866 --> 00:08:56,879
+Without an x term, use square roots. x
+squared plus forty-nine equals zero.
+
+119
+00:08:57,329 --> 00:09:02,215
+x squared is negative forty-nine, so x
+equals plus or minus seven i.
+
+120
+00:09:03,333 --> 00:09:06,085
+Check one plus two i in the original
+equation.
+
+121
+00:09:06,535 --> 00:09:12,362
+Its square is negative three plus four i.
+Then negative three plus four i, minus two
+
+122
+00:09:12,362 --> 00:09:15,345
+minus four i, plus five, is zero. It
+works.
+
+123
+00:09:16,466 --> 00:09:20,711
+Your turn. Solve x squared plus four x
+plus thirteen equals zero.
+
+124
+00:09:21,161 --> 00:09:22,612
+Pause the video and try it.
+
+125
+00:09:23,062 --> 00:09:28,647
+The discriminant is sixteen minus
+fifty-two, which is negative thirty-six. x
+
+126
+00:09:28,647 --> 00:09:34,819
+equals negative four plus or minus six i,
+over two: negative two plus or minus three
+
+127
+00:09:34,819 --> 00:09:34,966
+i.
+
+128
+00:09:36,100 --> 00:09:40,153
+Here's a worked example of a quadratic
+whose solutions are complex.
+
+129
+00:09:41,600 --> 00:09:47,019
+Solve x squared minus four x plus thirteen
+equals zero, and check one solution.
+
+130
+00:09:48,167 --> 00:09:53,635
+The discriminant is sixteen minus fifty
+two, negative thirty six. Negative means
+
+131
+00:09:53,635 --> 00:09:54,865
+complex solutions.
+
+132
+00:09:56,000 --> 00:09:57,621
+Use the quadratic formula.
+
+133
+00:09:58,767 --> 00:10:00,836
+Root negative thirty six is six i.
+
+134
+00:10:01,967 --> 00:10:04,548
+Divide by two: two plus or minus three i.
+
+135
+00:10:05,667 --> 00:10:09,912
+Check two plus three i. Its square is
+negative five plus twelve i.
+
+136
+00:10:11,033 --> 00:10:16,495
+Subtract four times it, eight plus twelve
+i, then add thirteen. Everything cancels
+
+137
+00:10:16,495 --> 00:10:17,028
+to zero.
+
+138
+00:10:18,167 --> 00:10:23,137
+The solutions are two plus three i and two
+minus three i, a conjugate pair.
+
+139
+00:10:24,267 --> 00:10:29,333
+Watch out. A negative discriminant means
+two complex solutions, and they always
+
+140
+00:10:29,333 --> 00:10:34,272
+come in conjugate pairs. On the graph, the
+parabola never touches the x axis.
+
+141
+00:10:35,400 --> 00:10:41,167
+Your turn. Solve x squared plus two x plus
+five equals zero. Pause the video and try
+
+142
+00:10:41,167 --> 00:10:41,373
+it.
+
+143
+00:10:45,900 --> 00:10:51,660
+The discriminant is four minus twenty,
+negative sixteen. x equals negative two
+
+144
+00:10:51,660 --> 00:10:56,460
+plus or minus four i, over two: negative
+one plus or minus two i.
+
+145
+00:10:57,600 --> 00:11:01,909
+Let's finish Unit Four by working
+backwards: from complex roots to a
+
+146
+00:11:01,909 --> 00:11:04,000
+quadratic with real coefficients.
+
+147
+00:11:05,433 --> 00:11:11,314
+A quadratic with real coefficients has one
+root three minus two i and passes through
+
+148
+00:11:11,314 --> 00:11:17,124
+zero, twenty six. Find the quadratic, then
+verify that three minus two i is a root.
+
+149
+00:11:18,267 --> 00:11:22,789
+Real coefficients mean the other root is
+the conjugate, three plus two i.
+
+150
+00:11:23,933 --> 00:11:28,221
+The roots add to six and multiply to nine
+plus four, which is thirteen.
+
+151
+00:11:29,367 --> 00:11:33,441
+So f of x is a times x squared minus six x
+plus thirteen.
+
+152
+00:11:34,567 --> 00:11:38,641
+f of zero is thirteen a, which equals
+twenty six. So a is two.
+
+153
+00:11:39,767 --> 00:11:43,756
+The quadratic is two x squared minus
+twelve x plus twenty six.
+
+154
+00:11:44,900 --> 00:11:50,999
+Verify: three minus two i squared is five
+minus twelve i. Minus eighteen plus twelve
+
+155
+00:11:50,999 --> 00:11:53,177
+i, plus thirteen. That's zero.
+
+156
+00:11:54,300 --> 00:11:59,561
+The quadratic is two x squared minus
+twelve x plus twenty six, and three minus
+
+157
+00:11:59,561 --> 00:12:01,383
+two i checks out as a root.
+
+158
+00:12:02,500 --> 00:12:08,006
+Watch out. With real coefficients, complex
+roots come in conjugate pairs. A monic
+
+159
+00:12:08,006 --> 00:12:13,716
+quadratic is x squared minus the sum times
+x, plus the product. And a conjugate pair
+
+160
+00:12:13,716 --> 00:12:16,367
+multiplies to a squared plus b squared.
+
+161
+00:12:17,500 --> 00:12:22,699
+Your turn. Write a quadratic with leading
+coefficient one and root one plus four i.
+
+162
+00:12:22,699 --> 00:12:24,391
+Pause the video and try it.
+
+163
+00:12:28,933 --> 00:12:34,812
+The roots add to two and multiply to one
+plus sixteen, seventeen. x squared minus
+
+164
+00:12:34,812 --> 00:12:36,336
+two x plus seventeen.
+
+165
+00:12:37,467 --> 00:12:43,150
+That completes this unit. Next up: Algebra
+II, Unit 5: Polynomial Functions. If this
+
+166
+00:12:43,150 --> 00:12:48,089
+helped, subscribe to School STEM,
+Explained, and turn on notifications so
+
+167
+00:12:48,089 --> 00:12:49,307
+you don't miss it.
+

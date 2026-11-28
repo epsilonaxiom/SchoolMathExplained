@@ -1,0 +1,1288 @@
+1
+00:00:00,000 --> 00:00:05,174
+Welcome to Algebra Two. In Unit One, we'll
+review functions and learn to transform
+
+2
+00:00:05,174 --> 00:00:07,509
+them. We start with parent functions.
+
+3
+00:00:08,633 --> 00:00:11,791
+A parent function is the simplest function
+of a family.
+
+4
+00:00:12,241 --> 00:00:16,909
+Every other function in the family is the
+parent shifted, stretched or flipped.
+
+5
+00:00:16,909 --> 00:00:20,454
+Knowing the parents' shapes lets you
+sketch almost anything.
+
+6
+00:00:21,600 --> 00:00:26,208
+The linear parent is y equals x: a
+straight line through the origin with
+
+7
+00:00:26,208 --> 00:00:26,848
+slope one.
+
+8
+00:00:27,298 --> 00:00:32,754
+The quadratic parent is y equals x
+squared: a parabola with its vertex at the
+
+9
+00:00:32,754 --> 00:00:33,250
+origin.
+
+10
+00:00:34,367 --> 00:00:39,747
+The cubic parent, y equals x cubed, rises
+from the bottom left to the top right,
+
+11
+00:00:39,747 --> 00:00:41,428
+flattening at the origin.
+
+12
+00:00:41,878 --> 00:00:47,177
+The absolute value parent, y equals the
+absolute value of x, is a V with its
+
+13
+00:00:47,177 --> 00:00:48,641
+corner at the origin.
+
+14
+00:00:49,767 --> 00:00:55,452
+The square root parent, y equals root x,
+starts at the origin and rises slowly to
+
+15
+00:00:55,452 --> 00:00:59,452
+the right. Its domain is x greater than or
+equal to zero.
+
+16
+00:00:59,902 --> 00:01:05,032
+The reciprocal parent, y equals one over
+x, has two branches, and never touches
+
+17
+00:01:05,032 --> 00:01:05,811
+either axis.
+
+18
+00:01:06,933 --> 00:01:12,463
+The exponential parent, y equals two to
+the x, passes through zero comma one, and
+
+19
+00:01:12,463 --> 00:01:14,101
+grows faster and faster.
+
+20
+00:01:14,551 --> 00:01:17,986
+On the left, it approaches the x axis but
+never reaches it.
+
+21
+00:01:19,133 --> 00:01:23,968
+Your turn. Which parent function has
+domain x greater than or equal to zero,
+
+22
+00:01:23,968 --> 00:01:26,131
+and passes through four comma two?
+
+23
+00:01:26,581 --> 00:01:28,031
+Pause the video and try it.
+
+24
+00:01:28,481 --> 00:01:31,468
+The square root function: the square root
+of four is two.
+
+25
+00:01:32,600 --> 00:01:35,800
+Let's identify parent functions from their
+key features.
+
+26
+00:01:37,700 --> 00:01:42,513
+Match each description to a parent
+function and give its domain and range. a:
+
+27
+00:01:42,513 --> 00:01:47,576
+a V shape with vertex at the origin. b:
+starts at the origin and curves up and to
+
+28
+00:01:47,576 --> 00:01:52,514
+the right. c: passes through one, one and
+negative one, negative one, with an S
+
+29
+00:01:52,514 --> 00:01:52,889
+shape.
+
+30
+00:01:54,033 --> 00:01:58,471
+A V shape with vertex at the origin is the
+absolute value function.
+
+31
+00:01:59,600 --> 00:02:03,931
+Its domain is all real numbers, and its
+range is y at least zero.
+
+32
+00:02:05,067 --> 00:02:09,301
+A graph that starts at the origin and
+curves up and right is the square root
+
+33
+00:02:09,301 --> 00:02:09,803
+function.
+
+34
+00:02:10,933 --> 00:02:15,563
+You can't take the square root of a
+negative, so both domain and range are at
+
+35
+00:02:15,563 --> 00:02:16,224
+least zero.
+
+36
+00:02:17,367 --> 00:02:21,825
+The S shape through one, one and negative
+one, negative one is the cubic.
+
+37
+00:02:22,967 --> 00:02:25,783
+Its domain and range are both all real
+numbers.
+
+38
+00:02:26,900 --> 00:02:30,143
+The answers are absolute value, square
+root, and cubic.
+
+39
+00:02:31,267 --> 00:02:36,108
+Watch out. Learn each parent function's
+shape and its key points. For the domain,
+
+40
+00:02:36,108 --> 00:02:40,950
+watch for square roots and denominators.
+For the range, watch for absolute value,
+
+41
+00:02:40,950 --> 00:02:43,939
+squares and square roots, which can't be
+negative.
+
+42
+00:02:45,067 --> 00:02:50,568
+Your turn. Which parent function has
+domain x not equal to zero and range y not
+
+43
+00:02:50,568 --> 00:02:53,493
+equal to zero? Pause the video and try it.
+
+44
+00:02:58,033 --> 00:03:00,209
+The reciprocal function, one over x.
+
+45
+00:03:01,333 --> 00:03:05,544
+In this lesson, we'll transform parent
+functions with shifts, stretches and
+
+46
+00:03:05,544 --> 00:03:06,218
+reflections.
+
+47
+00:03:07,366 --> 00:03:12,630
+Starting from f of x, the transformed
+function is a times f of the quantity x
+
+48
+00:03:12,630 --> 00:03:13,724
+minus h, plus k.
+
+49
+00:03:14,174 --> 00:03:19,026
+h moves the graph left or right, k moves
+it up or down, and a stretches or flips
+
+50
+00:03:19,026 --> 00:03:19,208
+it.
+
+51
+00:03:19,333 --> 00:03:23,597
+f of x minus h shifts the graph h units
+right.
+
+52
+00:03:24,047 --> 00:03:29,841
+The square root of x minus three starts at
+three comma zero instead of the origin. A
+
+53
+00:03:29,841 --> 00:03:32,324
+plus sign inside means a shift left.
+
+54
+00:03:33,466 --> 00:03:36,325
+f of x plus k shifts the graph k units up.
+
+55
+00:03:36,775 --> 00:03:40,828
+The absolute value of x, minus two, is the
+V moved down two.
+
+56
+00:03:41,966 --> 00:03:47,273
+a times f of x stretches vertically when a
+is greater than one, and compresses when a
+
+57
+00:03:47,273 --> 00:03:48,772
+is between zero and one.
+
+58
+00:03:49,222 --> 00:03:53,936
+Three x squared is narrower than x
+squared. One half x squared is wider.
+
+59
+00:03:55,066 --> 00:04:01,319
+A negative a reflects the graph across the
+x axis. f of negative x reflects it across
+
+60
+00:04:01,319 --> 00:04:02,128
+the y axis.
+
+61
+00:04:02,578 --> 00:04:07,356
+Negative root x opens downward. Root of
+negative x opens to the left.
+
+62
+00:04:08,500 --> 00:04:14,160
+Your turn. Describe the transformations in
+g of x equals negative two times the
+
+63
+00:04:14,160 --> 00:04:17,097
+absolute value of x plus one, plus three.
+
+64
+00:04:17,547 --> 00:04:18,998
+Pause the video and try it.
+
+65
+00:04:19,448 --> 00:04:25,149
+Shift left one, stretch by two, reflect
+across the x axis, and shift up three. The
+
+66
+00:04:25,149 --> 00:04:29,112
+vertex is negative one comma three, and
+the V opens down.
+
+67
+00:04:30,233 --> 00:04:34,862
+Here's a worked example that applies
+several transformations to a parent graph.
+
+68
+00:04:36,300 --> 00:04:42,369
+Describe and graph g of x equals negative
+two times the square root of x plus three,
+
+69
+00:04:42,369 --> 00:04:43,020
+plus one.
+
+70
+00:04:44,166 --> 00:04:47,601
+The parent is the square root function,
+starting at the origin.
+
+71
+00:04:48,733 --> 00:04:54,322
+x plus three inside means shift left
+three. Inside changes go the opposite way.
+
+72
+00:04:55,466 --> 00:04:58,986
+Multiplying by two stretches vertically by
+a factor of two.
+
+73
+00:05:00,133 --> 00:05:03,525
+The negative outside reflects the graph
+over the x axis.
+
+74
+00:05:04,666 --> 00:05:06,202
+Plus one shifts it up one.
+
+75
+00:05:07,333 --> 00:05:12,835
+Move the key points. The start moves from
+zero, zero to negative three, one. And
+
+76
+00:05:12,835 --> 00:05:15,930
+one, one moves to negative two, negative
+one.
+
+77
+00:05:17,066 --> 00:05:22,308
+The graph shifts left three, stretches by
+two, reflects over the x axis, and shifts
+
+78
+00:05:22,308 --> 00:05:26,602
+up one. It starts at negative three, one
+and goes down to the right.
+
+79
+00:05:27,733 --> 00:05:33,050
+Watch out. Changes inside the function are
+horizontal and go the opposite way. Apply
+
+80
+00:05:33,050 --> 00:05:38,178
+stretches and reflections before vertical
+shifts. And transform a few key points,
+
+81
+00:05:38,178 --> 00:05:39,317
+then connect them.
+
+82
+00:05:40,466 --> 00:05:46,445
+Your turn. Describe h of x equals one half
+the absolute value of x minus four, minus
+
+83
+00:05:46,445 --> 00:05:48,722
+two. Pause the video and try it.
+
+84
+00:05:53,266 --> 00:05:58,741
+Right four, vertical shrink by one half,
+and down two. The vertex is four, negative
+
+85
+00:05:58,741 --> 00:05:59,005
+two.
+
+86
+00:06:00,133 --> 00:06:04,931
+Some functions follow different rules on
+different parts of their domain. In this
+
+87
+00:06:04,931 --> 00:06:07,301
+lesson, we'll study piecewise functions.
+
+88
+00:06:08,433 --> 00:06:12,814
+A piecewise function lists several
+formulas, each with the interval where it
+
+89
+00:06:12,814 --> 00:06:13,276
+applies.
+
+90
+00:06:13,726 --> 00:06:19,940
+For example, f of x equals x plus two when
+x is less than one, and three minus x when
+
+91
+00:06:19,940 --> 00:06:21,256
+x is at least one.
+
+92
+00:06:22,400 --> 00:06:25,770
+To evaluate, first find which piece the
+input belongs to.
+
+93
+00:06:26,220 --> 00:06:32,181
+f of negative two uses the first piece:
+negative two plus two is zero. f of four
+
+94
+00:06:32,181 --> 00:06:35,906
+uses the second: three minus four is
+negative one.
+
+95
+00:06:37,033 --> 00:06:39,849
+To graph, draw each piece only on its own
+interval.
+
+96
+00:06:40,299 --> 00:06:46,045
+The line x plus two runs up to x equals
+one. The line three minus x starts at x
+
+97
+00:06:46,045 --> 00:06:47,936
+equals one and goes right.
+
+98
+00:06:49,066 --> 00:06:54,255
+At a boundary, use an open circle if the
+point isn't included, and a closed dot if
+
+99
+00:06:54,255 --> 00:06:54,634
+it is.
+
+100
+00:06:55,084 --> 00:07:00,705
+At x equals one, the first piece has an
+open circle at one comma three. The second
+
+101
+00:07:00,705 --> 00:07:03,447
+piece has a closed dot at one comma two.
+
+102
+00:07:04,566 --> 00:07:08,790
+Piecewise functions model things like
+shipping costs or tax brackets.
+
+103
+00:07:09,240 --> 00:07:14,296
+For example, shipping costs five dollars
+for up to two pounds, and five dollars
+
+104
+00:07:14,296 --> 00:07:17,112
+plus two dollars per extra pound after
+that.
+
+105
+00:07:18,233 --> 00:07:24,480
+Your turn. For f of x equals x squared if
+x is less than zero, and two x plus one if
+
+106
+00:07:24,480 --> 00:07:28,793
+x is at least zero, find f of negative
+three and f of two.
+
+107
+00:07:29,243 --> 00:07:30,694
+Pause the video and try it.
+
+108
+00:07:31,144 --> 00:07:34,152
+f of negative three is nine. f of two is
+five.
+
+109
+00:07:35,300 --> 00:07:39,788
+Let's write, evaluate and graph a
+piecewise function from a real pricing
+
+110
+00:07:39,788 --> 00:07:40,100
+rule.
+
+111
+00:07:41,533 --> 00:07:46,327
+A store charges shipping by order total.
+Under fifty dollars, it's eight dollars
+
+112
+00:07:46,327 --> 00:07:51,241
+flat. From fifty up to one hundred, it's
+five percent of the order. One hundred or
+
+113
+00:07:51,241 --> 00:07:55,855
+more, it's free. Write S of x, and find S
+of thirty, S of fifty, and S of one
+
+114
+00:07:55,855 --> 00:07:56,275
+twenty.
+
+115
+00:07:57,400 --> 00:08:00,088
+The first piece: eight, when x is less
+than fifty.
+
+116
+00:08:01,233 --> 00:08:05,905
+The second piece: zero point zero five x,
+for fifty up to one hundred.
+
+117
+00:08:07,033 --> 00:08:10,105
+The third piece: zero, when x is at least
+one hundred.
+
+118
+00:08:11,233 --> 00:08:14,732
+Thirty is under fifty, so use the first
+piece: eight dollars.
+
+119
+00:08:15,867 --> 00:08:21,093
+Fifty belongs to the second piece because
+of the less than or equal sign. Two fifty.
+
+120
+00:08:22,233 --> 00:08:25,433
+One twenty is at least one hundred, so
+shipping is free.
+
+121
+00:08:26,567 --> 00:08:32,156
+S of thirty is eight dollars, S of fifty
+is two fifty, and S of one twenty is zero.
+
+122
+00:08:32,300 --> 00:08:38,402
+Watch out. Find which interval the input
+is in before you evaluate. Pay attention
+
+123
+00:08:38,402 --> 00:08:43,694
+to less than versus less than or equal at
+the boundaries. And on the graph, use open
+
+124
+00:08:43,694 --> 00:08:47,977
+circles for excluded endpoints and closed
+circles for included ones.
+
+125
+00:08:49,100 --> 00:08:55,128
+Your turn. f of x is x squared for x less
+than one, and three minus x for x at least
+
+126
+00:08:55,128 --> 00:09:00,940
+one. Find f of negative two, f of one, and
+f of four. Pause the video and try it.
+
+127
+00:09:05,467 --> 00:09:11,169
+f of negative two is four. f of one uses
+the second piece: two. f of four is
+
+128
+00:09:11,169 --> 00:09:12,144
+negative one.
+
+129
+00:09:13,266 --> 00:09:18,156
+Absolute value functions make V shapes. In
+this lesson, we'll graph them and find
+
+130
+00:09:18,156 --> 00:09:19,303
+their key features.
+
+131
+00:09:20,433 --> 00:09:25,913
+The parent y equals the absolute value of
+x has its vertex at the origin, with
+
+132
+00:09:25,913 --> 00:09:28,091
+slopes of one and negative one.
+
+133
+00:09:29,233 --> 00:09:34,993
+The vertex form is y equals a times the
+absolute value of x minus h, plus k.
+
+134
+00:09:35,443 --> 00:09:40,861
+The vertex is h comma k, and a sets the
+slopes of the two sides: a and negative a.
+
+135
+00:09:41,999 --> 00:09:47,311
+Graph y equals two times the absolute
+value of x minus one, minus four.
+
+136
+00:09:47,761 --> 00:09:52,954
+The vertex is one comma negative four.
+From there, go up two for every one step,
+
+137
+00:09:52,954 --> 00:09:53,863
+left or right.
+
+138
+00:09:54,999 --> 00:10:01,240
+To find the x intercepts, set y equal to
+zero. Two times the absolute value of x
+
+139
+00:10:01,240 --> 00:10:02,957
+minus one equals four.
+
+140
+00:10:03,407 --> 00:10:09,462
+The absolute value of x minus one is two,
+so x equals three or negative one. The y
+
+141
+00:10:09,462 --> 00:10:13,967
+intercept is two times one minus four,
+which is negative two.
+
+142
+00:10:15,099 --> 00:10:18,107
+Every absolute value function is really
+piecewise.
+
+143
+00:10:18,557 --> 00:10:24,859
+The absolute value of x is x when x is at
+least zero, and negative x when x is less
+
+144
+00:10:24,859 --> 00:10:25,619
+than zero.
+
+145
+00:10:26,766 --> 00:10:32,127
+Your turn. Find the vertex and x
+intercepts of y equals the absolute value
+
+146
+00:10:32,127 --> 00:10:34,083
+of x plus two, minus three.
+
+147
+00:10:34,533 --> 00:10:35,984
+Pause the video and try it.
+
+148
+00:10:36,434 --> 00:10:42,347
+The vertex is negative two comma negative
+three. The absolute value of x plus two
+
+149
+00:10:42,347 --> 00:10:45,778
+equals three, so x equals one or negative
+five.
+
+150
+00:10:46,900 --> 00:10:51,490
+Here's a worked example of writing an
+absolute value function from its graph's
+
+151
+00:10:51,490 --> 00:10:52,020
+features.
+
+152
+00:10:53,467 --> 00:10:58,782
+An absolute value graph has vertex three,
+negative two and passes through five,
+
+153
+00:10:58,782 --> 00:11:02,213
+four. Write its equation and find its x
+intercepts.
+
+154
+00:11:03,333 --> 00:11:08,219
+Use vertex form: a times the absolute
+value of x minus h, plus k.
+
+155
+00:11:09,367 --> 00:11:11,521
+Plug in the vertex three, negative two.
+
+156
+00:11:12,667 --> 00:11:18,213
+Use the point five, four: four equals a
+times two, minus two. So six equals two a.
+
+157
+00:11:19,333 --> 00:11:25,365
+a is three. The equation is y equals three
+times the absolute value of x minus three,
+
+158
+00:11:25,365 --> 00:11:26,075
+minus two.
+
+159
+00:11:27,200 --> 00:11:32,885
+For the x intercepts, set y to zero. Three
+times the absolute value equals two, so
+
+160
+00:11:32,885 --> 00:11:36,352
+the absolute value of x minus three is two
+thirds.
+
+161
+00:11:37,500 --> 00:11:42,321
+So x is three plus or minus two thirds:
+eleven thirds or seven thirds.
+
+162
+00:11:43,467 --> 00:11:49,030
+The equation is y equals three times the
+absolute value of x minus three, minus
+
+163
+00:11:49,030 --> 00:11:52,832
+two, with x intercepts seven thirds and
+eleven thirds.
+
+164
+00:11:53,967 --> 00:11:58,741
+Watch out. a is the slope of the right
+branch, and the left branch has slope
+
+165
+00:11:58,741 --> 00:12:04,018
+negative a. By symmetry, one, four is also
+on the graph. And absolute value equals a
+
+166
+00:12:04,018 --> 00:12:06,468
+positive number always gives two cases.
+
+167
+00:12:07,600 --> 00:12:12,822
+Your turn. The vertex is negative one,
+five, it opens down, and it passes through
+
+168
+00:12:12,822 --> 00:12:16,496
+one, one. Write the equation. Pause the
+video and try it.
+
+169
+00:12:21,033 --> 00:12:27,405
+One equals a times two plus five, so a is
+negative two. y equals negative two times
+
+170
+00:12:27,405 --> 00:12:30,783
+the absolute value of x plus one, plus
+five.
+
+171
+00:12:30,900 --> 00:12:31,900
+Next up: Composition of Functions. If this
+helped, subscribe to School STEM,
+
+172
+00:12:31,900 --> 00:12:36,593
+In this lesson, we'll feed one function
+into another. That's called composition.
+
+173
+00:12:37,733 --> 00:12:42,107
+f of g of x means: first apply g, then
+apply f to the result.
+
+174
+00:12:42,557 --> 00:12:47,217
+It's written f circle g. Think of a
+machine whose output goes straight into a
+
+175
+00:12:47,217 --> 00:12:48,125
+second machine.
+
+176
+00:12:49,267 --> 00:12:55,667
+Let f of x equal x squared, and g of x
+equal x plus three. Find f of g of two.
+
+177
+00:12:56,117 --> 00:12:59,338
+g of two is five. Then f of five is
+twenty-five.
+
+178
+00:13:00,467 --> 00:13:02,963
+Now find the formula for f of g of x.
+
+179
+00:13:03,413 --> 00:13:08,972
+Replace the x in f with g of x: the
+quantity x plus three, squared. That's x
+
+180
+00:13:08,972 --> 00:13:11,093
+squared plus six x plus nine.
+
+181
+00:13:12,233 --> 00:13:16,713
+Order matters. g of f of x is x squared
+plus three, which is different.
+
+182
+00:13:17,163 --> 00:13:22,049
+Check at two: g of f of two is four plus
+three, which is seven, not twenty-five.
+
+183
+00:13:23,167 --> 00:13:28,652
+You can also break a function apart. h of
+x equals the square root of two x plus
+
+184
+00:13:28,652 --> 00:13:28,927
+one.
+
+185
+00:13:29,377 --> 00:13:36,106
+That's f of g of x, with g of x equals two
+x plus one inside, and f of x equals root
+
+186
+00:13:36,106 --> 00:13:36,907
+x outside.
+
+187
+00:13:38,033 --> 00:13:44,398
+Your turn. With f of x equals two x minus
+one and g of x equals x squared, find f of
+
+188
+00:13:44,398 --> 00:13:46,823
+g of three, and g of f of three.
+
+189
+00:13:47,273 --> 00:13:48,723
+Pause the video and try it.
+
+190
+00:13:49,173 --> 00:13:55,173
+f of g of three is f of nine, which is
+seventeen. g of f of three is g of five,
+
+191
+00:13:55,173 --> 00:13:56,768
+which is twenty-five.
+
+192
+00:13:56,900 --> 00:13:57,900
+Next time, we'll undo functions with
+inverses. If this helped, subscribe to
+
+193
+00:13:57,900 --> 00:14:02,103
+Let's compose two functions in both orders
+and see that the order matters.
+
+194
+00:14:03,533 --> 00:14:11,037
+Let f of x be x squared minus one and g of
+x be two x plus three. Find f of g of x, g
+
+195
+00:14:11,037 --> 00:14:14,392
+of f of x, and f of g of negative one.
+
+196
+00:14:15,533 --> 00:14:18,307
+f composed with g means put g inside f.
+
+197
+00:14:19,433 --> 00:14:22,313
+Replace every x in f with two x plus
+three.
+
+198
+00:14:23,433 --> 00:14:28,901
+Expand: four x squared plus twelve x plus
+nine, minus one. Four x squared plus
+
+199
+00:14:28,901 --> 00:14:30,303
+twelve x plus eight.
+
+200
+00:14:31,433 --> 00:14:37,023
+Now the other order: put f inside g. Two
+times x squared minus one, plus three.
+
+201
+00:14:38,167 --> 00:14:42,113
+That simplifies to two x squared plus one.
+Different from before!
+
+202
+00:14:43,233 --> 00:14:49,215
+For f of g of negative one, work inside
+out. g of negative one is one, and f of
+
+203
+00:14:49,215 --> 00:14:50,124
+one is zero.
+
+204
+00:14:51,267 --> 00:14:57,328
+f of g is four x squared plus twelve x
+plus eight, g of f is two x squared plus
+
+205
+00:14:57,328 --> 00:15:00,397
+one, and f of g of negative one is zero.
+
+206
+00:15:01,533 --> 00:15:06,158
+Watch out. In f of g of x, the function on
+the right is applied first. Use
+
+207
+00:15:06,158 --> 00:15:10,783
+parentheses when you substitute. And
+usually the two orders give different
+
+208
+00:15:10,783 --> 00:15:11,283
+results.
+
+209
+00:15:12,400 --> 00:15:18,878
+Your turn. f of x is root x and g of x is
+x plus five. Find f of g of four, and g of
+
+210
+00:15:18,878 --> 00:15:21,808
+f of four. Pause the video and try it.
+
+211
+00:15:26,333 --> 00:15:31,875
+g of four is nine, and root nine is three.
+f of four is two, and two plus five is
+
+212
+00:15:31,875 --> 00:15:32,285
+seven.
+
+213
+00:15:33,433 --> 00:15:38,126
+In this last lesson of Unit One, we'll
+learn inverse functions, which undo what a
+
+214
+00:15:38,126 --> 00:15:38,937
+function does.
+
+215
+00:15:40,066 --> 00:15:43,928
+If f takes three to seven, its inverse
+takes seven back to three.
+
+216
+00:15:44,378 --> 00:15:48,218
+The inverse is written f inverse. Inputs
+and outputs swap.
+
+217
+00:15:49,366 --> 00:15:54,998
+To find an inverse, write y equals f of x,
+swap x and y, and solve for y.
+
+218
+00:15:55,448 --> 00:16:01,652
+For f of x equals two x plus three: x
+equals two y plus three, so y equals x
+
+219
+00:16:01,652 --> 00:16:03,448
+minus three, over two.
+
+220
+00:16:04,566 --> 00:16:08,342
+Check by composing. f of f inverse of x
+should equal x.
+
+221
+00:16:08,792 --> 00:16:14,260
+Two times the quantity x minus three over
+two, plus three, is x minus three plus
+
+222
+00:16:14,260 --> 00:16:16,174
+three, which is x. It works.
+
+223
+00:16:17,300 --> 00:16:22,631
+The graph of an inverse is the reflection
+of the original across the line y equals
+
+224
+00:16:22,631 --> 00:16:22,761
+x.
+
+225
+00:16:23,211 --> 00:16:27,222
+Every point a comma b on f becomes b comma
+a on f inverse.
+
+226
+00:16:28,366 --> 00:16:31,801
+Only one-to-one functions have inverses
+that are functions.
+
+227
+00:16:32,251 --> 00:16:37,051
+Use the horizontal line test: if a
+horizontal line hits the graph more than
+
+228
+00:16:37,051 --> 00:16:41,019
+once, like with x squared, you must
+restrict the domain first.
+
+229
+00:16:42,166 --> 00:16:46,540
+Your turn. Find the inverse of f of x
+equals x cubed minus one.
+
+230
+00:16:46,990 --> 00:16:48,440
+Pause the video and try it.
+
+231
+00:16:48,890 --> 00:16:54,736
+Swap: x equals y cubed minus one. So y
+equals the cube root of x plus one.
+
+232
+00:16:55,866 --> 00:17:00,197
+Here's a worked example of finding an
+inverse function and proving it works.
+
+233
+00:17:01,633 --> 00:17:07,346
+Find the inverse of f of x equals two x
+minus five, over three, and verify it by
+
+234
+00:17:07,346 --> 00:17:08,203
+composition.
+
+235
+00:17:09,333 --> 00:17:12,298
+Write y equals two x minus five over
+three.
+
+236
+00:17:13,433 --> 00:17:14,627
+Swap x and y.
+
+237
+00:17:15,766 --> 00:17:18,795
+Solve for y. Multiply by three, then add
+five.
+
+238
+00:17:19,933 --> 00:17:23,687
+Divide by two. The inverse is three x plus
+five, over two.
+
+239
+00:17:24,833 --> 00:17:26,774
+Verify: put the inverse into f.
+
+240
+00:17:27,899 --> 00:17:31,462
+The twos cancel, the fives cancel, and we
+get x. It works.
+
+241
+00:17:32,599 --> 00:17:37,802
+The inverse is three x plus five, over
+two. Composing gives back x, which proves
+
+242
+00:17:37,802 --> 00:17:37,997
+it.
+
+243
+00:17:39,133 --> 00:17:45,262
+Watch out. To find an inverse, swap x and
+y, then solve for y. f inverse is not one
+
+244
+00:17:45,262 --> 00:17:49,693
+over f. And verify by checking that the
+composition gives x.
+
+245
+00:17:50,833 --> 00:17:55,718
+Your turn. Find the inverse of x cubed
+plus two. Pause the video and try it.
+
+246
+00:18:00,266 --> 00:18:06,430
+Swap: x equals y cubed plus two. So y
+cubed is x minus two, and y is the cube
+
+247
+00:18:06,430 --> 00:18:08,031
+root of x minus two.
+
+248
+00:18:09,166 --> 00:18:14,094
+Let's finish Unit One with a real problem
+that uses composition and inverses.
+
+249
+00:18:15,533 --> 00:18:20,557
+An oven's dial shows Celsius. To convert,
+F equals one point eight C plus thirty
+
+250
+00:18:20,557 --> 00:18:25,771
+two. A recipe needs three hundred seventy
+five degrees Fahrenheit. Find the inverse
+
+251
+00:18:25,771 --> 00:18:30,481
+function, the dial setting for three
+seventy five, and show the composition
+
+252
+00:18:30,481 --> 00:18:31,298
+gives back F.
+
+253
+00:18:32,433 --> 00:18:35,803
+Start with F equals one point eight C plus
+thirty two.
+
+254
+00:18:36,933 --> 00:18:38,213
+Subtract thirty two.
+
+255
+00:18:39,333 --> 00:18:44,820
+Divide by one point eight. This is the
+inverse: C equals F minus thirty two, over
+
+256
+00:18:44,820 --> 00:18:45,903
+one point eight.
+
+257
+00:18:47,033 --> 00:18:51,702
+At three seventy five, that's three forty
+three over one point eight, about one
+
+258
+00:18:51,702 --> 00:18:52,707
+ninety point six.
+
+259
+00:18:53,833 --> 00:18:57,075
+So set the dial to about one ninety
+degrees Celsius.
+
+260
+00:18:58,199 --> 00:19:03,176
+Verify: one point eight times F minus
+thirty two over one point eight, plus
+
+261
+00:19:03,176 --> 00:19:08,418
+thirty two. The one point eights cancel,
+and the thirty twos cancel, leaving F.
+
+262
+00:19:09,566 --> 00:19:15,119
+The inverse is C equals F minus thirty two
+over one point eight, and three seventy
+
+263
+00:19:15,119 --> 00:19:18,099
+five Fahrenheit is about one ninety
+Celsius.
+
+264
+00:19:19,233 --> 00:19:23,569
+Watch out. An inverse undoes the
+operations in reverse order: subtract
+
+265
+00:19:23,569 --> 00:19:28,587
+first, then divide. It switches the inputs
+and outputs. And check with a pair you
+
+266
+00:19:28,587 --> 00:19:32,118
+know, like one hundred Celsius and two
+twelve Fahrenheit.
+
+267
+00:19:33,266 --> 00:19:38,878
+Your turn. A price with eight percent tax
+is T equals one point zero eight p. Find
+
+268
+00:19:38,878 --> 00:19:44,353
+the inverse, and the pre tax price of a
+fifty four dollar total. Pause the video
+
+269
+00:19:44,353 --> 00:19:45,106
+and try it.
+
+270
+00:19:49,633 --> 00:19:55,229
+p equals T over one point zero eight.
+Fifty four over one point zero eight is
+
+271
+00:19:55,229 --> 00:19:56,246
+fifty dollars.
+
+272
+00:19:57,366 --> 00:20:03,094
+That completes this unit. Next up: Algebra
+II, Unit 2: Equations and Systems. If this
+
+273
+00:20:03,094 --> 00:20:08,014
+helped, subscribe to School STEM,
+Explained, and turn on notifications so
+
+274
+00:20:08,014 --> 00:20:09,227
+you don't miss it.
+

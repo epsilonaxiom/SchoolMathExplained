@@ -1,0 +1,1532 @@
+1
+00:00:00,000 --> 00:00:05,487
+Welcome to Unit Five of Algebra Two:
+polynomial functions. We start with how a
+
+2
+00:00:05,487 --> 00:00:08,512
+polynomial's graph behaves at its far
+ends.
+
+3
+00:00:09,633 --> 00:00:14,629
+A polynomial function is a sum of terms
+like a x to the n, with whole-number
+
+4
+00:00:14,629 --> 00:00:15,287
+exponents.
+
+5
+00:00:15,737 --> 00:00:20,253
+The degree is the highest exponent, and
+the leading coefficient is the number in
+
+6
+00:00:20,253 --> 00:00:21,326
+front of that term.
+
+7
+00:00:22,467 --> 00:00:25,325
+When the degree is even, both ends go the
+same way.
+
+8
+00:00:25,775 --> 00:00:31,054
+For x squared or x to the fourth with a
+positive leading coefficient, both ends
+
+9
+00:00:31,054 --> 00:00:33,861
+rise. With a negative one, both ends fall.
+
+10
+00:00:35,000 --> 00:00:37,795
+When the degree is odd, the ends go
+opposite ways.
+
+11
+00:00:38,245 --> 00:00:43,273
+For x cubed with a positive leading
+coefficient, the left end falls and the
+
+12
+00:00:43,273 --> 00:00:46,693
+right end rises. A negative coefficient
+flips that.
+
+13
+00:00:47,833 --> 00:00:50,841
+So for end behavior, you only need the
+leading term.
+
+14
+00:00:51,291 --> 00:00:56,388
+For f of x equals negative two x to the
+fifth plus x squared, the degree is odd
+
+15
+00:00:56,388 --> 00:01:01,550
+and the coefficient is negative, so the
+graph rises on the left and falls on the
+
+16
+00:01:01,550 --> 00:01:01,937
+right.
+
+17
+00:01:03,067 --> 00:01:08,601
+A polynomial of degree n has at most n
+minus one turning points, and at most n
+
+18
+00:01:08,601 --> 00:01:09,381
+real zeros.
+
+19
+00:01:09,831 --> 00:01:11,623
+A cubic can turn at most twice.
+
+20
+00:01:12,767 --> 00:01:18,526
+Your turn. Describe the end behavior of f
+of x equals negative x to the fourth plus
+
+21
+00:01:18,526 --> 00:01:19,081
+three x.
+
+22
+00:01:19,531 --> 00:01:20,982
+Pause the video and try it.
+
+23
+00:01:21,432 --> 00:01:25,920
+The degree is even and the leading
+coefficient is negative, so both ends
+
+24
+00:01:25,920 --> 00:01:26,232
+fall.
+
+25
+00:01:27,366 --> 00:01:31,014
+Let's predict a polynomial's end behavior
+from its leading term.
+
+26
+00:01:32,466 --> 00:01:38,304
+Describe the end behavior and the maximum
+number of turning points of f of x equals
+
+27
+00:01:38,304 --> 00:01:42,877
+negative two x to the fifth plus four x
+cubed minus x plus seven.
+
+28
+00:01:43,999 --> 00:01:48,778
+Only the leading term matters for end
+behavior: negative two x to the fifth.
+
+29
+00:01:49,899 --> 00:01:54,358
+The degree is five, which is odd, so the
+two ends go in opposite directions.
+
+30
+00:01:55,499 --> 00:01:59,254
+The leading coefficient is negative, so
+the graph falls to the right.
+
+31
+00:02:00,399 --> 00:02:06,796
+As x goes to infinity, f goes to negative
+infinity. As x goes to negative infinity,
+
+32
+00:02:06,796 --> 00:02:08,954
+f goes to positive infinity.
+
+33
+00:02:10,099 --> 00:02:13,534
+A degree five polynomial has at most four
+turning points.
+
+34
+00:02:14,666 --> 00:02:19,027
+The graph rises on the left and falls on
+the right, with at most four turning
+
+35
+00:02:19,027 --> 00:02:19,423
+points.
+
+36
+00:02:20,566 --> 00:02:25,480
+Watch out. Even degree means the ends
+match, and odd degree means they differ. A
+
+37
+00:02:25,480 --> 00:02:30,394
+positive leading coefficient makes the
+right end rise. And the number of turning
+
+38
+00:02:30,394 --> 00:02:32,790
+points is at most the degree minus one.
+
+39
+00:02:33,933 --> 00:02:39,007
+Your turn. What's the end behavior of
+three x to the fourth minus x squared plus
+
+40
+00:02:39,007 --> 00:02:41,037
+two? Pause the video and try it.
+
+41
+00:02:45,566 --> 00:02:50,387
+Even degree with a positive leading
+coefficient, so it rises on both ends.
+
+42
+00:02:51,533 --> 00:02:56,550
+Polynomials can be divided just like
+numbers. In this lesson, we'll use long
+
+43
+00:02:56,550 --> 00:02:57,144
+division.
+
+44
+00:02:58,266 --> 00:03:03,374
+The process repeats three steps: divide
+the leading terms, multiply, and subtract.
+
+45
+00:03:03,374 --> 00:03:05,242
+Then bring down the next term.
+
+46
+00:03:06,366 --> 00:03:10,185
+Divide x squared plus five x plus six by x
+plus two.
+
+47
+00:03:10,635 --> 00:03:17,206
+x squared divided by x is x. Multiply: x
+squared plus two x. Subtract: three x.
+
+48
+00:03:18,333 --> 00:03:24,261
+Bring down the six: three x plus six.
+Divide: three. Multiply: three x plus six.
+
+49
+00:03:24,261 --> 00:03:25,373
+Subtract: zero.
+
+50
+00:03:25,823 --> 00:03:28,938
+So the quotient is x plus three, with no
+remainder.
+
+51
+00:03:30,066 --> 00:03:33,352
+When the remainder isn't zero, write it
+over the divisor.
+
+52
+00:03:33,802 --> 00:03:39,733
+Two x squared plus three x minus four,
+divided by x minus one, gives two x plus
+
+53
+00:03:39,733 --> 00:03:45,514
+five, with remainder one. So it's two x
+plus five, plus one over x minus one.
+
+54
+00:03:46,633 --> 00:03:49,684
+If a power is missing, insert a zero
+placeholder.
+
+55
+00:03:50,134 --> 00:03:56,138
+To divide x cubed minus eight by x minus
+two, write x cubed plus zero x squared
+
+56
+00:03:56,138 --> 00:04:01,611
+plus zero x minus eight. The quotient is x
+squared plus two x plus four.
+
+57
+00:04:02,733 --> 00:04:07,256
+Your turn. Divide x squared minus x minus
+twelve by x minus four.
+
+58
+00:04:07,706 --> 00:04:09,156
+Pause the video and try it.
+
+59
+00:04:09,606 --> 00:04:12,614
+The quotient is x plus three, with
+remainder zero.
+
+60
+00:04:13,733 --> 00:04:18,298
+Here's a worked example of polynomial long
+division when a term is missing.
+
+61
+00:04:18,733 --> 00:04:23,936
+Divide two x cubed minus five x plus six
+by x plus two.
+
+62
+00:04:25,066 --> 00:04:29,525
+There's no x squared term, so insert zero
+x squared as a placeholder.
+
+63
+00:04:30,666 --> 00:04:34,634
+Divide the leading terms: two x cubed over
+x is two x squared.
+
+64
+00:04:35,766 --> 00:04:40,950
+Multiply and subtract: we're left with
+negative four x squared minus five x.
+
+65
+00:04:42,100 --> 00:04:48,182
+Negative four x squared over x is negative
+four x. Subtracting leaves three x plus
+
+66
+00:04:48,182 --> 00:04:48,478
+six.
+
+67
+00:04:49,600 --> 00:04:54,250
+Three x over x is three. Subtracting three
+x plus six leaves zero.
+
+68
+00:04:55,400 --> 00:05:01,181
+The quotient is two x squared minus four x
+plus three, with remainder zero, so x plus
+
+69
+00:05:01,181 --> 00:05:02,269
+two is a factor.
+
+70
+00:05:03,400 --> 00:05:08,307
+Watch out. Fill in missing powers with
+zero coefficients. When you subtract,
+
+71
+00:05:08,307 --> 00:05:13,021
+change every sign. And a remainder of zero
+means the divisor is a factor.
+
+72
+00:05:14,166 --> 00:05:19,670
+Your turn. Divide x cubed minus eight by x
+minus two. Pause the video and try it.
+
+73
+00:05:24,200 --> 00:05:29,184
+With placeholders, the quotient is x
+squared plus two x plus four, remainder
+
+74
+00:05:29,184 --> 00:05:29,512
+zero.
+
+75
+00:05:30,633 --> 00:05:35,092
+Synthetic division is a fast shortcut for
+dividing by x minus c.
+
+76
+00:05:36,233 --> 00:05:41,906
+It only works when the divisor is linear
+with leading coefficient one, like x minus
+
+77
+00:05:41,906 --> 00:05:43,273
+three or x plus two.
+
+78
+00:05:44,400 --> 00:05:49,477
+Divide x cubed minus four x squared plus x
+plus six by x minus two.
+
+79
+00:05:49,927 --> 00:05:55,226
+Write c equals two on the left, and the
+coefficients one, negative four, one, six
+
+80
+00:05:55,226 --> 00:05:55,815
+in a row.
+
+81
+00:05:56,933 --> 00:06:02,426
+Bring down the one. Multiply by two and
+add to the next coefficient: negative four
+
+82
+00:06:02,426 --> 00:06:04,101
+plus two is negative two.
+
+83
+00:06:04,551 --> 00:06:10,488
+Repeat: negative two times two is negative
+four, plus one is negative three. Negative
+
+84
+00:06:10,488 --> 00:06:13,980
+three times two is negative six, plus six
+is zero.
+
+85
+00:06:15,100 --> 00:06:20,255
+The bottom row, one, negative two,
+negative three, is the quotient: x squared
+
+86
+00:06:20,255 --> 00:06:21,862
+minus two x minus three.
+
+87
+00:06:22,312 --> 00:06:24,488
+The last number, zero, is the remainder.
+
+88
+00:06:25,633 --> 00:06:27,446
+Missing terms still need zeros.
+
+89
+00:06:27,896 --> 00:06:33,684
+For x cubed minus twenty-seven divided by
+x minus three, use one, zero, zero,
+
+90
+00:06:33,684 --> 00:06:39,096
+negative twenty-seven. The quotient is x
+squared plus three x plus nine.
+
+91
+00:06:40,233 --> 00:06:45,863
+Your turn. Use synthetic division to
+divide x squared plus three x minus ten by
+
+92
+00:06:45,863 --> 00:06:46,718
+x plus five.
+
+93
+00:06:47,168 --> 00:06:48,619
+Pause the video and try it.
+
+94
+00:06:49,069 --> 00:06:55,258
+c is negative five. The bottom row is one,
+negative two, zero. So the quotient is x
+
+95
+00:06:55,258 --> 00:06:57,197
+minus two, remainder zero.
+
+96
+00:06:58,333 --> 00:07:02,834
+Let's use synthetic division, the fast way
+to divide by x minus c.
+
+97
+00:07:04,266 --> 00:07:10,237
+Use synthetic division to divide three x
+cubed minus four x squared plus five by x
+
+98
+00:07:10,237 --> 00:07:10,965
+minus two.
+
+99
+00:07:12,100 --> 00:07:17,047
+Use c equals two, and write the
+coefficients three, negative four, zero,
+
+100
+00:07:17,047 --> 00:07:19,865
+five. The zero is for the missing x term.
+
+101
+00:07:21,000 --> 00:07:22,130
+Bring down the three.
+
+102
+00:07:23,266 --> 00:07:26,786
+Three times two is six. Negative four plus
+six is two.
+
+103
+00:07:27,933 --> 00:07:30,898
+Two times two is four. Zero plus four is
+four.
+
+104
+00:07:32,033 --> 00:07:35,980
+Four times two is eight. Five plus eight
+is thirteen, the remainder.
+
+105
+00:07:37,100 --> 00:07:41,942
+The quotient is three x squared plus two x
+plus four, with remainder thirteen.
+
+106
+00:07:43,066 --> 00:07:48,746
+Watch out. Dividing by x minus c uses
+positive c, and x plus c uses negative c.
+
+107
+00:07:48,746 --> 00:07:54,282
+Include a zero for every missing power.
+And the last number is the remainder,
+
+108
+00:07:54,282 --> 00:07:56,080
+which also equals f of c.
+
+109
+00:07:57,200 --> 00:08:03,107
+Your turn. Divide x cubed plus two x
+squared minus five x minus six by x plus
+
+110
+00:08:03,107 --> 00:08:05,562
+one. Pause the video and try it.
+
+111
+00:08:10,100 --> 00:08:16,011
+Using negative one: one, one, negative
+six, zero. The quotient is x squared plus
+
+112
+00:08:16,011 --> 00:08:18,228
+x minus six with no remainder.
+
+113
+00:08:19,366 --> 00:08:23,872
+Synthetic division does more than divide.
+In this lesson, we'll see what the
+
+114
+00:08:23,872 --> 00:08:24,998
+remainder tells us.
+
+115
+00:08:26,133 --> 00:08:31,879
+The remainder theorem: when you divide f
+of x by x minus c, the remainder is f of
+
+116
+00:08:31,879 --> 00:08:32,021
+c.
+
+117
+00:08:32,471 --> 00:08:34,561
+So dividing is a way to evaluate.
+
+118
+00:08:35,699 --> 00:08:41,919
+Find f of three for f of x equals two x
+cubed minus five x squared plus x minus
+
+119
+00:08:41,919 --> 00:08:42,313
+four.
+
+120
+00:08:42,763 --> 00:08:47,801
+Synthetic division with three gives a
+bottom row of two, one, four, eight. So f
+
+121
+00:08:47,801 --> 00:08:48,949
+of three is eight.
+
+122
+00:08:50,066 --> 00:08:55,805
+The factor theorem: x minus c is a factor
+of f exactly when f of c equals zero.
+
+123
+00:08:56,255 --> 00:09:02,169
+Is x plus one a factor of x cubed plus x
+squared minus four x minus four? f of
+
+124
+00:09:02,169 --> 00:09:08,159
+negative one is negative one plus one plus
+four minus four, which is zero. Yes.
+
+125
+00:09:09,299 --> 00:09:12,009
+Divide to get the rest: x squared minus
+four.
+
+126
+00:09:12,459 --> 00:09:18,687
+So the polynomial factors completely as x
+plus one, times x plus two, times x minus
+
+127
+00:09:18,687 --> 00:09:18,987
+two.
+
+128
+00:09:20,133 --> 00:09:25,402
+Find k so that x minus two is a factor of
+x cubed plus k x minus six.
+
+129
+00:09:25,852 --> 00:09:31,970
+Set f of two equal to zero: eight plus two
+k minus six equals zero, so k equals
+
+130
+00:09:31,970 --> 00:09:32,977
+negative one.
+
+131
+00:09:34,099 --> 00:09:39,986
+Your turn. Is x minus three a factor of x
+cubed minus two x squared minus five x
+
+132
+00:09:39,986 --> 00:09:40,649
+plus six?
+
+133
+00:09:41,099 --> 00:09:42,549
+Pause the video and try it.
+
+134
+00:09:42,999 --> 00:09:48,464
+f of three is twenty-seven minus eighteen
+minus fifteen plus six, which is zero.
+
+135
+00:09:48,464 --> 00:09:49,762
+Yes, it's a factor.
+
+136
+00:09:50,900 --> 00:09:54,676
+Here's a worked example using the factor
+theorem to factor a cubic.
+
+137
+00:09:56,100 --> 00:10:01,786
+Show that x minus three is a factor of x
+cubed minus four x squared plus x plus
+
+138
+00:10:01,786 --> 00:10:03,801
+six, then factor completely.
+
+139
+00:10:04,933 --> 00:10:10,809
+By the factor theorem, x minus three is a
+factor if f of three is zero. Twenty seven
+
+140
+00:10:10,809 --> 00:10:13,957
+minus thirty six plus three plus six is
+zero.
+
+141
+00:10:15,100 --> 00:10:18,257
+Now divide by x minus three with synthetic
+division.
+
+142
+00:10:19,400 --> 00:10:23,155
+We get one, negative one, negative two,
+and remainder zero.
+
+143
+00:10:24,300 --> 00:10:27,180
+The quotient is x squared minus x minus
+two.
+
+144
+00:10:28,300 --> 00:10:31,308
+That factors as x minus two times x plus
+one.
+
+145
+00:10:32,433 --> 00:10:38,361
+f of x factors completely as x minus
+three, times x minus two, times x plus
+
+146
+00:10:38,361 --> 00:10:42,076
+one. The zeros are three, two and negative
+one.
+
+147
+00:10:43,200 --> 00:10:48,883
+Watch out. f of c equals zero exactly when
+x minus c is a factor. After dividing,
+
+148
+00:10:48,883 --> 00:10:53,653
+factor what's left. And the zeros are the
+x intercepts of the graph.
+
+149
+00:10:54,800 --> 00:11:00,155
+Your turn. x plus two is a factor of x
+cubed plus three x squared minus four.
+
+150
+00:11:00,155 --> 00:11:03,355
+Factor completely. Pause the video and try
+it.
+
+151
+00:11:06,900 --> 00:11:14,165
+Dividing gives x squared plus x minus two,
+which is x plus two times x minus one. So
+
+152
+00:11:14,165 --> 00:11:17,372
+it's x plus two squared, times x minus
+one.
+
+153
+00:11:18,500 --> 00:11:23,442
+How do you find the zeros of a cubic or
+quartic? In this lesson, we'll use the
+
+154
+00:11:23,442 --> 00:11:24,836
+rational root theorem.
+
+155
+00:11:25,967 --> 00:11:31,108
+If a polynomial has integer coefficients,
+any rational zero is a factor of the
+
+156
+00:11:31,108 --> 00:11:34,799
+constant term, over a factor of the
+leading coefficient.
+
+157
+00:11:35,249 --> 00:11:40,524
+For two x cubed plus x squared minus
+thirteen x plus six, the candidates are
+
+158
+00:11:40,524 --> 00:11:44,827
+plus or minus one, two, three, six, one
+half and three halves.
+
+159
+00:11:45,967 --> 00:11:50,276
+Test candidates with synthetic division
+until the remainder is zero.
+
+160
+00:11:50,726 --> 00:11:55,974
+Try two: the bottom row is two, five,
+negative three, zero. So two is a zero.
+
+161
+00:11:57,100 --> 00:12:03,090
+The quotient is two x squared plus five x
+minus three, which factors as two x minus
+
+162
+00:12:03,090 --> 00:12:04,823
+one, times x plus three.
+
+163
+00:12:05,273 --> 00:12:08,259
+So the zeros are two, one half, and
+negative three.
+
+164
+00:12:09,400 --> 00:12:12,451
+A graph helps you guess which candidates
+to test first.
+
+165
+00:12:12,901 --> 00:12:17,551
+Look where the curve crosses the x axis,
+then confirm with synthetic division.
+
+166
+00:12:18,700 --> 00:12:22,775
+After you find some zeros, the leftover
+quadratic may not factor.
+
+167
+00:12:23,225 --> 00:12:27,001
+Use the quadratic formula for irrational
+or complex zeros.
+
+168
+00:12:28,133 --> 00:12:33,929
+Your turn. List the possible rational
+zeros of x cubed minus two x squared minus
+
+169
+00:12:33,929 --> 00:12:35,088
+five x plus six.
+
+170
+00:12:35,538 --> 00:12:36,989
+Pause the video and try it.
+
+171
+00:12:37,439 --> 00:12:39,721
+Plus or minus one, two, three, and six.
+
+172
+00:12:40,866 --> 00:12:45,559
+Let's use the rational root theorem to
+find all the zeros of a polynomial.
+
+173
+00:12:46,999 --> 00:12:52,290
+Find all zeros of two x cubed plus three x
+squared minus eight x plus three.
+
+174
+00:12:53,433 --> 00:12:58,674
+Possible rational roots are factors of
+three over factors of two: plus or minus
+
+175
+00:12:58,674 --> 00:13:01,262
+one, three, one half, and three halves.
+
+176
+00:13:02,399 --> 00:13:07,050
+Test one: two plus three minus eight plus
+three is zero. So one is a root.
+
+177
+00:13:08,199 --> 00:13:13,149
+Divide by x minus one: we get two, five,
+negative three, remainder zero.
+
+178
+00:13:14,266 --> 00:13:19,759
+The quotient two x squared plus five x
+minus three factors as two x minus one
+
+179
+00:13:19,759 --> 00:13:21,114
+times x plus three.
+
+180
+00:13:22,233 --> 00:13:25,219
+So the other zeros are one half and
+negative three.
+
+181
+00:13:26,366 --> 00:13:31,152
+The zeros are one, one half, and negative
+three. All three were on our list of
+
+182
+00:13:31,152 --> 00:13:31,827
+candidates.
+
+183
+00:13:32,966 --> 00:13:38,417
+Watch out. p comes from the constant term
+and q from the leading coefficient. Test
+
+184
+00:13:38,417 --> 00:13:43,934
+easy candidates like one and negative one
+first. After finding one root, divide and
+
+185
+00:13:43,934 --> 00:13:44,998
+factor the rest.
+
+186
+00:13:46,133 --> 00:13:52,394
+Your turn. Find all zeros of x cubed minus
+seven x plus six. Pause the video and try
+
+187
+00:13:52,394 --> 00:13:52,618
+it.
+
+188
+00:13:57,166 --> 00:14:02,894
+One works. Dividing gives x squared plus x
+minus six, so the zeros are one, two and
+
+189
+00:14:02,894 --> 00:14:03,929
+negative three.
+
+190
+00:14:05,066 --> 00:14:10,350
+How many zeros does a polynomial have? The
+fundamental theorem of algebra answers
+
+191
+00:14:10,350 --> 00:14:10,677
+that.
+
+192
+00:14:11,799 --> 00:14:17,329
+Every polynomial of degree n, with n at
+least one, has exactly n complex zeros,
+
+193
+00:14:17,329 --> 00:14:18,519
+counting repeats.
+
+194
+00:14:18,969 --> 00:14:21,103
+A cubic has three, a quartic has four.
+
+195
+00:14:22,233 --> 00:14:26,929
+A repeated zero counts as many times as
+its factor appears. That's its
+
+196
+00:14:26,929 --> 00:14:27,801
+multiplicity.
+
+197
+00:14:28,251 --> 00:14:34,314
+x minus two, squared, times x plus one has
+zeros two, two, and negative one: three
+
+198
+00:14:34,314 --> 00:14:34,757
+zeros.
+
+199
+00:14:35,899 --> 00:14:39,867
+For real coefficients, complex zeros come
+in conjugate pairs.
+
+200
+00:14:40,317 --> 00:14:43,432
+If three plus i is a zero, so is three
+minus i.
+
+201
+00:14:44,566 --> 00:14:48,598
+Write a polynomial with zeros one, and two
+plus or minus i.
+
+202
+00:14:49,048 --> 00:14:55,518
+The complex pair gives x squared minus
+four x plus five. Multiply by x minus one:
+
+203
+00:14:55,518 --> 00:14:59,672
+x cubed minus five x squared plus nine x
+minus five.
+
+204
+00:15:00,799 --> 00:15:05,727
+Since complex zeros pair up, a cubic
+always has at least one real zero.
+
+205
+00:15:06,177 --> 00:15:08,951
+Its graph must cross the x axis at least
+once.
+
+206
+00:15:10,099 --> 00:15:15,590
+Your turn. A degree-four polynomial has
+zeros three, negative one, and two i. What
+
+207
+00:15:15,590 --> 00:15:16,862
+is the fourth zero?
+
+208
+00:15:17,312 --> 00:15:18,763
+Pause the video and try it.
+
+209
+00:15:19,213 --> 00:15:21,794
+Negative two i, the conjugate of two i.
+
+210
+00:15:22,933 --> 00:15:27,029
+Here's a worked example that finds every
+zero, real and complex.
+
+211
+00:15:28,466 --> 00:15:31,858
+Find all four zeros of x to the fourth
+minus sixteen.
+
+212
+00:15:33,000 --> 00:15:38,608
+The fundamental theorem of algebra says a
+degree four polynomial has exactly four
+
+213
+00:15:38,608 --> 00:15:41,170
+complex zeros, counting multiplicity.
+
+214
+00:15:42,300 --> 00:15:47,124
+Factor as a difference of squares: x
+squared minus four times x squared plus
+
+215
+00:15:47,124 --> 00:15:47,441
+four.
+
+216
+00:15:48,566 --> 00:15:52,812
+x squared minus four gives two real zeros,
+plus and minus two.
+
+217
+00:15:53,933 --> 00:15:59,178
+x squared plus four equals zero means x
+squared is negative four, which has no
+
+218
+00:15:59,178 --> 00:16:00,120
+real solution.
+
+219
+00:16:01,266 --> 00:16:04,637
+But in complex numbers, x is plus or minus
+two i.
+
+220
+00:16:05,766 --> 00:16:11,500
+The four zeros are two, negative two, two
+i and negative two i: two real and a
+
+221
+00:16:11,500 --> 00:16:13,190
+complex conjugate pair.
+
+222
+00:16:14,333 --> 00:16:19,531
+Watch out. A degree n polynomial has
+exactly n complex zeros, counting
+
+223
+00:16:19,531 --> 00:16:25,175
+multiplicity. Complex zeros of real
+polynomials come in conjugate pairs. And
+
+224
+00:16:25,175 --> 00:16:28,072
+only real zeros appear as x intercepts.
+
+225
+00:16:29,200 --> 00:16:34,810
+Your turn. Find all zeros of x cubed plus
+nine x. Pause the video and try it.
+
+226
+00:16:39,333 --> 00:16:45,696
+Factor out x: x times x squared plus nine.
+The zeros are zero, three i and negative
+
+227
+00:16:45,696 --> 00:16:46,309
+three i.
+
+228
+00:16:47,433 --> 00:16:52,715
+With zeros, multiplicity and end behavior,
+you can sketch any factored polynomial.
+
+229
+00:16:52,715 --> 00:16:54,132
+Let's put it together.
+
+230
+00:16:55,266 --> 00:17:01,602
+Sketch f of x equals x plus two, times x
+minus one, squared, times x minus three.
+
+231
+00:17:02,052 --> 00:17:04,996
+First, plot the zeros: negative two, one,
+and three.
+
+232
+00:17:06,133 --> 00:17:09,845
+At a zero with odd multiplicity, the graph
+crosses the axis.
+
+233
+00:17:10,295 --> 00:17:15,055
+At a zero with even multiplicity, it
+touches and turns back. So the graph
+
+234
+00:17:15,055 --> 00:17:16,034
+bounces at one.
+
+235
+00:17:17,166 --> 00:17:21,894
+The degree is four and the leading
+coefficient is positive, so both ends
+
+236
+00:17:21,894 --> 00:17:22,222
+rise.
+
+237
+00:17:23,366 --> 00:17:28,212
+Start high on the left, come down and
+cross at negative two, rise and bounce at
+
+238
+00:17:28,212 --> 00:17:31,217
+one, dip back down, then cross at three
+and rise.
+
+239
+00:17:31,667 --> 00:17:34,568
+Between one and three, the graph dips
+below the axis.
+
+240
+00:17:35,700 --> 00:17:40,962
+The y intercept is f of zero: two times
+one times negative three, which is
+
+241
+00:17:40,962 --> 00:17:41,886
+negative six.
+
+242
+00:17:42,336 --> 00:17:43,872
+That point confirms the shape.
+
+243
+00:17:45,000 --> 00:17:49,914
+Your turn. Where does f of x equals x
+squared times the quantity x minus four
+
+244
+00:17:49,914 --> 00:17:52,530
+cross the axis, and where does it bounce?
+
+245
+00:17:52,980 --> 00:17:54,431
+Pause the video and try it.
+
+246
+00:17:54,881 --> 00:17:59,126
+It bounces at zero, which has multiplicity
+two, and crosses at four.
+
+247
+00:18:00,266 --> 00:18:05,365
+Let's sketch a polynomial using its zeros,
+their multiplicities and end behavior.
+
+248
+00:18:06,799 --> 00:18:12,839
+Sketch the graph of f of x equals negative
+x plus two, times x minus one squared,
+
+249
+00:18:12,839 --> 00:18:14,330
+times x minus three.
+
+250
+00:18:15,466 --> 00:18:17,770
+The zeros are negative two, one and three.
+
+251
+00:18:18,899 --> 00:18:23,849
+Negative two and three have multiplicity
+one, so the graph crosses the axis there.
+
+252
+00:18:24,966 --> 00:18:29,531
+One has multiplicity two, so the graph
+touches the axis and turns around.
+
+253
+00:18:30,666 --> 00:18:35,466
+The degree is four with a negative leading
+coefficient, so both ends go down.
+
+254
+00:18:36,599 --> 00:18:42,462
+The y intercept is f of zero: negative of
+two times one times negative three, which
+
+255
+00:18:42,462 --> 00:18:42,957
+is six.
+
+256
+00:18:44,099 --> 00:18:49,231
+The graph comes up from below, crosses at
+negative two, rises through six, comes
+
+257
+00:18:49,231 --> 00:18:53,529
+down to touch at one, rises again, then
+crosses at three and falls.
+
+258
+00:18:54,666 --> 00:18:59,783
+Watch out. Odd multiplicity means the
+graph crosses; even multiplicity means it
+
+259
+00:18:59,783 --> 00:19:04,901
+touches and turns. The multiplicities add
+up to the degree. And check one point
+
+260
+00:19:04,901 --> 00:19:07,103
+between zeros to confirm the sign.
+
+261
+00:19:08,233 --> 00:19:13,850
+Your turn. Describe the graph of x squared
+times x minus four at its zeros. Pause the
+
+262
+00:19:13,850 --> 00:19:14,974
+video and try it.
+
+263
+00:19:19,499 --> 00:19:24,427
+It touches at zero, crosses at four, and
+goes down on the left and up on the right.
+
+264
+00:19:25,566 --> 00:19:30,719
+In this last lesson of Unit Five, we'll
+study polynomial identities: equations
+
+265
+00:19:30,719 --> 00:19:33,758
+that are true for every value of the
+variable.
+
+266
+00:19:34,899 --> 00:19:40,263
+You already know some identities, like a
+plus b, squared, equals a squared plus two
+
+267
+00:19:40,263 --> 00:19:41,491
+a b plus b squared.
+
+268
+00:19:41,941 --> 00:19:44,181
+An identity is true for every a and b.
+
+269
+00:19:45,299 --> 00:19:51,221
+Two new ones: a cubed plus b cubed equals
+a plus b, times a squared minus a b plus b
+
+270
+00:19:51,221 --> 00:19:51,785
+squared.
+
+271
+00:19:52,235 --> 00:19:57,850
+And a cubed minus b cubed equals a minus
+b, times a squared plus a b plus b
+
+272
+00:19:57,850 --> 00:20:03,989
+squared. x cubed minus eight is x minus
+two, times x squared plus two x plus four.
+
+273
+00:20:05,133 --> 00:20:09,165
+To prove an identity, expand one side
+until it matches the other.
+
+274
+00:20:09,615 --> 00:20:15,577
+Multiply a minus b by a squared plus a b
+plus b squared. The middle terms cancel,
+
+275
+00:20:15,577 --> 00:20:17,785
+leaving a cubed minus b cubed.
+
+276
+00:20:18,933 --> 00:20:24,554
+The identity x squared minus y squared,
+squared, plus two x y, squared, equals x
+
+277
+00:20:24,554 --> 00:20:28,981
+squared plus y squared, squared, generates
+Pythagorean triples.
+
+278
+00:20:29,431 --> 00:20:33,057
+With x equals two and y equals one: three,
+four and five.
+
+279
+00:20:34,199 --> 00:20:39,150
+Expanding a plus b to higher powers
+follows a pattern of coefficients called
+
+280
+00:20:39,150 --> 00:20:40,322
+Pascal's triangle.
+
+281
+00:20:40,772 --> 00:20:43,183
+We'll use it later with the binomial
+theorem.
+
+282
+00:20:44,333 --> 00:20:47,319
+Your turn. Factor twenty-seven x cubed
+plus one.
+
+283
+00:20:47,769 --> 00:20:49,220
+Pause the video and try it.
+
+284
+00:20:49,670 --> 00:20:56,054
+It's three x cubed plus one cubed: three x
+plus one, times nine x squared minus three
+
+285
+00:20:56,054 --> 00:20:56,881
+x plus one.
+
+286
+00:20:58,000 --> 00:21:02,480
+Here's a worked example that uses the cube
+identities to factor and solve.
+
+287
+00:21:03,900 --> 00:21:09,633
+Factor eight x cubed minus twenty seven,
+then find all real solutions of eight x
+
+288
+00:21:09,633 --> 00:21:12,284
+cubed minus twenty seven equals zero.
+
+289
+00:21:13,433 --> 00:21:18,596
+Use the difference of cubes: a minus b,
+times a squared plus a b plus b squared.
+
+290
+00:21:19,733 --> 00:21:21,525
+Here a is two x and b is three.
+
+291
+00:21:22,667 --> 00:21:27,595
+So we get two x minus three, times four x
+squared plus six x plus nine.
+
+292
+00:21:28,733 --> 00:21:31,251
+The first factor gives x equals three
+halves.
+
+293
+00:21:32,400 --> 00:21:37,695
+For the quadratic factor, the discriminant
+is thirty six minus one forty four, which
+
+294
+00:21:37,695 --> 00:21:39,397
+is negative. No real roots.
+
+295
+00:21:40,533 --> 00:21:46,499
+It factors as two x minus three times four
+x squared plus six x plus nine, and the
+
+296
+00:21:46,499 --> 00:21:49,045
+only real solution is three halves.
+
+297
+00:21:50,167 --> 00:21:54,982
+Watch out. Remember the signs with SOAP:
+same, opposite, always positive. The
+
+298
+00:21:54,982 --> 00:22:00,111
+quadratic factor doesn't factor further
+over the real numbers. And find a and b by
+
+299
+00:22:00,111 --> 00:22:02,049
+taking cube roots of each term.
+
+300
+00:22:03,167 --> 00:22:07,604
+Your turn. Factor x cubed plus sixty four.
+Pause the video and try it.
+
+301
+00:22:12,133 --> 00:22:18,144
+It's a sum of cubes with a equals x and b
+equals four: x plus four, times x squared
+
+302
+00:22:18,144 --> 00:22:20,027
+minus four x plus sixteen.
+
+303
+00:22:21,166 --> 00:22:26,286
+Let's finish Unit Five with a classic
+design problem that needs every polynomial
+
+304
+00:22:26,286 --> 00:22:26,606
+tool.
+
+305
+00:22:28,033 --> 00:22:33,469
+A twelve by eight inch sheet has squares
+of side x cut from each corner, and is
+
+306
+00:22:33,469 --> 00:22:38,974
+then folded into an open box. Write the
+volume as a function of x. What cut size
+
+307
+00:22:38,974 --> 00:22:42,070
+gives a volume of exactly sixty cubic
+inches?
+
+308
+00:22:43,199 --> 00:22:49,438
+The height is x, and each side loses two
+x. So V equals x times twelve minus two x
+
+309
+00:22:49,438 --> 00:22:51,263
+times eight minus two x.
+
+310
+00:22:52,399 --> 00:22:57,199
+Multiply out: four x cubed minus forty x
+squared plus ninety six x.
+
+311
+00:22:58,333 --> 00:23:03,367
+The width eight minus two x must be
+positive, so x is between zero and four.
+
+312
+00:23:04,499 --> 00:23:10,090
+Set the volume to sixty and divide by
+four: x cubed minus ten x squared plus
+
+313
+00:23:10,090 --> 00:23:13,033
+twenty four x minus fifteen equals zero.
+
+314
+00:23:13,166 --> 00:23:19,944
+Test the candidate one: one minus ten plus
+twenty four minus fifteen is zero. So x
+
+315
+00:23:19,944 --> 00:23:21,142
+equals one works.
+
+316
+00:23:22,266 --> 00:23:28,081
+Dividing gives x squared minus nine x plus
+fifteen, with roots about two point two
+
+317
+00:23:28,081 --> 00:23:30,138
+one and six point seven nine.
+
+318
+00:23:31,266 --> 00:23:36,369
+Within the domain, two cuts work: one
+inch, or about two point two one inches.
+
+319
+00:23:36,369 --> 00:23:41,079
+The root six point seven nine is rejected
+because it's bigger than four.
+
+320
+00:23:42,199 --> 00:23:47,214
+Watch out. Each dimension loses two x,
+because a square is cut from both ends.
+
+321
+00:23:47,214 --> 00:23:51,458
+State the domain before you solve. And
+reject any root outside it.
+
+322
+00:23:52,599 --> 00:23:57,779
+Your turn. For a ten by ten sheet, write
+the volume function and its domain. Pause
+
+323
+00:23:57,779 --> 00:23:59,106
+the video and try it.
+
+324
+00:24:03,633 --> 00:24:08,987
+V equals x times ten minus two x, squared,
+with x between zero and five.
+
+325
+00:24:10,133 --> 00:24:15,340
+That completes this unit. Next up: Algebra
+II, Unit 6: Rational Expressions and
+
+326
+00:24:15,340 --> 00:24:20,284
+Functions. If this helped, subscribe to
+School STEM, Explained, and turn on
+
+327
+00:24:20,284 --> 00:24:22,591
+notifications so you don't miss it.
+

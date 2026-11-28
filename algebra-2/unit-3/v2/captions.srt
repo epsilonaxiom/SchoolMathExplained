@@ -1,0 +1,1027 @@
+1
+00:00:00,000 --> 00:00:05,070
+Welcome to Unit Three of Algebra Two,
+where we go deeper into quadratics. We
+
+2
+00:00:05,070 --> 00:00:07,872
+start with the three forms of a quadratic.
+
+3
+00:00:09,000 --> 00:00:12,925
+Standard form is y equals a x squared plus
+b x plus c.
+
+4
+00:00:13,375 --> 00:00:15,658
+It shows the y intercept, c, right away.
+
+5
+00:00:16,800 --> 00:00:22,155
+Vertex form is y equals a times the
+quantity x minus h, squared, plus k.
+
+6
+00:00:22,605 --> 00:00:24,631
+It shows the vertex, h comma k.
+
+7
+00:00:25,767 --> 00:00:31,649
+Factored form is y equals a times the
+quantity x minus r, times the quantity x
+
+8
+00:00:31,649 --> 00:00:32,252
+minus s.
+
+9
+00:00:32,702 --> 00:00:34,793
+It shows the x intercepts, r and s.
+
+10
+00:00:35,933 --> 00:00:38,579
+The same parabola can be written all three
+ways.
+
+11
+00:00:39,029 --> 00:00:45,193
+y equals x squared minus two x minus three
+is the standard form. Factored, it's x
+
+12
+00:00:45,193 --> 00:00:51,128
+minus three times x plus one. In vertex
+form, it's x minus one, squared, minus
+
+13
+00:00:51,128 --> 00:00:51,509
+four.
+
+14
+00:00:52,633 --> 00:00:57,595
+Use standard form for the y intercept,
+vertex form for the maximum or minimum,
+
+15
+00:00:57,595 --> 00:00:59,631
+and factored form for the zeros.
+
+16
+00:01:00,081 --> 00:01:05,365
+The axis of symmetry is halfway between
+the zeros: one is halfway between negative
+
+17
+00:01:05,365 --> 00:01:06,267
+one and three.
+
+18
+00:01:07,400 --> 00:01:13,092
+Your turn. Write y equals the quantity x
+minus two, times the quantity x minus six,
+
+19
+00:01:13,092 --> 00:01:15,699
+in standard form, and find its vertex.
+
+20
+00:01:16,149 --> 00:01:17,599
+Pause the video and try it.
+
+21
+00:01:18,049 --> 00:01:23,664
+Standard form: x squared minus eight x
+plus twelve. The vertex is at x equals
+
+22
+00:01:23,664 --> 00:01:26,071
+four, and y equals negative four.
+
+23
+00:01:27,200 --> 00:01:31,360
+Let's convert a quadratic between
+factored, standard and vertex form.
+
+24
+00:01:32,800 --> 00:01:38,992
+f of x equals two times x minus one times
+x minus five. Write it in standard form
+
+25
+00:01:38,992 --> 00:01:42,891
+and vertex form, and name the zeros and
+the vertex.
+
+26
+00:01:44,033 --> 00:01:47,383
+Factored form shows the zeros directly:
+one and five.
+
+27
+00:01:48,500 --> 00:01:53,343
+Multiply out for standard form: two x
+squared minus twelve x plus ten.
+
+28
+00:01:54,467 --> 00:01:57,645
+The vertex's x is halfway between the
+zeros: three.
+
+29
+00:01:58,767 --> 00:02:02,799
+f of three is two times two times negative
+two, negative eight.
+
+30
+00:02:03,933 --> 00:02:08,157
+So vertex form is two times x minus three
+squared, minus eight.
+
+31
+00:02:09,300 --> 00:02:14,550
+Standard form is two x squared minus
+twelve x plus ten, and vertex form is two
+
+32
+00:02:14,550 --> 00:02:20,204
+times x minus three squared, minus eight.
+The zeros are one and five, and the vertex
+
+33
+00:02:20,204 --> 00:02:21,887
+is three, negative eight.
+
+34
+00:02:23,033 --> 00:02:28,202
+Watch out. Each form shows something:
+factored shows zeros, vertex form shows
+
+35
+00:02:28,202 --> 00:02:33,370
+the max or min, and standard form shows
+the y intercept. The vertex is midway
+
+36
+00:02:33,370 --> 00:02:36,793
+between the zeros. And a is the same in
+every form.
+
+37
+00:02:37,933 --> 00:02:43,847
+Your turn. Write g of x equals negative x
+plus two times x minus four in vertex
+
+38
+00:02:43,847 --> 00:02:46,317
+form. Pause the video and try it.
+
+39
+00:02:50,867 --> 00:02:57,499
+The zeros are negative two and four, so h
+is one. g of one is nine. Negative x minus
+
+40
+00:02:57,499 --> 00:02:59,315
+one squared, plus nine.
+
+41
+00:03:00,433 --> 00:03:05,043
+In this lesson, we'll convert standard
+form to vertex form by completing the
+
+42
+00:03:05,043 --> 00:03:05,468
+square.
+
+43
+00:03:06,600 --> 00:03:11,037
+Write y equals x squared plus eight x plus
+ten in vertex form.
+
+44
+00:03:11,487 --> 00:03:16,873
+Half of eight is four, and four squared is
+sixteen. Add and subtract sixteen: x
+
+45
+00:03:16,873 --> 00:03:20,895
+squared plus eight x plus sixteen, minus
+sixteen, plus ten.
+
+46
+00:03:21,345 --> 00:03:23,649
+That's x plus four, squared, minus six.
+
+47
+00:03:24,766 --> 00:03:30,097
+When a isn't one, there's one more step.
+Take y equals two x squared minus twelve x
+
+48
+00:03:30,097 --> 00:03:30,804
+plus seven.
+
+49
+00:03:31,254 --> 00:03:36,633
+First factor two out of the x terms: two
+times the quantity x squared minus six x,
+
+50
+00:03:36,633 --> 00:03:37,355
+plus seven.
+
+51
+00:03:38,500 --> 00:03:44,309
+Inside, add and subtract nine: two times
+the quantity x squared minus six x plus
+
+52
+00:03:44,309 --> 00:03:46,414
+nine, minus nine, plus seven.
+
+53
+00:03:46,864 --> 00:03:52,803
+The minus nine is inside, so it's really
+minus eighteen outside. So y equals two
+
+54
+00:03:52,803 --> 00:03:55,995
+times x minus three, squared, minus
+eleven.
+
+55
+00:03:57,133 --> 00:04:02,210
+The vertex is three comma negative eleven,
+and since a is positive, it's a minimum.
+
+56
+00:04:03,333 --> 00:04:08,913
+Check with negative b over two a: twelve
+over four is three. And two times nine,
+
+57
+00:04:08,913 --> 00:04:13,168
+minus thirty-six, plus seven, is negative
+eleven. It matches.
+
+58
+00:04:14,300 --> 00:04:19,782
+Your turn. Write y equals x squared minus
+ten x plus twenty-one in vertex form.
+
+59
+00:04:20,232 --> 00:04:21,683
+Pause the video and try it.
+
+60
+00:04:22,133 --> 00:04:27,868
+Add and subtract twenty-five: x minus
+five, squared, minus four. The vertex is
+
+61
+00:04:27,868 --> 00:04:29,706
+five comma negative four.
+
+62
+00:04:30,833 --> 00:04:34,332
+Here's a worked example of completing the
+square when a isn't one.
+
+63
+00:04:35,933 --> 00:04:41,053
+Write y equals three x squared plus
+eighteen x plus twenty in vertex form.
+
+64
+00:04:42,200 --> 00:04:44,333
+Factor three out of the x terms only.
+
+65
+00:04:45,466 --> 00:04:48,133
+Half of six is three, and three squared is
+nine.
+
+66
+00:04:49,266 --> 00:04:54,549
+Add nine inside the parentheses. Because
+of the three outside, that's really adding
+
+67
+00:04:54,549 --> 00:04:57,032
+twenty seven, so subtract twenty seven.
+
+68
+00:04:58,166 --> 00:05:03,030
+Factor the square and simplify: three
+times x plus three squared, minus seven.
+
+69
+00:05:04,166 --> 00:05:09,801
+Vertex form is three times x plus three
+squared, minus seven, with vertex negative
+
+70
+00:05:09,801 --> 00:05:11,313
+three, negative seven.
+
+71
+00:05:12,433 --> 00:05:17,635
+Watch out. Factor a out of the x terms
+only, not the constant. What you add
+
+72
+00:05:17,635 --> 00:05:23,462
+inside gets multiplied by a, so subtract a
+times that amount. And x plus three means
+
+73
+00:05:23,462 --> 00:05:24,849
+h is negative three.
+
+74
+00:05:25,966 --> 00:05:31,418
+Your turn. Write y equals two x squared
+minus eight x plus one in vertex form.
+
+75
+00:05:31,418 --> 00:05:33,305
+Pause the video and try it.
+
+76
+00:05:36,833 --> 00:05:43,835
+Two times x squared minus four x, add four
+inside and subtract eight. Two times x
+
+77
+00:05:43,835 --> 00:05:46,132
+minus two squared, minus seven.
+
+78
+00:05:47,266 --> 00:05:52,849
+In this lesson, we'll solve inequalities
+like x squared minus x minus six is less
+
+79
+00:05:52,849 --> 00:05:53,538
+than zero.
+
+80
+00:05:54,666 --> 00:06:00,719
+First, solve the equation. x squared minus
+x minus six factors as x minus three,
+
+81
+00:06:00,719 --> 00:06:02,005
+times x plus two.
+
+82
+00:06:02,455 --> 00:06:07,258
+So the zeros are three and negative two.
+They split the number line into three
+
+83
+00:06:07,258 --> 00:06:07,873
+intervals.
+
+84
+00:06:08,999 --> 00:06:14,529
+Test a point in each interval. At x equals
+negative three, the expression is six:
+
+85
+00:06:14,529 --> 00:06:15,143
+positive.
+
+86
+00:06:15,593 --> 00:06:20,412
+At zero, it's negative six: negative. At
+four, it's six: positive. So the
+
+87
+00:06:20,412 --> 00:06:23,977
+expression is negative between negative
+two and three.
+
+88
+00:06:25,099 --> 00:06:29,864
+The graph shows the same thing. The
+parabola is below the x axis between its
+
+89
+00:06:29,864 --> 00:06:30,241
+zeros.
+
+90
+00:06:30,691 --> 00:06:36,140
+So x squared minus x minus six is less
+than zero when negative two is less than
+
+91
+00:06:36,140 --> 00:06:38,072
+x, which is less than three.
+
+92
+00:06:39,199 --> 00:06:44,380
+For greater than or equal to zero, we want
+where the parabola is on or above the
+
+93
+00:06:44,380 --> 00:06:44,703
+axis.
+
+94
+00:06:45,153 --> 00:06:50,465
+That's x less than or equal to negative
+two, or x greater than or equal to three.
+
+95
+00:06:51,599 --> 00:06:56,399
+If a parabola opening up has no real
+zeros, it's always above the axis.
+
+96
+00:06:56,849 --> 00:07:02,404
+So x squared plus one is greater than zero
+for every x, and x squared plus one is
+
+97
+00:07:02,404 --> 00:07:04,529
+less than zero has no solution.
+
+98
+00:07:05,666 --> 00:07:10,445
+Your turn. Solve x squared minus four x is
+less than or equal to zero.
+
+99
+00:07:10,895 --> 00:07:12,345
+Pause the video and try it.
+
+100
+00:07:12,795 --> 00:07:18,589
+x times the quantity x minus four: zeros
+at zero and four. The parabola is below
+
+101
+00:07:18,589 --> 00:07:23,441
+the axis between them, so zero is at most
+x, which is at most four.
+
+102
+00:07:24,566 --> 00:07:27,766
+Let's solve a quadratic inequality with a
+sign chart.
+
+103
+00:07:29,666 --> 00:07:33,762
+Solve x squared minus two x minus fifteen
+is at most zero.
+
+104
+00:07:34,899 --> 00:07:39,678
+First find the boundary points. Factor: x
+minus five times x plus three.
+
+105
+00:07:40,799 --> 00:07:45,277
+The zeros are negative three and five.
+They split the number line into three
+
+106
+00:07:45,277 --> 00:07:45,749
+regions.
+
+107
+00:07:46,866 --> 00:07:51,239
+Test negative four: both factors negative,
+so the product is positive.
+
+108
+00:07:52,366 --> 00:07:56,697
+Test zero: negative times positive is
+negative. That region works.
+
+109
+00:07:57,833 --> 00:07:59,795
+Test six: positive. Doesn't work.
+
+110
+00:08:00,933 --> 00:08:05,700
+The solution is negative three to five,
+including the endpoints because of the
+
+111
+00:08:05,700 --> 00:08:06,373
+equal sign.
+
+112
+00:08:07,499 --> 00:08:13,120
+Watch out. Find the zeros first, then test
+each region. Less than or equal includes
+
+113
+00:08:13,120 --> 00:08:18,267
+the zeros. And an upward parabola is
+negative between its zeros and positive
+
+114
+00:08:18,267 --> 00:08:19,147
+outside them.
+
+115
+00:08:20,266 --> 00:08:25,788
+Your turn. Solve x squared plus x minus
+six is greater than zero. Pause the video
+
+116
+00:08:25,788 --> 00:08:26,538
+and try it.
+
+117
+00:08:31,066 --> 00:08:36,520
+The zeros are negative three and two. The
+parabola is positive outside them, so x
+
+118
+00:08:36,520 --> 00:08:39,685
+less than negative three or x greater than
+two.
+
+119
+00:08:40,833 --> 00:08:45,124
+What happens when a line meets a parabola?
+In this lesson, we'll solve
+
+120
+00:08:45,124 --> 00:08:46,657
+linear-quadratic systems.
+
+121
+00:08:47,800 --> 00:08:52,130
+A line can cross a parabola twice, touch
+it once, or miss it entirely.
+
+122
+00:08:52,580 --> 00:08:55,866
+So the system can have two, one, or no
+real solutions.
+
+123
+00:08:57,000 --> 00:09:01,394
+Use substitution. Set the two expressions
+for y equal to each other.
+
+124
+00:09:01,844 --> 00:09:04,042
+That gives a quadratic equation in x.
+
+125
+00:09:05,166 --> 00:09:09,668
+Solve y equals x squared minus one, and y
+equals x plus one.
+
+126
+00:09:10,118 --> 00:09:16,623
+x squared minus one equals x plus one, so
+x squared minus x minus two equals zero.
+
+127
+00:09:16,623 --> 00:09:20,272
+That factors as x minus two, times x plus
+one.
+
+128
+00:09:20,722 --> 00:09:26,186
+So x equals two or negative one. The
+points are two comma three, and negative
+
+129
+00:09:26,186 --> 00:09:27,250
+one comma zero.
+
+130
+00:09:28,400 --> 00:09:32,816
+Now try y equals x squared, and y equals
+two x minus one.
+
+131
+00:09:33,266 --> 00:09:39,187
+x squared minus two x plus one equals
+zero, which is x minus one, squared. Only
+
+132
+00:09:39,187 --> 00:09:44,210
+x equals one: the line is tangent to the
+parabola at one comma one.
+
+133
+00:09:45,333 --> 00:09:49,621
+The discriminant of the combined equation
+tells the story without solving.
+
+134
+00:09:50,071 --> 00:09:54,316
+Positive: two points. Zero: tangent.
+Negative: no intersection.
+
+135
+00:09:55,466 --> 00:10:00,266
+Your turn. Solve y equals x squared plus
+two, and y equals three x.
+
+136
+00:10:00,716 --> 00:10:02,167
+Pause the video and try it.
+
+137
+00:10:02,617 --> 00:10:08,311
+x squared minus three x plus two equals
+zero, so x equals one or two. The points
+
+138
+00:10:08,311 --> 00:10:11,086
+are one comma three, and two comma six.
+
+139
+00:10:12,233 --> 00:10:15,881
+Here's a worked example of solving a
+linear quadratic system.
+
+140
+00:10:17,333 --> 00:10:23,554
+Solve the system y equals x squared minus
+four x plus three, and y equals x minus
+
+141
+00:10:23,554 --> 00:10:23,861
+one.
+
+142
+00:10:25,000 --> 00:10:27,090
+Both equal y, so set them equal.
+
+143
+00:10:27,233 --> 00:10:33,310
+Move everything to one side: x squared
+minus five x plus four equals zero.
+
+144
+00:10:34,433 --> 00:10:37,206
+Factor: x minus one times x minus four.
+
+145
+00:10:38,333 --> 00:10:41,746
+x equals one gives y equals zero, using
+the line.
+
+146
+00:10:42,866 --> 00:10:45,106
+x equals four gives y equals three.
+
+147
+00:10:46,233 --> 00:10:49,604
+The line meets the parabola at one, zero
+and four, three.
+
+148
+00:10:50,733 --> 00:10:55,538
+Watch out. Substitute the line into the
+parabola. There can be zero, one or two
+
+149
+00:10:55,538 --> 00:11:00,342
+intersection points; the discriminant
+tells you which. And use the line to find
+
+150
+00:11:00,342 --> 00:11:01,741
+y because it's simpler.
+
+151
+00:11:02,866 --> 00:11:08,773
+Your turn. Solve y equals x squared and y
+equals two x plus three. Pause the video
+
+152
+00:11:08,773 --> 00:11:09,565
+and try it.
+
+153
+00:11:14,100 --> 00:11:20,342
+x squared minus two x minus three is zero,
+so x is three or negative one. The points
+
+154
+00:11:20,342 --> 00:11:23,166
+are three, nine and negative one, one.
+
+155
+00:11:24,300 --> 00:11:29,436
+In this last lesson of Unit Three, we'll
+use quadratics to model real situations
+
+156
+00:11:29,436 --> 00:11:31,041
+and find the best values.
+
+157
+00:11:32,167 --> 00:11:37,350
+A store sells two hundred mugs a month at
+ten dollars. For each dollar the price
+
+158
+00:11:37,350 --> 00:11:39,164
+goes up, it sells ten fewer.
+
+159
+00:11:39,614 --> 00:11:45,026
+With x price increases, revenue is R
+equals the quantity ten plus x, times the
+
+160
+00:11:45,026 --> 00:11:47,315
+quantity two hundred minus ten x.
+
+161
+00:11:48,433 --> 00:11:53,255
+Expand: R equals two thousand plus one
+hundred x minus ten x squared.
+
+162
+00:11:53,705 --> 00:11:58,994
+The vertex is at x equals one hundred over
+twenty, which is five. So the best price
+
+163
+00:11:58,994 --> 00:12:03,710
+is fifteen dollars, for revenue of two
+thousand two hundred fifty dollars.
+
+164
+00:12:04,833 --> 00:12:09,487
+When data points follow a curved pattern,
+a quadratic regression finds the
+
+165
+00:12:09,487 --> 00:12:10,871
+best-fitting parabola.
+
+166
+00:12:11,321 --> 00:12:17,017
+A calculator gives a, b and c. The closer
+r squared is to one, the better the fit.
+
+167
+00:12:18,167 --> 00:12:23,933
+A ball is kicked from the ground at twenty
+meters per second. Its height is h equals
+
+168
+00:12:23,933 --> 00:12:27,297
+negative four point nine t squared plus
+twenty t.
+
+169
+00:12:27,747 --> 00:12:32,816
+It peaks at t equals twenty over nine
+point eight, about two point zero four
+
+170
+00:12:32,816 --> 00:12:35,683
+seconds, at about twenty point four
+meters.
+
+171
+00:12:36,833 --> 00:12:39,095
+Always interpret the answer in context.
+
+172
+00:12:39,545 --> 00:12:44,477
+Negative times, or selling a negative
+number of mugs, don't make sense, so throw
+
+173
+00:12:44,477 --> 00:12:45,710
+those solutions out.
+
+174
+00:12:46,833 --> 00:12:52,533
+Your turn. Revenue is R equals negative
+five x squared plus one hundred x. At what
+
+175
+00:12:52,533 --> 00:12:55,175
+x is revenue greatest, and what is it?
+
+176
+00:12:55,625 --> 00:12:57,075
+Pause the video and try it.
+
+177
+00:12:57,525 --> 00:13:00,213
+x equals ten, and R equals five hundred.
+
+178
+00:13:01,333 --> 00:13:04,469
+Let's find a quadratic model through three
+data points.
+
+179
+00:13:06,433 --> 00:13:11,760
+A ball's height in meters at time t in
+seconds passes through zero, two; one,
+
+180
+00:13:11,760 --> 00:13:16,396
+seven; and two, two. Find a quadratic
+model and the maximum height.
+
+181
+00:13:17,533 --> 00:13:20,840
+At t equals zero, h is c, so c equals two.
+
+182
+00:13:21,966 --> 00:13:26,745
+Using one, seven: a plus b plus two equals
+seven, so a plus b is five.
+
+183
+00:13:27,866 --> 00:13:33,285
+Using two, two: four a plus two b plus two
+equals two, so two a plus b is zero.
+
+184
+00:13:34,433 --> 00:13:37,718
+Subtract: a equals negative five, and b
+equals ten.
+
+185
+00:13:38,866 --> 00:13:42,749
+The model is negative five t squared plus
+ten t plus two.
+
+186
+00:13:43,866 --> 00:13:47,941
+The vertex is at t equals one, so the max
+height is seven meters.
+
+187
+00:13:49,066 --> 00:13:54,227
+The model is h equals negative five t
+squared plus ten t plus two, with a
+
+188
+00:13:54,227 --> 00:13:57,408
+maximum height of seven meters at one
+second.
+
+189
+00:13:58,533 --> 00:14:03,404
+Watch out. Three points give three
+equations. A point with x equal to zero
+
+190
+00:14:03,404 --> 00:14:08,472
+gives c instantly. And equal heights at
+two times means the vertex is halfway
+
+191
+00:14:08,472 --> 00:14:09,328
+between them.
+
+192
+00:14:10,466 --> 00:14:15,519
+Your turn. Find the quadratic through
+zero, one; one, four; and two, nine. Pause
+
+193
+00:14:15,519 --> 00:14:16,845
+the video and try it.
+
+194
+00:14:21,366 --> 00:14:27,122
+c is one, a plus b is three, and two a
+plus b is four. So a is one and b is two:
+
+195
+00:14:27,122 --> 00:14:29,281
+x squared plus two x plus one.
+
+196
+00:14:30,400 --> 00:14:35,307
+Let's finish Unit Three with a design
+problem that uses several quadratic tools.
+
+197
+00:14:36,733 --> 00:14:41,523
+A fountain's water arc follows h of x
+equals negative one half x squared plus
+
+198
+00:14:41,523 --> 00:14:46,749
+three x, where x is horizontal distance in
+meters. Find the max height and where the
+
+199
+00:14:46,749 --> 00:14:51,725
+water lands. Then, where can a four meter
+tall sculpture stand under the arc and
+
+200
+00:14:51,725 --> 00:14:52,285
+stay dry?
+
+201
+00:14:53,433 --> 00:14:55,076
+Factor out negative one half.
+
+202
+00:14:56,200 --> 00:15:01,168
+Complete the square: negative one half
+times x minus three squared, plus four and
+
+203
+00:15:01,168 --> 00:15:01,597
+a half.
+
+204
+00:15:02,733 --> 00:15:06,147
+The max height is four point five meters,
+three meters out.
+
+205
+00:15:07,267 --> 00:15:13,240
+The water lands where h is zero: x equals
+zero or six. It lands six meters away.
+
+206
+00:15:14,367 --> 00:15:19,397
+The sculpture stays dry where the water
+passes above four meters. Multiply by
+
+207
+00:15:19,397 --> 00:15:21,684
+negative two, which flips the sign.
+
+208
+00:15:22,833 --> 00:15:27,740
+That's x minus two times x minus four less
+than zero: between two and four.
+
+209
+00:15:28,867 --> 00:15:33,973
+The water peaks at four and a half meters
+and lands six meters away. The arc clears
+
+210
+00:15:33,973 --> 00:15:38,710
+four meters only between two and four
+meters out, so the sculpture must stand
+
+211
+00:15:38,710 --> 00:15:41,048
+strictly inside that zone to stay dry.
+
+212
+00:15:42,167 --> 00:15:47,466
+Watch out. Multiplying an inequality by a
+negative number flips the sign. Vertex
+
+213
+00:15:47,466 --> 00:15:52,897
+form shows the maximum at a glance, and
+factored form shows where the water lands.
+
+214
+00:15:54,033 --> 00:15:58,808
+Your turn. Where is the water above two
+and a half meters? Pause the video and try
+
+215
+00:15:58,808 --> 00:15:58,983
+it.
+
+216
+00:16:03,500 --> 00:16:08,868
+Negative one half x squared plus three x
+greater than two point five becomes x
+
+217
+00:16:08,868 --> 00:16:14,167
+squared minus six x plus five less than
+zero, so between one and five meters.
+
+218
+00:16:15,300 --> 00:16:20,624
+That completes this unit. Next up: Algebra
+II, Unit 4: Complex Numbers. If this
+
+219
+00:16:20,624 --> 00:16:25,543
+helped, subscribe to School STEM,
+Explained, and turn on notifications so
+
+220
+00:16:25,543 --> 00:16:26,756
+you don't miss it.
+
