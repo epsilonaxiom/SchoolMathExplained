@@ -1,0 +1,945 @@
+1
+00:00:00,000 --> 00:00:04,170
+In this lesson, we'll define the
+derivative, the instantaneous rate of
+
+2
+00:00:04,170 --> 00:00:04,587
+change.
+
+3
+00:00:05,733 --> 00:00:12,799
+The slope of a secant line through x and x
+plus h is f of x plus h minus f of x, over
+
+4
+00:00:12,799 --> 00:00:12,965
+h.
+
+5
+00:00:13,415 --> 00:00:17,618
+As h shrinks to zero, the secant line
+turns into the tangent line.
+
+6
+00:00:18,767 --> 00:00:25,204
+The derivative of f at a is the limit as h
+approaches zero of f of a plus h minus f
+
+7
+00:00:25,204 --> 00:00:26,212
+of a, over h.
+
+8
+00:00:26,662 --> 00:00:30,203
+It's the slope of the tangent line at a,
+if that limit exists.
+
+9
+00:00:31,333 --> 00:00:37,004
+For f of x equals x squared at a equals
+three: three plus h squared minus nine,
+
+10
+00:00:37,004 --> 00:00:39,013
+over h, which is six plus h.
+
+11
+00:00:39,463 --> 00:00:42,557
+The limit is six. So f prime of three
+equals six.
+
+12
+00:00:43,700 --> 00:00:47,988
+We write f prime of a, or d y d x, or d d
+x of f.
+
+13
+00:00:48,438 --> 00:00:50,699
+They all mean the same thing: the
+derivative.
+
+14
+00:00:51,833 --> 00:00:57,693
+If s of t is position in meters and t is
+in seconds, then s prime of t is velocity
+
+15
+00:00:57,693 --> 00:00:59,193
+in meters per second.
+
+16
+00:00:59,643 --> 00:01:02,737
+The derivative always has units of output
+per input.
+
+17
+00:01:03,867 --> 00:01:09,432
+Your turn. Use the definition to find f
+prime of one for f of x equals three x
+
+18
+00:01:09,432 --> 00:01:10,075
+plus two.
+
+19
+00:01:10,525 --> 00:01:11,975
+Pause the video and try it.
+
+20
+00:01:12,425 --> 00:01:18,171
+Three times one plus h plus two minus
+five, over h, is three. So f prime of one
+
+21
+00:01:18,171 --> 00:01:18,825
+is three.
+
+22
+00:01:19,966 --> 00:01:24,342
+Let's find a derivative at a point
+straight from the limit definition, then
+
+23
+00:01:24,342 --> 00:01:25,683
+write the tangent line.
+
+24
+00:01:27,133 --> 00:01:33,103
+Use the limit definition to find f prime
+of two for f of x equals x squared minus
+
+25
+00:01:33,103 --> 00:01:37,010
+three x. Then write the tangent line at x
+equals two.
+
+26
+00:01:38,133 --> 00:01:41,439
+The derivative at two is the limit of the
+difference quotient.
+
+27
+00:01:42,566 --> 00:01:45,830
+First, f of two is four minus six:
+negative two.
+
+28
+00:01:46,966 --> 00:01:52,897
+Next, f of two plus h. Expand and collect:
+negative two, plus h, plus h squared.
+
+29
+00:01:54,033 --> 00:01:59,723
+Subtract f of two. The negative twos
+cancel, leaving h plus h squared over h,
+
+30
+00:01:59,723 --> 00:02:01,201
+which is one plus h.
+
+31
+00:02:02,333 --> 00:02:04,935
+Let h go to zero. The derivative is one.
+
+32
+00:02:06,066 --> 00:02:11,171
+The tangent line passes through two,
+negative two with slope one. That's y
+
+33
+00:02:11,171 --> 00:02:12,551
+equals x minus four.
+
+34
+00:02:13,699 --> 00:02:18,862
+The derivative at two is one, and the
+tangent line is y equals x minus four.
+
+35
+00:02:19,999 --> 00:02:25,220
+Watch out. Expand f of two plus h
+carefully before subtracting. The constant
+
+36
+00:02:25,220 --> 00:02:29,685
+terms should always cancel. And cancel h
+before taking the limit.
+
+37
+00:02:30,833 --> 00:02:36,022
+Your turn. Find f prime of one from the
+definition, for f of x equals three x
+
+38
+00:02:36,022 --> 00:02:38,449
+squared. Pause the video and try it.
+
+39
+00:02:41,966 --> 00:02:47,425
+The difference quotient simplifies to six
+plus three h, which approaches six.
+
+40
+00:02:48,566 --> 00:02:53,430
+In this lesson, we'll find the derivative
+at every point at once, as a new function.
+
+41
+00:02:54,566 --> 00:03:01,582
+Replace a with x: f prime of x equals the
+limit as h approaches zero of f of x plus
+
+42
+00:03:01,582 --> 00:03:03,526
+h minus f of x, over h.
+
+43
+00:03:03,976 --> 00:03:05,576
+This gives the slope at any x.
+
+44
+00:03:06,699 --> 00:03:12,970
+For f of x equals x squared: x plus h
+squared minus x squared, over h, is two x
+
+45
+00:03:12,970 --> 00:03:13,526
+plus h.
+
+46
+00:03:13,976 --> 00:03:16,109
+So f prime of x equals two x.
+
+47
+00:03:17,233 --> 00:03:21,905
+For f of x equals the square root of x,
+multiply by the conjugate.
+
+48
+00:03:22,355 --> 00:03:28,833
+x plus h minus x, over h times the square
+root of x plus h plus the square root of
+
+49
+00:03:28,833 --> 00:03:31,677
+x. The limit is one over two root x.
+
+50
+00:03:32,799 --> 00:03:38,575
+We can sketch f prime from the graph of f:
+where f rises, f prime is positive; where
+
+51
+00:03:38,575 --> 00:03:41,738
+f falls, negative; at peaks and valleys,
+zero.
+
+52
+00:03:42,188 --> 00:03:46,860
+For a parabola opening up, f prime is a
+line crossing zero at the vertex.
+
+53
+00:03:47,999 --> 00:03:52,565
+Going backward, if f prime is positive on
+an interval, f is increasing there.
+
+54
+00:03:53,015 --> 00:03:55,724
+And the steeper f is, the larger f prime
+is.
+
+55
+00:03:56,866 --> 00:04:02,555
+Your turn. Use the definition to find the
+derivative of f of x equals x squared plus
+
+56
+00:04:02,555 --> 00:04:02,690
+x.
+
+57
+00:04:03,140 --> 00:04:04,591
+Pause the video and try it.
+
+58
+00:04:05,041 --> 00:04:09,755
+Two x plus h plus one, so f prime of x
+equals two x plus one.
+
+59
+00:04:10,900 --> 00:04:15,103
+Here's a worked example of finding a
+derivative as a function of x.
+
+60
+00:04:16,533 --> 00:04:23,096
+Use the definition to find f prime of x
+for f of x equals one over x. Then find f
+
+61
+00:04:23,096 --> 00:04:24,149
+prime of two.
+
+62
+00:04:25,267 --> 00:04:28,296
+Write the difference quotient, leaving x
+as a variable.
+
+63
+00:04:29,433 --> 00:04:35,250
+Combine the two fractions on top. The
+numerator becomes x minus x plus h, which
+
+64
+00:04:35,250 --> 00:04:36,281
+is negative h.
+
+65
+00:04:37,400 --> 00:04:39,512
+Divide by h. The h's cancel.
+
+66
+00:04:40,633 --> 00:04:45,092
+Let h go to zero. The derivative is
+negative one over x squared.
+
+67
+00:04:46,233 --> 00:04:49,476
+At x equals two, the slope is negative one
+fourth.
+
+68
+00:04:50,600 --> 00:04:55,689
+Notice the derivative is always negative.
+So the graph of one over x is always
+
+69
+00:04:55,689 --> 00:04:56,211
+falling.
+
+70
+00:04:57,333 --> 00:05:02,355
+The derivative is negative one over x
+squared, and at two it equals negative one
+
+71
+00:05:02,355 --> 00:05:02,795
+fourth.
+
+72
+00:05:03,933 --> 00:05:09,145
+Watch out. The derivative function gives
+the slope at every x at once. Combine the
+
+73
+00:05:09,145 --> 00:05:14,230
+fractions before dividing by h. And the
+sign of the derivative tells you whether
+
+74
+00:05:14,230 --> 00:05:16,200
+the graph is rising or falling.
+
+75
+00:05:17,333 --> 00:05:22,679
+Your turn. Find f prime of x from the
+definition, for f of x equals x squared
+
+76
+00:05:22,679 --> 00:05:25,248
+plus one. Pause the video and try it.
+
+77
+00:05:29,767 --> 00:05:34,396
+The difference quotient simplifies to two
+x plus h, which approaches two x.
+
+78
+00:05:35,533 --> 00:05:39,330
+In this lesson, we'll see where a function
+fails to have a derivative.
+
+79
+00:05:40,466 --> 00:05:45,678
+f is differentiable at a if f prime of a
+exists, meaning the graph has a single,
+
+80
+00:05:45,678 --> 00:05:47,762
+non-vertical tangent line there.
+
+81
+00:05:48,212 --> 00:05:50,495
+Smooth curves are differentiable
+everywhere.
+
+82
+00:05:51,633 --> 00:05:56,675
+At a corner, the left and right slopes
+differ. The absolute value of x at zero
+
+83
+00:05:56,675 --> 00:06:00,294
+has slope negative one on the left and one
+on the right.
+
+84
+00:06:00,744 --> 00:06:02,728
+So it isn't differentiable at zero.
+
+85
+00:06:03,866 --> 00:06:09,023
+A cusp is a very sharp point, like x to
+the two thirds at zero. A vertical
+
+86
+00:06:09,023 --> 00:06:13,274
+tangent, like the cube root of x at zero,
+has infinite slope.
+
+87
+00:06:13,724 --> 00:06:15,346
+Neither has a derivative there.
+
+88
+00:06:16,466 --> 00:06:19,986
+If f isn't continuous at a, it can't be
+differentiable at a.
+
+89
+00:06:20,436 --> 00:06:22,932
+A hole or a jump rules out a tangent line.
+
+90
+00:06:24,066 --> 00:06:28,312
+Differentiability implies continuity, but
+not the other way around.
+
+91
+00:06:28,762 --> 00:06:33,988
+The absolute value function is continuous
+at zero but not differentiable there.
+
+92
+00:06:35,133 --> 00:06:40,798
+Your turn. Is f of x equals the absolute
+value of x minus two differentiable at
+
+93
+00:06:40,798 --> 00:06:41,085
+two?
+
+94
+00:06:41,535 --> 00:06:42,986
+Pause the video and try it.
+
+95
+00:06:43,436 --> 00:06:45,676
+No. It has a corner at x equals two.
+
+96
+00:06:46,800 --> 00:06:51,376
+Let's see where a derivative fails to
+exist, then choose constants that make a
+
+97
+00:06:51,376 --> 00:06:53,371
+piecewise function differentiable.
+
+98
+00:06:53,800 --> 00:07:00,611
+Is f of x equals the absolute value of x
+minus one differentiable at one? Then find
+
+99
+00:07:00,611 --> 00:07:05,932
+a and b so that g, which is x squared up
+to one and a x plus b after one, is
+
+100
+00:07:05,932 --> 00:07:07,472
+differentiable at one.
+
+101
+00:07:08,600 --> 00:07:14,188
+To the left of one, the absolute value is
+negative x minus one, a line with slope
+
+102
+00:07:14,188 --> 00:07:15,085
+negative one.
+
+103
+00:07:16,233 --> 00:07:19,647
+To the right, it's x minus one, with slope
+positive one.
+
+104
+00:07:20,767 --> 00:07:25,722
+The left and right slopes disagree, so the
+function is not differentiable at one.
+
+105
+00:07:25,722 --> 00:07:28,169
+It's continuous there, but has a corner.
+
+106
+00:07:29,300 --> 00:07:34,781
+For part b, the function must first be
+continuous. At one, x squared is one, so a
+
+107
+00:07:34,781 --> 00:07:35,999
+plus b equals one.
+
+108
+00:07:37,133 --> 00:07:42,258
+Then the slopes must match. The left piece
+has slope two x, which is two at one. The
+
+109
+00:07:42,258 --> 00:07:44,515
+right piece has slope a. So a is two.
+
+110
+00:07:45,633 --> 00:07:50,945
+Then b is negative one. The right piece is
+two x minus one, which is exactly the
+
+111
+00:07:50,945 --> 00:07:53,335
+tangent line to the parabola at one.
+
+112
+00:07:54,467 --> 00:07:59,040
+The absolute value function is not
+differentiable at one. And g is
+
+113
+00:07:59,040 --> 00:08:02,573
+differentiable when a is two and b is
+negative one.
+
+114
+00:08:03,700 --> 00:08:08,224
+Watch out. Differentiable implies
+continuous, but not the other way round.
+
+115
+00:08:08,224 --> 00:08:13,359
+There's no derivative at a corner, a cusp,
+a jump or a vertical tangent. And to glue
+
+116
+00:08:13,359 --> 00:08:18,249
+pieces smoothly you need two conditions:
+the values match, and the slopes match.
+
+117
+00:08:19,367 --> 00:08:24,475
+Your turn. Is the absolute value of x
+differentiable at zero? Why? Pause the
+
+118
+00:08:24,475 --> 00:08:25,617
+video and try it.
+
+119
+00:08:30,167 --> 00:08:35,055
+No. The slope is negative one on the left
+and positive one on the right, so there's
+
+120
+00:08:35,055 --> 00:08:35,585
+a corner.
+
+121
+00:08:36,733 --> 00:08:40,957
+In this lesson, we'll learn the power
+rule, the fastest shortcut in calculus.
+
+122
+00:08:42,100 --> 00:08:46,964
+The derivative of a constant is zero. A
+horizontal line has slope zero.
+
+123
+00:08:47,414 --> 00:08:49,142
+And the derivative of x is one.
+
+124
+00:08:50,266 --> 00:08:54,960
+The power rule: the derivative of x to the
+n is n x to the n minus one.
+
+125
+00:08:55,410 --> 00:08:58,695
+The derivative of x to the fifth is five x
+to the fourth.
+
+126
+00:08:59,833 --> 00:09:01,646
+It works for negative exponents.
+
+127
+00:09:02,096 --> 00:09:07,587
+The derivative of x to the negative two is
+negative two x to the negative three, or
+
+128
+00:09:07,587 --> 00:09:09,307
+negative two over x cubed.
+
+129
+00:09:10,433 --> 00:09:12,054
+And for fractional exponents.
+
+130
+00:09:12,504 --> 00:09:17,826
+The derivative of x to the one half is one
+half x to the negative one half, one over
+
+131
+00:09:17,826 --> 00:09:20,803
+two root x, matching what we found with
+limits.
+
+132
+00:09:21,933 --> 00:09:24,344
+Rewrite roots and fractions as powers
+first.
+
+133
+00:09:24,794 --> 00:09:30,126
+One over the cube root of x is x to the
+negative one third. Its derivative is
+
+134
+00:09:30,126 --> 00:09:33,519
+negative one third x to the negative four
+thirds.
+
+135
+00:09:34,666 --> 00:09:37,952
+Your turn. Find the derivative of x to the
+seven halves.
+
+136
+00:09:38,402 --> 00:09:39,852
+Pause the video and try it.
+
+137
+00:09:40,302 --> 00:09:42,244
+Seven halves x to the five halves.
+
+138
+00:09:43,366 --> 00:09:47,998
+Here's a worked example of the power rule
+on roots and reciprocals, which must be
+
+139
+00:09:47,998 --> 00:09:48,913
+rewritten first.
+
+140
+00:09:50,333 --> 00:09:55,656
+Differentiate x to the seventh, one over x
+cubed, the square root of x, and the cube
+
+141
+00:09:55,656 --> 00:09:56,797
+root of x squared.
+
+142
+00:09:57,933 --> 00:10:02,358
+The power rule: bring the exponent down in
+front, then subtract one from the
+
+143
+00:10:02,358 --> 00:10:02,882
+exponent.
+
+144
+00:10:03,999 --> 00:10:06,645
+For x to the seventh: seven x to the
+sixth.
+
+145
+00:10:07,766 --> 00:10:13,156
+One over x cubed must be rewritten as x to
+the negative three. The derivative is
+
+146
+00:10:13,156 --> 00:10:18,411
+negative three x to the negative four, or
+negative three over x to the fourth.
+
+147
+00:10:19,533 --> 00:10:24,399
+Root x is x to the one half. The
+derivative is one half x to the negative
+
+148
+00:10:24,399 --> 00:10:26,999
+one half, which is one over two root x.
+
+149
+00:10:28,133 --> 00:10:33,425
+The cube root of x squared is x to the two
+thirds. The derivative is two thirds x to
+
+150
+00:10:33,425 --> 00:10:34,874
+the negative one third.
+
+151
+00:10:35,999 --> 00:10:39,967
+Written as a radical, that's two over
+three times the cube root of x.
+
+152
+00:10:41,099 --> 00:10:46,482
+The derivatives are seven x to the sixth,
+negative three over x to the fourth, one
+
+153
+00:10:46,482 --> 00:10:49,633
+over two root x, and two over three cube
+root x.
+
+154
+00:10:50,766 --> 00:10:55,879
+Watch out. Rewrite roots and fractions as
+powers first. Subtracting one from a
+
+155
+00:10:55,879 --> 00:11:01,385
+negative exponent makes it more negative:
+negative three minus one is negative four,
+
+156
+00:11:01,385 --> 00:11:02,499
+not negative two.
+
+157
+00:11:03,633 --> 00:11:07,857
+Your turn. Differentiate one over x
+squared. Pause the video and try it.
+
+158
+00:11:12,399 --> 00:11:17,362
+Rewrite as x to the negative two. The
+derivative is negative two x to the
+
+159
+00:11:17,362 --> 00:11:20,421
+negative three, or negative two over x
+cubed.
+
+160
+00:11:21,566 --> 00:11:25,727
+In this lesson, we'll combine the power
+rule with two simple rules to
+
+161
+00:11:25,727 --> 00:11:27,475
+differentiate any polynomial.
+
+162
+00:11:28,599 --> 00:11:31,927
+The derivative of c times f is c times f
+prime.
+
+163
+00:11:32,377 --> 00:11:35,876
+The derivative of seven x cubed is twenty
+one x squared.
+
+164
+00:11:36,999 --> 00:11:42,354
+The derivative of f plus g is f prime plus
+g prime, and the same for differences.
+
+165
+00:11:42,804 --> 00:11:44,425
+Differentiate term by term.
+
+166
+00:11:45,566 --> 00:11:51,482
+Differentiate f of x equals four x to the
+fifth minus three x squared plus six x
+
+167
+00:11:51,482 --> 00:11:52,222
+minus two.
+
+168
+00:11:52,672 --> 00:11:55,637
+Twenty x to the fourth minus six x plus
+six.
+
+169
+00:11:56,766 --> 00:12:02,142
+Find the tangent line to y equals x cubed
+minus two x at x equals two.
+
+170
+00:12:02,592 --> 00:12:08,741
+y prime is three x squared minus two,
+which is ten at x equals two. The point is
+
+171
+00:12:08,741 --> 00:12:13,045
+two, four. So y minus four equals ten
+times x minus two.
+
+172
+00:12:14,166 --> 00:12:18,753
+Where does y equals x cubed minus three x
+have horizontal tangents?
+
+173
+00:12:19,203 --> 00:12:24,856
+Set three x squared minus three equal to
+zero: x equals one or negative one.
+
+174
+00:12:25,999 --> 00:12:30,287
+Your turn. Differentiate y equals two over
+x plus five root x.
+
+175
+00:12:30,737 --> 00:12:32,188
+Pause the video and try it.
+
+176
+00:12:32,638 --> 00:12:38,402
+Rewrite as two x to the negative one plus
+five x to the one half. The derivative is
+
+177
+00:12:38,402 --> 00:12:42,153
+negative two over x squared plus five over
+two root x.
+
+178
+00:12:43,300 --> 00:12:47,808
+Let's differentiate a function term by
+term, then find where a curve has
+
+179
+00:12:47,808 --> 00:12:49,060
+horizontal tangents.
+
+180
+00:12:50,500 --> 00:12:56,869
+Differentiate f of x equals four x cubed
+minus six root x plus five over x squared
+
+181
+00:12:56,869 --> 00:13:02,849
+minus seven. Then find where y equals x
+cubed minus twelve x has a horizontal
+
+182
+00:13:02,849 --> 00:13:03,471
+tangent.
+
+183
+00:13:04,600 --> 00:13:07,011
+First rewrite every term as a power of x.
+
+184
+00:13:08,133 --> 00:13:13,744
+Differentiate term by term, keeping the
+constants. Four times three is twelve. Six
+
+185
+00:13:13,744 --> 00:13:18,739
+times one half is three. Five times
+negative two is negative ten. And the
+
+186
+00:13:18,739 --> 00:13:20,997
+derivative of a constant is zero.
+
+187
+00:13:22,133 --> 00:13:23,989
+Rewrite without negative exponents.
+
+188
+00:13:25,133 --> 00:13:28,803
+For part b, the derivative is three x
+squared minus twelve.
+
+189
+00:13:29,933 --> 00:13:36,243
+A horizontal tangent has slope zero. Set
+the derivative to zero: x is plus or minus
+
+190
+00:13:36,243 --> 00:13:36,547
+two.
+
+191
+00:13:37,667 --> 00:13:42,453
+Plug into the original function. The
+points are two, negative sixteen and
+
+192
+00:13:42,453 --> 00:13:43,896
+negative two, sixteen.
+
+193
+00:13:45,033 --> 00:13:50,868
+The derivative is twelve x squared minus
+three over root x minus ten over x cubed.
+
+194
+00:13:50,868 --> 00:13:56,133
+And the horizontal tangents are at two,
+negative sixteen and negative two,
+
+195
+00:13:56,133 --> 00:13:56,703
+sixteen.
+
+196
+00:13:57,833 --> 00:14:03,049
+Watch out. A constant multiplier stays,
+but a constant on its own disappears. A
+
+197
+00:14:03,049 --> 00:14:08,200
+horizontal tangent means the derivative is
+zero. And find the y value from the
+
+198
+00:14:08,200 --> 00:14:11,039
+original function, not from the
+derivative.
+
+199
+00:14:12,167 --> 00:14:17,386
+Your turn. Differentiate five x to the
+fourth minus two x plus nine. Pause the
+
+200
+00:14:17,386 --> 00:14:18,524
+video and try it.
+
+201
+00:14:23,067 --> 00:14:24,709
+Twenty x cubed minus two.
+
+202
+00:14:25,833 --> 00:14:31,780
+Next up: Derivatives of sin, cos, e to the
+x and ln x. If this helped, subscribe to
+
+203
+00:14:31,780 --> 00:14:33,428
+School STEM, Explained.
+

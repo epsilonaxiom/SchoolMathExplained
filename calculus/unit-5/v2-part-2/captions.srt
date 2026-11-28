@@ -1,0 +1,832 @@
+1
+00:00:00,000 --> 00:00:03,921
+In this lesson, we'll put all the
+derivative tools together to sketch a
+
+2
+00:00:03,921 --> 00:00:04,971
+graph from scratch.
+
+3
+00:00:06,100 --> 00:00:11,553
+A checklist: domain, intercepts, symmetry,
+asymptotes, then intervals of increase and
+
+4
+00:00:11,553 --> 00:00:14,825
+decrease, extrema, concavity and
+inflection points.
+
+5
+00:00:15,275 --> 00:00:18,945
+Let's sketch f of x equals x over x
+squared plus one.
+
+6
+00:00:20,067 --> 00:00:25,624
+The domain is all reals. It passes through
+the origin. It's odd, so symmetric about
+
+7
+00:00:25,624 --> 00:00:26,360
+the origin.
+
+8
+00:00:26,810 --> 00:00:33,125
+As x goes to infinity, f goes to zero, so
+y equals zero is a horizontal asymptote.
+
+9
+00:00:34,267 --> 00:00:38,917
+f prime equals one minus x squared, over x
+squared plus one squared.
+
+10
+00:00:39,367 --> 00:00:44,583
+It's positive between negative one and
+one. So a local min at negative one,
+
+11
+00:00:44,583 --> 00:00:48,199
+negative one half, and a local max at one,
+one half.
+
+12
+00:00:49,333 --> 00:00:54,763
+f double prime equals two x times x
+squared minus three, over x squared plus
+
+13
+00:00:54,763 --> 00:00:55,477
+one cubed.
+
+14
+00:00:55,927 --> 00:01:01,197
+It's zero at zero and plus or minus root
+three, and concavity changes at each:
+
+15
+00:01:01,197 --> 00:01:02,818
+three inflection points.
+
+16
+00:01:03,967 --> 00:01:07,871
+Plot the key points and connect them with
+the right shape on each interval.
+
+17
+00:01:08,321 --> 00:01:13,669
+The curve rises from zero on the left,
+dips to the min, climbs through the origin
+
+18
+00:01:13,669 --> 00:01:15,979
+to the max, then fades toward zero.
+
+19
+00:01:17,100 --> 00:01:22,604
+Your turn. For f of x equals x cubed minus
+three x, list the local max and min.
+
+20
+00:01:23,054 --> 00:01:24,505
+Pause the video and try it.
+
+21
+00:01:24,955 --> 00:01:31,056
+f prime is zero at plus or minus one.
+Local max at negative one, two. Local min
+
+22
+00:01:31,056 --> 00:01:32,677
+at one, negative two.
+
+23
+00:01:33,800 --> 00:01:39,053
+Let's collect everything needed to sketch
+a curve: symmetry, asymptotes, extrema and
+
+24
+00:01:39,053 --> 00:01:40,179
+inflection points.
+
+25
+00:01:41,600 --> 00:01:45,888
+Analyze and sketch f of x equals x over x
+squared plus one.
+
+26
+00:01:47,033 --> 00:01:52,226
+Replacing x with negative x flips the
+sign, so the function is odd: symmetric
+
+27
+00:01:52,226 --> 00:01:55,396
+about the origin. It passes through the
+origin.
+
+28
+00:01:56,533 --> 00:02:02,136
+The bottom has the higher degree, so the
+horizontal asymptote is y equals zero. The
+
+29
+00:02:02,136 --> 00:02:06,389
+denominator is never zero, so there are no
+vertical asymptotes.
+
+30
+00:02:07,533 --> 00:02:12,617
+By the quotient rule, the derivative is
+one minus x squared, over x squared plus
+
+31
+00:02:12,617 --> 00:02:13,443
+one, squared.
+
+32
+00:02:14,567 --> 00:02:19,655
+It's zero at plus and minus one. The
+derivative is positive between them and
+
+33
+00:02:19,655 --> 00:02:25,144
+negative outside. So there's a maximum at
+one, one half, and a minimum at negative
+
+34
+00:02:25,144 --> 00:02:26,684
+one, negative one half.
+
+35
+00:02:27,833 --> 00:02:32,941
+The second derivative works out to two x
+times x squared minus three, over x
+
+36
+00:02:32,941 --> 00:02:34,553
+squared plus one, cubed.
+
+37
+00:02:35,700 --> 00:02:40,910
+It's zero at zero and at plus and minus
+root three, and changes sign at each. So
+
+38
+00:02:40,910 --> 00:02:43,124
+there are three inflection points.
+
+39
+00:02:44,267 --> 00:02:49,843
+The graph is odd with horizontal asymptote
+y equals zero. It has a maximum at one,
+
+40
+00:02:49,843 --> 00:02:55,080
+one half, a minimum at negative one,
+negative one half, and inflection points
+
+41
+00:02:55,080 --> 00:02:57,664
+at zero and plus and minus root three.
+
+42
+00:02:57,800 --> 00:03:03,416
+Watch out. Start with the domain,
+symmetry, intercepts and asymptotes. The
+
+43
+00:03:03,416 --> 00:03:08,469
+first derivative gives rise and fall, and
+the second gives the bend. And symmetry
+
+44
+00:03:08,469 --> 00:03:09,467
+halves the work.
+
+45
+00:03:10,600 --> 00:03:15,942
+Your turn. Where does f of x equals x e to
+the x have its minimum? Pause the video
+
+46
+00:03:15,942 --> 00:03:16,659
+and try it.
+
+47
+00:03:21,200 --> 00:03:26,888
+The derivative is x plus one, times e to
+the x. It's zero at negative one, changing
+
+48
+00:03:26,888 --> 00:03:30,245
+from negative to positive, so that's the
+minimum.
+
+49
+00:03:31,366 --> 00:03:35,654
+In this lesson, we'll use derivatives to
+find the best possible design.
+
+50
+00:03:36,799 --> 00:03:41,969
+Identify what to maximize or minimize,
+write it as a function of one variable
+
+51
+00:03:41,969 --> 00:03:45,461
+using the constraint, then find its
+critical points.
+
+52
+00:03:45,911 --> 00:03:49,175
+Check the endpoints or use a derivative
+test to confirm.
+
+53
+00:03:50,299 --> 00:03:55,443
+A farmer has two hundred meters of fence
+for a rectangle along a river, fencing
+
+54
+00:03:55,443 --> 00:03:56,550
+only three sides.
+
+55
+00:03:57,000 --> 00:04:02,456
+With width x, the length is two hundred
+minus two x. A equals two hundred x minus
+
+56
+00:04:02,456 --> 00:04:08,181
+two x squared. A prime is zero at x equals
+fifty, giving a fifty by one hundred field
+
+57
+00:04:08,181 --> 00:04:10,269
+of five thousand square meters.
+
+58
+00:04:11,399 --> 00:04:16,617
+A closed cylinder must hold one thousand
+cubic centimeters. What shape uses the
+
+59
+00:04:16,617 --> 00:04:17,607
+least material?
+
+60
+00:04:18,057 --> 00:04:23,774
+Surface area is two pi r squared plus two
+thousand over r. Setting the derivative to
+
+61
+00:04:23,774 --> 00:04:29,015
+zero gives r cubed equals five hundred
+over pi, so r is about five point four
+
+62
+00:04:29,015 --> 00:04:32,009
+two, and the height equals twice the
+radius.
+
+63
+00:04:33,133 --> 00:04:37,079
+Find the point on y equals root x closest
+to three, zero.
+
+64
+00:04:37,529 --> 00:04:43,630
+Minimize distance squared: x minus three
+squared plus x. The derivative two x minus
+
+65
+00:04:43,630 --> 00:04:49,585
+six plus one equals zero at x equals two
+point five. The point is two point five,
+
+66
+00:04:49,585 --> 00:04:51,055
+root two point five.
+
+67
+00:04:52,199 --> 00:04:54,482
+Always confirm it's really a max or min.
+
+68
+00:04:54,932 --> 00:05:00,015
+In the fence problem, A double prime is
+negative four, so x equals fifty is a
+
+69
+00:05:00,015 --> 00:05:00,543
+maximum.
+
+70
+00:05:01,666 --> 00:05:06,171
+Your turn. Two positive numbers add to
+twenty. What's the biggest possible
+
+71
+00:05:06,171 --> 00:05:06,658
+product?
+
+72
+00:05:07,108 --> 00:05:08,559
+Pause the video and try it.
+
+73
+00:05:09,009 --> 00:05:15,035
+P equals x times twenty minus x. P prime
+is zero at x equals ten, so the max
+
+74
+00:05:15,035 --> 00:05:16,859
+product is one hundred.
+
+75
+00:05:18,000 --> 00:05:22,794
+Here's a worked example of a classic
+optimization problem: the can that uses
+
+76
+00:05:22,794 --> 00:05:23,803
+the least metal.
+
+77
+00:05:25,233 --> 00:05:30,336
+A cylindrical can must hold five hundred
+cubic centimeters. Find the radius and
+
+78
+00:05:30,336 --> 00:05:34,599
+height that use the least metal, meaning
+the minimum surface area.
+
+79
+00:05:35,733 --> 00:05:41,379
+The surface area is the top and bottom,
+two pi r squared, plus the side, two pi r
+
+80
+00:05:41,379 --> 00:05:43,819
+h. That's what we want to minimize.
+
+81
+00:05:44,967 --> 00:05:50,577
+The constraint is the volume: pi r squared
+h equals five hundred. Solve it for h.
+
+82
+00:05:51,700 --> 00:05:57,887
+Substitute to get S in terms of r alone:
+two pi r squared plus one thousand over r.
+
+83
+00:05:59,033 --> 00:06:05,202
+Differentiate and set equal to zero. Four
+pi r equals one thousand over r squared,
+
+84
+00:06:05,202 --> 00:06:07,609
+so r cubed is two fifty over pi.
+
+85
+00:06:08,733 --> 00:06:13,608
+So r is about four point three
+centimeters, and h is about eight point
+
+86
+00:06:13,608 --> 00:06:17,437
+six centimeters. Notice the height equals
+the diameter.
+
+87
+00:06:18,567 --> 00:06:23,530
+The second derivative is positive for
+every positive r, so this is a minimum.
+
+88
+00:06:23,530 --> 00:06:27,527
+The area is about three hundred forty nine
+square centimeters.
+
+89
+00:06:28,667 --> 00:06:33,688
+The best can has radius about four point
+three centimeters and height about eight
+
+90
+00:06:33,688 --> 00:06:37,221
+point six centimeters, so its height
+equals its diameter.
+
+91
+00:06:38,367 --> 00:06:43,513
+Watch out. Write the quantity to optimize,
+then use the constraint to get down to one
+
+92
+00:06:43,513 --> 00:06:48,295
+variable. Set the derivative to zero. And
+always confirm whether you've found a
+
+93
+00:06:48,295 --> 00:06:49,567
+maximum or a minimum.
+
+94
+00:06:50,700 --> 00:06:55,543
+Your turn. Two positive numbers add to
+twenty. What is the largest possible
+
+95
+00:06:55,543 --> 00:06:57,868
+product? Pause the video and try it.
+
+96
+00:07:02,400 --> 00:07:08,299
+The product is x times twenty minus x. Its
+derivative is zero at x equals ten, so
+
+97
+00:07:08,299 --> 00:07:12,085
+both numbers are ten and the product is
+one hundred.
+
+98
+00:07:13,233 --> 00:07:18,019
+In this lesson, we'll analyze curves
+defined implicitly, finding where they
+
+99
+00:07:18,019 --> 00:07:20,444
+have horizontal and vertical tangents.
+
+100
+00:07:21,566 --> 00:07:27,583
+A horizontal tangent occurs where d y d x
+is zero: the numerator of the implicit
+
+101
+00:07:27,583 --> 00:07:29,012
+derivative is zero.
+
+102
+00:07:29,462 --> 00:07:31,979
+Then check that the point is actually on
+the curve.
+
+103
+00:07:33,100 --> 00:07:38,814
+A vertical tangent occurs where the
+denominator of d y d x is zero, with a
+
+104
+00:07:38,814 --> 00:07:40,204
+nonzero numerator.
+
+105
+00:07:40,654 --> 00:07:42,211
+The slope is undefined there.
+
+106
+00:07:43,333 --> 00:07:49,266
+For x squared plus x y plus y squared
+equals three, implicit differentiation
+
+107
+00:07:49,266 --> 00:07:54,106
+gives y prime equals negative two x plus
+y, over x plus two y.
+
+108
+00:07:54,556 --> 00:08:00,714
+Horizontal tangents need y equals negative
+two x. Substituting gives three x squared
+
+109
+00:08:00,714 --> 00:08:05,479
+equals three: the points one, negative two
+and negative one, two.
+
+110
+00:08:06,600 --> 00:08:11,177
+To find the second derivative,
+differentiate y prime implicitly and
+
+111
+00:08:11,177 --> 00:08:13,021
+substitute y prime back in.
+
+112
+00:08:13,471 --> 00:08:19,062
+For x squared plus y squared equals twenty
+five, y double prime equals negative
+
+113
+00:08:19,062 --> 00:08:20,831
+twenty five over y cubed.
+
+114
+00:08:21,966 --> 00:08:26,212
+The sign of y double prime gives concavity
+on each part of the curve.
+
+115
+00:08:26,662 --> 00:08:32,018
+On the top half of the circle, y is
+positive, so y double prime is negative:
+
+116
+00:08:32,018 --> 00:08:33,851
+concave down, as expected.
+
+117
+00:08:35,000 --> 00:08:39,941
+Your turn. Where does x squared plus y
+squared equals twenty five have vertical
+
+118
+00:08:39,941 --> 00:08:40,504
+tangents?
+
+119
+00:08:40,954 --> 00:08:42,404
+Pause the video and try it.
+
+120
+00:08:42,854 --> 00:08:49,135
+y prime equals negative x over y. The
+denominator is zero when y is zero: at
+
+121
+00:08:49,135 --> 00:08:52,028
+five, zero and negative five, zero.
+
+122
+00:08:53,166 --> 00:08:58,326
+Let's find where an implicitly defined
+curve has horizontal and vertical tangent
+
+123
+00:08:58,326 --> 00:08:58,713
+lines.
+
+124
+00:09:00,133 --> 00:09:05,689
+Find the points where the curve x squared
+plus x y plus y squared equals twelve has
+
+125
+00:09:05,689 --> 00:09:07,898
+horizontal and vertical tangents.
+
+126
+00:09:09,033 --> 00:09:15,502
+Differentiate implicitly. The x y term
+needs the product rule: y, plus x times d
+
+127
+00:09:15,502 --> 00:09:15,987
+y d x.
+
+128
+00:09:17,133 --> 00:09:23,597
+Collect the d y d x terms and solve:
+negative two x plus y, over x plus two y.
+
+129
+00:09:24,733 --> 00:09:30,621
+A horizontal tangent needs the numerator
+to be zero: y equals negative two x.
+
+130
+00:09:31,766 --> 00:09:36,782
+Substitute that into the original
+equation: three x squared equals twelve,
+
+131
+00:09:36,782 --> 00:09:42,475
+so x is plus or minus two. The points are
+two, negative four and negative two, four.
+
+132
+00:09:43,599 --> 00:09:49,381
+A vertical tangent needs the denominator
+to be zero: x equals negative two y.
+
+133
+00:09:50,499 --> 00:09:56,330
+Substitute: three y squared equals twelve,
+so y is plus or minus two. The points are
+
+134
+00:09:56,330 --> 00:09:59,246
+negative four, two and four, negative two.
+
+135
+00:10:00,366 --> 00:10:06,099
+The tangent is horizontal at two, negative
+four and negative two, four. It's vertical
+
+136
+00:10:06,099 --> 00:10:09,134
+at negative four, two and four, negative
+two.
+
+137
+00:10:10,266 --> 00:10:15,951
+Watch out. A horizontal tangent means the
+numerator of d y d x is zero. A vertical
+
+138
+00:10:15,951 --> 00:10:21,706
+tangent means the denominator is zero. And
+always substitute back into the original
+
+139
+00:10:21,706 --> 00:10:24,133
+equation to find the actual points.
+
+140
+00:10:25,266 --> 00:10:30,475
+Your turn. Where does the circle x squared
+plus y squared equals nine have vertical
+
+141
+00:10:30,475 --> 00:10:32,797
+tangents? Pause the video and try it.
+
+142
+00:10:37,333 --> 00:10:43,494
+d y d x is negative x over y. The
+denominator is zero when y is zero, at the
+
+143
+00:10:43,494 --> 00:10:46,250
+points plus and minus three, zero.
+
+144
+00:10:47,400 --> 00:10:52,238
+Let's finish Unit Five by analyzing a food
+truck's weekly profit with the full
+
+145
+00:10:52,238 --> 00:10:53,416
+derivative toolkit.
+
+146
+00:10:54,833 --> 00:10:59,111
+A food truck's weekly profit, in dollars,
+from selling x hundred meals is negative x
+
+147
+00:10:59,111 --> 00:11:03,287
+cubed plus twelve x squared plus sixty x
+minus one hundred, for x between zero and
+
+148
+00:11:03,287 --> 00:11:07,260
+fourteen. Where is profit increasing and
+decreasing? Find the absolute maximum
+
+149
+00:11:07,260 --> 00:11:11,181
+profit. Find the point of diminishing
+returns, which is the inflection point.
+
+150
+00:11:11,181 --> 00:11:14,033
+And confirm the maximum with the second
+derivative test.
+
+151
+00:11:15,167 --> 00:11:21,030
+Differentiate: negative three x squared
+plus twenty four x plus sixty. Factor:
+
+152
+00:11:21,030 --> 00:11:24,788
+negative three times x minus ten times x
+plus two.
+
+153
+00:11:25,933 --> 00:11:31,472
+On our domain, the only critical point is
+ten. The derivative is positive before ten
+
+154
+00:11:31,472 --> 00:11:36,813
+and negative after. So profit increases up
+to one thousand meals, then decreases.
+
+155
+00:11:37,933 --> 00:11:42,988
+For the absolute maximum, compare the
+critical point with the endpoints. P of
+
+156
+00:11:42,988 --> 00:11:48,175
+zero is negative one hundred. P of ten is
+seven hundred. P of fourteen is three
+
+157
+00:11:48,175 --> 00:11:48,963
+forty eight.
+
+158
+00:11:50,100 --> 00:11:54,696
+The maximum profit is seven hundred
+dollars, when the truck sells one thousand
+
+159
+00:11:54,696 --> 00:11:55,049
+meals.
+
+160
+00:11:56,167 --> 00:12:01,393
+The second derivative is negative six x
+plus twenty four, which is zero at four.
+
+161
+00:12:02,533 --> 00:12:07,358
+It changes from positive to negative
+there. So four, two sixty eight is an
+
+162
+00:12:07,358 --> 00:12:12,443
+inflection point. Up to four hundred
+meals, each extra meal adds profit faster
+
+163
+00:12:12,443 --> 00:12:17,659
+and faster. After that, profit still grows
+but more slowly: diminishing returns.
+
+164
+00:12:18,800 --> 00:12:24,801
+Finally, P double prime of ten is negative
+thirty six. Negative means concave down,
+
+165
+00:12:24,801 --> 00:12:26,608
+which confirms a maximum.
+
+166
+00:12:27,733 --> 00:12:32,851
+Profit rises until one thousand meals,
+where it peaks at seven hundred dollars.
+
+167
+00:12:32,851 --> 00:12:36,608
+The point of diminishing returns is at
+four hundred meals.
+
+168
+00:12:37,733 --> 00:12:42,810
+Watch out. Ignore critical points outside
+the domain, like negative two here. On a
+
+169
+00:12:42,810 --> 00:12:47,887
+closed interval, check the endpoints too.
+And the inflection point is where growth
+
+170
+00:12:47,887 --> 00:12:49,125
+starts slowing down.
+
+171
+00:12:50,267 --> 00:12:55,182
+Your turn. For the same truck, find P
+prime of five and interpret it. Pause the
+
+172
+00:12:55,182 --> 00:12:56,240
+video and try it.
+
+173
+00:13:00,767 --> 00:13:06,377
+Negative seventy five plus one twenty plus
+sixty is one hundred five. At five hundred
+
+174
+00:13:06,377 --> 00:13:11,327
+meals, another hundred meals adds about
+one hundred five dollars of profit.
+
+175
+00:13:12,467 --> 00:13:17,205
+That completes this unit. Next up:
+Calculus, Unit 6: Integration. If this
+
+176
+00:13:17,205 --> 00:13:21,944
+helped, subscribe to School STEM,
+Explained, and turn on notifications so
+
+177
+00:13:21,944 --> 00:13:23,112
+you don't miss it.
+
