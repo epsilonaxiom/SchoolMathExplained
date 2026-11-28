@@ -1,0 +1,1101 @@
+1
+00:00:00,000 --> 00:00:04,831
+In this lesson, we'll study arithmetic
+sequences, lists of numbers that grow by
+
+2
+00:00:04,831 --> 00:00:06,421
+the same amount each step.
+
+3
+00:00:07,567 --> 00:00:12,205
+Look at three, seven, eleven, fifteen.
+Each term is four more than the one
+
+4
+00:00:12,205 --> 00:00:12,644
+before.
+
+5
+00:00:13,094 --> 00:00:17,169
+That fixed step is called the common
+difference, d. Here d equals four.
+
+6
+00:00:18,300 --> 00:00:24,295
+To jump straight to any term, use a sub n
+equals a sub one plus n minus one times d.
+
+7
+00:00:24,745 --> 00:00:28,670
+You start at the first term and add the
+difference n minus one times.
+
+8
+00:00:29,800 --> 00:00:33,213
+Find the fiftieth term of three, seven,
+eleven, and so on.
+
+9
+00:00:33,663 --> 00:00:39,022
+a fifty equals three plus forty nine times
+four, which is three plus one ninety six,
+
+10
+00:00:39,022 --> 00:00:40,234
+or one ninety nine.
+
+11
+00:00:41,367 --> 00:00:46,636
+Sometimes you know two terms. Suppose a
+sub four is ten and a sub nine is thirty.
+
+12
+00:00:47,086 --> 00:00:52,531
+Five steps take you from ten to thirty, so
+d equals twenty over five, which is four.
+
+13
+00:00:52,531 --> 00:00:57,198
+Then a sub one equals ten minus three
+times four, which is negative two.
+
+14
+00:00:58,333 --> 00:01:03,367
+You can also describe the sequence
+recursively: a sub one equals three, and
+
+15
+00:01:03,367 --> 00:01:06,589
+each a sub n equals the previous term plus
+four.
+
+16
+00:01:07,039 --> 00:01:12,019
+The explicit formula is faster for
+far-away terms; the recursive one shows
+
+17
+00:01:12,019 --> 00:01:13,567
+how each step is built.
+
+18
+00:01:14,700 --> 00:01:18,647
+Your turn. Find the twentieth term of
+twelve, nine, six, and so on.
+
+19
+00:01:19,097 --> 00:01:20,547
+Pause the video and try it.
+
+20
+00:01:20,997 --> 00:01:26,434
+d is negative three, so a twenty equals
+twelve plus nineteen times negative three,
+
+21
+00:01:26,434 --> 00:01:28,357
+which is negative forty five.
+
+22
+00:01:29,500 --> 00:01:33,148
+Let's rebuild an arithmetic sequence from
+just two of its terms.
+
+23
+00:01:34,600 --> 00:01:39,736
+In an arithmetic sequence, the third term
+is eleven and the seventh term is twenty
+
+24
+00:01:39,736 --> 00:01:42,429
+seven. Find the rule and the fiftieth
+term.
+
+25
+00:01:43,567 --> 00:01:47,857
+Going from the third term to the seventh
+takes four steps, so the difference
+
+26
+00:01:47,857 --> 00:01:49,156
+between them is four d.
+
+27
+00:01:50,300 --> 00:01:53,735
+Twenty seven minus eleven is sixteen. So d
+is four.
+
+28
+00:01:54,867 --> 00:01:58,685
+Step back twice from the third term:
+eleven minus eight is three.
+
+29
+00:01:59,833 --> 00:02:04,164
+Use the formula: a n equals three plus n
+minus one times four.
+
+30
+00:02:05,300 --> 00:02:07,113
+Simplify: four n minus one.
+
+31
+00:02:08,233 --> 00:02:11,839
+The fiftieth term is two hundred minus
+one, one ninety nine.
+
+32
+00:02:12,967 --> 00:02:18,535
+The rule is a n equals four n minus one,
+and the fiftieth term is one ninety nine.
+
+33
+00:02:19,667 --> 00:02:24,308
+Watch out. Count the steps between the
+terms, not the terms themselves. The
+
+34
+00:02:24,308 --> 00:02:29,258
+formula uses n minus one, not n. And check
+your rule against both terms you were
+
+35
+00:02:29,258 --> 00:02:29,629
+given.
+
+36
+00:02:30,767 --> 00:02:35,566
+Your turn. Find the twentieth term of
+five, eight, eleven, fourteen. Pause the
+
+37
+00:02:35,566 --> 00:02:36,612
+video and try it.
+
+38
+00:02:41,133 --> 00:02:45,144
+The difference is three. Five plus
+nineteen times three is sixty two.
+
+39
+00:02:46,266 --> 00:02:51,189
+In this lesson, we'll study geometric
+sequences, where each term is multiplied
+
+40
+00:02:51,189 --> 00:02:52,389
+by the same number.
+
+41
+00:02:53,533 --> 00:02:58,503
+Look at two, six, eighteen, fifty four.
+Each term is three times the one before.
+
+42
+00:02:58,953 --> 00:03:03,604
+That fixed multiplier is the common ratio,
+r. Here r equals three.
+
+43
+00:03:04,733 --> 00:03:10,173
+The nth term is a sub n equals a sub one
+times r to the n minus one.
+
+44
+00:03:10,623 --> 00:03:13,780
+It's an exponential function, sampled at
+whole numbers.
+
+45
+00:03:14,899 --> 00:03:17,950
+Find the eighth term of two, six,
+eighteen, and so on.
+
+46
+00:03:18,400 --> 00:03:22,886
+a eight equals two times three to the
+seventh, which is two times two thousand
+
+47
+00:03:22,886 --> 00:03:26,912
+one hundred eighty seven, or four thousand
+three hundred seventy four.
+
+48
+00:03:28,033 --> 00:03:31,105
+Suppose a sub one is five and a sub four
+is forty.
+
+49
+00:03:31,555 --> 00:03:37,251
+Then five times r cubed equals forty, so r
+cubed equals eight and r equals two.
+
+50
+00:03:38,399 --> 00:03:41,834
+To tell the two kinds apart, check
+differences and ratios.
+
+51
+00:03:42,284 --> 00:03:47,827
+Eighty, forty, twenty, ten has ratio one
+half, so it is geometric. Five, eight,
+
+52
+00:03:47,827 --> 00:03:51,265
+eleven has difference three, so it is
+arithmetic.
+
+53
+00:03:52,399 --> 00:03:56,879
+Your turn. Find the sixth term of eighty
+one, twenty seven, nine, and so on.
+
+54
+00:03:57,329 --> 00:03:58,780
+Pause the video and try it.
+
+55
+00:03:59,230 --> 00:04:04,610
+r is one third, so a six equals eighty one
+times one third to the fifth, which is one
+
+56
+00:04:04,610 --> 00:04:04,990
+third.
+
+57
+00:04:06,133 --> 00:04:10,741
+Here's a worked example of rebuilding a
+geometric sequence from two terms.
+
+58
+00:04:12,166 --> 00:04:17,237
+In a geometric sequence, the second term
+is six and the fifth term is one sixty
+
+59
+00:04:17,237 --> 00:04:19,740
+two. Find the rule and the eighth term.
+
+60
+00:04:20,866 --> 00:04:26,179
+Going from the second term to the fifth
+multiplies by r three times. So their
+
+61
+00:04:26,179 --> 00:04:27,352
+ratio is r cubed.
+
+62
+00:04:28,500 --> 00:04:32,510
+One sixty two over six is twenty seven.
+The cube root is three.
+
+63
+00:04:33,633 --> 00:04:37,622
+Divide the second term by r to step back:
+the first term is two.
+
+64
+00:04:38,766 --> 00:04:41,433
+The rule is two times three to the n minus
+one.
+
+65
+00:04:42,566 --> 00:04:46,726
+For the eighth term, three to the seventh
+is two thousand one hundred eighty seven.
+
+66
+00:04:47,866 --> 00:04:50,661
+Times two: four thousand three hundred
+seventy four.
+
+67
+00:04:51,800 --> 00:04:56,691
+The rule is two times three to the n minus
+one, and the eighth term is four thousand
+
+68
+00:04:56,691 --> 00:04:58,264
+three hundred seventy four.
+
+69
+00:04:59,400 --> 00:05:04,512
+Watch out. For geometric sequences you
+divide terms, you don't subtract. The
+
+70
+00:05:04,512 --> 00:05:09,960
+exponent is n minus one. And two times
+three to a power is not six to that power.
+
+71
+00:05:11,100 --> 00:05:16,103
+Your turn. Find the tenth term of three,
+six, twelve, twenty four. Pause the video
+
+72
+00:05:16,103 --> 00:05:16,774
+and try it.
+
+73
+00:05:21,300 --> 00:05:25,892
+The ratio is two. Three times two to the
+ninth, five hundred twelve, is one
+
+74
+00:05:25,892 --> 00:05:27,913
+thousand five hundred thirty six.
+
+75
+00:05:29,033 --> 00:05:34,155
+In this lesson, we'll write sums compactly
+with sigma notation, and add arithmetic
+
+76
+00:05:34,155 --> 00:05:35,092
+series quickly.
+
+77
+00:05:36,233 --> 00:05:41,622
+The Greek letter sigma means sum. Below
+it, k equals one tells you where to start;
+
+78
+00:05:41,622 --> 00:05:43,593
+above it, the last value of k.
+
+79
+00:05:44,043 --> 00:05:47,307
+The expression to the right tells you what
+to add for each k.
+
+80
+00:05:48,433 --> 00:05:54,228
+The sum from k equals one to four of two k
+plus one means three plus five plus seven
+
+81
+00:05:54,228 --> 00:05:54,918
+plus nine.
+
+82
+00:05:55,368 --> 00:05:56,798
+That adds to twenty four.
+
+83
+00:05:57,933 --> 00:06:03,440
+For an arithmetic series, S sub n equals n
+over two times the first term plus the
+
+84
+00:06:03,440 --> 00:06:04,120
+last term.
+
+85
+00:06:04,570 --> 00:06:09,225
+Pair the first and last, the second and
+second to last, and every pair has the
+
+86
+00:06:09,225 --> 00:06:09,882
+same total.
+
+87
+00:06:11,000 --> 00:06:14,178
+Add one plus two plus three, all the way
+to one hundred.
+
+88
+00:06:14,628 --> 00:06:19,748
+That's one hundred over two times one plus
+one hundred, which is fifty times one
+
+89
+00:06:19,748 --> 00:06:22,052
+hundred one, or five thousand fifty.
+
+90
+00:06:23,200 --> 00:06:27,573
+Find the sum from k equals one to thirty
+of four k minus one.
+
+91
+00:06:28,023 --> 00:06:32,773
+The first term is three, the last is one
+hundred nineteen. So S equals fifteen
+
+92
+00:06:32,773 --> 00:06:37,218
+times one hundred twenty two, which is one
+thousand eight hundred thirty.
+
+93
+00:06:38,366 --> 00:06:43,160
+Your turn. Find the sum of the first
+twenty terms of five, nine, thirteen, and
+
+94
+00:06:43,160 --> 00:06:43,529
+so on.
+
+95
+00:06:43,979 --> 00:06:45,430
+Pause the video and try it.
+
+96
+00:06:45,880 --> 00:06:51,389
+The twentieth term is five plus nineteen
+times four, which is eighty one. S equals
+
+97
+00:06:51,389 --> 00:06:54,413
+ten times eighty six, or eight hundred
+sixty.
+
+98
+00:06:55,533 --> 00:06:59,373
+Let's evaluate an arithmetic series
+written in sigma notation.
+
+99
+00:07:00,800 --> 00:07:05,578
+Evaluate the sum from k equals one to
+thirty of four k minus one.
+
+100
+00:07:06,700 --> 00:07:11,836
+Write out the first few terms: three,
+seven, eleven. They go up by four, so this
+
+101
+00:07:11,836 --> 00:07:13,377
+is an arithmetic series.
+
+102
+00:07:14,500 --> 00:07:15,758
+The first term is three.
+
+103
+00:07:16,900 --> 00:07:20,782
+The last term comes from k equals thirty:
+one hundred nineteen.
+
+104
+00:07:21,900 --> 00:07:24,012
+From one to thirty, there are thirty
+terms.
+
+105
+00:07:25,133 --> 00:07:28,248
+The sum is n times the first plus the
+last, over two.
+
+106
+00:07:29,366 --> 00:07:34,391
+Thirty times one twenty two, over two.
+That's fifteen times one twenty two: one
+
+107
+00:07:34,391 --> 00:07:36,300
+thousand eight hundred thirty.
+
+108
+00:07:37,433 --> 00:07:39,801
+The sum is one thousand eight hundred
+thirty.
+
+109
+00:07:40,933 --> 00:07:46,112
+Watch out. The number of terms is the top
+index minus the bottom, plus one. Get the
+
+110
+00:07:46,112 --> 00:07:51,228
+first and last terms by plugging in. And
+the sum is just the number of terms times
+
+111
+00:07:51,228 --> 00:07:53,349
+the average of the first and last.
+
+112
+00:07:54,466 --> 00:07:59,177
+Your turn. Add the whole numbers from one
+to one hundred. Pause the video and try
+
+113
+00:07:59,177 --> 00:07:59,352
+it.
+
+114
+00:08:03,900 --> 00:08:07,996
+One hundred times one hundred one, over
+two. Five thousand fifty.
+
+115
+00:08:09,133 --> 00:08:13,720
+In this lesson, we'll add up a finite
+geometric series with one formula.
+
+116
+00:08:14,866 --> 00:08:21,054
+The sum of the first n terms is S sub n
+equals a sub one times one minus r to the
+
+117
+00:08:21,054 --> 00:08:22,888
+n, all over one minus r.
+
+118
+00:08:23,338 --> 00:08:26,367
+It works for any ratio except r equals
+one.
+
+119
+00:08:27,500 --> 00:08:30,678
+Here's why. Write S, then multiply
+everything by r.
+
+120
+00:08:31,128 --> 00:08:37,432
+Subtract the two lines: almost every term
+cancels, leaving S minus r S equals a one
+
+121
+00:08:37,432 --> 00:08:40,622
+minus a one r to the n. Factor and divide.
+
+122
+00:08:41,766 --> 00:08:44,518
+Add three plus six plus twelve, for eight
+terms.
+
+123
+00:08:44,968 --> 00:08:50,268
+S eight equals three times one minus two
+to the eighth, over one minus two. That's
+
+124
+00:08:50,268 --> 00:08:55,632
+three times negative two fifty five over
+negative one, which is seven hundred sixty
+
+125
+00:08:55,632 --> 00:08:55,955
+five.
+
+126
+00:08:57,100 --> 00:09:02,561
+Find the sum from k equals one to six of
+four times one half to the k minus one.
+
+127
+00:09:03,011 --> 00:09:08,422
+First term four, ratio one half, six
+terms. S equals four times one minus one
+
+128
+00:09:08,422 --> 00:09:13,763
+sixty fourth, over one half, which is
+sixty three over eight, or seven point
+
+129
+00:09:13,763 --> 00:09:14,958
+eight seven five.
+
+130
+00:09:16,100 --> 00:09:20,743
+If you save one dollar on day one and
+double it each day, how much after ten
+
+131
+00:09:20,743 --> 00:09:21,049
+days?
+
+132
+00:09:21,499 --> 00:09:26,704
+S ten equals one times two to the tenth
+minus one, over two minus one, which is
+
+133
+00:09:26,704 --> 00:09:28,944
+one thousand twenty three dollars.
+
+134
+00:09:30,066 --> 00:09:33,672
+Your turn. Find two plus ten plus fifty,
+for five terms.
+
+135
+00:09:34,122 --> 00:09:35,572
+Pause the video and try it.
+
+136
+00:09:36,022 --> 00:09:41,443
+r is five, so S equals two times five to
+the fifth minus one, over four, which is
+
+137
+00:09:41,443 --> 00:09:43,852
+one thousand five hundred sixty two.
+
+138
+00:09:45,000 --> 00:09:49,352
+Here's a worked example of adding up a
+geometric series with the formula.
+
+139
+00:09:50,800 --> 00:09:55,911
+Find the sum of the first ten terms of
+three plus six plus twelve. Then the first
+
+140
+00:09:55,911 --> 00:09:58,309
+six terms of eight plus four plus two.
+
+141
+00:09:59,433 --> 00:10:05,634
+The sum of a finite geometric series is a
+one times one minus r to the n, over one
+
+142
+00:10:05,634 --> 00:10:06,239
+minus r.
+
+143
+00:10:07,367 --> 00:10:11,548
+For part a, the first term is three, the
+ratio is two, and n is ten.
+
+144
+00:10:12,667 --> 00:10:17,759
+Two to the tenth is one thousand twenty
+four. So the top is three times negative
+
+145
+00:10:17,759 --> 00:10:20,624
+one thousand twenty three, over negative
+one.
+
+146
+00:10:21,767 --> 00:10:24,604
+The negatives cancel: three thousand sixty
+nine.
+
+147
+00:10:25,733 --> 00:10:30,320
+For part b, the first term is eight, the
+ratio is one half, and n is six.
+
+148
+00:10:31,467 --> 00:10:37,034
+One half to the sixth is one sixty fourth.
+Eight divided by one half is sixteen,
+
+149
+00:10:37,034 --> 00:10:41,557
+times sixty three sixty fourths. That's
+fifteen point seven five.
+
+150
+00:10:42,700 --> 00:10:46,924
+The sums are three thousand sixty nine,
+and fifteen point seven five.
+
+151
+00:10:48,067 --> 00:10:53,592
+Watch out. In the sum formula the exponent
+is n, not n minus one. Dividing by one
+
+152
+00:10:53,592 --> 00:10:58,845
+half is the same as multiplying by two.
+And for short series, check by adding
+
+153
+00:10:58,845 --> 00:10:59,459
+directly.
+
+154
+00:11:00,600 --> 00:11:05,998
+Your turn. Find the sum two plus six plus
+eighteen plus fifty four plus one sixty
+
+155
+00:11:05,998 --> 00:11:08,131
+two. Pause the video and try it.
+
+156
+00:11:12,667 --> 00:11:17,623
+The ratio is three and there are five
+terms. Two times one minus two forty
+
+157
+00:11:17,623 --> 00:11:21,307
+three, over negative two. That's two
+hundred forty two.
+
+158
+00:11:22,433 --> 00:11:26,934
+In this lesson, we'll add infinitely many
+terms and still get a finite answer.
+
+159
+00:11:28,066 --> 00:11:31,522
+Add one half plus one quarter plus one
+eighth, and keep going.
+
+160
+00:11:31,972 --> 00:11:36,466
+The partial sums are one half, three
+quarters, seven eighths, creeping toward
+
+161
+00:11:36,466 --> 00:11:37,924
+one but never passing it.
+
+162
+00:11:39,066 --> 00:11:44,761
+When the ratio is between negative one and
+one, the sum is S equals a sub one over
+
+163
+00:11:44,761 --> 00:11:45,594
+one minus r.
+
+164
+00:11:46,044 --> 00:11:50,951
+Here, one half over one minus one half
+equals one, just as the picture showed.
+
+165
+00:11:52,100 --> 00:11:57,783
+If the absolute value of r is one or more,
+the terms don't shrink, and the series has
+
+166
+00:11:57,783 --> 00:11:59,588
+no sum. We say it diverges.
+
+167
+00:12:00,038 --> 00:12:02,448
+Two plus four plus eight just keeps
+growing.
+
+168
+00:12:03,566 --> 00:12:08,982
+Repeating decimals are infinite geometric
+series. Zero point three three three is
+
+169
+00:12:08,982 --> 00:12:12,057
+three tenths plus three hundredths, and so
+on.
+
+170
+00:12:12,507 --> 00:12:17,681
+S equals three tenths over one minus one
+tenth, which is three tenths over nine
+
+171
+00:12:17,681 --> 00:12:19,056
+tenths, or one third.
+
+172
+00:12:20,200 --> 00:12:25,021
+A ball dropped from ten feet bounces back
+to sixty percent of its height each time.
+
+173
+00:12:25,471 --> 00:12:30,773
+The down distances total ten over one
+minus point six, which is twenty five. The
+
+174
+00:12:30,773 --> 00:12:36,207
+up distances total six over point four,
+which is fifteen. So it travels forty feet
+
+175
+00:12:36,207 --> 00:12:36,671
+in all.
+
+176
+00:12:37,800 --> 00:12:42,045
+Your turn. Find the sum of twelve plus
+four plus four thirds, and so on.
+
+177
+00:12:42,495 --> 00:12:43,946
+Pause the video and try it.
+
+178
+00:12:44,396 --> 00:12:48,854
+r is one third, so S equals twelve over
+two thirds, which is eighteen.
+
+179
+00:12:50,000 --> 00:12:54,662
+Let's decide whether an infinite series
+has a sum, and use one to convert a
+
+180
+00:12:54,662 --> 00:12:55,781
+repeating decimal.
+
+181
+00:12:57,200 --> 00:13:02,685
+Find the sum, if it exists, of twelve plus
+four plus four thirds and so on. Then of
+
+182
+00:13:02,685 --> 00:13:08,235
+two plus three plus four point five and so
+on. Finally, we'll write zero point seven
+
+183
+00:13:08,235 --> 00:13:10,085
+two repeating as a fraction.
+
+184
+00:13:11,233 --> 00:13:16,886
+For part a, the ratio is four over twelve,
+one third. Its size is less than one, so
+
+185
+00:13:16,886 --> 00:13:18,316
+the series converges.
+
+186
+00:13:19,433 --> 00:13:23,273
+The sum is a one over one minus r: twelve
+over two thirds.
+
+187
+00:13:24,400 --> 00:13:26,405
+Twelve times three halves is eighteen.
+
+188
+00:13:27,533 --> 00:13:32,686
+For part b, the ratio is one point five.
+That's bigger than one, so the terms keep
+
+189
+00:13:32,686 --> 00:13:34,445
+growing and there is no sum.
+
+190
+00:13:35,567 --> 00:13:41,132
+Now a bonus. Zero point seven two
+repeating is zero point seven two, plus
+
+191
+00:13:41,132 --> 00:13:46,468
+zero point zero zero seven two, and so on.
+The ratio is one hundredth.
+
+192
+00:13:47,600 --> 00:13:53,305
+Use the same formula: zero point seven two
+over zero point nine nine. That's seventy
+
+193
+00:13:53,305 --> 00:13:56,837
+two ninety ninths, which reduces to eight
+elevenths.
+
+194
+00:13:57,967 --> 00:14:03,045
+The first series adds to eighteen, the
+second has no sum, and zero point seven
+
+195
+00:14:03,045 --> 00:14:05,455
+two repeating equals eight elevenths.
+
+196
+00:14:06,600 --> 00:14:12,024
+Watch out. Always test whether the size of
+r is less than one before using the
+
+197
+00:14:12,024 --> 00:14:17,656
+formula. The sum is the first term over
+one minus r. And if r is one or bigger in
+
+198
+00:14:17,656 --> 00:14:19,464
+size, the series diverges.
+
+199
+00:14:20,600 --> 00:14:25,960
+Your turn. Find the sum of ten plus five
+plus two point five and so on. Pause the
+
+200
+00:14:25,960 --> 00:14:27,085
+video and try it.
+
+201
+00:14:31,633 --> 00:14:34,855
+The ratio is one half. Ten over one half
+is twenty.
+
+202
+00:14:35,000 --> 00:14:36,000
+Next up: Putting it together. If this
+helped, subscribe to School STEM,
+
+203
+00:14:36,000 --> 00:14:41,056
+Let's finish Unit Nine by using sequences
+and series to compare two job offers.
+
+204
+00:14:42,500 --> 00:14:46,792
+Offer A pays forty thousand dollars the
+first year, with a two thousand dollar
+
+205
+00:14:46,792 --> 00:14:51,029
+raise every year. Offer B pays thirty six
+thousand the first year, with a six
+
+206
+00:14:51,029 --> 00:14:55,432
+percent raise every year. Find the salary
+in year ten for each, the total earned
+
+207
+00:14:55,432 --> 00:14:59,119
+over ten years for each, and decide which
+is better over ten years.
+
+208
+00:15:00,267 --> 00:15:03,552
+Offer A adds the same amount each year, so
+it's arithmetic.
+
+209
+00:15:04,700 --> 00:15:09,628
+Offer B multiplies by one point zero six
+each year, so it's geometric.
+
+210
+00:15:10,767 --> 00:15:15,903
+In year ten, offer A pays forty thousand
+plus nine raises of two thousand: fifty
+
+211
+00:15:15,903 --> 00:15:17,380
+eight thousand dollars.
+
+212
+00:15:18,500 --> 00:15:24,129
+Offer B pays thirty six thousand times one
+point zero six to the ninth, about sixty
+
+213
+00:15:24,129 --> 00:15:28,335
+thousand eight hundred twenty one dollars.
+B has pulled ahead.
+
+214
+00:15:29,467 --> 00:15:34,439
+Now the totals. For A, ten times the first
+plus the last, over two: four hundred
+
+215
+00:15:34,439 --> 00:15:35,931
+ninety thousand dollars.
+
+216
+00:15:37,067 --> 00:15:42,508
+For B, use the geometric series formula.
+One point zero six to the tenth is about
+
+217
+00:15:42,508 --> 00:15:47,816
+one point seven nine one. The total is
+about four hundred seventy four thousand
+
+218
+00:15:47,816 --> 00:15:49,227
+five hundred dollars.
+
+219
+00:15:50,367 --> 00:15:55,735
+Over ten years, offer A pays about fifteen
+thousand five hundred dollars more, even
+
+220
+00:15:55,735 --> 00:15:58,516
+though B has the higher salary by year
+ten.
+
+221
+00:15:59,633 --> 00:16:04,702
+Offer A earns more over ten years: four
+hundred ninety thousand against about four
+
+222
+00:16:04,702 --> 00:16:09,400
+hundred seventy four thousand five
+hundred. But B's salary is already higher
+
+223
+00:16:09,400 --> 00:16:12,305
+in year ten, so over a longer time B would
+win.
+
+224
+00:16:13,433 --> 00:16:18,688
+Watch out. Adding the same amount each
+year is arithmetic. Multiplying by the
+
+225
+00:16:18,688 --> 00:16:23,875
+same factor is geometric. Year ten has
+only nine raises. And a higher salary
+
+226
+00:16:23,875 --> 00:16:26,468
+later doesn't mean a higher total yet.
+
+227
+00:16:27,600 --> 00:16:32,723
+Your turn. Offer C pays thirty thousand
+dollars with a three thousand dollar raise
+
+228
+00:16:32,723 --> 00:16:37,221
+each year. What's the total over five
+years? Pause the video and try it.
+
+229
+00:16:41,767 --> 00:16:47,019
+Year five pays forty two thousand. Five
+times seventy two thousand, over two, is
+
+230
+00:16:47,019 --> 00:16:49,383
+one hundred eighty thousand dollars.
+
+231
+00:16:50,500 --> 00:16:56,079
+That completes this unit. Next up: Algebra
+II, Unit 10: Trigonometric Functions. If
+
+232
+00:16:56,079 --> 00:17:01,322
+this helped, subscribe to School STEM,
+Explained, and turn on notifications so
+
+233
+00:17:01,322 --> 00:17:02,532
+you don't miss it.
+

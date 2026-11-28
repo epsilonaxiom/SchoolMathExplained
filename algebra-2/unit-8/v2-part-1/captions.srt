@@ -1,0 +1,780 @@
+1
+00:00:00,000 --> 00:00:05,499
+Welcome to Unit Eight of Algebra Two:
+exponential and logarithmic functions. We
+
+2
+00:00:05,499 --> 00:00:08,213
+start by revisiting exponential models.
+
+3
+00:00:09,333 --> 00:00:15,091
+y equals a times b to the x grows when b
+is greater than one, and decays when b is
+
+4
+00:00:15,091 --> 00:00:16,565
+between zero and one.
+
+5
+00:00:17,015 --> 00:00:22,660
+b equals one point zero six means six
+percent growth. b equals zero point nine
+
+6
+00:00:22,660 --> 00:00:24,397
+means ten percent decay.
+
+7
+00:00:25,533 --> 00:00:30,504
+y equals two to the x has a horizontal
+asymptote at y equals zero.
+
+8
+00:00:30,954 --> 00:00:36,454
+y equals two to the x minus one, plus
+three, is shifted right one and up three,
+
+9
+00:00:36,454 --> 00:00:38,890
+so its asymptote is y equals three.
+
+10
+00:00:40,033 --> 00:00:44,449
+Write an exponential through zero comma
+five and two comma forty-five.
+
+11
+00:00:44,899 --> 00:00:50,886
+At x equals zero, a equals five. Then five
+times b squared equals forty-five, so b
+
+12
+00:00:50,886 --> 00:00:56,142
+squared is nine, and b equals three. y
+equals five times three to the x.
+
+13
+00:00:57,267 --> 00:01:02,223
+Rates can be restated for different
+periods. Twelve percent per year is about
+
+14
+00:01:02,223 --> 00:01:04,733
+zero point nine five percent per month.
+
+15
+00:01:05,183 --> 00:01:10,588
+That's because one point one two to the
+one twelfth is about one point zero zero
+
+16
+00:01:10,588 --> 00:01:11,263
+nine five.
+
+17
+00:01:12,400 --> 00:01:17,836
+Exponential growth always overtakes linear
+growth eventually, no matter how slow the
+
+18
+00:01:17,836 --> 00:01:18,160
+base.
+
+19
+00:01:19,300 --> 00:01:24,275
+Your turn. Write an exponential through
+zero comma two hundred and one comma one
+
+20
+00:01:24,275 --> 00:01:25,145
+hundred fifty.
+
+21
+00:01:25,595 --> 00:01:27,046
+Pause the video and try it.
+
+22
+00:01:27,496 --> 00:01:33,138
+a is two hundred, and b is one fifty over
+two hundred, which is zero point seven
+
+23
+00:01:33,138 --> 00:01:38,498
+five. y equals two hundred times zero
+point seven five to the x: twenty-five
+
+24
+00:01:38,498 --> 00:01:39,485
+percent decay.
+
+25
+00:01:40,633 --> 00:01:45,625
+Let's build an exponential decay model for
+a car that loses value every year.
+
+26
+00:01:47,066 --> 00:01:52,062
+A twenty four thousand dollar car loses
+fifteen percent of its value each year.
+
+27
+00:01:52,062 --> 00:01:57,310
+Write a model, find its value after three
+years, and find when it's worth less than
+
+28
+00:01:57,310 --> 00:01:57,626
+half.
+
+29
+00:01:58,766 --> 00:02:03,759
+Losing fifteen percent means keeping
+eighty five percent. So the decay factor
+
+30
+00:02:03,759 --> 00:02:05,380
+is zero point eight five.
+
+31
+00:02:06,500 --> 00:02:11,788
+The model is the starting value times the
+factor to the t: twenty four thousand
+
+32
+00:02:11,788 --> 00:02:14,265
+times zero point eight five to the t.
+
+33
+00:02:15,400 --> 00:02:20,669
+For three years, zero point eight five
+cubed is about zero point six one four.
+
+34
+00:02:21,800 --> 00:02:26,031
+So the car is worth about fourteen
+thousand, seven hundred thirty nine
+
+35
+00:02:26,031 --> 00:02:26,514
+dollars.
+
+36
+00:02:27,633 --> 00:02:33,216
+For part c, we need the factor below one
+half. After four years it's zero point
+
+37
+00:02:33,216 --> 00:02:36,892
+five two two. After five, zero point four
+four four.
+
+38
+00:02:38,033 --> 00:02:41,361
+So the car drops below half its value
+during the fifth year.
+
+39
+00:02:42,500 --> 00:02:47,368
+The model is twenty four thousand times
+zero point eight five to the t. After
+
+40
+00:02:47,368 --> 00:02:52,110
+three years the car is worth about
+fourteen thousand seven hundred dollars,
+
+41
+00:02:52,110 --> 00:02:54,702
+and it falls below half during year five.
+
+42
+00:02:55,833 --> 00:03:00,867
+Watch out. The decay factor is one minus
+the rate. A fifteen percent loss means
+
+43
+00:03:00,867 --> 00:03:06,092
+multiplying by zero point eight five, not
+zero point one five. And the dollar loss
+
+44
+00:03:06,092 --> 00:03:10,553
+gets smaller every year, because it's a
+percentage of a smaller value.
+
+45
+00:03:11,700 --> 00:03:16,685
+Your turn. Five hundred bacteria double
+every hour. How many are there after six
+
+46
+00:03:16,685 --> 00:03:18,804
+hours? Pause the video and try it.
+
+47
+00:03:23,333 --> 00:03:28,546
+Five hundred times two to the sixth. Two
+to the sixth is sixty four, so thirty two
+
+48
+00:03:28,546 --> 00:03:29,690
+thousand bacteria.
+
+49
+00:03:30,833 --> 00:03:35,601
+There's a special number that shows up
+whenever growth is continuous. It's called
+
+50
+00:03:35,601 --> 00:03:35,718
+e.
+
+51
+00:03:36,866 --> 00:03:42,079
+Invest one dollar at one hundred percent
+interest for a year. Compounded once, you
+
+52
+00:03:42,079 --> 00:03:43,096
+get two dollars.
+
+53
+00:03:43,546 --> 00:03:48,447
+Compounded monthly, about two dollars
+sixty-one. Daily, about two dollars
+
+54
+00:03:48,447 --> 00:03:49,924
+seventy-one forty-six.
+
+55
+00:03:51,066 --> 00:03:56,325
+As you compound more and more often, the
+amount approaches a limit, about two point
+
+56
+00:03:56,325 --> 00:03:57,338
+seven one eight.
+
+57
+00:03:57,788 --> 00:04:03,246
+That number is e, the value of one plus
+one over n, to the n, as n grows without
+
+58
+00:04:03,246 --> 00:04:03,655
+bound.
+
+59
+00:04:04,800 --> 00:04:08,917
+For continuous compounding, A equals P
+times e to the r t.
+
+60
+00:04:09,367 --> 00:04:14,334
+One thousand dollars at five percent for
+ten years: one thousand times e to the
+
+61
+00:04:14,334 --> 00:04:18,860
+point five, which is about one thousand
+six hundred forty-eight dollars.
+
+62
+00:04:20,000 --> 00:04:25,274
+With annual compounding, it would be one
+thousand times one point zero five to the
+
+63
+00:04:25,274 --> 00:04:28,490
+tenth: about one thousand six hundred
+twenty-nine.
+
+64
+00:04:28,940 --> 00:04:31,842
+Continuous compounding always gives a
+little more.
+
+65
+00:04:32,966 --> 00:04:37,884
+The graph of y equals e to the x looks
+like two to the x and three to the x,
+
+66
+00:04:37,884 --> 00:04:40,796
+passing through zero comma one, between
+them.
+
+67
+00:04:41,246 --> 00:04:46,323
+Its slope at zero is exactly one, which
+makes it the natural choice in calculus.
+
+68
+00:04:47,466 --> 00:04:52,315
+Your turn. Find the value of five hundred
+dollars at four percent compounded
+
+69
+00:04:52,315 --> 00:04:54,101
+continuously for five years.
+
+70
+00:04:54,551 --> 00:04:56,002
+Pause the video and try it.
+
+71
+00:04:56,452 --> 00:05:01,472
+Five hundred times e to the point two,
+about six hundred ten dollars and seventy
+
+72
+00:05:01,472 --> 00:05:01,849
+cents.
+
+73
+00:05:02,966 --> 00:05:06,721
+Here's a worked example of continuous
+growth using the number e.
+
+74
+00:05:08,166 --> 00:05:13,556
+Two thousand dollars is invested at five
+percent for ten years. Compare continuous
+
+75
+00:05:13,556 --> 00:05:16,251
+compounding with compounding once a year.
+
+76
+00:05:17,399 --> 00:05:21,282
+For continuous compounding, use A equals P
+e to the r t.
+
+77
+00:05:22,399 --> 00:05:28,238
+Plug in two thousand, zero point zero
+five, and ten. The exponent is zero point
+
+78
+00:05:28,238 --> 00:05:28,607
+five.
+
+79
+00:05:29,733 --> 00:05:34,984
+e to the zero point five is about one
+point six four nine. So A is about three
+
+80
+00:05:34,984 --> 00:05:39,226
+thousand two hundred ninety seven dollars
+and forty four cents.
+
+81
+00:05:40,366 --> 00:05:45,443
+For yearly compounding, it's two thousand
+times one point zero five to the tenth.
+
+82
+00:05:46,566 --> 00:05:50,817
+That's about three thousand two hundred
+fifty seven dollars and seventy nine
+
+83
+00:05:50,817 --> 00:05:51,153
+cents.
+
+84
+00:05:52,299 --> 00:05:57,270
+Continuous compounding earns about thirty
+nine dollars and sixty five cents more.
+
+85
+00:05:58,399 --> 00:06:03,510
+Continuous compounding gives about three
+thousand two hundred ninety seven dollars,
+
+86
+00:06:03,510 --> 00:06:06,527
+about forty dollars more than yearly
+compounding.
+
+87
+00:06:07,666 --> 00:06:12,998
+Watch out. Write the rate as a decimal.
+Multiply r times t first, then use the e
+
+88
+00:06:12,998 --> 00:06:18,330
+to the x key. And remember e is a number,
+about two point seven one eight, not a
+
+89
+00:06:18,330 --> 00:06:18,930
+variable.
+
+90
+00:06:20,066 --> 00:06:25,381
+Your turn. One thousand dollars at four
+percent, compounded continuously for five
+
+91
+00:06:25,381 --> 00:06:28,727
+years. Find the amount. Pause the video
+and try it.
+
+92
+00:06:33,266 --> 00:06:38,539
+The exponent is zero point two. One
+thousand times e to the zero point two is
+
+93
+00:06:38,539 --> 00:06:43,058
+about one thousand two hundred twenty one
+dollars and forty cents.
+
+94
+00:06:44,200 --> 00:06:47,976
+How do you solve two to the x equals
+eight? You need a logarithm.
+
+95
+00:06:49,100 --> 00:06:52,385
+log base b of x asks: what power of b
+gives x?
+
+96
+00:06:52,835 --> 00:06:55,993
+log base two of eight is three, because
+two cubed is eight.
+
+97
+00:06:57,133 --> 00:07:00,845
+Every log statement is an exponential
+statement in disguise.
+
+98
+00:07:01,295 --> 00:07:07,659
+log base b of x equals y means b to the y
+equals x. log base five of twenty-five
+
+99
+00:07:07,659 --> 00:07:11,557
+equals two means five squared equals
+twenty-five.
+
+100
+00:07:12,700 --> 00:07:17,336
+Evaluate log base three of one
+eighty-first. Three to what power is one
+
+101
+00:07:17,336 --> 00:07:19,164
+eighty-first? Negative four.
+
+102
+00:07:19,614 --> 00:07:23,795
+log base ten of one is zero, because any
+base to the zero is one.
+
+103
+00:07:24,933 --> 00:07:30,754
+log with no base means base ten, the
+common log. ln means base e, the natural
+
+104
+00:07:30,754 --> 00:07:31,056
+log.
+
+105
+00:07:31,506 --> 00:07:35,026
+log of one thousand is three, and ln of e
+squared is two.
+
+106
+00:07:36,167 --> 00:07:42,387
+Logs and exponentials are inverses. b to
+the log base b of x is x, and log base b
+
+107
+00:07:42,387 --> 00:07:43,847
+of b to the x is x.
+
+108
+00:07:44,297 --> 00:07:47,497
+So their graphs are reflections across y
+equals x.
+
+109
+00:07:48,633 --> 00:07:53,753
+Your turn. Evaluate log base four of
+sixty-four, and log base two of one half.
+
+110
+00:07:54,203 --> 00:07:55,654
+Pause the video and try it.
+
+111
+00:07:56,104 --> 00:08:01,521
+Four cubed is sixty-four, so three. Two to
+the negative one is one half, so negative
+
+112
+00:08:01,521 --> 00:08:01,779
+one.
+
+113
+00:08:02,900 --> 00:08:07,188
+Let's evaluate logarithms by asking one
+question: what exponent?
+
+114
+00:08:08,633 --> 00:08:14,616
+Evaluate log base two of thirty two, log
+base three of one ninth, and log of zero
+
+115
+00:08:14,616 --> 00:08:19,343
+point zero zero one. Then solve log base
+four of x equals three.
+
+116
+00:08:20,467 --> 00:08:26,419
+A logarithm is an exponent. Log base b of
+a equals c means b to the c equals a.
+
+117
+00:08:27,567 --> 00:08:31,727
+Two to what power is thirty two? Two to
+the fifth. So the answer is five.
+
+118
+00:08:32,867 --> 00:08:37,539
+Three to what power is one ninth? Three to
+the negative two. So the answer is
+
+119
+00:08:37,539 --> 00:08:38,328
+negative two.
+
+120
+00:08:39,467 --> 00:08:45,315
+No base written means base ten. Ten to the
+negative three is zero point zero zero
+
+121
+00:08:45,315 --> 00:08:46,976
+one. So negative three.
+
+122
+00:08:48,100 --> 00:08:52,303
+For part d, rewrite in exponential form: x
+equals four cubed.
+
+123
+00:08:53,433 --> 00:08:54,969
+Four cubed is sixty four.
+
+124
+00:08:56,100 --> 00:09:01,071
+The answers are five, negative two,
+negative three, and x equals sixty four.
+
+125
+00:09:02,200 --> 00:09:07,279
+Watch out. Always ask: the base to what
+power gives this number? A logarithm's
+
+126
+00:09:07,279 --> 00:09:12,423
+answer can be negative, but its input
+can't be. And log means base ten, while l
+
+127
+00:09:12,423 --> 00:09:13,400
+n means base e.
+
+128
+00:09:14,533 --> 00:09:19,184
+Your turn. Evaluate log base two of one
+eighth. Pause the video and try it.
+
+129
+00:09:23,733 --> 00:09:28,043
+Two to the negative three is one eighth.
+So the answer is negative three.
+
+130
+00:09:29,166 --> 00:09:33,950
+Logarithms turn multiplication into
+addition. In this lesson, we'll see the
+
+131
+00:09:33,950 --> 00:09:35,609
+rules that make that work.
+
+132
+00:09:36,733 --> 00:09:40,935
+Product rule: log of m times n equals log
+m plus log n.
+
+133
+00:09:41,385 --> 00:09:44,308
+That's because exponents add when you
+multiply powers.
+
+134
+00:09:45,433 --> 00:09:49,657
+Quotient rule: log of m over n equals log
+m minus log n.
+
+135
+00:09:50,799 --> 00:09:54,554
+Power rule: log of m to the k equals k
+times log m.
+
+136
+00:09:55,004 --> 00:09:59,249
+log base two of eight to the fifth is five
+times three, which is fifteen.
+
+137
+00:10:00,366 --> 00:10:05,913
+Expand log of x squared y over z: two log
+x plus log y minus log z.
+
+138
+00:10:06,363 --> 00:10:11,568
+Condense three ln x minus ln four: that's
+ln of x cubed over four.
+
+139
+00:10:12,699 --> 00:10:19,444
+Calculators only have log and ln. Change
+of base: log base b of x equals log x over
+
+140
+00:10:19,444 --> 00:10:19,931
+log b.
+
+141
+00:10:20,381 --> 00:10:25,423
+log base three of twenty is log twenty
+over log three, about two point seven
+
+142
+00:10:25,423 --> 00:10:25,821
+three.
+
+143
+00:10:26,966 --> 00:10:31,531
+Your turn. Condense two log base three of
+x plus log base three of five.
+
+144
+00:10:31,981 --> 00:10:33,432
+Pause the video and try it.
+
+145
+00:10:33,882 --> 00:10:35,866
+log base three of five x squared.
+
+146
+00:10:37,000 --> 00:10:41,608
+Here's a worked example of expanding one
+logarithm and condensing another.
+
+147
+00:10:43,033 --> 00:10:49,122
+Expand log base two of eight x cubed over
+y. Then condense and evaluate two log five
+
+148
+00:10:49,122 --> 00:10:50,137
+plus log four.
+
+149
+00:10:51,267 --> 00:10:54,211
+A quotient inside becomes a subtraction
+outside.
+
+150
+00:10:55,333 --> 00:10:58,171
+A product inside becomes an addition
+outside.
+
+151
+00:10:59,300 --> 00:11:04,259
+Log base two of eight is three. And the
+exponent three comes down in front by the
+
+152
+00:11:04,259 --> 00:11:04,932
+power rule.
+
+153
+00:11:06,067 --> 00:11:11,080
+For part b, go backwards. The two in front
+becomes an exponent: log twenty five.
+
+154
+00:11:12,200 --> 00:11:15,912
+Adding logs means multiplying inside: log
+of one hundred.
+
+155
+00:11:17,033 --> 00:11:19,785
+Ten squared is one hundred, so the value
+is two.
+
+156
+00:11:20,933 --> 00:11:26,864
+The expanded form is three plus three log
+base two of x, minus log base two of y.
+
+157
+00:11:26,864 --> 00:11:29,573
+And the second expression equals two.
+
+158
+00:11:30,700 --> 00:11:35,903
+Watch out. Products become sums, quotients
+become differences, and powers come down
+
+159
+00:11:35,903 --> 00:11:41,105
+in front. The log of a sum does not split
+up. And always evaluate a log when it's a
+
+160
+00:11:41,105 --> 00:11:41,857
+nice number.
+
+161
+00:11:42,000 --> 00:11:48,472
+Your turn. Condense and evaluate log base
+three of fifty four minus log base three
+
+162
+00:11:48,472 --> 00:11:50,808
+of two. Pause the video and try it.
+
+163
+00:11:55,333 --> 00:12:00,074
+Subtracting means dividing inside: log
+base three of twenty seven, which is
+
+164
+00:12:00,074 --> 00:12:00,453
+three.
+
+165
+00:12:01,600 --> 00:12:06,841
+Next up: Solving Exponential Equations. If
+this helped, subscribe to School STEM,
+
+166
+00:12:06,841 --> 00:12:07,488
+Explained.
+
