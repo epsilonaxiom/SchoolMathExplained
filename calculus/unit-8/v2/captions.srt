@@ -1,0 +1,1355 @@
+1
+00:00:00,000 --> 00:00:04,224
+In this lesson, we'll find the average
+height of a function over an interval.
+
+2
+00:00:05,367 --> 00:00:11,272
+The average value of f on a to b is one
+over b minus a, times the integral from a
+
+3
+00:00:11,272 --> 00:00:12,001
+to b of f.
+
+4
+00:00:12,451 --> 00:00:15,929
+Total accumulation divided by the length
+of the interval.
+
+5
+00:00:17,067 --> 00:00:19,947
+Find the average of x squared on zero to
+three.
+
+6
+00:00:20,397 --> 00:00:24,855
+One third times the integral, which is
+nine. So the average value is three.
+
+7
+00:00:26,000 --> 00:00:30,586
+Geometrically, it's the height of the
+rectangle with the same width and the same
+
+8
+00:00:30,586 --> 00:00:32,592
+area as the region under the curve.
+
+9
+00:00:33,042 --> 00:00:36,157
+The extra area above that height fills the
+gap below it.
+
+10
+00:00:37,300 --> 00:00:42,185
+If f is continuous, some c in the interval
+has f of c equal to the average.
+
+11
+00:00:42,635 --> 00:00:47,905
+For x squared on zero to three, c squared
+equals three, so c equals root three.
+
+12
+00:00:49,033 --> 00:00:54,812
+The temperature is T of t equals sixty
+plus ten sine of pi t over twelve, for t
+
+13
+00:00:54,812 --> 00:00:56,713
+from zero to twelve hours.
+
+14
+00:00:57,163 --> 00:01:03,026
+The average is sixty plus ten over twelve
+times twenty four over pi, about sixty six
+
+15
+00:01:03,026 --> 00:01:04,353
+point four degrees.
+
+16
+00:01:05,500 --> 00:01:09,553
+Your turn. Find the average value of sine
+x on zero to pi.
+
+17
+00:01:10,003 --> 00:01:11,454
+Pause the video and try it.
+
+18
+00:01:11,904 --> 00:01:16,171
+One over pi times two, which is two over
+pi, about point six four.
+
+19
+00:01:17,300 --> 00:01:21,576
+Let's find the average value of a
+function, and the point where the function
+
+20
+00:01:21,576 --> 00:01:23,039
+actually takes that value.
+
+21
+00:01:24,467 --> 00:01:29,759
+Find the average value of f of x equals
+three x squared minus two x on the
+
+22
+00:01:29,759 --> 00:01:35,624
+interval from one to four. Then find the
+value c where f of c equals that average.
+
+23
+00:01:36,767 --> 00:01:40,948
+The average value is the integral divided
+by the width of the interval.
+
+24
+00:01:42,067 --> 00:01:45,928
+Integrate: the antiderivative is x cubed
+minus x squared.
+
+25
+00:01:47,067 --> 00:01:52,285
+At four we get sixty four minus sixteen:
+forty eight. At one we get zero. So the
+
+26
+00:01:52,285 --> 00:01:53,851
+integral is forty eight.
+
+27
+00:01:55,000 --> 00:01:58,904
+Divide by the width, which is three. The
+average value is sixteen.
+
+28
+00:02:00,033 --> 00:02:05,469
+Now find where the function equals
+sixteen. Three c squared minus two c minus
+
+29
+00:02:05,469 --> 00:02:06,881
+sixteen equals zero.
+
+30
+00:02:08,000 --> 00:02:14,039
+It factors as three c minus eight, times c
+plus two. Only c equals eight thirds lies
+
+31
+00:02:14,039 --> 00:02:15,189
+in the interval.
+
+32
+00:02:16,333 --> 00:02:21,042
+The average value is sixteen, and the
+function takes that value at c equals
+
+33
+00:02:21,042 --> 00:02:21,859
+eight thirds.
+
+34
+00:02:23,000 --> 00:02:28,548
+Watch out. Divide by the width, b minus a,
+not by b. The average value is a height,
+
+35
+00:02:28,548 --> 00:02:33,227
+not an area. And for a continuous
+function, the Mean Value Theorem for
+
+36
+00:02:33,227 --> 00:02:36,035
+Integrals guarantees that such a c exists.
+
+37
+00:02:37,167 --> 00:02:42,955
+Your turn. Find the average value of sine
+x from zero to pi. Pause the video and try
+
+38
+00:02:42,955 --> 00:02:43,161
+it.
+
+39
+00:02:47,700 --> 00:02:53,886
+The integral of sine from zero to pi is
+two. Divide by pi: two over pi, about zero
+
+40
+00:02:53,886 --> 00:02:55,017
+point six four.
+
+41
+00:02:56,166 --> 00:03:01,009
+In this lesson, we'll use integrals to
+track motion and other accumulated change.
+
+42
+00:03:02,133 --> 00:03:07,253
+The integral of velocity from a to b gives
+displacement, the net change in position.
+
+43
+00:03:07,703 --> 00:03:09,217
+Movement backward subtracts.
+
+44
+00:03:10,366 --> 00:03:15,109
+The integral of speed, the absolute value
+of velocity, gives total distance
+
+45
+00:03:15,109 --> 00:03:15,678
+traveled.
+
+46
+00:03:16,128 --> 00:03:21,551
+For v of t equals t squared minus four on
+zero to three, displacement is negative
+
+47
+00:03:21,551 --> 00:03:26,774
+three, but distance is sixteen thirds plus
+seven thirds, which is twenty three
+
+48
+00:03:26,774 --> 00:03:27,243
+thirds.
+
+49
+00:03:28,366 --> 00:03:33,187
+Position at time t is the starting
+position plus the integral of velocity.
+
+50
+00:03:33,637 --> 00:03:39,434
+If s of zero is five and v equals two t,
+then s of three is five plus nine, which
+
+51
+00:03:39,434 --> 00:03:40,293
+is fourteen.
+
+52
+00:03:41,433 --> 00:03:45,996
+In general, the value at the end equals
+the value at the start plus the integral
+
+53
+00:03:45,996 --> 00:03:46,681
+of the rate.
+
+54
+00:03:47,131 --> 00:03:48,624
+That's the net change theorem.
+
+55
+00:03:49,766 --> 00:03:55,575
+Water flows in at R of t and out at D of t
+gallons per hour. The amount after six
+
+56
+00:03:55,575 --> 00:03:59,878
+hours is the starting amount plus the
+integral of R minus D.
+
+57
+00:04:00,328 --> 00:04:03,549
+The amount is increasing whenever R is
+greater than D.
+
+58
+00:04:04,699 --> 00:04:10,749
+Your turn. A particle has v of t equals
+three t squared, and s of zero equals two.
+
+59
+00:04:10,749 --> 00:04:11,782
+Find s of two.
+
+60
+00:04:12,232 --> 00:04:13,683
+Pause the video and try it.
+
+61
+00:04:14,133 --> 00:04:19,485
+Two plus the integral of three t squared
+from zero to two, which is two plus eight:
+
+62
+00:04:19,485 --> 00:04:19,743
+ten.
+
+63
+00:04:20,866 --> 00:04:25,581
+Here's a worked example that separates
+displacement from total distance traveled.
+
+64
+00:04:26,999 --> 00:04:31,770
+A particle moves along a line with
+velocity t squared minus four t plus
+
+65
+00:04:31,770 --> 00:04:37,212
+three, from t equals zero to four. Find
+the displacement. Find the total distance
+
+66
+00:04:37,212 --> 00:04:42,722
+traveled. And if the starting position is
+two, find the position at t equals four.
+
+67
+00:04:43,866 --> 00:04:49,545
+Displacement is the integral of velocity.
+The antiderivative at four is sixty four
+
+68
+00:04:49,545 --> 00:04:53,701
+thirds minus thirty two plus twelve: four
+thirds of a meter.
+
+69
+00:04:54,833 --> 00:05:00,283
+For distance, we need where the particle
+turns around. The velocity factors, with
+
+70
+00:05:00,283 --> 00:05:04,859
+zeros at one and three. It's positive,
+then negative, then positive.
+
+71
+00:05:05,999 --> 00:05:10,806
+Integrate each piece separately. We get
+four thirds, negative four thirds, and
+
+72
+00:05:10,806 --> 00:05:11,546
+four thirds.
+
+73
+00:05:12,666 --> 00:05:16,079
+Total distance adds the absolute values:
+four meters.
+
+74
+00:05:17,199 --> 00:05:21,952
+The final position is the starting
+position plus the displacement: two plus
+
+75
+00:05:21,952 --> 00:05:23,599
+four thirds is ten thirds.
+
+76
+00:05:24,733 --> 00:05:29,450
+The displacement is four thirds of a
+meter, the total distance is four meters,
+
+77
+00:05:29,450 --> 00:05:31,687
+and the final position is ten thirds.
+
+78
+00:05:32,833 --> 00:05:38,393
+Watch out. Displacement integrates the
+velocity. Distance integrates the absolute
+
+79
+00:05:38,393 --> 00:05:43,885
+value of velocity, so split at the zeros.
+And final position is initial position
+
+80
+00:05:43,885 --> 00:05:45,121
+plus displacement.
+
+81
+00:05:46,266 --> 00:05:52,002
+Your turn. Water flows into a tank at six
+t liters per minute. How much enters from
+
+82
+00:05:52,002 --> 00:05:56,079
+t equals one to t equals three? Pause the
+video and try it.
+
+83
+00:06:00,599 --> 00:06:05,917
+Integrate six t from one to three. Three t
+squared gives twenty seven minus three:
+
+84
+00:06:05,917 --> 00:06:07,149
+twenty four liters.
+
+85
+00:06:08,266 --> 00:06:12,533
+In this lesson, we'll find the area of a
+region trapped between two curves.
+
+86
+00:06:13,666 --> 00:06:19,542
+The area between f on top and g on the
+bottom, from a to b, is the integral of f
+
+87
+00:06:19,542 --> 00:06:20,130
+minus g.
+
+88
+00:06:20,580 --> 00:06:23,481
+Each thin rectangle has height top minus
+bottom.
+
+89
+00:06:24,599 --> 00:06:28,802
+Often the limits are where the curves
+intersect. Set them equal and solve.
+
+90
+00:06:29,252 --> 00:06:34,927
+For y equals x and y equals x squared: x
+equals x squared at zero and one.
+
+91
+00:06:36,066 --> 00:06:38,583
+On zero to one, x is above x squared.
+
+92
+00:06:39,033 --> 00:06:43,971
+The area is the integral of x minus x
+squared, which is one half minus one
+
+93
+00:06:43,971 --> 00:06:45,305
+third, or one sixth.
+
+94
+00:06:46,433 --> 00:06:51,361
+If the curves cross, split the integral at
+each crossing so that you always subtract
+
+95
+00:06:51,361 --> 00:06:52,299
+bottom from top.
+
+96
+00:06:52,749 --> 00:06:55,416
+Or integrate the absolute value of the
+difference.
+
+97
+00:06:56,566 --> 00:07:01,537
+Sometimes it's easier to integrate with
+respect to y, using right minus left.
+
+98
+00:07:01,987 --> 00:07:07,838
+Between x equals y squared and x equals y
+plus two: they meet at y equals negative
+
+99
+00:07:07,838 --> 00:07:13,690
+one and two. The area is the integral of y
+plus two minus y squared, which is nine
+
+100
+00:07:13,690 --> 00:07:14,189
+halves.
+
+101
+00:07:15,333 --> 00:07:20,837
+Your turn. Find the area between y equals
+four minus x squared and the x axis.
+
+102
+00:07:21,287 --> 00:07:22,737
+Pause the video and try it.
+
+103
+00:07:23,187 --> 00:07:28,414
+From negative two to two, the integral of
+four minus x squared is thirty two thirds.
+
+104
+00:07:29,533 --> 00:07:33,586
+Let's find the area of the region trapped
+between a line and a parabola.
+
+105
+00:07:35,033 --> 00:07:40,672
+Find the area of the region enclosed by
+the parabola y equals x squared and the
+
+106
+00:07:40,672 --> 00:07:42,457
+line y equals x plus two.
+
+107
+00:07:43,600 --> 00:07:48,766
+First find where the curves cross. Set
+them equal: x squared minus x minus two
+
+108
+00:07:48,766 --> 00:07:51,813
+factors, giving x equals negative one and
+two.
+
+109
+00:07:52,933 --> 00:07:58,434
+Which curve is on top? Test x equals zero.
+The line gives two, the parabola gives
+
+110
+00:07:58,434 --> 00:08:00,336
+zero. So the line is on top.
+
+111
+00:08:01,466 --> 00:08:04,176
+The area is the integral of top minus
+bottom.
+
+112
+00:08:05,300 --> 00:08:06,793
+Integrate term by term.
+
+113
+00:08:07,933 --> 00:08:13,740
+At two we get ten thirds. At negative one
+we get negative seven sixths. Subtracting
+
+114
+00:08:13,740 --> 00:08:16,189
+gives ten thirds plus seven sixths.
+
+115
+00:08:17,333 --> 00:08:20,000
+That's twenty seven sixths, which is nine
+halves.
+
+116
+00:08:21,133 --> 00:08:24,333
+The area is nine halves, or four and a
+half square units.
+
+117
+00:08:25,466 --> 00:08:30,468
+Watch out. Find the intersection points
+first, because they are the limits. Always
+
+118
+00:08:30,468 --> 00:08:35,227
+integrate top minus bottom. And if the
+curves swap places inside the interval,
+
+119
+00:08:35,227 --> 00:08:36,752
+split the integral there.
+
+120
+00:08:37,900 --> 00:08:43,739
+Your turn. Find the area between y equals
+x and y equals x squared. Pause the video
+
+121
+00:08:43,739 --> 00:08:44,513
+and try it.
+
+122
+00:08:49,033 --> 00:08:54,376
+They cross at zero and one, with the line
+on top. One half minus one third is one
+
+123
+00:08:54,376 --> 00:08:54,772
+sixth.
+
+124
+00:08:55,900 --> 00:09:00,807
+In this lesson, we'll find volumes of
+solids by slicing them into thin pieces.
+
+125
+00:09:01,933 --> 00:09:07,502
+If every slice perpendicular to the x axis
+has area A of x, the volume is the
+
+126
+00:09:07,502 --> 00:09:09,165
+integral of A of x d x.
+
+127
+00:09:09,615 --> 00:09:13,434
+Each slice is a thin slab of volume A of x
+times d x.
+
+128
+00:09:14,567 --> 00:09:20,363
+A solid has base between y equals root x
+and the x axis from zero to four. Cross
+
+129
+00:09:20,363 --> 00:09:21,884
+sections are squares.
+
+130
+00:09:22,334 --> 00:09:27,803
+The side is root x, so the area is x. The
+volume is the integral from zero to four
+
+131
+00:09:27,803 --> 00:09:29,203
+of x, which is eight.
+
+132
+00:09:30,333 --> 00:09:34,707
+Same base, but the cross sections are
+semicircles with diameter root x.
+
+133
+00:09:35,157 --> 00:09:41,266
+The area is one half pi times root x over
+two squared, which is pi x over eight. The
+
+134
+00:09:41,266 --> 00:09:44,394
+volume is pi over eight times eight, or
+pi.
+
+135
+00:09:45,533 --> 00:09:50,919
+For equilateral triangles with side s, the
+area is root three over four times s
+
+136
+00:09:50,919 --> 00:09:51,464
+squared.
+
+137
+00:09:51,914 --> 00:09:57,038
+With side root x, that's root three over
+four times x, and the volume is two root
+
+138
+00:09:57,038 --> 00:09:57,418
+three.
+
+139
+00:09:58,567 --> 00:10:03,402
+The recipe: sketch the base, find the
+length of a slice in terms of x, plug into
+
+140
+00:10:03,402 --> 00:10:05,820
+the shape's area formula, and integrate.
+
+141
+00:10:06,270 --> 00:10:10,238
+The same idea works for slices
+perpendicular to the y axis.
+
+142
+00:10:11,367 --> 00:10:16,819
+Your turn. The base is the region under y
+equals two from zero to three, and cross
+
+143
+00:10:16,819 --> 00:10:19,345
+sections are squares. Find the volume.
+
+144
+00:10:19,795 --> 00:10:21,246
+Pause the video and try it.
+
+145
+00:10:21,696 --> 00:10:24,619
+Each square has area four, so the volume
+is twelve.
+
+146
+00:10:25,766 --> 00:10:30,603
+Here's a worked example of a solid built
+from square slices, and then from
+
+147
+00:10:30,603 --> 00:10:31,910
+semicircular slices.
+
+148
+00:10:33,333 --> 00:10:39,284
+The base of a solid is the region under y
+equals root x, from x equals zero to four.
+
+149
+00:10:39,284 --> 00:10:45,236
+Cross sections perpendicular to the x axis
+are squares in part a, and semicircles in
+
+150
+00:10:45,236 --> 00:10:47,007
+part b. Find each volume.
+
+151
+00:10:48,133 --> 00:10:53,220
+The volume is the integral of the cross
+sectional area. So the whole job is to
+
+152
+00:10:53,220 --> 00:10:54,981
+find the area of one slice.
+
+153
+00:10:56,099 --> 00:11:01,348
+Each square stands on the base, so its
+side is the height of the region: root x.
+
+154
+00:11:01,348 --> 00:11:03,907
+Its area is root x squared, which is x.
+
+155
+00:11:05,033 --> 00:11:08,297
+Integrate x from zero to four: eight cubic
+units.
+
+156
+00:11:09,433 --> 00:11:14,976
+For semicircles, the slice across the base
+is the diameter. So the radius is root x
+
+157
+00:11:14,976 --> 00:11:15,577
+over two.
+
+158
+00:11:16,699 --> 00:11:21,670
+The area of a semicircle is one half pi r
+squared. That's pi x over eight.
+
+159
+00:11:22,799 --> 00:11:26,277
+Integrate: pi over eight times eight is pi
+cubic units.
+
+160
+00:11:27,399 --> 00:11:32,727
+The solid with square slices has volume
+eight. The one with semicircular slices
+
+161
+00:11:32,727 --> 00:11:33,671
+has volume pi.
+
+162
+00:11:34,799 --> 00:11:39,562
+Watch out. Write the area of one slice in
+terms of x before integrating. For
+
+163
+00:11:39,562 --> 00:11:44,388
+semicircles, the base length is the
+diameter, so halve it for the radius. And
+
+164
+00:11:44,388 --> 00:11:48,901
+slices perpendicular to the x axis mean
+you integrate with respect to x.
+
+165
+00:11:50,033 --> 00:11:55,142
+Your turn. Use the same base, but with
+equilateral triangles as cross sections.
+
+166
+00:11:55,142 --> 00:11:59,992
+The area of an equilateral triangle is
+root three over four, times the side
+
+167
+00:11:59,992 --> 00:12:02,321
+squared. Pause the video and try it.
+
+168
+00:12:06,866 --> 00:12:12,355
+The slice area is root three over four
+times x. Integrating from zero to four
+
+169
+00:12:12,355 --> 00:12:15,847
+gives two root three, about three point
+four six.
+
+170
+00:12:16,966 --> 00:12:22,104
+In this lesson, we'll find the volume of a
+solid formed by spinning a region around a
+
+171
+00:12:22,104 --> 00:12:22,406
+line.
+
+172
+00:12:23,533 --> 00:12:28,653
+Rotate a region around an axis and it
+sweeps out a solid. Each slice is a disk.
+
+173
+00:12:29,103 --> 00:12:34,116
+A disk of radius r and thickness d x has
+volume pi r squared d x.
+
+174
+00:12:35,266 --> 00:12:40,736
+The disk method: V equals pi times the
+integral of R of x squared d x, where R is
+
+175
+00:12:40,736 --> 00:12:43,437
+the distance from the axis to the curve.
+
+176
+00:12:43,887 --> 00:12:49,710
+Rotating y equals root x around the x axis
+from zero to four gives pi times the
+
+177
+00:12:49,710 --> 00:12:52,143
+integral of x, which is eight pi.
+
+178
+00:12:53,266 --> 00:12:57,981
+Rotate y equals x squared, from zero to
+two, around the x axis.
+
+179
+00:12:58,431 --> 00:13:04,148
+V equals pi times the integral of x to the
+fourth, which is thirty two pi over five.
+
+180
+00:13:05,266 --> 00:13:09,191
+If there's a gap between the region and
+the axis, slices are washers.
+
+181
+00:13:09,641 --> 00:13:15,130
+V equals pi times the integral of R
+squared minus r squared. Between y equals
+
+182
+00:13:15,130 --> 00:13:20,761
+x and y equals x squared, around the x
+axis: pi times the integral of x squared
+
+183
+00:13:20,761 --> 00:13:24,468
+minus x to the fourth, which is two pi
+over fifteen.
+
+184
+00:13:25,599 --> 00:13:28,629
+For a different axis, measure radii from
+that axis.
+
+185
+00:13:29,079 --> 00:13:34,672
+Rotating around y equals negative one, the
+outer radius becomes the top curve plus
+
+186
+00:13:34,672 --> 00:13:34,945
+one.
+
+187
+00:13:36,066 --> 00:13:41,698
+Your turn. Rotate y equals two from zero
+to three around the x axis. Find the
+
+188
+00:13:41,698 --> 00:13:42,210
+volume.
+
+189
+00:13:42,660 --> 00:13:44,111
+Pause the video and try it.
+
+190
+00:13:44,561 --> 00:13:48,081
+A cylinder: pi times four times three,
+which is twelve pi.
+
+191
+00:13:49,200 --> 00:13:54,128
+Let's revolve one region around two
+different axes, using washers both times.
+
+192
+00:13:55,567 --> 00:14:01,809
+The region between y equals x and y equals
+x squared is revolved about the x axis,
+
+193
+00:14:01,809 --> 00:14:06,681
+and then about the line y equals negative
+one. Find each volume.
+
+194
+00:14:07,800 --> 00:14:13,311
+Each slice is a washer. Its area is pi
+times big radius squared minus small
+
+195
+00:14:13,311 --> 00:14:14,413
+radius squared.
+
+196
+00:14:15,533 --> 00:14:20,591
+Around the x axis, the outer radius
+reaches the line: x. The inner radius
+
+197
+00:14:20,591 --> 00:14:22,808
+reaches the parabola: x squared.
+
+198
+00:14:23,933 --> 00:14:29,916
+Integrate x squared minus x to the fourth:
+one third minus one fifth. The volume is
+
+199
+00:14:29,916 --> 00:14:31,357
+two pi over fifteen.
+
+200
+00:14:32,500 --> 00:14:38,472
+Around y equals negative one, every radius
+is one unit longer. So the radii are x
+
+201
+00:14:38,472 --> 00:14:40,905
+plus one, and x squared plus one.
+
+202
+00:14:42,033 --> 00:14:47,797
+Expand both squares and subtract. We get
+negative x to the fourth, minus x squared,
+
+203
+00:14:47,797 --> 00:14:48,561
+plus two x.
+
+204
+00:14:49,700 --> 00:14:55,237
+Integrate from zero to one: negative one
+fifth, minus one third, plus one. The
+
+205
+00:14:55,237 --> 00:14:57,508
+volume is seven pi over fifteen.
+
+206
+00:14:58,633 --> 00:15:04,569
+Around the x axis the volume is two pi
+over fifteen. Around y equals negative one
+
+207
+00:15:04,569 --> 00:15:06,548
+it's seven pi over fifteen.
+
+208
+00:15:07,667 --> 00:15:12,944
+Watch out. Square each radius separately.
+It's big R squared minus little r squared,
+
+209
+00:15:12,944 --> 00:15:18,284
+not the difference squared. Each radius is
+the distance from the curve to the axis of
+
+210
+00:15:18,284 --> 00:15:22,493
+rotation. And moving the axis farther away
+makes the volume bigger.
+
+211
+00:15:23,633 --> 00:15:28,972
+Your turn. Revolve the region under y
+equals root x, from zero to four, about
+
+212
+00:15:28,972 --> 00:15:31,676
+the x axis. Pause the video and try it.
+
+213
+00:15:35,200 --> 00:15:41,984
+It's a disk with radius root x. Pi times
+the integral of x from zero to four is
+
+214
+00:15:41,984 --> 00:15:42,643
+eight pi.
+
+215
+00:15:43,766 --> 00:15:47,457
+In this lesson, a BC topic, we'll find the
+length of a curve.
+
+216
+00:15:48,599 --> 00:15:54,382
+The length of y equals f of x from a to b
+is the integral of the square root of one
+
+217
+00:15:54,382 --> 00:15:56,194
+plus f prime of x squared.
+
+218
+00:15:56,644 --> 00:15:58,585
+It adds up tiny hypotenuses.
+
+219
+00:15:59,733 --> 00:16:04,959
+A tiny piece of curve has horizontal
+change d x and vertical change d y.
+
+220
+00:16:05,409 --> 00:16:10,908
+Its length is the square root of d x
+squared plus d y squared, which is the
+
+221
+00:16:10,908 --> 00:16:14,647
+square root of one plus d y d x squared,
+times d x.
+
+222
+00:16:15,766 --> 00:16:20,865
+Find the length of y equals two thirds x
+to the three halves from zero to three.
+
+223
+00:16:21,315 --> 00:16:26,966
+y prime is root x, so the integrand is the
+square root of one plus x. The integral is
+
+224
+00:16:26,966 --> 00:16:32,218
+two thirds times one plus x to the three
+halves, from zero to three: two thirds
+
+225
+00:16:32,218 --> 00:16:35,011
+times eight minus one, or fourteen thirds.
+
+226
+00:16:36,133 --> 00:16:38,885
+Most arc length integrals can't be done by
+hand.
+
+227
+00:16:39,335 --> 00:16:45,493
+The length of y equals x squared from zero
+to one needs a calculator: about one point
+
+228
+00:16:45,493 --> 00:16:46,652
+four seven nine.
+
+229
+00:16:47,799 --> 00:16:53,498
+For parametric curves, the formula becomes
+the integral of the square root of x prime
+
+230
+00:16:53,498 --> 00:16:55,778
+squared plus y prime squared, d t.
+
+231
+00:16:56,228 --> 00:16:57,615
+We'll use it in Unit 9.
+
+232
+00:16:58,733 --> 00:17:04,109
+Your turn. Set up the arc length integral
+for y equals sine x from zero to pi.
+
+233
+00:17:04,559 --> 00:17:06,009
+Pause the video and try it.
+
+234
+00:17:06,459 --> 00:17:11,409
+The integral from zero to pi of the square
+root of one plus cosine squared x.
+
+235
+00:17:12,533 --> 00:17:16,096
+Here's a worked example of finding the
+exact length of a curve.
+
+236
+00:17:17,633 --> 00:17:22,642
+Find the length of the curve y equals two
+thirds x to the three halves, from x
+
+237
+00:17:22,642 --> 00:17:23,990
+equals zero to three.
+
+238
+00:17:25,133 --> 00:17:29,784
+Arc length is the integral of the square
+root of one plus the derivative squared.
+
+239
+00:17:30,933 --> 00:17:35,759
+Differentiate. Two thirds times three
+halves is one, so the derivative is root
+
+240
+00:17:35,759 --> 00:17:35,882
+x.
+
+241
+00:17:37,000 --> 00:17:42,282
+Square it and add one: one plus x. That's
+why this curve is chosen. It simplifies
+
+242
+00:17:42,282 --> 00:17:42,738
+nicely.
+
+243
+00:17:43,866 --> 00:17:48,176
+So the length is the integral of root one
+plus x, from zero to three.
+
+244
+00:17:49,300 --> 00:17:53,991
+With u equal to one plus x, the
+antiderivative is two thirds, one plus x
+
+245
+00:17:53,991 --> 00:17:55,294
+to the three halves.
+
+246
+00:17:56,433 --> 00:18:01,347
+Four to the three halves is eight. One to
+the three halves is one. So the length is
+
+247
+00:18:01,347 --> 00:18:03,537
+two thirds of seven: fourteen thirds.
+
+248
+00:18:04,666 --> 00:18:09,189
+The length of the curve is fourteen
+thirds, about four point six seven units.
+
+249
+00:18:10,333 --> 00:18:15,170
+Watch out. Differentiate first, then
+square, then add one. The square root of
+
+250
+00:18:15,170 --> 00:18:20,384
+one plus y prime squared does not simplify
+to one plus y prime. And most arc length
+
+251
+00:18:20,384 --> 00:18:25,096
+integrals need a calculator. Exact answers
+like this one are special cases.
+
+252
+00:18:26,233 --> 00:18:31,810
+Your turn. Set up, but don't evaluate, the
+length of y equals x squared from zero to
+
+253
+00:18:31,810 --> 00:18:33,934
+two. Pause the video and try it.
+
+254
+00:18:38,466 --> 00:18:43,824
+The derivative is two x, so the length is
+the integral of root one plus four x
+
+255
+00:18:43,824 --> 00:18:48,770
+squared, from zero to two. A calculator
+gives about four point six five.
+
+256
+00:18:49,900 --> 00:18:55,088
+Let's finish Unit Eight by designing a
+bowl, using area, volume, arc length and
+
+257
+00:18:55,088 --> 00:18:56,599
+average value together.
+
+258
+00:18:58,033 --> 00:19:02,630
+A bowl's inner profile is y equals x
+squared over four, for x from zero to four
+
+259
+00:19:02,630 --> 00:19:07,111
+centimeters, revolved about the y axis.
+The rim is at y equals four. Find the
+
+260
+00:19:07,111 --> 00:19:11,940
+bowl's volume. Find how deep the water is
+when the bowl is half full. Find the area
+
+261
+00:19:11,940 --> 00:19:16,188
+between the profile and the rim line. And
+find the length of the profile.
+
+262
+00:19:17,333 --> 00:19:22,953
+Revolving about the y axis, we slice
+horizontally. Each slice is a disk whose
+
+263
+00:19:22,953 --> 00:19:25,653
+radius is x. And x squared is four y.
+
+264
+00:19:26,800 --> 00:19:32,484
+Integrate pi times four y from zero to
+four. That's two y squared, giving thirty
+
+265
+00:19:32,484 --> 00:19:35,611
+two pi: about one hundred cubic
+centimeters.
+
+266
+00:19:36,733 --> 00:19:42,162
+For water of depth h, the same integral
+stops at h. The volume is two pi h
+
+267
+00:19:42,162 --> 00:19:42,749
+squared.
+
+268
+00:19:43,867 --> 00:19:49,205
+Set that equal to half the volume, sixteen
+pi. h squared is eight, so h is about two
+
+269
+00:19:49,205 --> 00:19:54,480
+point eight three centimeters. Half full
+is well above half the height, because the
+
+270
+00:19:54,480 --> 00:19:56,069
+bowl is wider at the top.
+
+271
+00:19:57,200 --> 00:20:02,280
+The area between the rim line and the
+profile is the integral of four minus x
+
+272
+00:20:02,280 --> 00:20:07,163
+squared over four. That's sixteen minus
+sixteen thirds: thirty two thirds.
+
+273
+00:20:08,300 --> 00:20:13,125
+For the length, the derivative is x over
+two. The arc length integral needs a
+
+274
+00:20:13,125 --> 00:20:16,257
+calculator: about five point nine two
+centimeters.
+
+275
+00:20:17,400 --> 00:20:22,477
+As a check, the straight line from the
+bottom to the rim is about five point six
+
+276
+00:20:22,477 --> 00:20:25,016
+six. The curve is a little longer. Good.
+
+277
+00:20:26,133 --> 00:20:31,068
+The bowl holds thirty two pi, about one
+hundred cubic centimeters. It's half full
+
+278
+00:20:31,068 --> 00:20:36,003
+at a depth of about two point eight three
+centimeters. The profile area is thirty
+
+279
+00:20:36,003 --> 00:20:40,512
+two thirds, and the profile is about five
+point nine two centimeters long.
+
+280
+00:20:41,633 --> 00:20:46,695
+Watch out. Revolving about the y axis with
+disks means integrating with respect to y,
+
+281
+00:20:46,695 --> 00:20:51,518
+with the radius written in terms of y.
+Half the volume is not at half the height.
+
+282
+00:20:51,518 --> 00:20:55,031
+And check an arc length against the
+straight line distance.
+
+283
+00:20:56,167 --> 00:21:00,811
+Your turn. For the same bowl, what depth
+gives a volume of eight pi cubic
+
+284
+00:21:00,811 --> 00:21:03,356
+centimeters? Pause the video and try it.
+
+285
+00:21:06,900 --> 00:21:12,994
+Two pi h squared equals eight pi, so h
+squared is four and the depth is two
+
+286
+00:21:12,994 --> 00:21:13,809
+centimeters.
+
+287
+00:21:14,933 --> 00:21:19,669
+That completes this unit. Next up:
+Calculus, Unit 9: Parametric, Polar and
+
+288
+00:21:19,669 --> 00:21:24,853
+Vector-Valued Functions. If this helped,
+subscribe to School STEM, Explained, and
+
+289
+00:21:24,853 --> 00:21:27,605
+turn on notifications so you don't miss
+it.
+

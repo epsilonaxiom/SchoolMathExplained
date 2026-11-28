@@ -1,0 +1,1231 @@
+1
+00:00:00,000 --> 00:00:05,269
+In this lesson, a BC topic, we'll ask what
+it means to add infinitely many numbers.
+
+2
+00:00:06,400 --> 00:00:11,307
+A sequence is an ordered list: a sub one,
+a sub two, a sub three, and so on.
+
+3
+00:00:11,757 --> 00:00:15,106
+One over n gives one, one half, one third,
+one fourth.
+
+4
+00:00:16,233 --> 00:00:19,860
+A sequence converges if its terms approach
+a single number.
+
+5
+00:00:20,310 --> 00:00:26,375
+One over n converges to zero. Negative one
+to the n bounces between negative one and
+
+6
+00:00:26,375 --> 00:00:27,819
+one, so it diverges.
+
+7
+00:00:28,967 --> 00:00:34,300
+A series is the sum of a sequence's terms:
+a one plus a two plus a three, forever.
+
+8
+00:00:34,750 --> 00:00:37,139
+To make sense of it, we look at partial
+sums.
+
+9
+00:00:38,267 --> 00:00:42,363
+The nth partial sum, S sub n, adds the
+first n terms.
+
+10
+00:00:42,813 --> 00:00:47,726
+For one half plus one fourth plus one
+eighth and so on, the partial sums are one
+
+11
+00:00:47,726 --> 00:00:50,919
+half, three fourths, seven eighths,
+approaching one.
+
+12
+00:00:52,067 --> 00:00:56,675
+A series converges if its partial sums
+converge. Its sum is that limit.
+
+13
+00:00:57,125 --> 00:01:02,214
+Otherwise the series diverges. One plus
+one plus one keeps growing, so it
+
+14
+00:01:02,214 --> 00:01:02,842
+diverges.
+
+15
+00:01:03,967 --> 00:01:08,041
+Your turn. Does the sequence n over n plus
+one converge? To what?
+
+16
+00:01:08,491 --> 00:01:09,942
+Pause the video and try it.
+
+17
+00:01:10,392 --> 00:01:11,309
+Yes, to one.
+
+18
+00:01:12,433 --> 00:01:16,810
+Let's decide whether two sequences
+converge, and then find the sum of a
+
+19
+00:01:16,810 --> 00:01:18,598
+series from its partial sums.
+
+20
+00:01:20,033 --> 00:01:25,886
+Decide whether each sequence converges: a
+n equals three n squared plus one, over n
+
+21
+00:01:25,886 --> 00:01:31,386
+squared plus five n. And b n equals
+negative one to the n, times n over n plus
+
+22
+00:01:31,386 --> 00:01:35,969
+one. Then find the sum of the series one
+over n times n plus one.
+
+23
+00:01:37,100 --> 00:01:42,704
+Divide the top and bottom by n squared. As
+n grows, the small fractions vanish, and
+
+24
+00:01:42,704 --> 00:01:45,676
+the sequence approaches three. It
+converges.
+
+25
+00:01:46,800 --> 00:01:51,960
+For b n, the fraction approaches one, but
+the sign keeps flipping. The terms hop
+
+26
+00:01:51,960 --> 00:01:54,928
+between values near one and near negative
+one.
+
+27
+00:01:56,066 --> 00:01:59,501
+It never settles on one number, so the
+sequence diverges.
+
+28
+00:02:00,633 --> 00:02:05,808
+For the series, split each term with
+partial fractions: one over n, minus one
+
+29
+00:02:05,808 --> 00:02:06,884
+over n plus one.
+
+30
+00:02:08,033 --> 00:02:13,409
+Write out the partial sum. Every middle
+term cancels with its neighbor. Only one,
+
+31
+00:02:13,409 --> 00:02:15,798
+minus one over n plus one, survives.
+
+32
+00:02:16,933 --> 00:02:21,178
+The sum of a series is the limit of its
+partial sums. That limit is one.
+
+33
+00:02:22,300 --> 00:02:27,628
+The first sequence converges to three, the
+second diverges, and the series adds up to
+
+34
+00:02:27,628 --> 00:02:28,380
+exactly one.
+
+35
+00:02:29,500 --> 00:02:34,748
+Watch out. A sequence is a list, and a
+series is a sum. A series converges when
+
+36
+00:02:34,748 --> 00:02:39,863
+its sequence of partial sums converges.
+And a sequence that keeps oscillating
+
+37
+00:02:39,863 --> 00:02:41,724
+between two values diverges.
+
+38
+00:02:42,866 --> 00:02:48,018
+Your turn. Does a n equals two n over n
+squared plus one converge, and to what?
+
+39
+00:02:48,018 --> 00:02:49,778
+Pause the video and try it.
+
+40
+00:02:54,300 --> 00:02:58,929
+Yes. The bottom grows faster than the top,
+so the sequence converges to zero.
+
+41
+00:03:00,066 --> 00:03:05,518
+In this lesson, a BC topic, we'll study
+the series we can always sum exactly:
+
+42
+00:03:05,518 --> 00:03:06,722
+geometric series.
+
+43
+00:03:07,866 --> 00:03:13,662
+A geometric series is a plus a r plus a r
+squared and so on, where each term is r
+
+44
+00:03:13,662 --> 00:03:14,735
+times the last.
+
+45
+00:03:15,185 --> 00:03:16,679
+r is the common ratio.
+
+46
+00:03:17,799 --> 00:03:23,197
+It converges when the absolute value of r
+is less than one, and diverges otherwise.
+
+47
+00:03:23,647 --> 00:03:28,938
+With r equals two, the terms grow; with r
+equals negative one, the partial sums
+
+48
+00:03:28,938 --> 00:03:29,407
+bounce.
+
+49
+00:03:30,533 --> 00:03:34,522
+When it converges, the sum is the first
+term over one minus r.
+
+50
+00:03:34,972 --> 00:03:40,290
+Three plus three halves plus three fourths
+and so on has sum three over one minus one
+
+51
+00:03:40,290 --> 00:03:41,479
+half, which is six.
+
+52
+00:03:42,599 --> 00:03:45,842
+If the series starts later, use the actual
+first term.
+
+53
+00:03:46,292 --> 00:03:51,376
+The sum from n equals two to infinity of
+one third to the n has first term one
+
+54
+00:03:51,376 --> 00:03:55,743
+ninth, so the sum is one ninth over two
+thirds, which is one sixth.
+
+55
+00:03:56,866 --> 00:04:02,358
+Repeating decimals are geometric. Point
+seven two seven two repeating is seventy
+
+56
+00:04:02,358 --> 00:04:05,378
+two hundredths over one minus one
+hundredth.
+
+57
+00:04:05,828 --> 00:04:08,943
+That's seventy two over ninety nine, or
+eight elevenths.
+
+58
+00:04:09,066 --> 00:04:14,866
+Your turn. Find the sum of four minus two
+plus one minus one half and so on.
+
+59
+00:04:15,316 --> 00:04:16,767
+Pause the video and try it.
+
+60
+00:04:17,217 --> 00:04:22,230
+r is negative one half, so the sum is four
+over three halves, which is eight thirds.
+
+61
+00:04:23,366 --> 00:04:28,102
+Here's a worked example on geometric
+series, including turning a repeating
+
+62
+00:04:28,102 --> 00:04:29,638
+decimal into a fraction.
+
+63
+00:04:31,066 --> 00:04:36,141
+Find the sum of each series, or say that
+it diverges. First, five times two thirds
+
+64
+00:04:36,141 --> 00:04:41,030
+to the n, starting at n equals zero.
+Second, three over four to the n, starting
+
+65
+00:04:41,030 --> 00:04:45,858
+at n equals one. Third, three halves to
+the n. Then write zero point two seven
+
+66
+00:04:45,858 --> 00:04:47,343
+repeating as a fraction.
+
+67
+00:04:48,466 --> 00:04:53,875
+A geometric series sums to the first term
+over one minus the ratio, but only when
+
+68
+00:04:53,875 --> 00:04:56,679
+the ratio is between negative one and one.
+
+69
+00:04:57,799 --> 00:05:03,273
+In part a, the first term is five and the
+ratio is two thirds. Five over one third
+
+70
+00:05:03,273 --> 00:05:04,007
+is fifteen.
+
+71
+00:05:05,133 --> 00:05:10,304
+Part b starts at n equals one, so the
+first term is three fourths, not three.
+
+72
+00:05:10,304 --> 00:05:14,669
+The ratio is one fourth. Three fourths
+over three fourths is one.
+
+73
+00:05:15,799 --> 00:05:20,983
+In part c, the ratio is three halves. The
+terms grow, so the series diverges.
+
+74
+00:05:22,133 --> 00:05:26,851
+The repeating decimal is a geometric
+series. The first term is twenty seven
+
+75
+00:05:26,851 --> 00:05:29,557
+hundredths, and the ratio is one
+hundredth.
+
+76
+00:05:30,699 --> 00:05:35,578
+The sum is twenty seven hundredths over
+ninety nine hundredths: twenty seven over
+
+77
+00:05:35,578 --> 00:05:38,529
+ninety nine, which simplifies to three
+elevenths.
+
+78
+00:05:39,666 --> 00:05:45,153
+The sums are fifteen and one. The third
+series diverges. And zero point two seven
+
+79
+00:05:45,153 --> 00:05:47,389
+repeating equals three elevenths.
+
+80
+00:05:48,533 --> 00:05:53,630
+Watch out. Use the actual first term of
+the series, whatever value n starts at.
+
+81
+00:05:53,630 --> 00:05:58,663
+Check that the ratio is between negative
+one and one before using the formula.
+
+82
+00:05:58,663 --> 00:06:01,631
+Otherwise, the series diverges and has no
+sum.
+
+83
+00:06:02,766 --> 00:06:08,063
+Your turn. Find the sum of four times
+negative one half to the n, starting at n
+
+84
+00:06:08,063 --> 00:06:10,745
+equals zero. Pause the video and try it.
+
+85
+00:06:15,266 --> 00:06:19,831
+The ratio is negative one half. Four over
+one and a half is eight thirds.
+
+86
+00:06:20,966 --> 00:06:25,489
+In this lesson, a BC topic, we'll learn
+the quickest test for divergence.
+
+87
+00:06:26,633 --> 00:06:29,854
+If a series converges, its terms must go
+to zero.
+
+88
+00:06:30,304 --> 00:06:36,384
+So if the limit of a sub n isn't zero, the
+series diverges. That's the nth term test.
+
+89
+00:06:37,533 --> 00:06:42,397
+The sum of n over two n plus one: the
+terms approach one half, not zero.
+
+90
+00:06:42,847 --> 00:06:43,999
+So it diverges.
+
+91
+00:06:45,133 --> 00:06:48,269
+If the terms do go to zero, the test tells
+you nothing.
+
+92
+00:06:48,719 --> 00:06:50,788
+The series might converge or diverge.
+
+93
+00:06:51,933 --> 00:06:57,264
+The harmonic series, one plus one half
+plus one third and so on, has terms going
+
+94
+00:06:57,264 --> 00:06:58,930
+to zero, but it diverges.
+
+95
+00:06:59,380 --> 00:07:04,602
+Group terms: one half, then one third plus
+one fourth is more than one half, then the
+
+96
+00:07:04,602 --> 00:07:07,551
+next four terms are more than one half,
+forever.
+
+97
+00:07:08,699 --> 00:07:14,227
+Always check the nth term test first. It's
+fast, and it can rule out convergence
+
+98
+00:07:14,227 --> 00:07:15,057
+immediately.
+
+99
+00:07:15,507 --> 00:07:18,408
+If the terms go to zero, move on to
+another test.
+
+100
+00:07:19,533 --> 00:07:23,117
+Your turn. Does the sum of cosine of one
+over n converge?
+
+101
+00:07:23,567 --> 00:07:25,017
+Pause the video and try it.
+
+102
+00:07:25,467 --> 00:07:30,502
+The terms approach cosine zero, which is
+one. Not zero, so it diverges.
+
+103
+00:07:31,633 --> 00:07:36,757
+Let's use the n-th term test on three
+series, and see exactly what it can and
+
+104
+00:07:36,757 --> 00:07:37,756
+cannot tell us.
+
+105
+00:07:39,200 --> 00:07:45,126
+What does the n-th term test say about
+each series? The sum of n over two n plus
+
+106
+00:07:45,126 --> 00:07:49,866
+one. The sum of cosine of one over n. And
+the sum of one over n.
+
+107
+00:07:51,000 --> 00:07:55,726
+The test says: if the terms do not
+approach zero, the series diverges. You
+
+108
+00:07:55,726 --> 00:08:00,707
+can't add up infinitely many numbers that
+stay away from zero and get a finite
+
+109
+00:08:00,707 --> 00:08:01,090
+total.
+
+110
+00:08:02,233 --> 00:08:07,502
+In part a, the terms approach one half.
+That's not zero, so the series diverges.
+
+111
+00:08:08,633 --> 00:08:14,438
+In part b, one over n approaches zero, so
+the terms approach cosine of zero, which
+
+112
+00:08:14,438 --> 00:08:16,420
+is one. The series diverges.
+
+113
+00:08:17,566 --> 00:08:22,695
+In part c, the terms do approach zero. But
+that tells us nothing. The test is
+
+114
+00:08:22,695 --> 00:08:23,561
+inconclusive.
+
+115
+00:08:24,700 --> 00:08:29,586
+In fact, this is the harmonic series, and
+it diverges. We need a different test to
+
+116
+00:08:29,586 --> 00:08:30,182
+show that.
+
+117
+00:08:31,300 --> 00:08:36,712
+The first two series diverge by the n-th
+term test. For the third, the test is
+
+118
+00:08:36,712 --> 00:08:37,614
+inconclusive.
+
+119
+00:08:38,733 --> 00:08:43,980
+Watch out. The n-th term test can only
+prove divergence. Terms approaching zero
+
+120
+00:08:43,980 --> 00:08:49,293
+does not mean the series converges. But do
+try this test first, because it's the
+
+121
+00:08:49,293 --> 00:08:49,890
+quickest.
+
+122
+00:08:51,033 --> 00:08:56,032
+Your turn. What does the n-th term test
+say about the sum of n squared over n
+
+123
+00:08:56,032 --> 00:09:01,356
+squared plus one, and about the sum of one
+over n squared? Pause the video and try
+
+124
+00:09:01,356 --> 00:09:01,550
+it.
+
+125
+00:09:06,100 --> 00:09:11,081
+For the first, the terms approach one, so
+it diverges. For the second, the terms
+
+126
+00:09:11,081 --> 00:09:13,758
+approach zero, so the test is
+inconclusive.
+
+127
+00:09:14,900 --> 00:09:18,953
+In this lesson, a BC topic, we'll compare
+a series to an integral.
+
+128
+00:09:20,100 --> 00:09:25,166
+If f is positive, continuous and
+decreasing, and a sub n equals f of n,
+
+129
+00:09:25,166 --> 00:09:30,732
+then the sum of a sub n and the integral
+from one to infinity of f either both
+
+130
+00:09:30,732 --> 00:09:32,516
+converge or both diverge.
+
+131
+00:09:32,966 --> 00:09:36,017
+The rectangles of the series hug the area
+under the curve.
+
+132
+00:09:37,167 --> 00:09:39,577
+Check all three conditions before using
+it.
+
+133
+00:09:40,027 --> 00:09:44,443
+The integral's value is not the series'
+sum, only a guide to convergence.
+
+134
+00:09:45,567 --> 00:09:51,161
+The sum of one over n squared plus one:
+the integral from one to infinity of one
+
+135
+00:09:51,161 --> 00:09:56,615
+over x squared plus one is arctangent,
+which goes from pi over four to pi over
+
+136
+00:09:56,615 --> 00:09:56,895
+two.
+
+137
+00:09:57,345 --> 00:10:00,267
+The integral converges, so the series
+converges.
+
+138
+00:10:01,400 --> 00:10:07,671
+A p-series is the sum of one over n to the
+p. It converges when p is greater than one
+
+139
+00:10:07,671 --> 00:10:10,253
+and diverges when p is at most one.
+
+140
+00:10:10,703 --> 00:10:13,775
+That comes from the integral test with the
+p-integral rule.
+
+141
+00:10:13,900 --> 00:10:21,106
+The sum of one over n squared converges.
+The sum of one over root n diverges, since
+
+142
+00:10:21,106 --> 00:10:22,153
+p is one half.
+
+143
+00:10:22,603 --> 00:10:27,062
+The harmonic series is the p-series with p
+equals one: it diverges.
+
+144
+00:10:28,200 --> 00:10:32,424
+Your turn. Does the sum of one over n to
+the one point one converge?
+
+145
+00:10:32,874 --> 00:10:34,325
+Pause the video and try it.
+
+146
+00:10:34,775 --> 00:10:39,383
+Yes. It's a p-series with p equals one
+point one, which is greater than one.
+
+147
+00:10:40,500 --> 00:10:44,063
+Here's a worked example using p-series and
+the integral test.
+
+148
+00:10:45,600 --> 00:10:51,688
+Does each series converge or diverge? One
+over n to the one point five. One over
+
+149
+00:10:51,688 --> 00:10:57,852
+root n. One over n l n n, starting at n
+equals two. And n times e to the negative
+
+150
+00:10:57,852 --> 00:10:58,613
+n squared.
+
+151
+00:10:59,733 --> 00:11:05,331
+Part a is a p series with p equal to one
+point five. That's greater than one, so it
+
+152
+00:11:05,331 --> 00:11:06,005
+converges.
+
+153
+00:11:07,133 --> 00:11:12,721
+Part b is a p series with p equal to one
+half. That's not greater than one, so it
+
+154
+00:11:12,721 --> 00:11:13,341
+diverges.
+
+155
+00:11:14,467 --> 00:11:20,148
+Part c isn't a p series, so use the
+integral test. The function is positive,
+
+156
+00:11:20,148 --> 00:11:24,109
+continuous and decreasing. Substitute u
+equals l n x.
+
+157
+00:11:25,233 --> 00:11:30,907
+The antiderivative is l n of l n x, which
+grows without bound. The integral
+
+158
+00:11:30,907 --> 00:11:33,404
+diverges, so the series diverges.
+
+159
+00:11:34,533 --> 00:11:40,296
+For part d, integrate x e to the negative
+x squared. The antiderivative is negative
+
+160
+00:11:40,296 --> 00:11:45,989
+one half e to the negative x squared. From
+one to infinity, that's one over two e.
+
+161
+00:11:47,133 --> 00:11:52,410
+The integral is finite, so the series
+converges. But notice: the sum is not
+
+162
+00:11:52,410 --> 00:11:57,053
+equal to one over two e. The test only
+tells us that it converges.
+
+163
+00:11:58,200 --> 00:12:03,064
+The first series converges, the second and
+third diverge, and the fourth converges.
+
+164
+00:12:04,200 --> 00:12:09,312
+Watch out. A p series converges only when
+p is greater than one. In the integral
+
+165
+00:12:09,312 --> 00:12:14,360
+test, the series and the integral either
+both converge or both diverge. And the
+
+166
+00:12:14,360 --> 00:12:17,619
+value of the integral is not the sum of
+the series.
+
+167
+00:12:18,767 --> 00:12:23,694
+Your turn. Does the sum of one over n
+cubed converge? What about the sum of one
+
+168
+00:12:23,694 --> 00:12:26,937
+over the cube root of n? Pause the video
+and try it.
+
+169
+00:12:31,467 --> 00:12:36,808
+The first has p equal to three, so it
+converges. The second has p equal to one
+
+170
+00:12:36,808 --> 00:12:38,315
+third, so it diverges.
+
+171
+00:12:39,433 --> 00:12:44,718
+In this lesson, a BC topic, we'll decide
+convergence by comparing to series we
+
+172
+00:12:44,718 --> 00:12:45,598
+already know.
+
+173
+00:12:46,733 --> 00:12:52,363
+Direct comparison: for positive terms, if
+a sub n is at most b sub n and the sum of
+
+174
+00:12:52,363 --> 00:12:54,669
+b converges, so does the sum of a.
+
+175
+00:12:55,119 --> 00:13:00,410
+If a sub n is at least b sub n and the sum
+of b diverges, so does the sum of a.
+
+176
+00:13:01,533 --> 00:13:07,122
+The sum of one over n squared plus three:
+each term is less than one over n squared.
+
+177
+00:13:07,572 --> 00:13:11,754
+Since the p-series with p equals two
+converges, this one does too.
+
+178
+00:13:12,900 --> 00:13:18,854
+Limit comparison: if the limit of a sub n
+over b sub n is a positive finite number,
+
+179
+00:13:18,854 --> 00:13:21,006
+both series do the same thing.
+
+180
+00:13:21,456 --> 00:13:24,123
+It's easier to use when the inequality is
+messy.
+
+181
+00:13:25,266 --> 00:13:31,135
+Compare to the dominant terms. For n plus
+one over n cubed minus two, compare to n
+
+182
+00:13:31,135 --> 00:13:34,141
+over n cubed, which is one over n squared.
+
+183
+00:13:34,591 --> 00:13:38,154
+The ratio of the two goes to one, so the
+series converges.
+
+184
+00:13:39,300 --> 00:13:43,396
+The sum of one over two n minus one:
+compare to one over n.
+
+185
+00:13:43,846 --> 00:13:49,361
+The ratio goes to one half, positive and
+finite. The harmonic series diverges, so
+
+186
+00:13:49,361 --> 00:13:50,587
+this one does too.
+
+187
+00:13:51,733 --> 00:13:55,850
+Your turn. Does the sum of one over three
+to the n plus one converge?
+
+188
+00:13:56,300 --> 00:13:57,751
+Pause the video and try it.
+
+189
+00:13:58,201 --> 00:14:03,995
+Each term is less than one over three to
+the n, a convergent geometric series. So
+
+190
+00:14:03,995 --> 00:14:04,281
+yes.
+
+191
+00:14:05,400 --> 00:14:10,186
+Let's test three series by comparing each
+one with a simpler series we already
+
+192
+00:14:10,186 --> 00:14:10,861
+understand.
+
+193
+00:14:12,300 --> 00:14:18,325
+Does each series converge or diverge? One
+over n squared plus three. n plus one,
+
+194
+00:14:18,325 --> 00:14:23,521
+over n squared. And three n plus two, over
+n cubed minus n plus five.
+
+195
+00:14:24,667 --> 00:14:29,952
+In part a, a bigger denominator makes a
+smaller fraction. So each term is less
+
+196
+00:14:29,952 --> 00:14:31,579
+than one over n squared.
+
+197
+00:14:32,700 --> 00:14:37,658
+One over n squared is a convergent p
+series. Our series is smaller, so it
+
+198
+00:14:37,658 --> 00:14:38,609
+converges too.
+
+199
+00:14:39,733 --> 00:14:45,591
+In part b, n plus one over n squared is
+bigger than n over n squared, which is one
+
+200
+00:14:45,591 --> 00:14:46,091
+over n.
+
+201
+00:14:47,233 --> 00:14:51,905
+The harmonic series diverges. Our series
+is bigger, so it diverges too.
+
+202
+00:14:53,033 --> 00:14:59,184
+In part c, a direct inequality is awkward.
+For large n the term behaves like three n
+
+203
+00:14:59,184 --> 00:15:04,383
+over n cubed. So use the limit comparison
+test with one over n squared.
+
+204
+00:15:05,500 --> 00:15:10,936
+The limit of the ratio is three. It's
+finite and positive, so both series behave
+
+205
+00:15:10,936 --> 00:15:15,761
+the same way. Since one over n squared
+converges, our series converges.
+
+206
+00:15:16,900 --> 00:15:21,444
+The first series converges, the second
+diverges, and the third converges.
+
+207
+00:15:22,567 --> 00:15:27,169
+Watch out. Smaller than a convergent
+series means convergent. Bigger than a
+
+208
+00:15:27,169 --> 00:15:31,954
+divergent series means divergent. The
+other two directions prove nothing. When
+
+209
+00:15:31,954 --> 00:15:35,943
+the inequality goes the wrong way, use the
+limit comparison test.
+
+210
+00:15:37,067 --> 00:15:42,428
+Your turn. Does the sum of one over two to
+the n plus n converge? Pause the video and
+
+211
+00:15:42,428 --> 00:15:42,869
+try it.
+
+212
+00:15:46,400 --> 00:15:53,145
+Each term is less than one over two to the
+n, which is a convergent geometric series.
+
+213
+00:15:53,145 --> 00:15:54,227
+So it converges.
+
+214
+00:15:55,366 --> 00:16:00,507
+In this lesson, a BC topic, we'll study
+series whose terms alternate in sign.
+
+215
+00:16:01,633 --> 00:16:07,479
+An alternating series looks like b one
+minus b two plus b three minus and so on,
+
+216
+00:16:07,479 --> 00:16:09,014
+with each b positive.
+
+217
+00:16:09,464 --> 00:16:10,957
+The partial sums zigzag.
+
+218
+00:16:12,099 --> 00:16:17,072
+The alternating series test: if the b's
+decrease and approach zero, the series
+
+219
+00:16:17,072 --> 00:16:17,710
+converges.
+
+220
+00:16:18,160 --> 00:16:21,637
+Each step overshoots less than the last,
+closing in on the sum.
+
+221
+00:16:22,766 --> 00:16:28,428
+The alternating harmonic series, one minus
+one half plus one third minus one fourth,
+
+222
+00:16:28,428 --> 00:16:29,102
+converges.
+
+223
+00:16:29,552 --> 00:16:33,413
+Its sum is ln two, even though the
+harmonic series diverges.
+
+224
+00:16:34,533 --> 00:16:40,137
+The error after stopping at the nth term
+is at most the next term, b sub n plus
+
+225
+00:16:40,137 --> 00:16:40,421
+one.
+
+226
+00:16:40,871 --> 00:16:44,284
+And the error has the same sign as that
+first omitted term.
+
+227
+00:16:45,433 --> 00:16:50,830
+How many terms of the alternating harmonic
+series give an error under point zero one?
+
+228
+00:16:51,280 --> 00:16:56,592
+We need one over n plus one less than
+point zero one, so n at least one hundred.
+
+229
+00:16:57,733 --> 00:17:03,009
+Your turn. Estimate the error if you use
+four terms of one minus one fourth plus
+
+230
+00:17:03,009 --> 00:17:05,647
+one ninth minus one sixteenth and so on.
+
+231
+00:17:06,097 --> 00:17:07,548
+Pause the video and try it.
+
+232
+00:17:07,998 --> 00:17:12,585
+The next term is one twenty fifth, so the
+error is at most point zero four.
+
+233
+00:17:13,733 --> 00:17:18,496
+Here's a worked example of approximating
+an alternating series, and bounding the
+
+234
+00:17:18,496 --> 00:17:18,853
+error.
+
+235
+00:17:20,300 --> 00:17:25,440
+Consider the alternating series one, minus
+one fourth, plus one ninth, minus one
+
+236
+00:17:25,440 --> 00:17:30,066
+sixteenth, and so on. Show that it
+converges. Estimate the sum with four
+
+237
+00:17:30,066 --> 00:17:35,271
+terms and bound the error. Then find how
+many terms guarantee an error below zero
+
+238
+00:17:35,271 --> 00:17:36,556
+point zero zero one.
+
+239
+00:17:37,700 --> 00:17:42,784
+The alternating series test needs two
+things: the sizes of the terms decrease,
+
+240
+00:17:42,784 --> 00:17:47,672
+and they approach zero. Both are true for
+one over n squared. So the series
+
+241
+00:17:47,672 --> 00:17:48,324
+converges.
+
+242
+00:17:49,466 --> 00:17:54,734
+Add the first four terms. With a common
+denominator of one hundred forty four, we
+
+243
+00:17:54,734 --> 00:17:59,936
+get one hundred fifteen over one hundred
+forty four: about zero point seven nine
+
+244
+00:17:59,936 --> 00:18:00,261
+nine.
+
+245
+00:18:01,400 --> 00:18:06,411
+The error is at most the first term we
+left out. That's one over twenty five:
+
+246
+00:18:06,411 --> 00:18:07,778
+zero point zero four.
+
+247
+00:18:08,900 --> 00:18:14,262
+The next term is positive, so the true sum
+is above our estimate, by at most zero
+
+248
+00:18:14,262 --> 00:18:15,321
+point zero four.
+
+249
+00:18:16,466 --> 00:18:21,485
+For an error below one thousandth, the
+first omitted term must be below one
+
+250
+00:18:21,485 --> 00:18:26,973
+thousandth. n plus one squared must exceed
+one thousand, so n plus one is at least
+
+251
+00:18:26,973 --> 00:18:27,709
+thirty two.
+
+252
+00:18:28,833 --> 00:18:30,454
+So thirty one terms are enough.
+
+253
+00:18:31,600 --> 00:18:37,030
+Four terms give about zero point seven
+nine nine, with an error of at most zero
+
+254
+00:18:37,030 --> 00:18:42,117
+point zero four. Thirty one terms
+guarantee an error below one thousandth.
+
+255
+00:18:43,266 --> 00:18:48,232
+Watch out. The error is at most the first
+omitted term. This bound only works for
+
+256
+00:18:48,232 --> 00:18:53,382
+alternating series whose terms decrease to
+zero. And the sign of the next term tells
+
+257
+00:18:53,382 --> 00:18:56,386
+you whether your estimate is too high or
+too low.
+
+258
+00:18:57,533 --> 00:19:02,477
+Your turn. For the alternating harmonic
+series, bound the error when you use nine
+
+259
+00:19:02,477 --> 00:19:04,552
+terms. Pause the video and try it.
+
+260
+00:19:09,100 --> 00:19:12,044
+The error is at most the tenth term, which
+is one tenth.
+
+261
+00:19:13,166 --> 00:19:17,966
+Next up: The Ratio Test. If this helped,
+subscribe to School STEM, Explained.
+
