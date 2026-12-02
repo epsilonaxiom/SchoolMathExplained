@@ -1,822 +1,867 @@
 1
-00:00:00,000 --> 00:00:05,371
-Welcome to Calculus. In this first lesson,
-we'll pin down the idea everything else is
+00:00:00,000 --> 00:00:00,960
+Quick challenge.
 
 2
-00:00:05,371 --> 00:00:06,635
-built on: the limit.
+00:00:01,410 --> 00:00:07,383
+Evaluate the limit as h approaches zero of
+two plus h squared, minus four, over h.
 
 3
-00:00:07,767 --> 00:00:12,928
-Calculus studies change at an instant,
-like a speedometer reading. But speed is
-
-4
-00:00:12,928 --> 00:00:16,129
-distance over time, and an instant has
-zero time.
-
-5
-00:00:16,579 --> 00:00:21,145
-Limits let us ask what a ratio approaches,
-without dividing by zero.
-
-6
-00:00:22,267 --> 00:00:28,240
-The limit of f of x as x approaches c
-equals L means f of x can be made as close
-
-7
-00:00:28,240 --> 00:00:33,168
-to L as we like by taking x close enough
-to c, but not equal to c.
-
-8
-00:00:33,618 --> 00:00:35,559
-The value at c itself is ignored.
-
-9
-00:00:36,700 --> 00:00:41,820
-Estimate the limit as x approaches zero of
-sine x over x. Make a table.
-
-10
-00:00:42,270 --> 00:00:47,312
-At point one, point nine nine eight three.
-At point zero one, point nine nine nine
-
-11
-00:00:47,312 --> 00:00:50,633
-nine eight. From the left, the same. The
-limit is one.
-
-12
-00:00:51,767 --> 00:00:54,668
-Graphs show limits as the height the curve
-heads toward.
-
-13
-00:00:55,118 --> 00:01:00,366
-The graph of sine x over x has a hole at
-zero, but both sides head to height one.
-
-14
-00:01:01,500 --> 00:01:04,572
-We write lim, x arrow c, f of x equals L.
-
-15
-00:01:05,022 --> 00:01:09,907
-Tables and graphs give evidence, not
-proof. Soon we'll compute limits exactly.
-
-16
-00:01:11,033 --> 00:01:16,750
-Your turn. Use a table to estimate the
-limit as x approaches zero of e to the x
-
-17
-00:01:16,750 --> 00:01:18,052
-minus one, over x.
-
-18
-00:01:18,502 --> 00:01:19,953
-Pause the video and try it.
-
-19
-00:01:20,403 --> 00:01:26,166
-At point zero one, about one point zero
-zero five; at negative point zero one,
-
-20
-00:01:26,166 --> 00:01:29,491
-about point nine nine five. The limit is
-one.
-
-21
-00:01:30,633 --> 00:01:35,554
-Let's estimate a limit numerically, then
-see that a limit and a function value can
-
-22
-00:01:35,554 --> 00:01:36,094
-disagree.
-
-23
-00:01:37,533 --> 00:01:43,167
-Estimate the limit as x approaches one of
-x cubed minus one, over x minus one. Then,
-
-24
-00:01:43,167 --> 00:01:48,667
-for the function h that equals x squared
-everywhere except at two, where it equals
-
-25
-00:01:48,667 --> 00:01:52,424
-seven, find the limit as x approaches two,
-and h of two.
-
-26
-00:01:53,566 --> 00:01:59,280
-Approach one from the left. At zero point
-nine, the value is two point seven one. At
-
-27
-00:01:59,280 --> 00:02:04,382
-zero point nine nine, two point nine
-seven. Then two point nine nine seven.
-
-28
-00:02:05,500 --> 00:02:10,406
-From the right: three point three one,
-three point zero three, three point zero
-
-29
-00:02:10,406 --> 00:02:11,089
-zero three.
-
-30
-00:02:12,233 --> 00:02:17,074
-Both sides close in on three. The limit is
-three, even though the function is
-
-31
-00:02:17,074 --> 00:02:18,142
-undefined at one.
-
-32
-00:02:19,266 --> 00:02:24,898
-For h, a limit only looks at x values near
-two, not equal to it. Near two, h is x
-
-33
-00:02:24,898 --> 00:02:27,053
-squared, which approaches four.
-
-34
-00:02:28,200 --> 00:02:31,741
-So the limit is four, but h of two is
-seven. They're different.
-
-35
-00:02:32,866 --> 00:02:37,460
-On the graph, there's a hole in the
-parabola at two, four, and a single dot up
-
-36
-00:02:37,460 --> 00:02:38,285
-at two, seven.
-
-37
-00:02:39,433 --> 00:02:43,892
-The first limit is three. For h, the limit
-is four while the value is seven.
-
-38
-00:02:45,033 --> 00:02:49,868
-Watch out. A limit asks what the outputs
-get close to. The value at the point
-
-39
-00:02:49,868 --> 00:02:54,640
-itself doesn't matter, and may not even
-exist. And always use inputs on both
-
-40
-00:02:54,640 --> 00:02:55,017
-sides.
-
-41
-00:02:56,166 --> 00:03:01,776
-Your turn. Estimate the limit as x
-approaches zero of e to the x minus one,
-
-42
-00:03:01,776 --> 00:03:07,909
-over x, using x equals zero point one and
-zero point zero one. Pause the video and
-
-43
-00:03:07,909 --> 00:03:08,433
-try it.
-
-44
-00:03:12,966 --> 00:03:18,930
-The values are about one point zero five
-and one point zero zero five. The limit is
-
-45
-00:03:18,930 --> 00:03:19,217
-one.
-
-46
-00:03:20,366 --> 00:03:23,481
-In this lesson, we'll approach a point
-from just one side.
-
-47
-00:03:24,766 --> 00:03:30,382
-The left-hand limit uses x values less
-than c. The right-hand limit uses x values
-
-48
-00:03:30,382 --> 00:03:31,422
-greater than c.
-
-49
-00:03:31,872 --> 00:03:34,688
-A function can approach different heights
-from each side.
-
-50
-00:03:35,833 --> 00:03:40,317
-We write x approaches c from the minus
-side for the left, and from the plus side
-
-51
-00:03:40,317 --> 00:03:41,102
-for the right.
-
-52
-00:03:41,552 --> 00:03:46,559
-For the floor function at x equals two,
-the left limit is one and the right limit
-
-53
-00:03:46,559 --> 00:03:46,992
-is two.
-
-54
-00:03:48,133 --> 00:03:53,658
-The two-sided limit exists exactly when
-both one-sided limits exist and are equal.
-
-55
-00:03:54,108 --> 00:03:57,969
-For the floor function at two, they
-differ, so the limit does not exist.
-
-56
-00:03:59,099 --> 00:04:04,390
-Let f be x squared for x less than one,
-and two x plus one for x at least one.
-
-57
-00:04:04,840 --> 00:04:09,491
-The left limit at one is one; the right
-limit is three. No two-sided limit.
-
-58
-00:04:10,633 --> 00:04:14,622
-Find the limits of the absolute value of
-x, over x, at zero.
-
-59
-00:04:15,072 --> 00:04:20,255
-For x greater than zero, it's one. For x
-less than zero, it's negative one. So the
-
-60
-00:04:20,255 --> 00:04:24,933
-right limit is one, the left limit is
-negative one, and the limit does not
-
-61
-00:04:24,933 --> 00:04:25,312
-exist.
-
-62
-00:04:26,433 --> 00:04:32,161
-Your turn. f is three minus x for x less
-than two, and x minus one for x at least
-
-63
-00:04:32,161 --> 00:04:34,070
-two. Find the limit at two.
-
-64
-00:04:34,520 --> 00:04:35,971
-Pause the video and try it.
-
-65
-00:04:36,421 --> 00:04:38,746
-Both sides give one, so the limit is one.
-
-66
-00:04:39,866 --> 00:04:45,050
-Here's a worked example of using one sided
-limits to decide whether a limit exists.
-
-67
-00:04:46,499 --> 00:04:51,939
-Find the limit as x approaches three of
-the absolute value of x minus three, over
-
-68
-00:04:51,939 --> 00:04:57,312
-x minus three. Then find the limit as x
-approaches two of the piecewise function
-
-69
-00:04:57,312 --> 00:05:01,006
-that is x squared up to two, and six minus
-x after two.
-
-70
-00:05:02,133 --> 00:05:07,279
-To the right of three, x minus three is
-positive, so the absolute value changes
-
-71
-00:05:07,279 --> 00:05:09,429
-nothing. The fraction equals one.
-
-72
-00:05:10,566 --> 00:05:15,901
-To the left of three, x minus three is
-negative, so the absolute value flips its
-
-73
-00:05:15,901 --> 00:05:18,502
-sign. The fraction equals negative one.
-
-74
-00:05:19,633 --> 00:05:24,801
-The right hand limit is one and the left
-hand limit is negative one. They disagree,
-
-75
-00:05:24,801 --> 00:05:26,545
-so the limit does not exist.
-
-76
-00:05:27,666 --> 00:05:31,570
-For part b, the left side uses x squared,
-which approaches four.
-
-77
-00:05:32,699 --> 00:05:36,539
-The right side uses six minus x, which
-also approaches four.
-
-78
-00:05:37,666 --> 00:05:41,293
-Both sides agree, so the limit is four.
-The two pieces meet.
-
-79
-00:05:42,433 --> 00:05:45,441
-The first limit does not exist. The second
-is four.
-
-80
-00:05:46,566 --> 00:05:51,516
-Watch out. A plus sign means approaching
-from the right, through larger values. A
-
-81
-00:05:51,516 --> 00:05:56,282
-two sided limit exists only when the left
-and right limits are equal. And with
-
-82
-00:05:56,282 --> 00:05:59,643
-piecewise functions, use the correct rule
-on each side.
-
-83
-00:06:00,766 --> 00:06:05,968
-Your turn. Find the limit as x approaches
-zero from the right of the square root of
-
-84
-00:06:05,968 --> 00:06:07,849
-x. Pause the video and try it.
-
-85
-00:06:12,366 --> 00:06:17,118
-It's zero. Only the right side makes
-sense, because root x isn't defined for
-
-86
-00:06:17,118 --> 00:06:17,806
-negative x.
-
-87
-00:06:18,933 --> 00:06:23,485
-In this lesson, we'll learn the rules that
-let us compute limits by breaking them
-
-88
-00:06:23,485 --> 00:06:24,160
-into pieces.
-
-89
-00:06:25,300 --> 00:06:30,368
-If the limits of f and g exist, the limit
-of a sum is the sum of the limits, and the
-
-90
-00:06:30,368 --> 00:06:31,636
-same for differences.
-
-91
-00:06:32,086 --> 00:06:34,240
-A constant multiple can come out front.
-
-92
-00:06:35,366 --> 00:06:40,491
-The limit of a product is the product of
-the limits. The limit of a quotient is the
-
-93
-00:06:40,491 --> 00:06:43,516
-quotient, as long as the bottom limit
-isn't zero.
-
-94
-00:06:43,966 --> 00:06:46,483
-These laws turn hard limits into easy
-ones.
-
-95
-00:06:47,600 --> 00:06:52,920
-The limit of f to the n is the limit of f,
-to the n. Roots work the same way when
-
-96
-00:06:52,920 --> 00:06:53,445
-defined.
-
-97
-00:06:53,895 --> 00:06:57,692
-So the limit as x approaches four of the
-square root of x is two.
-
-98
-00:06:58,833 --> 00:07:04,033
-Together, these mean polynomials and
-rational functions can be evaluated by
-
-99
-00:07:04,033 --> 00:07:07,708
-direct substitution, when the denominator
-isn't zero.
-
-100
-00:07:08,158 --> 00:07:14,197
-The limit as x approaches two of x cubed
-minus four x plus one, over x plus three,
-
-101
-00:07:14,197 --> 00:07:15,155
-is one fifth.
-
-102
-00:07:16,300 --> 00:07:21,197
-Suppose the limit of f is three and the
-limit of g is negative two, as x
-
-103
-00:07:21,197 --> 00:07:22,081
-approaches c.
-
-104
-00:07:22,531 --> 00:07:28,123
-Then the limit of two f minus g squared is
-six minus four, which is two. And the
-
-105
-00:07:28,123 --> 00:07:31,128
-limit of f over g is negative three
-halves.
-
-106
-00:07:32,266 --> 00:07:36,874
-Your turn. With those same limits, find
-the limit of f times g plus five.
-
-107
-00:07:37,324 --> 00:07:38,775
-Pause the video and try it.
-
-108
-00:07:39,225 --> 00:07:42,916
-Three times negative two plus five, which
-is negative one.
-
-109
-00:07:44,033 --> 00:07:47,276
-Let's use the limit laws to build new
-limits from known ones.
-
-110
-00:07:49,133 --> 00:07:53,843
-Suppose the limit of f is four and the
-limit of g is negative two, as x
-
-111
-00:07:53,843 --> 00:07:59,084
-approaches c. Find the limit of three f
-minus g squared, the limit of f over g,
-
-112
-00:07:59,084 --> 00:08:04,591
-and the limit of root f times g. Then find
-the limit as x approaches two of x cubed
-
-113
-00:08:04,591 --> 00:08:06,050
-minus two x plus five.
-
-114
-00:08:07,200 --> 00:08:12,579
-Limits pass through sums, differences,
-constant multiples and powers. So this is
-
-115
-00:08:12,579 --> 00:08:16,480
-three times the limit of f, minus the
-limit of g, squared.
-
-116
-00:08:17,600 --> 00:08:22,314
-Three times four is twelve. Negative two
-squared is four. The answer is eight.
-
-117
-00:08:23,433 --> 00:08:28,655
-The limit of a quotient is the quotient of
-the limits, as long as the bottom limit
-
-118
-00:08:28,655 --> 00:08:31,902
-isn't zero. Four over negative two is
-negative two.
-
-119
-00:08:32,033 --> 00:08:36,596
-The root of four is two, times negative
-two: negative four.
-
-120
-00:08:37,733 --> 00:08:41,488
-For a polynomial, the laws together mean
-you can just substitute.
-
-121
-00:08:42,633 --> 00:08:44,724
-Eight minus four plus five is nine.
-
-122
-00:08:45,866 --> 00:08:49,130
-The limits are eight, negative two,
-negative four and nine.
-
-123
-00:08:50,266 --> 00:08:55,592
-Watch out. The laws only work when each
-individual limit exists. The quotient law
-
-124
-00:08:55,592 --> 00:09:00,654
-needs a nonzero limit on the bottom. And
-for polynomials, direct substitution
-
-125
-00:09:00,654 --> 00:09:01,509
-always works.
-
-126
-00:09:02,633 --> 00:09:08,372
-Your turn. With the same f and g, find the
-limit of f times g. Pause the video and
-
-127
-00:09:08,372 --> 00:09:08,862
-try it.
-
-128
-00:09:13,400 --> 00:09:17,496
-The product law gives four times negative
-two, which is negative eight.
-
-129
-00:09:18,633 --> 00:09:23,348
-In this lesson, we'll handle limits where
-substitution gives zero over zero.
-
-130
-00:09:24,466 --> 00:09:29,655
-Zero over zero is called indeterminate. It
-doesn't mean the limit fails; it means we
-
-131
-00:09:29,655 --> 00:09:30,952
-need to do more work.
-
-132
-00:09:31,402 --> 00:09:35,818
-The goal is to find an equivalent
-expression that we can substitute into.
-
-133
-00:09:36,966 --> 00:09:42,040
-Factor and cancel. The limit as x
-approaches two of x cubed minus eight,
-
-134
-00:09:42,040 --> 00:09:43,238
-over x minus two.
-
-135
-00:09:43,688 --> 00:09:49,319
-Factor the top: x minus two times x
-squared plus two x plus four. Cancel, then
-
-136
-00:09:49,319 --> 00:09:52,712
-substitute: four plus four plus four is
-twelve.
-
-137
-00:09:53,833 --> 00:09:59,718
-Multiply by a conjugate for roots. The
-limit as x approaches nine of the square
-
-138
-00:09:59,718 --> 00:10:02,772
-root of x minus three, over x minus nine.
-
-139
-00:10:03,222 --> 00:10:08,807
-Multiply by the square root of x plus
-three. The top becomes x minus nine, which
-
-140
-00:10:08,807 --> 00:10:10,902
-cancels, leaving one over six.
-
-141
-00:10:12,033 --> 00:10:18,315
-Combine complex fractions. The limit as h
-approaches zero of one over three plus h
-
-142
-00:10:18,315 --> 00:10:20,460
-minus one third, all over h.
-
-143
-00:10:20,910 --> 00:10:27,086
-The top is negative h over three times
-three plus h. Divide by h and let h go to
-
-144
-00:10:27,086 --> 00:10:29,016
-zero: negative one ninth.
-
-145
-00:10:30,166 --> 00:10:35,836
-Two key trig limits: sine x over x
-approaches one, and one minus cosine x,
-
-146
-00:10:35,836 --> 00:10:39,361
-over x, approaches zero, as x approaches
-zero.
-
-147
-00:10:39,811 --> 00:10:45,984
-So the limit of sine five x over x is five
-times sine five x over five x, which is
-
-148
-00:10:45,984 --> 00:10:46,360
-five.
-
-149
-00:10:47,500 --> 00:10:53,004
-Your turn. Find the limit as x approaches
-zero of sine three x over sine two x.
-
-150
-00:10:53,454 --> 00:10:54,904
-Pause the video and try it.
-
-151
-00:10:55,354 --> 00:11:01,513
-Rewrite as three halves times sine three x
-over three x, times two x over sine two x.
-
-152
-00:11:01,513 --> 00:11:03,397
-The limit is three halves.
-
-153
-00:11:04,533 --> 00:11:09,489
-Here's a worked example of two more
-algebraic techniques for zero over zero
-
-154
-00:11:09,489 --> 00:11:09,952
-limits.
-
-155
-00:11:11,400 --> 00:11:17,585
-Evaluate the limit as x approaches zero of
-one over x plus three, minus one third,
-
-156
-00:11:17,585 --> 00:11:23,770
-all over x. Then the limit as x approaches
-four of x minus four, over root x minus
-
-157
-00:11:23,770 --> 00:11:24,072
-two.
-
-158
-00:11:25,200 --> 00:11:30,898
-Substitution gives zero over zero. So
-combine the small fractions on top over a
-
-159
-00:11:30,898 --> 00:11:34,288
-common denominator. The top becomes
-negative x.
-
-160
-00:11:35,433 --> 00:11:39,998
-Dividing by x is multiplying by one over
-x. The x's cancel.
-
-161
-00:11:41,133 --> 00:11:44,226
-Now substitute zero: negative one over
-nine.
-
-162
-00:11:45,366 --> 00:11:51,270
-For part b, notice that x minus four is a
-difference of squares: root x minus two,
-
-163
-00:11:51,270 --> 00:11:52,854
-times root x plus two.
-
-164
-00:11:54,000 --> 00:11:55,664
-Cancel root x minus two.
-
-165
-00:11:56,800 --> 00:11:59,104
-Substitute four: two plus two is four.
-
-166
-00:12:00,233 --> 00:12:02,601
-The limits are negative one ninth, and
-four.
-
-167
-00:12:03,733 --> 00:12:08,928
-Watch out. With zero over zero, simplify
-until the troublesome factor cancels. For
-
-168
-00:12:08,928 --> 00:12:14,060
-a complex fraction, combine the little
-fractions first. And remember x minus four
-
-169
-00:12:14,060 --> 00:12:16,277
-can be factored using square roots.
-
-170
-00:12:17,400 --> 00:12:22,630
-Your turn. Evaluate the limit as h
-approaches zero of two plus h squared,
-
-171
-00:12:22,630 --> 00:12:25,997
-minus four, over h. Pause the video and
-try it.
-
-172
-00:12:29,533 --> 00:12:36,293
+00:00:08,533 --> 00:00:14,293
 Expand to get four h plus h squared on
 top. Cancel h, leaving four plus h, which
 
-173
-00:12:36,293 --> 00:12:37,445
+4
+00:00:14,293 --> 00:00:15,445
 approaches four.
 
+5
+00:00:15,895 --> 00:00:19,714
+By the end of this video, you'll solve
+problems like this on your own.
+
+6
+00:00:20,833 --> 00:00:21,793
+Here's the plan.
+
+7
+00:00:22,243 --> 00:00:26,928
+We'll cover What a Limit Means, One-Sided
+Limits, Limit Laws, and Algebraic
+
+8
+00:00:26,928 --> 00:00:28,302
+Techniques for Limits.
+
+9
+00:00:28,752 --> 00:00:31,611
+Every topic gets a step-by-step worked
+example.
+
+10
+00:00:32,061 --> 00:00:33,149
+Let's get started.
+
+11
+00:00:34,666 --> 00:00:40,037
+Welcome to Calculus. In this first lesson,
+we'll pin down the idea everything else is
+
+12
+00:00:40,037 --> 00:00:41,301
+built on: the limit.
+
+13
+00:00:42,433 --> 00:00:47,594
+Calculus studies change at an instant,
+like a speedometer reading. But speed is
+
+14
+00:00:47,594 --> 00:00:50,795
+distance over time, and an instant has
+zero time.
+
+15
+00:00:51,245 --> 00:00:55,811
+Limits let us ask what a ratio approaches,
+without dividing by zero.
+
+16
+00:00:56,933 --> 00:01:02,906
+The limit of f of x as x approaches c
+equals L means f of x can be made as close
+
+17
+00:01:02,906 --> 00:01:07,834
+to L as we like by taking x close enough
+to c, but not equal to c.
+
+18
+00:01:08,284 --> 00:01:10,225
+The value at c itself is ignored.
+
+19
+00:01:11,366 --> 00:01:16,486
+Estimate the limit as x approaches zero of
+sine x over x. Make a table.
+
+20
+00:01:16,936 --> 00:01:21,978
+At point one, point nine nine eight three.
+At point zero one, point nine nine nine
+
+21
+00:01:21,978 --> 00:01:25,299
+nine eight. From the left, the same. The
+limit is one.
+
+22
+00:01:26,433 --> 00:01:29,334
+Graphs show limits as the height the curve
+heads toward.
+
+23
+00:01:29,784 --> 00:01:35,032
+The graph of sine x over x has a hole at
+zero, but both sides head to height one.
+
+24
+00:01:36,166 --> 00:01:39,238
+We write lim, x arrow c, f of x equals L.
+
+25
+00:01:39,688 --> 00:01:44,573
+Tables and graphs give evidence, not
+proof. Soon we'll compute limits exactly.
+
+26
+00:01:45,699 --> 00:01:51,416
+Your turn. Use a table to estimate the
+limit as x approaches zero of e to the x
+
+27
+00:01:51,416 --> 00:01:52,718
+minus one, over x.
+
+28
+00:01:53,168 --> 00:01:54,619
+Pause the video and try it.
+
+29
+00:01:55,069 --> 00:02:00,832
+At point zero one, about one point zero
+zero five; at negative point zero one,
+
+30
+00:02:00,832 --> 00:02:04,157
+about point nine nine five. The limit is
+one.
+
+31
+00:02:05,300 --> 00:02:10,221
+Let's estimate a limit numerically, then
+see that a limit and a function value can
+
+32
+00:02:10,221 --> 00:02:10,761
+disagree.
+
+33
+00:02:12,200 --> 00:02:17,834
+Estimate the limit as x approaches one of
+x cubed minus one, over x minus one. Then,
+
+34
+00:02:17,834 --> 00:02:23,334
+for the function h that equals x squared
+everywhere except at two, where it equals
+
+35
+00:02:23,334 --> 00:02:27,091
+seven, find the limit as x approaches two,
+and h of two.
+
+36
+00:02:28,233 --> 00:02:33,947
+Approach one from the left. At zero point
+nine, the value is two point seven one. At
+
+37
+00:02:33,947 --> 00:02:39,049
+zero point nine nine, two point nine
+seven. Then two point nine nine seven.
+
+38
+00:02:40,167 --> 00:02:45,073
+From the right: three point three one,
+three point zero three, three point zero
+
+39
+00:02:45,073 --> 00:02:45,756
+zero three.
+
+40
+00:02:46,900 --> 00:02:51,741
+Both sides close in on three. The limit is
+three, even though the function is
+
+41
+00:02:51,741 --> 00:02:52,809
+undefined at one.
+
+42
+00:02:53,933 --> 00:02:59,565
+For h, a limit only looks at x values near
+two, not equal to it. Near two, h is x
+
+43
+00:02:59,565 --> 00:03:01,720
+squared, which approaches four.
+
+44
+00:03:02,867 --> 00:03:06,408
+So the limit is four, but h of two is
+seven. They're different.
+
+45
+00:03:07,533 --> 00:03:12,127
+On the graph, there's a hole in the
+parabola at two, four, and a single dot up
+
+46
+00:03:12,127 --> 00:03:12,952
+at two, seven.
+
+47
+00:03:14,100 --> 00:03:18,559
+The first limit is three. For h, the limit
+is four while the value is seven.
+
+48
+00:03:19,700 --> 00:03:24,535
+Watch out. A limit asks what the outputs
+get close to. The value at the point
+
+49
+00:03:24,535 --> 00:03:29,307
+itself doesn't matter, and may not even
+exist. And always use inputs on both
+
+50
+00:03:29,307 --> 00:03:29,684
+sides.
+
+51
+00:03:30,833 --> 00:03:36,443
+Your turn. Estimate the limit as x
+approaches zero of e to the x minus one,
+
+52
+00:03:36,443 --> 00:03:42,576
+over x, using x equals zero point one and
+zero point zero one. Pause the video and
+
+53
+00:03:42,576 --> 00:03:43,100
+try it.
+
+54
+00:03:47,633 --> 00:03:53,597
+The values are about one point zero five
+and one point zero zero five. The limit is
+
+55
+00:03:53,597 --> 00:03:53,884
+one.
+
+56
+00:03:55,033 --> 00:03:58,148
+In this lesson, we'll approach a point
+from just one side.
+
+57
+00:03:59,433 --> 00:04:05,049
+The left-hand limit uses x values less
+than c. The right-hand limit uses x values
+
+58
+00:04:05,049 --> 00:04:06,089
+greater than c.
+
+59
+00:04:06,539 --> 00:04:09,355
+A function can approach different heights
+from each side.
+
+60
+00:04:10,500 --> 00:04:14,984
+We write x approaches c from the minus
+side for the left, and from the plus side
+
+61
+00:04:14,984 --> 00:04:15,769
+for the right.
+
+62
+00:04:16,219 --> 00:04:21,226
+For the floor function at x equals two,
+the left limit is one and the right limit
+
+63
+00:04:21,226 --> 00:04:21,659
+is two.
+
+64
+00:04:22,800 --> 00:04:28,325
+The two-sided limit exists exactly when
+both one-sided limits exist and are equal.
+
+65
+00:04:28,775 --> 00:04:32,636
+For the floor function at two, they
+differ, so the limit does not exist.
+
+66
+00:04:33,766 --> 00:04:39,057
+Let f be x squared for x less than one,
+and two x plus one for x at least one.
+
+67
+00:04:39,507 --> 00:04:44,158
+The left limit at one is one; the right
+limit is three. No two-sided limit.
+
+68
+00:04:45,300 --> 00:04:49,289
+Find the limits of the absolute value of
+x, over x, at zero.
+
+69
+00:04:49,739 --> 00:04:54,922
+For x greater than zero, it's one. For x
+less than zero, it's negative one. So the
+
+70
+00:04:54,922 --> 00:04:59,600
+right limit is one, the left limit is
+negative one, and the limit does not
+
+71
+00:04:59,600 --> 00:04:59,979
+exist.
+
+72
+00:05:01,100 --> 00:05:06,828
+Your turn. f is three minus x for x less
+than two, and x minus one for x at least
+
+73
+00:05:06,828 --> 00:05:08,737
+two. Find the limit at two.
+
+74
+00:05:09,187 --> 00:05:10,638
+Pause the video and try it.
+
+75
+00:05:11,088 --> 00:05:13,413
+Both sides give one, so the limit is one.
+
+76
+00:05:14,533 --> 00:05:19,717
+Here's a worked example of using one sided
+limits to decide whether a limit exists.
+
+77
+00:05:21,166 --> 00:05:26,606
+Find the limit as x approaches three of
+the absolute value of x minus three, over
+
+78
+00:05:26,606 --> 00:05:31,979
+x minus three. Then find the limit as x
+approaches two of the piecewise function
+
+79
+00:05:31,979 --> 00:05:35,673
+that is x squared up to two, and six minus
+x after two.
+
+80
+00:05:36,800 --> 00:05:41,946
+To the right of three, x minus three is
+positive, so the absolute value changes
+
+81
+00:05:41,946 --> 00:05:44,096
+nothing. The fraction equals one.
+
+82
+00:05:45,233 --> 00:05:50,568
+To the left of three, x minus three is
+negative, so the absolute value flips its
+
+83
+00:05:50,568 --> 00:05:53,169
+sign. The fraction equals negative one.
+
+84
+00:05:54,300 --> 00:05:59,468
+The right hand limit is one and the left
+hand limit is negative one. They disagree,
+
+85
+00:05:59,468 --> 00:06:01,212
+so the limit does not exist.
+
+86
+00:06:02,333 --> 00:06:06,237
+For part b, the left side uses x squared,
+which approaches four.
+
+87
+00:06:07,366 --> 00:06:11,206
+The right side uses six minus x, which
+also approaches four.
+
+88
+00:06:12,333 --> 00:06:15,960
+Both sides agree, so the limit is four.
+The two pieces meet.
+
+89
+00:06:17,100 --> 00:06:20,108
+The first limit does not exist. The second
+is four.
+
+90
+00:06:21,233 --> 00:06:26,183
+Watch out. A plus sign means approaching
+from the right, through larger values. A
+
+91
+00:06:26,183 --> 00:06:30,949
+two sided limit exists only when the left
+and right limits are equal. And with
+
+92
+00:06:30,949 --> 00:06:34,310
+piecewise functions, use the correct rule
+on each side.
+
+93
+00:06:35,433 --> 00:06:40,635
+Your turn. Find the limit as x approaches
+zero from the right of the square root of
+
+94
+00:06:40,635 --> 00:06:42,516
+x. Pause the video and try it.
+
+95
+00:06:47,033 --> 00:06:51,785
+It's zero. Only the right side makes
+sense, because root x isn't defined for
+
+96
+00:06:51,785 --> 00:06:52,473
+negative x.
+
+97
+00:06:53,600 --> 00:06:58,152
+In this lesson, we'll learn the rules that
+let us compute limits by breaking them
+
+98
+00:06:58,152 --> 00:06:58,827
+into pieces.
+
+99
+00:06:59,967 --> 00:07:05,035
+If the limits of f and g exist, the limit
+of a sum is the sum of the limits, and the
+
+100
+00:07:05,035 --> 00:07:06,303
+same for differences.
+
+101
+00:07:06,753 --> 00:07:08,907
+A constant multiple can come out front.
+
+102
+00:07:10,033 --> 00:07:15,158
+The limit of a product is the product of
+the limits. The limit of a quotient is the
+
+103
+00:07:15,158 --> 00:07:18,183
+quotient, as long as the bottom limit
+isn't zero.
+
+104
+00:07:18,633 --> 00:07:21,150
+These laws turn hard limits into easy
+ones.
+
+105
+00:07:22,267 --> 00:07:27,587
+The limit of f to the n is the limit of f,
+to the n. Roots work the same way when
+
+106
+00:07:27,587 --> 00:07:28,112
+defined.
+
+107
+00:07:28,562 --> 00:07:32,359
+So the limit as x approaches four of the
+square root of x is two.
+
+108
+00:07:33,500 --> 00:07:38,700
+Together, these mean polynomials and
+rational functions can be evaluated by
+
+109
+00:07:38,700 --> 00:07:42,375
+direct substitution, when the denominator
+isn't zero.
+
+110
+00:07:42,825 --> 00:07:48,864
+The limit as x approaches two of x cubed
+minus four x plus one, over x plus three,
+
+111
+00:07:48,864 --> 00:07:49,822
+is one fifth.
+
+112
+00:07:50,967 --> 00:07:55,864
+Suppose the limit of f is three and the
+limit of g is negative two, as x
+
+113
+00:07:55,864 --> 00:07:56,748
+approaches c.
+
+114
+00:07:57,198 --> 00:08:02,790
+Then the limit of two f minus g squared is
+six minus four, which is two. And the
+
+115
+00:08:02,790 --> 00:08:05,795
+limit of f over g is negative three
+halves.
+
+116
+00:08:06,933 --> 00:08:11,541
+Your turn. With those same limits, find
+the limit of f times g plus five.
+
+117
+00:08:11,991 --> 00:08:13,442
+Pause the video and try it.
+
+118
+00:08:13,892 --> 00:08:17,583
+Three times negative two plus five, which
+is negative one.
+
+119
+00:08:18,700 --> 00:08:21,943
+Let's use the limit laws to build new
+limits from known ones.
+
+120
+00:08:23,800 --> 00:08:28,510
+Suppose the limit of f is four and the
+limit of g is negative two, as x
+
+121
+00:08:28,510 --> 00:08:33,751
+approaches c. Find the limit of three f
+minus g squared, the limit of f over g,
+
+122
+00:08:33,751 --> 00:08:39,258
+and the limit of root f times g. Then find
+the limit as x approaches two of x cubed
+
+123
+00:08:39,258 --> 00:08:40,717
+minus two x plus five.
+
+124
+00:08:41,867 --> 00:08:47,246
+Limits pass through sums, differences,
+constant multiples and powers. So this is
+
+125
+00:08:47,246 --> 00:08:51,147
+three times the limit of f, minus the
+limit of g, squared.
+
+126
+00:08:52,267 --> 00:08:56,981
+Three times four is twelve. Negative two
+squared is four. The answer is eight.
+
+127
+00:08:58,100 --> 00:09:03,322
+The limit of a quotient is the quotient of
+the limits, as long as the bottom limit
+
+128
+00:09:03,322 --> 00:09:06,569
+isn't zero. Four over negative two is
+negative two.
+
+129
+00:09:06,700 --> 00:09:11,263
+The root of four is two, times negative
+two: negative four.
+
+130
+00:09:12,400 --> 00:09:16,155
+For a polynomial, the laws together mean
+you can just substitute.
+
+131
+00:09:17,300 --> 00:09:19,391
+Eight minus four plus five is nine.
+
+132
+00:09:20,533 --> 00:09:23,797
+The limits are eight, negative two,
+negative four and nine.
+
+133
+00:09:24,933 --> 00:09:30,259
+Watch out. The laws only work when each
+individual limit exists. The quotient law
+
+134
+00:09:30,259 --> 00:09:35,321
+needs a nonzero limit on the bottom. And
+for polynomials, direct substitution
+
+135
+00:09:35,321 --> 00:09:36,176
+always works.
+
+136
+00:09:37,300 --> 00:09:43,039
+Your turn. With the same f and g, find the
+limit of f times g. Pause the video and
+
+137
+00:09:43,039 --> 00:09:43,529
+try it.
+
+138
+00:09:48,067 --> 00:09:52,163
+The product law gives four times negative
+two, which is negative eight.
+
+139
+00:09:53,300 --> 00:09:58,015
+In this lesson, we'll handle limits where
+substitution gives zero over zero.
+
+140
+00:09:59,133 --> 00:10:04,322
+Zero over zero is called indeterminate. It
+doesn't mean the limit fails; it means we
+
+141
+00:10:04,322 --> 00:10:05,619
+need to do more work.
+
+142
+00:10:06,069 --> 00:10:10,485
+The goal is to find an equivalent
+expression that we can substitute into.
+
+143
+00:10:11,633 --> 00:10:16,707
+Factor and cancel. The limit as x
+approaches two of x cubed minus eight,
+
+144
+00:10:16,707 --> 00:10:17,905
+over x minus two.
+
+145
+00:10:18,355 --> 00:10:23,986
+Factor the top: x minus two times x
+squared plus two x plus four. Cancel, then
+
+146
+00:10:23,986 --> 00:10:27,379
+substitute: four plus four plus four is
+twelve.
+
+147
+00:10:28,500 --> 00:10:34,385
+Multiply by a conjugate for roots. The
+limit as x approaches nine of the square
+
+148
+00:10:34,385 --> 00:10:37,439
+root of x minus three, over x minus nine.
+
+149
+00:10:37,889 --> 00:10:43,474
+Multiply by the square root of x plus
+three. The top becomes x minus nine, which
+
+150
+00:10:43,474 --> 00:10:45,569
+cancels, leaving one over six.
+
+151
+00:10:46,700 --> 00:10:52,982
+Combine complex fractions. The limit as h
+approaches zero of one over three plus h
+
+152
+00:10:52,982 --> 00:10:55,127
+minus one third, all over h.
+
+153
+00:10:55,577 --> 00:11:01,753
+The top is negative h over three times
+three plus h. Divide by h and let h go to
+
+154
+00:11:01,753 --> 00:11:03,683
+zero: negative one ninth.
+
+155
+00:11:04,833 --> 00:11:10,503
+Two key trig limits: sine x over x
+approaches one, and one minus cosine x,
+
+156
+00:11:10,503 --> 00:11:14,028
+over x, approaches zero, as x approaches
+zero.
+
+157
+00:11:14,478 --> 00:11:20,651
+So the limit of sine five x over x is five
+times sine five x over five x, which is
+
+158
+00:11:20,651 --> 00:11:21,027
+five.
+
+159
+00:11:22,167 --> 00:11:27,671
+Your turn. Find the limit as x approaches
+zero of sine three x over sine two x.
+
+160
+00:11:28,121 --> 00:11:29,571
+Pause the video and try it.
+
+161
+00:11:30,021 --> 00:11:36,180
+Rewrite as three halves times sine three x
+over three x, times two x over sine two x.
+
+162
+00:11:36,180 --> 00:11:38,064
+The limit is three halves.
+
+163
+00:11:39,200 --> 00:11:44,156
+Here's a worked example of two more
+algebraic techniques for zero over zero
+
+164
+00:11:44,156 --> 00:11:44,619
+limits.
+
+165
+00:11:46,067 --> 00:11:52,252
+Evaluate the limit as x approaches zero of
+one over x plus three, minus one third,
+
+166
+00:11:52,252 --> 00:11:58,437
+all over x. Then the limit as x approaches
+four of x minus four, over root x minus
+
+167
+00:11:58,437 --> 00:11:58,739
+two.
+
+168
+00:11:59,867 --> 00:12:05,565
+Substitution gives zero over zero. So
+combine the small fractions on top over a
+
+169
+00:12:05,565 --> 00:12:08,955
+common denominator. The top becomes
+negative x.
+
+170
+00:12:10,100 --> 00:12:14,665
+Dividing by x is multiplying by one over
+x. The x's cancel.
+
+171
+00:12:15,800 --> 00:12:18,893
+Now substitute zero: negative one over
+nine.
+
+172
+00:12:20,033 --> 00:12:25,937
+For part b, notice that x minus four is a
+difference of squares: root x minus two,
+
+173
+00:12:25,937 --> 00:12:27,521
+times root x plus two.
+
 174
-00:12:38,566 --> 00:12:42,624
+00:12:28,667 --> 00:12:30,331
+Cancel root x minus two.
+
+175
+00:12:31,467 --> 00:12:33,771
+Substitute four: two plus two is four.
+
+176
+00:12:34,900 --> 00:12:37,268
+The limits are negative one ninth, and
+four.
+
+177
+00:12:38,400 --> 00:12:43,595
+Watch out. With zero over zero, simplify
+until the troublesome factor cancels. For
+
+178
+00:12:43,595 --> 00:12:48,727
+a complex fraction, combine the little
+fractions first. And remember x minus four
+
+179
+00:12:48,727 --> 00:12:50,944
+can be factored using square roots.
+
+180
+00:12:52,067 --> 00:12:57,297
+Your turn. Evaluate the limit as h
+approaches zero of two plus h squared,
+
+181
+00:12:57,297 --> 00:13:00,664
+minus four, over h. Pause the video and
+try it.
+
+182
+00:13:04,200 --> 00:13:10,960
+Expand to get four h plus h squared on
+top. Cancel h, leaving four plus h, which
+
+183
+00:13:10,960 --> 00:13:12,112
+approaches four.
+
+184
+00:13:13,233 --> 00:13:17,291
 Next up: The Squeeze Theorem. If this
 helped, subscribe to School STEM,
 
-175
-00:12:42,624 --> 00:12:43,196
+185
+00:13:17,291 --> 00:13:17,863
 Explained.
 
