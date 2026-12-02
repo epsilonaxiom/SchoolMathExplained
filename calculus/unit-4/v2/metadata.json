@@ -1,5 +1,5 @@
 {
- "title": "Derivatives in Context: Motion, Related Rates, Linearization, L'Hôpital | Calculus, Unit 4",
+ "title": "Related Rates, Linearization and L'Hôpital's Rule Explained | Calculus Unit 4",
  "description": "The full Calculus Unit 4: rates of change in context, position, velocity and acceleration, related rates, linear approximation, and L'Hôpital's rule. After every lesson there's a step-by-step worked example with tips and a practice question, and the unit ends with a real-world \"Putting it together\" problem.\n\nCourse: Calculus · Unit 4: Derivatives in Context (the whole unit in one video)\nPrevious: Unit 3: Composite, Implicit and Inverse Functions\nNext: Unit 5: Analyzing Functions with Derivatives\n\n0:00 Rates of Change in Context\n0:05 Interpreting the derivative\n0:21 Units\n0:32 Average vs instantaneous\n0:47 From a table\n1:01 Marginal cost\n1:17 Your turn\n1:32 Example: rates of change in context\n3:40 Position, Velocity and Acceleration\n3:45 The three functions\n3:58 Speed vs velocity\n4:07 Speeding up or slowing down\n4:17 A full example\n4:41 Total distance\n4:56 Your turn\n5:13 Example: position, velocity and acceleration\n7:06 Related Rates\n7:13 The strategy\n7:25 A growing circle\n7:45 The sliding ladder\n8:11 Filling a cone\n8:38 Two cars\n8:54 Your turn\n9:11 Example: related rates\n11:10 Linearization\n11:16 Tangent line approximation\n11:27 Estimating a root\n11:45 Over or under?\n12:02 Differentials\n12:11 Error estimates\n12:32 Your turn\n12:48 Example: linearization\n14:37 L'Hôpital's Rule\n14:44 Indeterminate forms\n14:54 The rule\n15:10 Using it twice\n15:29 Infinity over infinity\n15:44 Other forms\n16:04 Your turn\n16:18 Example: L'Hôpital's rule\n18:07 Putting it together: filming a rocket launch\n\nCalculus, the complete course (10 units, full syllabus):\n• Unit 1: Limits and Continuity\n• Unit 2: Differentiation Basics\n• Unit 3: Composite, Implicit and Inverse Functions\n▶ Unit 4: Derivatives in Context  (you are here)\n• Unit 5: Analyzing Functions with Derivatives\n• Unit 6: Integration and Accumulation\n• Unit 7: Differential Equations\n• Unit 8: Applications of Integration\n• Unit 9: Parametric, Polar and Vector-Valued Functions (BC)\n• Unit 10: Infinite Sequences and Series (BC)\nFollow the whole course in order in the \"Calculus (Full Course)\" playlist.\n\nSchool STEM, Explained covers high school math (Algebra I, Algebra II, Pre-calculus, Calculus), physics and computer science, each as a full course playlist.\n#calculus #math #relatedrates",
  "playlists": [
   "Calculus (Full Course)",
@@ -9,5 +9,6 @@
  "category": "Education",
  "language": "en",
  "end_card_start": 1244.3,
- "duration": 1257.51
+ "duration": 1257.51,
+ "old_title": "Derivatives in Context: Motion, Related Rates, Linearization, L'Hôpital | Calculus, Unit 4"
 }

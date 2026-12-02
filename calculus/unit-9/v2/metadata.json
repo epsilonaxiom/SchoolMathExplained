@@ -1,5 +1,5 @@
 {
- "title": "Parametric, Polar and Vector-Valued Functions (Calculus BC) | Calculus, Unit 9 + Examples",
+ "title": "Parametric, Polar and Vector Functions Explained (Calculus BC) | Calculus Unit 9",
  "description": "The full Calculus Unit 9: derivatives and arc length of parametric curves, vector-valued functions and motion, polar derivatives, and area in polar coordinates. After every lesson there's a step-by-step worked example with tips and a practice question, and the unit ends with a real-world \"Putting it together\" problem.\n\nCourse: Calculus · Unit 9: Parametric, Polar and Vector-Valued Functions (the whole unit in one video)\nPrevious: Unit 8: Applications of Integration\nNext: Unit 10: Infinite Sequences and Series (BC)\n\n0:00 Derivatives of Parametric Equations\n0:06 dy/dx for parametric curves\n0:18 An example\n0:34 Horizontal and vertical tangents\n0:50 Second derivative\n1:02 Tangent line\n1:14 Your turn\n1:27 Example: parametric derivatives\n3:48 Arc Length and Motion Along a Parametric Curve\n3:54 Arc length\n4:06 An example\n4:25 Speed\n4:36 A circle\n4:47 Total distance\n4:55 Your turn\n5:11 Example: parametric arc length\n7:00 Vector-Valued Functions\n7:06 Position vectors\n7:16 Velocity and acceleration vectors\n7:29 Speed\n7:35 An example\n7:50 From acceleration to position\n8:09 Your turn\n8:24 Example: vector-valued functions\n10:20 Polar Derivatives\n10:25 Polar to parametric\n10:37 dy/dx in polar\n10:53 An example\n11:10 Horizontal and vertical tangents\n11:22 dr/dθ vs dy/dx\n11:35 Your turn\n11:50 Example: polar derivatives\n14:01 Area in Polar Coordinates\n14:07 Sectors, not rectangles\n14:18 The formula\n14:28 A cardioid\n14:42 One petal of a rose\n14:56 Area between polar curves\n15:07 Your turn\n15:16 Example: polar area\n17:06 Putting it together: tracking a thrown ball\n\nCalculus, the complete course (10 units, full syllabus):\n• Unit 1: Limits and Continuity\n• Unit 2: Differentiation Basics\n• Unit 3: Composite, Implicit and Inverse Functions\n• Unit 4: Derivatives in Context\n• Unit 5: Analyzing Functions with Derivatives\n• Unit 6: Integration and Accumulation\n• Unit 7: Differential Equations\n• Unit 8: Applications of Integration\n▶ Unit 9: Parametric, Polar and Vector-Valued Functions (BC)  (you are here)\n• Unit 10: Infinite Sequences and Series (BC)\nFollow the whole course in order in the \"Calculus (Full Course)\" playlist.\n\nSchool STEM, Explained covers high school math (Algebra I, Algebra II, Pre-calculus, Calculus), physics and computer science, each as a full course playlist.\n#calculus #math #apcalculusbc",
  "playlists": [
   "Calculus (Full Course)",
@@ -9,5 +9,6 @@
  "category": "Education",
  "language": "en",
  "end_card_start": 1164.73,
- "duration": 1177.62
+ "duration": 1177.62,
+ "old_title": "Parametric, Polar and Vector-Valued Functions (Calculus BC) | Calculus, Unit 9 + Examples"
 }

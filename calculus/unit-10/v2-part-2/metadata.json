@@ -1,5 +1,5 @@
 {
- "title": "Ratio Test, Taylor Polynomials, Power Series and Taylor Series | Calculus, Unit 10, Part 2",
+ "title": "Taylor Series and Power Series Explained (Calculus BC) | Calculus Unit 10, Part 2",
  "description": "Part 2 of the Calculus BC series unit: the ratio test, absolute and conditional convergence, Taylor polynomials, the Lagrange error bound, power series and radius of convergence, and Taylor and Maclaurin series. After every lesson there's a step-by-step worked example with tips and a practice question, and the unit ends with a real-world \"Putting it together\" problem.\n\nCourse: Calculus · Unit 10: Infinite Sequences and Series, Part 2 of 2\nPrevious: Unit 10: Infinite Sequences and Series, Part 1\n\n0:00 Absolute and Conditional Convergence\n0:07 Absolute convergence\n0:16 Conditional convergence\n0:27 Testing both\n0:39 Why it matters\n0:50 Examples\n1:01 Your turn\n1:16 Example: absolute and conditional convergence\n3:22 Taylor Polynomials\n3:30 Matching derivatives\n3:40 The formula\n3:56 e to the x\n4:11 Sine near zero\n4:21 Centered elsewhere\n4:34 Your turn\n4:44 Example: Taylor polynomials\n7:07 The Lagrange Error Bound\n7:14 The remainder\n7:24 The bound\n7:40 Estimating e\n7:56 Sine approximation\n8:10 How many terms\n8:26 Your turn\n8:45 Example: the Lagrange error bound\n11:20 Power Series and Radius of Convergence\n11:26 Power series\n11:38 Radius of convergence\n11:51 Using the ratio test\n12:11 Checking endpoints\n12:26 Interval of convergence\n12:36 Your turn\n12:54 Example: radius and interval of convergence\n15:12 Taylor and Maclaurin Series\n15:22 From polynomial to series\n15:33 The big three\n15:49 Building new series\n16:04 Differentiating and integrating\n16:23 The finish line\n16:33 Your turn\n16:46 Example: Taylor and Maclaurin series\n19:02 Putting it together: medicine buildup\n\nCalculus, the complete course (10 units, full syllabus):\n• Unit 1: Limits and Continuity\n• Unit 2: Differentiation Basics\n• Unit 3: Composite, Implicit and Inverse Functions\n• Unit 4: Derivatives in Context\n• Unit 5: Analyzing Functions with Derivatives\n• Unit 6: Integration and Accumulation\n• Unit 7: Differential Equations\n• Unit 8: Applications of Integration\n• Unit 9: Parametric, Polar and Vector-Valued Functions (BC)\n▶ Unit 10: Infinite Sequences and Series (BC)  (you are here)\nFollow the whole course in order in the \"Calculus (Full Course)\" playlist.\n\nSchool STEM, Explained covers high school math (Algebra I, Algebra II, Pre-calculus, Calculus), physics and computer science, each as a full course playlist.\n#calculus #math #series",
  "playlists": [
   "Calculus (Full Course)",
@@ -9,5 +9,6 @@
  "category": "Education",
  "language": "en",
  "end_card_start": 1309.37,
- "duration": 1321.63
+ "duration": 1321.63,
+ "old_title": "Ratio Test, Taylor Polynomials, Power Series and Taylor Series | Calculus, Unit 10, Part 2"
 }

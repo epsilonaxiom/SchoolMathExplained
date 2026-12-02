@@ -1,5 +1,5 @@
 {
- "title": "Analyzing Functions: Mean Value Theorem, Extrema, Concavity, Optimization | Calculus, Unit 5, Part 2",
+ "title": "Optimization and Curve Sketching Explained | Calculus Unit 5, Part 2",
  "description": "The full Calculus Unit 5: the mean value theorem, critical points and extreme values, the first and second derivative tests, curve sketching, and optimization. After every lesson there's a step-by-step worked example with tips and a practice question, and the unit ends with a real-world \"Putting it together\" problem.\n\nCourse: Calculus · Unit 5: Analyzing Functions with Derivatives, Part 2 of 2\nPrevious: Unit 5: Analyzing Functions with Derivatives, Part 1\nNext: Unit 6: Integration and Accumulation\n\n0:00 Curve Sketching\n0:06 The checklist\n0:20 Domain, intercepts, asymptotes\n0:34 First derivative\n0:49 Second derivative\n1:04 The sketch\n1:17 Your turn\n1:34 Example: curve sketching\n3:31 Optimization\n3:37 The strategy\n3:50 Maximum area\n4:11 Minimum material\n4:33 Closest point\n4:52 Checking your answer\n5:02 Your turn\n5:18 Example: optimization\n7:13 Behavior of Implicit Relations\n7:22 Horizontal tangents\n7:33 Vertical tangents\n7:43 An ellipse\n8:07 Second derivative\n8:22 Concavity on a curve\n8:35 Your turn\n8:53 Example: behavior of implicit relations\n10:47 Putting it together: a food truck's profit\n\nCalculus, the complete course (10 units, full syllabus):\n• Unit 1: Limits and Continuity\n• Unit 2: Differentiation Basics\n• Unit 3: Composite, Implicit and Inverse Functions\n• Unit 4: Derivatives in Context\n▶ Unit 5: Analyzing Functions with Derivatives  (you are here)\n• Unit 6: Integration and Accumulation\n• Unit 7: Differential Equations\n• Unit 8: Applications of Integration\n• Unit 9: Parametric, Polar and Vector-Valued Functions (BC)\n• Unit 10: Infinite Sequences and Series (BC)\nFollow the whole course in order in the \"Calculus (Full Course)\" playlist.\n\nSchool STEM, Explained covers high school math (Algebra I, Algebra II, Pre-calculus, Calculus), physics and computer science, each as a full course playlist.\n#calculus #math #optimization",
  "playlists": [
   "Calculus (Full Course)",
@@ -9,5 +9,6 @@
  "category": "Education",
  "language": "en",
  "end_card_start": 792.47,
- "duration": 804.28
+ "duration": 804.28,
+ "old_title": "Analyzing Functions: Mean Value Theorem, Extrema, Concavity, Optimization | Calculus, Unit 5, Part 2"
 }

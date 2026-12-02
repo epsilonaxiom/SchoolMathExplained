@@ -1,5 +1,5 @@
 {
- "title": "Limits and Continuity: Limit Laws, Squeeze Theorem, IVT | Calculus, Unit 1, Part 2 + Examples",
+ "title": "Continuity, Squeeze Theorem, IVT and Limits at Infinity Explained | Calculus Unit 1, Part 2",
  "description": "The full Calculus Unit 1: what a limit means, one-sided limits, limit laws and algebraic techniques, the squeeze theorem, continuity, the intermediate value theorem, and infinite limits. After every lesson there's a step-by-step worked example with tips and a practice question, and the unit ends with a real-world \"Putting it together\" problem.\n\nCourse: Calculus · Unit 1: Limits and Continuity, Part 2 of 2\nPrevious: Unit 1: Limits and Continuity, Part 1\nNext: Unit 2: Differentiation Basics\n\n0:00 The Squeeze Theorem\n0:06 The idea\n0:17 The statement\n0:30 x squared sine one over x\n0:49 Why sine x over x is one\n1:06 Choosing the bounds\n1:22 Your turn\n1:38 Example: the squeeze theorem\n3:11 Continuity\n3:17 Three conditions\n3:31 Removable discontinuities\n3:46 Jump discontinuities\n3:55 Infinite discontinuities\n4:03 Making a function continuous\n4:22 Your turn\n4:40 Example: continuity\n6:28 The Intermediate Value Theorem\n6:35 The statement\n6:50 Why continuity matters\n6:58 Proving a root exists\n7:16 Narrowing it down\n7:30 A real-world example\n7:42 Your turn\n8:00 Example: the intermediate value theorem\n9:57 Infinite Limits and Limits at Infinity\n10:03 Infinite limits\n10:14 Vertical asymptotes\n10:27 Limits at infinity\n10:40 Dominant terms\n10:52 Horizontal asymptotes and growth rates\n11:07 Your turn\n11:26 Example: infinite limits and limits at infinity\n13:19 Putting it together: a shipping cost function\n\nCalculus, the complete course (10 units, full syllabus):\n▶ Unit 1: Limits and Continuity  (you are here)\n• Unit 2: Differentiation Basics\n• Unit 3: Composite, Implicit and Inverse Functions\n• Unit 4: Derivatives in Context\n• Unit 5: Analyzing Functions with Derivatives\n• Unit 6: Integration and Accumulation\n• Unit 7: Differential Equations\n• Unit 8: Applications of Integration\n• Unit 9: Parametric, Polar and Vector-Valued Functions (BC)\n• Unit 10: Infinite Sequences and Series (BC)\nFollow the whole course in order in the \"Calculus (Full Course)\" playlist.\n\nSchool STEM, Explained covers high school math (Algebra I, Algebra II, Pre-calculus, Calculus), physics and computer science, each as a full course playlist.\n#calculus #math #limits",
  "playlists": [
   "Calculus (Full Course)",
@@ -9,5 +9,6 @@
  "category": "Education",
  "language": "en",
  "end_card_start": 946.87,
- "duration": 959.4
+ "duration": 959.4,
+ "old_title": "Limits and Continuity: Limit Laws, Squeeze Theorem, IVT | Calculus, Unit 1, Part 2 + Examples"
 }

@@ -1,5 +1,5 @@
 {
- "title": "Chain Rule, Implicit Differentiation and Inverse Functions | Calculus, Unit 3 (with Worked Examples)",
+ "title": "Chain Rule and Implicit Differentiation Explained | Calculus Unit 3",
  "description": "The full Calculus Unit 3: the chain rule, implicit differentiation, derivatives of inverse and inverse trig functions, and higher-order derivatives. After every lesson there's a step-by-step worked example with tips and a practice question, and the unit ends with a real-world \"Putting it together\" problem.\n\nCourse: Calculus · Unit 3: Composite, Implicit and Inverse Functions (the whole unit in one video)\nPrevious: Unit 2: Differentiation Basics\nNext: Unit 4: Derivatives in Context\n\n0:00 The Chain Rule\n0:06 Composite functions\n0:18 The rule\n0:32 Power of a function\n0:44 Trig and exponential chains\n1:01 Chains of chains\n1:13 Your turn\n1:29 Example: the chain rule\n3:29 Implicit Differentiation\n3:35 Equations that aren't functions\n3:43 The method\n3:57 A circle\n4:13 A harder curve\n4:30 Tangent line\n4:44 Your turn\n4:57 Example: implicit differentiation\n6:53 Derivatives of Inverse Functions\n7:00 The idea\n7:10 The formula\n7:22 Using a table\n7:38 The derivative of ln x\n7:50 Exponentials with any base\n8:01 Your turn\n8:13 Example: derivatives of inverse functions\n9:53 Derivatives of Inverse Trig Functions\n9:59 Arcsine\n10:18 Arctangent\n10:32 Arccosine and others\n10:45 With the chain rule\n11:00 An application\n11:16 Your turn\n11:31 Example: derivatives of inverse trig functions\n13:08 Higher-Order Derivatives\n13:12 Second derivative\n13:24 Notation\n13:38 Position, velocity, acceleration\n13:53 Patterns\n14:08 Implicit second derivative\n14:22 Your turn\n14:30 Example: higher-order derivatives\n16:21 Putting it together: a damped spring\n\nCalculus, the complete course (10 units, full syllabus):\n• Unit 1: Limits and Continuity\n• Unit 2: Differentiation Basics\n▶ Unit 3: Composite, Implicit and Inverse Functions  (you are here)\n• Unit 4: Derivatives in Context\n• Unit 5: Analyzing Functions with Derivatives\n• Unit 6: Integration and Accumulation\n• Unit 7: Differential Equations\n• Unit 8: Applications of Integration\n• Unit 9: Parametric, Polar and Vector-Valued Functions (BC)\n• Unit 10: Infinite Sequences and Series (BC)\nFollow the whole course in order in the \"Calculus (Full Course)\" playlist.\n\nSchool STEM, Explained covers high school math (Algebra I, Algebra II, Pre-calculus, Calculus), physics and computer science, each as a full course playlist.\n#calculus #math #chainrule",
  "playlists": [
   "Calculus (Full Course)",
@@ -9,5 +9,6 @@
  "category": "Education",
  "language": "en",
  "end_card_start": 1139.0,
- "duration": 1151.97
+ "duration": 1151.97,
+ "old_title": "Chain Rule, Implicit Differentiation and Inverse Functions | Calculus, Unit 3 (with Worked Examples)"
 }

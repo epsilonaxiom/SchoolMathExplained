@@ -1,5 +1,5 @@
 {
- "title": "Exponential and Logarithmic Functions: e, Logs, Equations, Growth | Algebra II, Unit 8, Part 1",
+ "title": "Logarithms Explained: The Number e, Log Rules, Change of Base | Algebra 2 Unit 8, Part 1",
  "description": "Model with exponentials, meet the number e and continuous growth, define logarithms as inverses, use log properties, solve exponential and logarithmic equations, graph logs, and apply compound interest and half-life. After every lesson there's a step-by-step worked example with tips and a practice question, and the unit ends with a real-world \"Putting it together\" problem.\n\nCourse: Algebra II · Unit 8: Exponential and Logarithmic Functions, Part 1 of 2\nPrevious: Unit 7: Radical Functions\nNext: Unit 8: Exponential and Logarithmic Functions, Part 2\n\n0:00 Exponential Models Revisited\n0:09 Growth and decay factors\n0:26 Asymptotes and shifts\n0:40 Writing a model from two points\n0:57 Percent change per period\n1:12 Comparing models\n1:19 Your turn\n1:41 Example: an exponential decay model\n3:31 The Number e and Continuous Growth\n3:37 Compounding more often\n3:51 The limit is e\n4:05 Continuous growth: A = Pe^rt\n4:20 Comparing with annual compounding\n4:33 The graph of e^x\n4:47 Your turn\n5:03 Example: continuous compounding\n6:44 Logarithms as Inverse Exponentials\n6:49 What a logarithm asks\n6:57 Converting forms\n7:13 Evaluating logs\n7:25 Common and natural logs\n7:36 Logs undo exponentials\n7:49 Your turn\n8:03 Example: evaluating logarithms\n9:29 Properties of Logarithms\n9:37 Product rule\n9:45 Quotient rule\n9:51 Power rule\n10:00 Expanding and condensing\n10:13 Change of base\n10:27 Your turn\n10:37 Example: log properties\n\nAlgebra II, the complete course (11 units, full syllabus):\n• Unit 1: Functions Review and Transformations\n• Unit 2: Equations and Systems\n• Unit 3: Quadratics, Deeper\n• Unit 4: Complex Numbers\n• Unit 5: Polynomial Functions\n• Unit 6: Rational Expressions and Functions\n• Unit 7: Radical Functions\n▶ Unit 8: Exponential and Logarithmic Functions  (you are here)\n• Unit 9: Sequences and Series\n• Unit 10: Trigonometry Introduction\n• Unit 11: Probability and Statistics\nFollow the whole course in order in the \"Algebra II (Full Course)\" playlist.\n\nSchool STEM, Explained covers high school math (Algebra I, Algebra II, Pre-calculus, Calculus), physics and computer science, each as a full course playlist.\n#algebra2 #math #logarithms",
  "playlists": [
   "Algebra II (Full Course)",
@@ -9,5 +9,6 @@
  "category": "Education",
  "language": "en",
  "end_card_start": 721.6,
- "duration": 728.67
+ "duration": 728.67,
+ "old_title": "Exponential and Logarithmic Functions: e, Logs, Equations, Growth | Algebra II, Unit 8, Part 1"
 }

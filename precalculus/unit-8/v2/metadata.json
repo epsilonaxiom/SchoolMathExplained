@@ -1,5 +1,5 @@
 {
- "title": "Systems and Matrices: Inverses, Determinants, Partial Fractions | Pre-calculus, Unit 8 + Examples",
+ "title": "Matrices Explained: Inverses, Determinants, Systems, Partial Fractions | Precalculus Unit 8",
  "description": "The full Pre-calculus Unit 8: matrix operations, inverse matrices for solving systems, determinants, and partial fraction decomposition. After every lesson there's a step-by-step worked example with tips and a practice question, and the unit ends with a real-world \"Putting it together\" problem.\n\nCourse: Pre-calculus · Unit 8: Systems and Matrices (the whole unit in one video)\nPrevious: Unit 7: Polar and Parametric\nNext: Unit 9: Conic Sections\n\n0:00 Matrices and Matrix Operations\n0:06 What a matrix is\n0:16 Adding and scaling\n0:29 Multiplying matrices\n0:42 Order matters\n0:55 A real use\n1:11 Your turn\n1:26 Example: matrix operations\n3:01 Inverse Matrices and Solving Systems\n3:06 The inverse\n3:16 The 2 by 2 formula\n3:31 Systems as matrix equations\n3:43 Solving with the inverse\n4:02 When there's no inverse\n4:09 Your turn\n4:22 Example: solving with an inverse matrix\n5:50 Determinants\n5:55 2 by 2 determinants\n6:04 3 by 3 by cofactors\n6:17 An example\n6:33 Area of a triangle\n6:47 Cramer's rule\n7:07 Your turn\n7:16 Example: determinants and Cramer's rule\n8:56 Partial Fractions\n9:03 The idea\n9:14 Distinct linear factors\n9:33 A shortcut\n9:49 Repeated factors\n10:03 Irreducible quadratics\n10:20 Your turn\n10:31 Example: partial fractions\n12:07 Putting it together: a three-variable coffee problem\n\nPre-calculus, the complete course (11 units, full syllabus):\n• Unit 1: Functions and Their Graphs\n• Unit 2: Polynomial and Rational Functions\n• Unit 3: Exponential and Logarithmic Functions\n• Unit 4: Trigonometric Functions\n• Unit 5: Analytic Trigonometry\n• Unit 6: Applications of Trigonometry\n• Unit 7: Polar and Parametric\n▶ Unit 8: Systems and Matrices  (you are here)\n• Unit 9: Conic Sections\n• Unit 10: Sequences, Series and Probability\n• Unit 11: Introduction to Limits\nFollow the whole course in order in the \"Pre-calculus (Full Course)\" playlist.\n\nSchool STEM, Explained covers high school math (Algebra I, Algebra II, Pre-calculus, Calculus), physics and computer science, each as a full course playlist.\n#precalculus #math #matrices",
  "playlists": [
   "Pre-calculus (Full Course)",
@@ -9,5 +9,6 @@
  "category": "Education",
  "language": "en",
  "end_card_start": 844.97,
- "duration": 857.36
+ "duration": 857.36,
+ "old_title": "Systems and Matrices: Inverses, Determinants, Partial Fractions | Pre-calculus, Unit 8 + Examples"
 }
