@@ -1,1329 +1,1379 @@
 1
-00:00:00,000 --> 00:00:05,366
-In this lesson, a BC topic, we'll see that
-some series converge more robustly than
+00:00:00,000 --> 00:00:00,960
+Quick challenge.
 
 2
-00:00:05,366 --> 00:00:05,824
-others.
+00:00:01,410 --> 00:00:06,274
+Find the degree two Taylor polynomial for
+cosine x about x equals zero.
 
 3
-00:00:06,967 --> 00:00:12,001
-A series converges absolutely if the
-series of absolute values converges.
-
-4
-00:00:12,451 --> 00:00:15,011
-Absolute convergence implies convergence.
-
-5
-00:00:16,133 --> 00:00:21,367
-A series converges conditionally if it
-converges, but the series of absolute
-
-6
-00:00:21,367 --> 00:00:22,469
-values diverges.
-
-7
-00:00:22,919 --> 00:00:26,311
-The alternating harmonic series is the
-classic example.
-
-8
-00:00:27,433 --> 00:00:32,290
-To classify, test the absolute values
-first. If they converge, you're done:
-
-9
-00:00:32,290 --> 00:00:32,873
-absolute.
-
-10
-00:00:33,323 --> 00:00:38,102
-If not, test the original series, for
-example with the alternating series test.
-
-11
-00:00:39,233 --> 00:00:43,649
-Absolutely convergent series can be
-rearranged without changing the sum.
-
-12
-00:00:44,099 --> 00:00:48,857
-Conditionally convergent ones can be
-rearranged to add up to any number at all.
-
-13
-00:00:50,000 --> 00:00:54,715
-The sum of negative one to the n over n
-squared converges absolutely.
-
-14
-00:00:55,165 --> 00:00:59,751
-The sum of negative one to the n over root
-n converges conditionally.
-
-15
-00:01:00,900 --> 00:01:06,404
-Your turn. Classify the sum of negative
-one to the n over n to the one point five.
-
-16
-00:01:06,854 --> 00:01:08,305
-Pause the video and try it.
-
-17
-00:01:08,755 --> 00:01:13,824
-The absolute values form a p-series with p
-greater than one, so it converges
-
-18
-00:01:13,824 --> 00:01:14,557
-absolutely.
-
-19
-00:01:15,700 --> 00:01:20,506
-Here's a worked example that sorts four
-series into absolutely convergent,
-
-20
-00:01:20,506 --> 00:01:23,039
-conditionally convergent, or divergent.
-
-21
-00:01:24,467 --> 00:01:29,886
-Classify each series as absolutely
-convergent, conditionally convergent, or
-
-22
-00:01:29,886 --> 00:01:35,738
-divergent. Negative one to the n over n
-cubed. Negative one to the n over root n.
-
-23
-00:01:35,738 --> 00:01:41,085
-Sine n over n squared. And negative one to
-the n, times n over n plus one.
-
-24
-00:01:42,233 --> 00:01:47,500
-Here's the plan. First test the series of
-absolute values. If that converges, the
-
-25
-00:01:47,500 --> 00:01:51,791
-series is absolutely convergent. If not,
-test the original series.
-
-26
-00:01:52,933 --> 00:01:58,590
-In part a, the absolute values give one
-over n cubed, a convergent p series. So
-
-27
-00:01:58,590 --> 00:02:01,168
-the series is absolutely convergent.
-
-28
-00:02:02,300 --> 00:02:06,887
-In part b, the absolute values give one
-over root n, which diverges.
-
-29
-00:02:08,033 --> 00:02:13,270
-But the original series alternates, with
-terms decreasing to zero. So it converges
-
-30
-00:02:13,270 --> 00:02:17,804
-by the alternating series test. That makes
-it conditionally convergent.
-
-31
-00:02:18,933 --> 00:02:24,480
-In part c, the signs don't alternate
-neatly. But the absolute value is at most
-
-32
-00:02:24,480 --> 00:02:29,884
-one over n squared, which converges. By
-comparison, the series is absolutely
-
-33
-00:02:29,884 --> 00:02:30,667
-convergent.
-
-34
-00:02:31,800 --> 00:02:37,974
-In part d, the terms don't approach zero.
-Their sizes approach one. By the n-th term
-
-35
-00:02:37,974 --> 00:02:39,885
-test, the series diverges.
-
-36
-00:02:41,033 --> 00:02:46,099
-The first and third series are absolutely
-convergent, the second is conditionally
-
-37
-00:02:46,099 --> 00:02:48,351
-convergent, and the fourth diverges.
-
-38
-00:02:49,500 --> 00:02:55,113
-Watch out. Absolute convergence implies
-convergence. Conditional convergence means
-
-39
-00:02:55,113 --> 00:03:00,590
-the series converges, but only thanks to
-the alternating signs. And always check
-
-40
-00:03:00,590 --> 00:03:01,959
-the n-th term first.
-
-41
-00:03:03,100 --> 00:03:08,087
-Your turn. Classify the alternating
-harmonic series. Pause the video and try
-
-42
-00:03:08,087 --> 00:03:08,284
-it.
-
-43
-00:03:12,833 --> 00:03:18,102
-The harmonic series diverges, but the
-alternating version passes the alternating
-
-44
-00:03:18,102 --> 00:03:21,132
-series test. So it's conditionally
-convergent.
-
-45
-00:03:22,266 --> 00:03:27,181
-In this lesson, a BC topic, we'll build
-polynomials that imitate any smooth
-
-46
-00:03:27,181 --> 00:03:28,623
-function near a point.
-
-47
-00:03:29,766 --> 00:03:34,673
-The idea: match the function's value,
-slope, concavity and higher derivatives at
-
-48
-00:03:34,673 --> 00:03:35,163
-a point.
-
-49
-00:03:35,613 --> 00:03:38,472
-The more derivatives match, the better the
-fit nearby.
-
-50
-00:03:39,599 --> 00:03:46,620
-The nth degree Taylor polynomial at a is
-the sum from k equals zero to n of f's kth
-
-51
-00:03:46,620 --> 00:03:51,695
-derivative at a, over k factorial, times x
-minus a to the k.
-
-52
-00:03:52,145 --> 00:03:55,303
-Centered at zero, it's called a Maclaurin
-polynomial.
-
-53
-00:03:56,433 --> 00:03:59,569
-For e to the x at zero, every derivative
-is one.
-
-54
-00:04:00,019 --> 00:04:06,087
-P three of x is one plus x plus x squared
-over two plus x cubed over six. At x
-
-55
-00:04:06,087 --> 00:04:10,365
-equals one, that's two point six six
-seven, close to e.
-
-56
-00:04:11,499 --> 00:04:17,537
-For sine x at zero: x minus x cubed over
-six plus x to the fifth over one twenty.
-
-57
-00:04:17,987 --> 00:04:20,355
-Only odd powers appear, since sine is odd.
-
-58
-00:04:21,499 --> 00:04:24,379
-Center at a different point when you need
-accuracy there.
-
-59
-00:04:24,829 --> 00:04:31,200
-For ln x at one: x minus one, minus x
-minus one squared over two, plus x minus
-
-60
-00:04:31,200 --> 00:04:32,915
-one cubed over three.
-
-61
-00:04:34,033 --> 00:04:38,555
-Your turn. Find the second degree
-Maclaurin polynomial for cosine x.
-
-62
-00:04:39,005 --> 00:04:40,456
-Pause the video and try it.
-
-63
-00:04:40,906 --> 00:04:42,762
-One minus x squared over two.
-
-64
-00:04:43,900 --> 00:04:48,806
-Let's build two Taylor polynomials and use
-them to approximate values without a
-
-65
-00:04:48,806 --> 00:04:49,489
-calculator.
-
-66
-00:04:50,933 --> 00:04:56,086
-Find the degree three Taylor polynomial
-for e to the two x about x equals zero,
-
-67
-00:04:56,086 --> 00:05:01,369
-and use it to estimate e to the zero point
-two. Then find the degree three Taylor
-
-68
-00:05:01,369 --> 00:05:06,587
-polynomial for l n x about x equals one,
-and use it to estimate l n of one point
-
-69
-00:05:06,587 --> 00:05:06,848
-one.
-
-70
-00:05:07,967 --> 00:05:13,623
-Take derivatives of e to the two x. Each
-one brings down another factor of two. At
-
-71
-00:05:13,623 --> 00:05:17,417
-x equals zero, the values are one, two,
-four and eight.
-
-72
-00:05:18,567 --> 00:05:24,042
-Divide each by its factorial. The
-polynomial is one, plus two x, plus two x
-
-73
-00:05:24,042 --> 00:05:26,524
-squared, plus four thirds x cubed.
-
-74
-00:05:27,667 --> 00:05:33,380
-For e to the zero point two, we need two x
-equal to zero point two, so x is zero
-
-75
-00:05:33,380 --> 00:05:39,307
-point one. Adding up the terms gives one
-point two two one three. The true value is
-
-76
-00:05:39,307 --> 00:05:41,235
-one point two two one four.
-
-77
-00:05:42,367 --> 00:05:47,772
-Now l n x, centered at one. The
-derivatives are one over x, negative one
-
-78
-00:05:47,772 --> 00:05:54,079
-over x squared, and two over x cubed. At x
-equals one: zero, one, negative one, two.
-
-79
-00:05:55,200 --> 00:06:01,039
-The polynomial is in powers of x minus
-one: x minus one, minus x minus one
-
-80
-00:06:01,039 --> 00:06:05,141
-squared over two, plus x minus one cubed
-over three.
-
-81
-00:06:06,267 --> 00:06:12,295
-For l n of one point one, x minus one is
-zero point one. We get zero point zero
-
-82
-00:06:12,295 --> 00:06:18,171
-nine five three three. The true value is
-zero point zero nine five three one.
-
-83
-00:06:19,300 --> 00:06:25,430
-e to the zero point two is about one point
-two two one three, and l n of one point
-
-84
-00:06:25,430 --> 00:06:28,793
-one is about zero point zero nine five
-three.
-
-85
-00:06:29,933 --> 00:06:34,893
-Watch out. Each coefficient is the
-derivative at the center, divided by n
-
-86
-00:06:34,893 --> 00:06:40,668
-factorial. A polynomial centered at a uses
-powers of x minus a. And the approximation
-
-87
-00:06:40,668 --> 00:06:43,181
-is most accurate close to the center.
-
-88
-00:06:44,300 --> 00:06:49,685
-Your turn. Find the degree two Taylor
-polynomial for cosine x about x equals
-
-89
-00:06:49,685 --> 00:06:52,023
-zero. Pause the video and try it.
-
-90
-00:06:56,567 --> 00:07:01,082
+00:00:07,400 --> 00:00:11,915
 Cosine of zero is one, the first
 derivative is zero, and the second
 
-91
-00:07:01,082 --> 00:07:05,463
+4
+00:00:11,915 --> 00:00:16,296
 derivative is negative one. So it's one
 minus x squared over two.
 
+5
+00:00:16,746 --> 00:00:20,565
+By the end of this video, you'll solve
+problems like this on your own.
+
+6
+00:00:21,700 --> 00:00:22,660
+Here's the plan.
+
+7
+00:00:23,110 --> 00:00:27,587
+We'll cover Absolute and Conditional
+Convergence, Taylor Polynomials, The
+
+8
+00:00:27,587 --> 00:00:29,489
+Lagrange Error Bound, and more.
+
+9
+00:00:29,939 --> 00:00:34,995
+Every topic gets a step-by-step worked
+example, and we finish with a real-world
+
+10
+00:00:34,995 --> 00:00:36,659
+problem: medicine buildup.
+
+11
+00:00:37,109 --> 00:00:38,197
+Let's get started.
+
+12
+00:00:39,733 --> 00:00:45,099
+In this lesson, a BC topic, we'll see that
+some series converge more robustly than
+
+13
+00:00:45,099 --> 00:00:45,557
+others.
+
+14
+00:00:46,700 --> 00:00:51,734
+A series converges absolutely if the
+series of absolute values converges.
+
+15
+00:00:52,184 --> 00:00:54,744
+Absolute convergence implies convergence.
+
+16
+00:00:55,866 --> 00:01:01,100
+A series converges conditionally if it
+converges, but the series of absolute
+
+17
+00:01:01,100 --> 00:01:02,202
+values diverges.
+
+18
+00:01:02,652 --> 00:01:06,044
+The alternating harmonic series is the
+classic example.
+
+19
+00:01:07,166 --> 00:01:12,023
+To classify, test the absolute values
+first. If they converge, you're done:
+
+20
+00:01:12,023 --> 00:01:12,606
+absolute.
+
+21
+00:01:13,056 --> 00:01:17,835
+If not, test the original series, for
+example with the alternating series test.
+
+22
+00:01:18,966 --> 00:01:23,382
+Absolutely convergent series can be
+rearranged without changing the sum.
+
+23
+00:01:23,832 --> 00:01:28,590
+Conditionally convergent ones can be
+rearranged to add up to any number at all.
+
+24
+00:01:29,733 --> 00:01:34,448
+The sum of negative one to the n over n
+squared converges absolutely.
+
+25
+00:01:34,898 --> 00:01:39,484
+The sum of negative one to the n over root
+n converges conditionally.
+
+26
+00:01:40,633 --> 00:01:46,137
+Your turn. Classify the sum of negative
+one to the n over n to the one point five.
+
+27
+00:01:46,587 --> 00:01:48,038
+Pause the video and try it.
+
+28
+00:01:48,488 --> 00:01:53,557
+The absolute values form a p-series with p
+greater than one, so it converges
+
+29
+00:01:53,557 --> 00:01:54,290
+absolutely.
+
+30
+00:01:55,433 --> 00:02:00,239
+Here's a worked example that sorts four
+series into absolutely convergent,
+
+31
+00:02:00,239 --> 00:02:02,772
+conditionally convergent, or divergent.
+
+32
+00:02:04,200 --> 00:02:09,619
+Classify each series as absolutely
+convergent, conditionally convergent, or
+
+33
+00:02:09,619 --> 00:02:15,471
+divergent. Negative one to the n over n
+cubed. Negative one to the n over root n.
+
+34
+00:02:15,471 --> 00:02:20,818
+Sine n over n squared. And negative one to
+the n, times n over n plus one.
+
+35
+00:02:21,966 --> 00:02:27,233
+Here's the plan. First test the series of
+absolute values. If that converges, the
+
+36
+00:02:27,233 --> 00:02:31,524
+series is absolutely convergent. If not,
+test the original series.
+
+37
+00:02:32,666 --> 00:02:38,323
+In part a, the absolute values give one
+over n cubed, a convergent p series. So
+
+38
+00:02:38,323 --> 00:02:40,901
+the series is absolutely convergent.
+
+39
+00:02:42,033 --> 00:02:46,620
+In part b, the absolute values give one
+over root n, which diverges.
+
+40
+00:02:47,766 --> 00:02:53,003
+But the original series alternates, with
+terms decreasing to zero. So it converges
+
+41
+00:02:53,003 --> 00:02:57,537
+by the alternating series test. That makes
+it conditionally convergent.
+
+42
+00:02:58,666 --> 00:03:04,213
+In part c, the signs don't alternate
+neatly. But the absolute value is at most
+
+43
+00:03:04,213 --> 00:03:09,617
+one over n squared, which converges. By
+comparison, the series is absolutely
+
+44
+00:03:09,617 --> 00:03:10,400
+convergent.
+
+45
+00:03:11,533 --> 00:03:17,707
+In part d, the terms don't approach zero.
+Their sizes approach one. By the n-th term
+
+46
+00:03:17,707 --> 00:03:19,618
+test, the series diverges.
+
+47
+00:03:20,766 --> 00:03:25,832
+The first and third series are absolutely
+convergent, the second is conditionally
+
+48
+00:03:25,832 --> 00:03:28,084
+convergent, and the fourth diverges.
+
+49
+00:03:29,233 --> 00:03:34,846
+Watch out. Absolute convergence implies
+convergence. Conditional convergence means
+
+50
+00:03:34,846 --> 00:03:40,323
+the series converges, but only thanks to
+the alternating signs. And always check
+
+51
+00:03:40,323 --> 00:03:41,692
+the n-th term first.
+
+52
+00:03:42,833 --> 00:03:47,820
+Your turn. Classify the alternating
+harmonic series. Pause the video and try
+
+53
+00:03:47,820 --> 00:03:48,017
+it.
+
+54
+00:03:52,566 --> 00:03:57,835
+The harmonic series diverges, but the
+alternating version passes the alternating
+
+55
+00:03:57,835 --> 00:04:00,865
+series test. So it's conditionally
+convergent.
+
+56
+00:04:02,000 --> 00:04:06,915
+In this lesson, a BC topic, we'll build
+polynomials that imitate any smooth
+
+57
+00:04:06,915 --> 00:04:08,357
+function near a point.
+
+58
+00:04:09,500 --> 00:04:14,407
+The idea: match the function's value,
+slope, concavity and higher derivatives at
+
+59
+00:04:14,407 --> 00:04:14,897
+a point.
+
+60
+00:04:15,347 --> 00:04:18,206
+The more derivatives match, the better the
+fit nearby.
+
+61
+00:04:19,333 --> 00:04:26,354
+The nth degree Taylor polynomial at a is
+the sum from k equals zero to n of f's kth
+
+62
+00:04:26,354 --> 00:04:31,429
+derivative at a, over k factorial, times x
+minus a to the k.
+
+63
+00:04:31,879 --> 00:04:35,037
+Centered at zero, it's called a Maclaurin
+polynomial.
+
+64
+00:04:36,167 --> 00:04:39,303
+For e to the x at zero, every derivative
+is one.
+
+65
+00:04:39,753 --> 00:04:45,821
+P three of x is one plus x plus x squared
+over two plus x cubed over six. At x
+
+66
+00:04:45,821 --> 00:04:50,099
+equals one, that's two point six six
+seven, close to e.
+
+67
+00:04:51,233 --> 00:04:57,271
+For sine x at zero: x minus x cubed over
+six plus x to the fifth over one twenty.
+
+68
+00:04:57,721 --> 00:05:00,089
+Only odd powers appear, since sine is odd.
+
+69
+00:05:01,233 --> 00:05:04,113
+Center at a different point when you need
+accuracy there.
+
+70
+00:05:04,563 --> 00:05:10,934
+For ln x at one: x minus one, minus x
+minus one squared over two, plus x minus
+
+71
+00:05:10,934 --> 00:05:12,649
+one cubed over three.
+
+72
+00:05:13,767 --> 00:05:18,289
+Your turn. Find the second degree
+Maclaurin polynomial for cosine x.
+
+73
+00:05:18,739 --> 00:05:20,190
+Pause the video and try it.
+
+74
+00:05:20,640 --> 00:05:22,496
+One minus x squared over two.
+
+75
+00:05:23,633 --> 00:05:28,539
+Let's build two Taylor polynomials and use
+them to approximate values without a
+
+76
+00:05:28,539 --> 00:05:29,222
+calculator.
+
+77
+00:05:30,666 --> 00:05:35,819
+Find the degree three Taylor polynomial
+for e to the two x about x equals zero,
+
+78
+00:05:35,819 --> 00:05:41,102
+and use it to estimate e to the zero point
+two. Then find the degree three Taylor
+
+79
+00:05:41,102 --> 00:05:46,320
+polynomial for l n x about x equals one,
+and use it to estimate l n of one point
+
+80
+00:05:46,320 --> 00:05:46,581
+one.
+
+81
+00:05:47,700 --> 00:05:53,356
+Take derivatives of e to the two x. Each
+one brings down another factor of two. At
+
+82
+00:05:53,356 --> 00:05:57,150
+x equals zero, the values are one, two,
+four and eight.
+
+83
+00:05:58,300 --> 00:06:03,775
+Divide each by its factorial. The
+polynomial is one, plus two x, plus two x
+
+84
+00:06:03,775 --> 00:06:06,257
+squared, plus four thirds x cubed.
+
+85
+00:06:07,400 --> 00:06:13,113
+For e to the zero point two, we need two x
+equal to zero point two, so x is zero
+
+86
+00:06:13,113 --> 00:06:19,040
+point one. Adding up the terms gives one
+point two two one three. The true value is
+
+87
+00:06:19,040 --> 00:06:20,968
+one point two two one four.
+
+88
+00:06:22,100 --> 00:06:27,505
+Now l n x, centered at one. The
+derivatives are one over x, negative one
+
+89
+00:06:27,505 --> 00:06:33,812
+over x squared, and two over x cubed. At x
+equals one: zero, one, negative one, two.
+
+90
+00:06:34,933 --> 00:06:40,772
+The polynomial is in powers of x minus
+one: x minus one, minus x minus one
+
+91
+00:06:40,772 --> 00:06:44,874
+squared over two, plus x minus one cubed
+over three.
+
 92
-00:07:06,600 --> 00:07:12,525
+00:06:46,000 --> 00:06:52,028
+For l n of one point one, x minus one is
+zero point one. We get zero point zero
+
+93
+00:06:52,028 --> 00:06:57,904
+nine five three three. The true value is
+zero point zero nine five three one.
+
+94
+00:06:59,033 --> 00:07:05,163
+e to the zero point two is about one point
+two two one three, and l n of one point
+
+95
+00:07:05,163 --> 00:07:08,526
+one is about zero point zero nine five
+three.
+
+96
+00:07:09,666 --> 00:07:14,626
+Watch out. Each coefficient is the
+derivative at the center, divided by n
+
+97
+00:07:14,626 --> 00:07:20,401
+factorial. A polynomial centered at a uses
+powers of x minus a. And the approximation
+
+98
+00:07:20,401 --> 00:07:22,914
+is most accurate close to the center.
+
+99
+00:07:24,033 --> 00:07:29,418
+Your turn. Find the degree two Taylor
+polynomial for cosine x about x equals
+
+100
+00:07:29,418 --> 00:07:31,756
+zero. Pause the video and try it.
+
+101
+00:07:36,300 --> 00:07:40,815
+Cosine of zero is one, the first
+derivative is zero, and the second
+
+102
+00:07:40,815 --> 00:07:45,196
+derivative is negative one. So it's one
+minus x squared over two.
+
+103
+00:07:46,333 --> 00:07:52,258
 In this lesson, a BC topic, we'll find how
 far a Taylor polynomial can be from the
 
-93
-00:07:12,525 --> 00:07:13,320
+104
+00:07:52,258 --> 00:07:53,053
 true value.
 
-94
-00:07:14,467 --> 00:07:19,096
+105
+00:07:54,200 --> 00:07:58,829
 The remainder is the difference between
 the function and its Taylor polynomial.
 
-95
-00:07:19,546 --> 00:07:22,810
+106
+00:07:59,279 --> 00:08:02,543
 We can't usually find it exactly, but we
 can bound it.
 
-96
-00:07:23,933 --> 00:07:30,331
+107
+00:08:03,666 --> 00:08:10,064
 The Lagrange error bound: the error is at
 most M over n plus one factorial, times
 
-97
-00:07:30,331 --> 00:07:34,280
+108
+00:08:10,064 --> 00:08:14,013
 the absolute value of x minus a to the n
 plus one.
 
-98
-00:07:34,730 --> 00:07:38,826
+109
+00:08:14,463 --> 00:08:18,559
 M is the biggest value of the next
 derivative between a and x.
 
-99
-00:07:39,967 --> 00:07:46,024
+110
+00:08:19,700 --> 00:08:25,757
 Using P three for e to the one: the fourth
 derivative is e to the x, at most three on
 
-100
-00:07:46,024 --> 00:07:46,879
+111
+00:08:25,757 --> 00:08:26,612
 zero to one.
 
-101
-00:07:47,329 --> 00:07:52,707
+112
+00:08:27,062 --> 00:08:32,440
 The error is at most three over twenty
 four, which is point one two five. The
 
-102
-00:07:52,707 --> 00:07:55,222
+113
+00:08:32,440 --> 00:08:34,955
 true error is about point zero five.
 
-103
-00:07:56,367 --> 00:08:01,955
+114
+00:08:36,100 --> 00:08:41,688
 For sine of point one using x minus x
 cubed over six, every derivative is at
 
-104
-00:08:01,955 --> 00:08:02,617
+115
+00:08:41,688 --> 00:08:42,350
 most one.
 
-105
-00:08:03,067 --> 00:08:08,116
+116
+00:08:42,800 --> 00:08:47,849
 The error is at most point one to the
 fifth over one twenty, less than one ten
 
-106
-00:08:08,116 --> 00:08:08,763
+117
+00:08:47,849 --> 00:08:48,496
 millionth.
 
-107
-00:08:09,900 --> 00:08:15,851
+118
+00:08:49,633 --> 00:08:55,584
 To guarantee an error under point zero
 zero one for e to the half, find n with
 
-108
-00:08:15,851 --> 00:08:22,184
+119
+00:08:55,584 --> 00:09:01,917
 three times point five to the n plus one
 over n plus one factorial below point zero
 
-109
-00:08:22,184 --> 00:08:22,871
+120
+00:09:01,917 --> 00:09:02,604
 zero one.
 
-110
-00:08:23,321 --> 00:08:24,686
+121
+00:09:03,054 --> 00:09:04,419
 n equals four works.
 
-111
-00:08:25,833 --> 00:08:30,463
+122
+00:09:05,566 --> 00:09:10,196
 Your turn. Bound the error of using one
 plus x for e to the point two.
 
-112
-00:08:30,913 --> 00:08:32,449
+123
+00:09:10,646 --> 00:09:12,182
 Pause the video and try it.
 
-113
-00:08:32,899 --> 00:08:39,552
+124
+00:09:12,632 --> 00:09:19,285
 M is at most e to the point two, under one
 point three. Error at most one point three
 
-114
-00:08:39,552 --> 00:08:44,013
+125
+00:09:19,285 --> 00:09:23,746
 times point zero four over two, about
 point zero two six.
 
-115
-00:08:45,133 --> 00:08:49,509
+126
+00:09:24,866 --> 00:09:29,242
 Let's use the Lagrange error bound to
 guarantee how accurate two Taylor
 
-116
-00:08:49,509 --> 00:08:50,680
+127
+00:09:29,242 --> 00:09:30,413
 approximations are.
 
-117
-00:08:52,100 --> 00:08:57,773
+128
+00:09:31,833 --> 00:09:37,506
 Estimate e to the zero point five with the
 degree three Maclaurin polynomial for e to
 
-118
-00:08:57,773 --> 00:09:03,179
+129
+00:09:37,506 --> 00:09:42,912
 the x, and bound the error. Then estimate
 sine of zero point three with x minus x
 
-119
-00:09:03,179 --> 00:09:05,582
+130
+00:09:42,912 --> 00:09:45,315
 cubed over six, and bound the error.
 
-120
-00:09:06,700 --> 00:09:12,423
+131
+00:09:46,433 --> 00:09:52,156
 The polynomial is one, plus x, plus x
 squared over two, plus x cubed over six.
 
-121
-00:09:12,423 --> 00:09:17,046
+132
+00:09:52,156 --> 00:09:56,779
 At zero point five, that's about one point
 six four five eight.
 
-122
-00:09:18,166 --> 00:09:23,291
+133
+00:09:57,899 --> 00:10:03,024
 For the error, we need a bound on the next
 derivative, the fourth. It's e to the x,
 
-123
-00:09:23,291 --> 00:09:28,478
+134
+00:10:03,024 --> 00:10:08,211
 which on this interval is at most e to the
 one half. That's less than two, so take M
 
-124
-00:09:28,478 --> 00:09:29,281
+135
+00:10:08,211 --> 00:10:09,014
 equal to two.
 
-125
-00:09:30,400 --> 00:09:35,770
+136
+00:10:10,133 --> 00:10:15,503
 The bound is M over four factorial, times
 zero point five to the fourth. That's
 
-126
-00:09:35,770 --> 00:09:41,140
+137
+00:10:15,503 --> 00:10:20,873
 about zero point zero zero five two. The
 true value is one point six four eight
 
-127
-00:09:41,140 --> 00:09:46,442
+138
+00:10:20,873 --> 00:10:26,175
 seven, so the actual error is zero point
 zero zero two nine, inside the bound.
 
-128
-00:09:47,566 --> 00:09:53,562
+139
+00:10:27,299 --> 00:10:33,295
 For the sine, zero point three minus zero
 point zero two seven over six is zero
 
-129
-00:09:53,562 --> 00:09:55,460
+140
+00:10:33,295 --> 00:10:35,193
 point two nine five five.
 
-130
-00:09:56,600 --> 00:10:02,166
+141
+00:10:36,333 --> 00:10:41,899
 Here's a useful trick. The x to the fourth
 term of sine is zero, so this polynomial
 
-131
-00:10:02,166 --> 00:10:07,330
+142
+00:10:41,899 --> 00:10:47,063
 is also the degree four polynomial. Using
 n equals four gives a better bound.
 
-132
-00:10:08,466 --> 00:10:13,562
+143
+00:10:48,199 --> 00:10:53,295
 Every derivative of sine is a sine or
 cosine, so M is one. The bound is zero
 
-133
-00:10:13,562 --> 00:10:19,194
+144
+00:10:53,295 --> 00:10:58,927
 point three to the fifth over one hundred
 twenty: about two hundred thousandths. The
 
-134
-00:10:19,194 --> 00:10:22,077
+145
+00:10:58,927 --> 00:11:01,810
 estimate is correct to four decimal
 places.
 
-135
-00:10:23,200 --> 00:10:28,795
+146
+00:11:02,933 --> 00:11:08,528
 e to the one half is about one point six
 four five eight, with an error of at most
 
-136
-00:10:28,795 --> 00:10:34,185
+147
+00:11:08,528 --> 00:11:13,918
 zero point zero zero five two. Sine of
 zero point three is about zero point two
 
-137
-00:10:34,185 --> 00:10:39,370
+148
+00:11:13,918 --> 00:11:19,103
 nine five five, with an error of at most
 zero point zero zero zero zero two.
 
-138
-00:10:40,500 --> 00:10:46,061
+149
+00:11:20,233 --> 00:11:25,794
 Watch out. The bound uses the n plus first
 derivative, the n plus first power, and n
 
-139
-00:10:46,061 --> 00:10:51,489
+150
+00:11:25,794 --> 00:11:31,222
 plus one factorial. M is a maximum over
 the interval between the center and x. And
 
-140
-00:10:51,489 --> 00:10:54,601
+151
+00:11:31,222 --> 00:11:34,334
 for sine and cosine, M equals one always
 works.
 
-141
-00:10:55,733 --> 00:11:01,287
+152
+00:11:35,466 --> 00:11:41,020
 Your turn. Bound the error when cosine of
 zero point one is approximated by one
 
-142
-00:11:01,287 --> 00:11:05,013
+153
+00:11:41,020 --> 00:11:44,746
 minus x squared over two. Pause the video
 and try it.
 
-143
-00:11:09,533 --> 00:11:14,753
+154
+00:11:49,266 --> 00:11:54,486
 That polynomial is also the degree three
 polynomial. So the error is at most zero
 
-144
-00:11:14,753 --> 00:11:18,877
+155
+00:11:54,486 --> 00:11:58,610
 point one to the fourth over twenty four:
 about four millionths.
 
-145
-00:11:20,000 --> 00:11:25,376
+156
+00:11:59,733 --> 00:12:05,109
 In this lesson, a BC topic, we'll study
 series with x in them: power series.
 
-146
-00:11:26,500 --> 00:11:31,087
+157
+00:12:06,233 --> 00:12:10,820
 A power series is the sum of c sub n times
 x minus a to the n.
 
-147
-00:11:31,537 --> 00:11:36,529
+158
+00:12:11,270 --> 00:12:16,262
 It's like a polynomial that never ends,
 and it may converge for some x and not
 
-148
-00:11:36,529 --> 00:11:36,977
+159
+00:12:16,262 --> 00:12:16,710
 others.
 
-149
-00:11:38,100 --> 00:11:43,916
+160
+00:12:17,833 --> 00:12:23,649
 Every power series has a radius of
 convergence R. It converges for x within R
 
-150
-00:11:43,916 --> 00:11:46,484
+161
+00:12:23,649 --> 00:12:26,217
 of the center and diverges beyond.
 
-151
-00:11:46,934 --> 00:11:50,369
+162
+00:12:26,667 --> 00:12:30,102
 R can be zero, a positive number, or
 infinity.
 
-152
-00:11:51,500 --> 00:11:57,812
+163
+00:12:31,233 --> 00:12:37,545
 Use the ratio test. For the sum of x to
 the n over n: the ratio is the absolute
 
-153
-00:11:57,812 --> 00:12:03,724
+164
+00:12:37,545 --> 00:12:43,457
 value of x times n over n plus one, which
 goes to the absolute value of x.
 
-154
-00:12:04,174 --> 00:12:09,763
+165
+00:12:43,907 --> 00:12:49,496
 It converges when the absolute value of x
 is less than one, so R equals one.
 
-155
-00:12:10,900 --> 00:12:14,975
+166
+00:12:50,633 --> 00:12:54,708
 At the endpoints, the ratio test fails, so
 test them separately.
 
-156
-00:12:15,425 --> 00:12:21,763
+167
+00:12:55,158 --> 00:13:01,496
 At x equals one, it's the harmonic series:
 diverges. At x equals negative one, it's
 
-157
-00:12:21,763 --> 00:12:25,046
+168
+00:13:01,496 --> 00:13:04,779
 the alternating harmonic series:
 converges.
 
-158
-00:12:26,167 --> 00:12:31,521
+169
+00:13:05,900 --> 00:13:11,254
 So the interval of convergence is from
 negative one, included, to one, excluded.
 
-159
-00:12:31,971 --> 00:12:34,638
+170
+00:13:11,704 --> 00:13:14,371
 Endpoints can go either way, so always
 check.
 
-160
-00:12:35,767 --> 00:12:41,804
+171
+00:13:15,500 --> 00:13:21,537
 Your turn. Find the radius of convergence
 of the sum of x to the n over n factorial.
 
-161
-00:12:42,254 --> 00:12:43,790
+172
+00:13:21,987 --> 00:13:23,523
 Pause the video and try it.
 
-162
-00:12:44,240 --> 00:12:51,237
+173
+00:13:23,973 --> 00:13:30,970
 The ratio is the absolute value of x over
 n plus one, which goes to zero for every
 
-163
-00:12:51,237 --> 00:12:52,688
+174
+00:13:30,970 --> 00:13:32,421
 x. R is infinity.
 
-164
-00:12:53,833 --> 00:12:58,735
+175
+00:13:33,566 --> 00:13:38,468
 Here's a worked example of finding the
 radius and interval of convergence of a
 
-165
-00:12:58,735 --> 00:13:00,809
+176
+00:13:38,468 --> 00:13:40,542
 power series, endpoints included.
 
-166
-00:13:02,233 --> 00:13:07,592
+177
+00:13:41,966 --> 00:13:47,325
 Find the radius and interval of
 convergence of each power series. First, x
 
-167
-00:13:07,592 --> 00:13:12,952
+178
+00:13:47,325 --> 00:13:52,685
 minus two to the n, over n times three to
 the n. Second, x to the n over n
 
-168
-00:13:12,952 --> 00:13:16,356
+179
+00:13:52,685 --> 00:13:56,089
 factorial. Third, n factorial times x to
 the n.
 
-169
-00:13:17,500 --> 00:13:22,420
+180
+00:13:57,233 --> 00:14:02,153
 Start with the ratio test. After
 cancelling, the ratio approaches the
 
-170
-00:13:22,420 --> 00:13:25,414
+181
+00:14:02,153 --> 00:14:05,147
 absolute value of x minus two, over three.
 
-171
-00:13:26,533 --> 00:13:31,626
+182
+00:14:06,266 --> 00:14:11,359
 The series converges when that's less than
 one. So the radius of convergence is
 
-172
-00:13:31,626 --> 00:13:35,237
+183
+00:14:11,359 --> 00:14:14,970
 three, centered at two: x between negative
 one and five.
 
-173
-00:13:36,366 --> 00:13:41,313
+184
+00:14:16,099 --> 00:14:21,046
 The ratio test says nothing at the
 endpoints, so test them separately. At x
 
-174
-00:13:41,313 --> 00:13:45,006
+185
+00:14:21,046 --> 00:14:24,739
 equals five, we get the harmonic series,
 which diverges.
 
-175
-00:13:46,133 --> 00:13:50,928
+186
+00:14:25,866 --> 00:14:30,661
 At x equals negative one, we get the
 alternating harmonic series, which
 
-176
-00:13:50,928 --> 00:13:55,114
+187
+00:14:30,661 --> 00:14:34,847
 converges. So the interval includes
 negative one but not five.
 
-177
-00:13:56,233 --> 00:14:02,097
+188
+00:14:35,966 --> 00:14:41,830
 In part b, the ratio is the absolute value
 of x over n plus one, which approaches
 
-178
-00:14:02,097 --> 00:14:07,454
+189
+00:14:41,830 --> 00:14:47,187
 zero for every x. The series converges
 everywhere. The radius is infinite.
 
-179
-00:14:08,600 --> 00:14:14,562
+190
+00:14:48,333 --> 00:14:54,295
 In part c, the ratio is n plus one times
 the absolute value of x, which blows up
 
-180
-00:14:14,562 --> 00:14:20,376
+191
+00:14:54,295 --> 00:15:00,109
 unless x is zero. The series converges
 only at its center. The radius is zero.
 
-181
-00:14:21,500 --> 00:14:27,056
+192
+00:15:01,233 --> 00:15:06,789
 The first series has radius three and
 converges from negative one, included, up
 
-182
-00:14:27,056 --> 00:14:32,262
+193
+00:15:06,789 --> 00:15:11,995
 to five, not included. The second
 converges for all x. The third converges
 
-183
-00:14:32,262 --> 00:14:33,809
+194
+00:15:11,995 --> 00:15:13,542
 only at x equals zero.
 
-184
-00:14:34,933 --> 00:14:39,925
+195
+00:15:14,666 --> 00:15:19,658
 Watch out. Use the ratio test first,
 because it gives the radius. Always test
 
-185
-00:14:39,925 --> 00:14:45,046
+196
+00:15:19,658 --> 00:15:24,779
 both endpoints separately, with other
 tests. And the interval is centered at a,
 
-186
-00:14:45,046 --> 00:14:46,602
+197
+00:15:24,779 --> 00:15:26,335
 not necessarily at zero.
 
-187
-00:14:47,733 --> 00:14:53,224
+198
+00:15:27,466 --> 00:15:32,957
 Your turn. Find the radius and interval of
 convergence of the sum of x to the n over
 
-188
-00:14:53,224 --> 00:14:55,904
+199
+00:15:32,957 --> 00:15:35,637
 two to the n. Pause the video and try it.
 
-189
-00:15:00,433 --> 00:15:06,303
+200
+00:15:40,166 --> 00:15:46,036
 It's geometric with ratio x over two. It
 converges when the absolute value of x is
 
-190
-00:15:06,303 --> 00:15:11,100
+201
+00:15:46,036 --> 00:15:50,833
 less than two. The radius is two, and
 neither endpoint is included.
 
-191
-00:15:12,233 --> 00:15:17,977
+202
+00:15:51,966 --> 00:15:57,710
 In this final lesson of Calculus, a BC
 topic, we'll turn Taylor polynomials into
 
-192
-00:15:17,977 --> 00:15:21,065
+203
+00:15:57,710 --> 00:16:00,798
 infinite series that equal their
 functions.
 
-193
-00:15:22,200 --> 00:15:27,298
+204
+00:16:01,933 --> 00:16:07,031
 Let the Taylor polynomial's degree go to
 infinity, and you get the Taylor series.
 
-194
-00:15:27,748 --> 00:15:32,335
+205
+00:16:07,481 --> 00:16:12,068
 Where the remainder goes to zero, the
 series equals the function exactly.
 
-195
-00:15:33,466 --> 00:15:39,482
+206
+00:16:13,199 --> 00:16:19,215
 Three series to know by heart: e to the x
 is the sum of x to the n over n factorial.
 
-196
-00:15:39,932 --> 00:15:46,438
+207
+00:16:19,665 --> 00:16:26,171
 Sine x and cosine x use the odd and even
 powers with alternating signs. All three
 
-197
-00:15:46,438 --> 00:15:48,124
+208
+00:16:26,171 --> 00:16:27,857
 converge for every x.
 
-198
-00:15:49,266 --> 00:15:55,598
+209
+00:16:28,999 --> 00:16:35,331
 Build new series by substitution. e to the
 negative x squared is the sum of negative
 
-199
-00:15:55,598 --> 00:15:58,312
+210
+00:16:35,331 --> 00:16:38,045
 x squared to the n over n factorial.
 
-200
-00:15:58,762 --> 00:16:03,284
+211
+00:16:38,495 --> 00:16:43,017
 That's one minus x squared plus x to the
 fourth over two, and so on.
 
-201
-00:16:04,433 --> 00:16:11,150
+212
+00:16:44,166 --> 00:16:50,883
 Differentiate or integrate term by term.
 One over one minus x is one plus x plus x
 
-202
-00:16:11,150 --> 00:16:12,625
+213
+00:16:50,883 --> 00:16:52,358
 squared and so on.
 
-203
-00:16:13,075 --> 00:16:19,459
+214
+00:16:52,808 --> 00:16:59,192
 Integrating gives negative ln of one minus
 x as x plus x squared over two plus x
 
-204
-00:16:19,459 --> 00:16:21,694
+215
+00:16:59,192 --> 00:17:01,427
 cubed over three, and so on.
 
-205
-00:16:22,833 --> 00:16:28,422
+216
+00:17:02,566 --> 00:17:08,155
 You've now covered the full AP Calculus BC
 syllabus, from limits to series.
 
-206
-00:16:28,872 --> 00:16:32,136
+217
+00:17:08,605 --> 00:17:11,869
 Congratulations on making it to the end of
 the course.
 
-207
-00:16:33,266 --> 00:16:39,079
+218
+00:17:12,999 --> 00:17:18,812
 Your turn. Write the first three nonzero
 terms of the Maclaurin series for x times
 
-208
-00:16:39,079 --> 00:16:39,858
+219
+00:17:18,812 --> 00:17:19,591
 e to the x.
 
-209
-00:16:40,308 --> 00:16:41,844
+220
+00:17:20,041 --> 00:17:21,577
 Pause the video and try it.
 
-210
-00:16:42,294 --> 00:16:45,196
+221
+00:17:22,027 --> 00:17:24,929
 x plus x squared plus x cubed over two.
 
-211
-00:16:46,333 --> 00:16:51,045
+222
+00:17:26,066 --> 00:17:30,778
 Let's build a new Maclaurin series from a
 known one, and use it to estimate an
 
-212
-00:16:51,045 --> 00:16:53,885
+223
+00:17:30,778 --> 00:17:33,618
 integral that has no elementary
 antiderivative.
 
-213
-00:16:54,333 --> 00:17:00,598
+224
+00:17:34,066 --> 00:17:40,331
 Find the Maclaurin series for e to the
 negative x squared. Then use four terms to
 
-214
-00:17:00,598 --> 00:17:06,058
+225
+00:17:40,331 --> 00:17:45,791
 estimate the integral of e to the negative
 x squared from zero to one, and bound the
 
-215
-00:17:06,058 --> 00:17:06,448
+226
+00:17:45,791 --> 00:17:46,181
 error.
 
-216
-00:17:07,566 --> 00:17:12,453
+227
+00:17:47,299 --> 00:17:52,186
 Don't take derivatives. Start from the
 series you know for e to the u. It's valid
 
-217
-00:17:12,453 --> 00:17:13,177
+228
+00:17:52,186 --> 00:17:52,910
 for every u.
 
-218
-00:17:14,300 --> 00:17:20,035
+229
+00:17:54,033 --> 00:17:59,768
 Substitute u equals negative x squared. We
 get one, minus x squared, plus x to the
 
-219
-00:17:20,035 --> 00:17:24,092
+230
+00:17:59,768 --> 00:18:03,825
 fourth over two, minus x to the sixth over
 six, and so on.
 
-220
-00:17:25,233 --> 00:17:30,448
+231
+00:18:04,966 --> 00:18:10,181
 Now integrate term by term. Each power
 goes up by one, and we divide by the new
 
-221
-00:17:30,448 --> 00:17:30,844
+232
+00:18:10,181 --> 00:18:10,577
 power.
 
-222
-00:17:31,966 --> 00:17:37,659
+233
+00:18:11,699 --> 00:18:17,392
 At x equals one, the first four terms give
 one, minus one third, plus one tenth,
 
-223
-00:17:37,659 --> 00:17:42,142
+234
+00:18:17,392 --> 00:18:21,875
 minus one over forty two: about zero point
 seven four two nine.
 
-224
-00:17:43,266 --> 00:17:48,514
+235
+00:18:22,999 --> 00:18:28,247
 This is an alternating series with
 decreasing terms. So the error is at most
 
-225
-00:17:48,514 --> 00:17:53,692
+236
+00:18:28,247 --> 00:18:33,425
 the first omitted term: one over two
 hundred sixteen, about zero point zero
 
-226
-00:17:53,692 --> 00:17:54,658
+237
+00:18:33,425 --> 00:18:34,391
 zero four six.
 
-227
-00:17:55,800 --> 00:18:01,328
+238
+00:18:35,533 --> 00:18:41,061
 The next term is positive, so the true
 value lies between zero point seven four
 
-228
-00:18:01,328 --> 00:18:06,995
+239
+00:18:41,061 --> 00:18:46,728
 two nine and zero point seven four seven
 five. The true value is zero point seven
 
-229
-00:18:06,995 --> 00:18:08,045
+240
+00:18:46,728 --> 00:18:47,778
 four six eight.
 
-230
-00:18:09,166 --> 00:18:14,945
+241
+00:18:48,899 --> 00:18:54,678
 The series is the sum of negative one to
 the n, x to the two n, over n factorial.
 
-231
-00:18:14,945 --> 00:18:20,652
+242
+00:18:54,678 --> 00:19:00,385
 The integral is about zero point seven
 four three, with an error of at most zero
 
-232
-00:18:20,652 --> 00:18:22,436
+243
+00:19:00,385 --> 00:19:02,169
 point zero zero four six.
 
-233
-00:18:23,566 --> 00:18:28,988
+244
+00:19:03,299 --> 00:19:08,721
 Watch out. Memorize the series for e to
 the x, sine, cosine and one over one minus
 
-234
-00:18:28,988 --> 00:18:33,946
+245
+00:19:08,721 --> 00:19:13,679
 x. Build new series from them by
 substituting, multiplying, differentiating
 
-235
-00:18:33,946 --> 00:18:38,905
+246
+00:19:13,679 --> 00:19:18,638
 or integrating. And if the result
 alternates, the first omitted term bounds
 
-236
-00:18:38,905 --> 00:18:39,566
+247
+00:19:18,638 --> 00:19:19,299
 the error.
 
-237
-00:18:40,700 --> 00:18:46,411
+248
+00:19:20,433 --> 00:19:26,144
 Your turn. Find the first three nonzero
 terms of the Maclaurin series for x times
 
-238
-00:18:46,411 --> 00:18:49,020
+249
+00:19:26,144 --> 00:19:28,753
 cosine x. Pause the video and try it.
 
-239
-00:18:53,566 --> 00:18:59,531
+250
+00:19:33,299 --> 00:19:39,264
 Multiply the cosine series by x. We get x,
 minus x cubed over two, plus x to the
 
-240
-00:18:59,531 --> 00:19:01,246
+251
+00:19:39,264 --> 00:19:40,979
 fifth over twenty four.
 
-241
-00:19:02,366 --> 00:19:07,425
+252
+00:19:42,100 --> 00:19:47,159
 Let's finish Unit Ten, and the course, by
 using series to model medicine building up
 
-242
-00:19:07,425 --> 00:19:08,147
+253
+00:19:47,159 --> 00:19:47,881
 in the body.
 
-243
-00:19:09,566 --> 00:19:13,182
+254
+00:19:49,300 --> 00:19:52,916
 A patient takes two hundred milligrams of
 a medicine every day. Each day the body
 
-244
-00:19:13,182 --> 00:19:16,753
+255
+00:19:52,916 --> 00:19:56,487
 removes seventy five percent, so twenty
 five percent remains. How much is in the
 
-245
-00:19:16,753 --> 00:19:20,413
+256
+00:19:56,487 --> 00:20:00,147
 body right after the fourth dose? What is
 the long run level? After how many doses
 
-246
-00:19:20,413 --> 00:19:24,073
+257
+00:20:00,147 --> 00:20:03,807
 is the level within one milligram of the
 long run level? What daily dose keeps the
 
-247
-00:19:24,073 --> 00:19:27,466
+258
+00:20:03,807 --> 00:20:07,200
 long run level at two hundred forty
 milligrams? And what would happen if the
 
-248
-00:19:27,466 --> 00:19:28,403
+259
+00:20:07,200 --> 00:20:08,137
 body removed nothing?
 
-249
-00:19:29,533 --> 00:19:34,686
+260
+00:20:09,267 --> 00:20:14,420
 Right after the n-th dose, the body holds
 today's two hundred, plus a quarter of
 
-250
-00:19:34,686 --> 00:19:39,839
+261
+00:20:14,420 --> 00:20:19,573
 yesterday's, plus a quarter of a quarter
 of the dose before, and so on. That's a
 
-251
-00:19:39,839 --> 00:19:42,738
+262
+00:20:19,573 --> 00:20:22,472
 geometric sum with ratio zero point two
 five.
 
-252
-00:19:43,866 --> 00:19:49,579
+263
+00:20:23,600 --> 00:20:29,313
 The finite geometric sum formula gives two
 hundred times one minus zero point two
 
-253
-00:19:49,579 --> 00:19:55,433
+264
+00:20:29,313 --> 00:20:35,167
 five to the n, over zero point seven five.
 For four doses, that's about two hundred
 
-254
-00:19:55,433 --> 00:19:57,690
+265
+00:20:35,167 --> 00:20:37,424
 sixty five point six milligrams.
 
-255
-00:19:58,833 --> 00:20:04,124
+266
+00:20:38,567 --> 00:20:43,858
 In the long run, the ratio is less than
 one, so the infinite series converges: two
 
-256
-00:20:04,124 --> 00:20:08,963
+267
+00:20:43,858 --> 00:20:48,697
 hundred over zero point seven five, about
 two hundred sixty six point seven
 
-257
-00:20:08,963 --> 00:20:14,254
+268
+00:20:48,697 --> 00:20:53,988
 milligrams. The ratio test confirms it,
 since the ratio of terms is zero point two
 
-258
-00:20:14,254 --> 00:20:14,577
+269
+00:20:53,988 --> 00:20:54,311
 five.
 
-259
-00:20:15,699 --> 00:20:21,278
+270
+00:20:55,433 --> 00:21:01,012
 The gap between the level and its limit is
 two hundred sixty six point six seven,
 
-260
-00:20:21,278 --> 00:20:25,342
+271
+00:21:01,012 --> 00:21:05,076
 times zero point two five to the n. We
 need that below one.
 
-261
-00:20:26,466 --> 00:20:32,058
+272
+00:21:06,200 --> 00:21:11,792
 Solve with logs: n must exceed about four
 point zero three. So it takes five doses.
 
-262
-00:20:32,058 --> 00:20:34,146
+273
+00:21:11,792 --> 00:21:13,880
 The level settles very quickly.
 
-263
-00:20:35,266 --> 00:20:40,803
+274
+00:21:15,000 --> 00:21:20,537
 For a long run level of two hundred forty,
 the dose over zero point seven five equals
 
-264
-00:20:40,803 --> 00:20:44,973
+275
+00:21:20,537 --> 00:21:24,707
 two hundred forty. So the dose is one
 hundred eighty milligrams.
 
-265
-00:20:46,099 --> 00:20:50,982
+276
+00:21:25,833 --> 00:21:30,716
 If the body removed nothing, the ratio
 would be one. The terms stay at two
 
-266
-00:20:50,982 --> 00:20:56,392
+277
+00:21:30,716 --> 00:21:36,126
 hundred and never approach zero, so by the
 n-th term test the series diverges. The
 
-267
-00:20:56,392 --> 00:20:58,899
+278
+00:21:36,126 --> 00:21:38,633
 medicine would build up without limit.
 
-268
-00:21:00,033 --> 00:21:04,614
+279
+00:21:39,767 --> 00:21:44,348
 After four doses there are about two
 hundred sixty five point six milligrams.
 
-269
-00:21:04,614 --> 00:21:09,374
+280
+00:21:44,348 --> 00:21:49,108
 The long run level is about two hundred
 sixty six point seven, reached to within
 
-270
-00:21:09,374 --> 00:21:14,252
+281
+00:21:49,108 --> 00:21:53,986
 one milligram after five doses. And a one
 hundred eighty milligram dose would hold
 
-271
-00:21:14,252 --> 00:21:16,097
+282
+00:21:53,986 --> 00:21:55,831
 the level at two hundred forty.
 
-272
-00:21:17,233 --> 00:21:22,824
+283
+00:21:56,967 --> 00:22:02,558
 Watch out. Repeated dosing with a fixed
 fraction remaining is a geometric series.
 
-273
-00:21:22,824 --> 00:21:28,553
+284
+00:22:02,558 --> 00:22:08,287
 The long run level is the dose divided by
 one minus r. And the level converges only
 
-274
-00:21:28,553 --> 00:21:30,417
+285
+00:22:08,287 --> 00:22:10,151
 because r is less than one.
 
-275
-00:21:31,566 --> 00:21:36,723
+286
+00:22:11,300 --> 00:22:16,457
 Your turn. If fifty percent remained each
 day instead, what would the long run level
 
-276
-00:21:36,723 --> 00:21:40,590
+287
+00:22:16,457 --> 00:22:20,324
 be for two hundred milligram doses? Pause
 the video and try it.
 
-277
-00:21:45,133 --> 00:21:48,247
+288
+00:22:24,867 --> 00:22:27,981
 Two hundred over one half is four hundred
 milligrams.
 
-278
-00:21:48,366 --> 00:21:54,005
+289
+00:22:28,100 --> 00:22:33,739
 That completes this unit, and the whole
 Calculus course. Well done! If this
 
-279
-00:21:54,005 --> 00:21:58,521
+290
+00:22:33,739 --> 00:22:38,255
 helped, subscribe to School STEM,
 Explained, and turn on notifications so
 
-280
-00:21:58,521 --> 00:22:00,438
+291
+00:22:38,255 --> 00:22:40,172
 you don't miss what comes next.
 

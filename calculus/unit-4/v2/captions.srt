@@ -1,1306 +1,1360 @@
 1
-00:00:00,000 --> 00:00:03,925
-In this lesson, we'll interpret
-derivatives as real-world rates.
+00:00:00,000 --> 00:00:00,960
+Quick challenge.
 
 2
-00:00:05,067 --> 00:00:10,857
-If V of t is the volume of water in a
-tank, V prime of t is how fast the volume
+00:00:01,410 --> 00:00:06,975
+A circle's radius grows at two centimeters
+per second. How fast is its area growing
 
 3
-00:00:10,857 --> 00:00:12,469
-is changing at time t.
+00:00:06,975 --> 00:00:09,389
+when the radius is five centimeters?
 
 4
-00:00:12,919 --> 00:00:18,498
-V prime of five equals negative two means:
-at five minutes, the water is draining at
-
-5
-00:00:18,498 --> 00:00:19,959
-two liters per minute.
-
-6
-00:00:21,100 --> 00:00:24,492
-Units of a derivative are output units per
-input unit.
-
-7
-00:00:24,942 --> 00:00:30,595
-If C of x is cost in dollars for x items,
-C prime of x is in dollars per item.
-
-8
-00:00:31,733 --> 00:00:36,410
-Average rate uses two points;
-instantaneous rate is the derivative at
-
-9
-00:00:36,410 --> 00:00:37,088
-one point.
-
-10
-00:00:37,538 --> 00:00:42,975
-For P of t equals t squared plus three t,
-the average rate from one to three is
-
-11
-00:00:42,975 --> 00:00:45,453
-seven, but P prime of three is nine.
-
-12
-00:00:46,600 --> 00:00:50,525
-From a table, estimate a derivative with a
-nearby difference quotient.
-
-13
-00:00:50,975 --> 00:00:56,248
-If temperature is sixty at t equals two
-hours and sixty eight at t equals four,
-
-14
-00:00:56,248 --> 00:00:59,786
-then T prime of three is about four
-degrees per hour.
-
-15
-00:01:00,933 --> 00:01:06,379
-In economics, C prime of x is the marginal
-cost, the approximate cost of one more
-
-16
-00:01:06,379 --> 00:01:06,715
-item.
-
-17
-00:01:07,165 --> 00:01:12,943
-If C of x equals five hundred plus ten x
-minus point zero one x squared, then C
-
-18
-00:01:12,943 --> 00:01:16,381
-prime of one hundred is eight dollars per
-item.
-
-19
-00:01:17,500 --> 00:01:23,582
-Your turn. h of t is a plant's height in
-centimeters, t in days. Interpret h prime
-
-20
-00:01:23,582 --> 00:01:25,436
-of ten equals point five.
-
-21
-00:01:25,886 --> 00:01:27,337
-Pause the video and try it.
-
-22
-00:01:27,787 --> 00:01:31,328
-On day ten, the plant is growing at half a
-centimeter per day.
-
-23
-00:01:32,466 --> 00:01:36,626
-Let's interpret a derivative as a rate,
-with units, for a draining tank.
-
-24
-00:01:38,066 --> 00:01:43,615
-The volume of water in a tank, in liters,
-after t minutes is two hundred times one
-
-25
-00:01:43,615 --> 00:01:48,962
-minus t over forty, squared. Find the
-average rate of change over the first ten
-
-26
-00:01:48,962 --> 00:01:52,210
-minutes. Then find and interpret V prime
-of ten.
-
-27
-00:01:53,333 --> 00:01:58,768
-At time zero the tank holds two hundred
-liters. At ten minutes, it's two hundred
-
-28
-00:01:58,768 --> 00:02:03,253
-times zero point seven five squared: one
-twelve point five liters.
-
-29
-00:02:04,399 --> 00:02:09,623
-The average rate is the change in volume
-over the change in time: negative eight
-
-30
-00:02:09,623 --> 00:02:11,909
-point seven five liters per minute.
-
-31
-00:02:13,033 --> 00:02:18,440
-For the instantaneous rate, differentiate
-with the chain rule. Two times two hundred
-
-32
-00:02:18,440 --> 00:02:23,461
-is four hundred, times the inside, times
-the inside's derivative, negative one
-
-33
-00:02:23,461 --> 00:02:24,041
-fortieth.
-
-34
-00:02:25,166 --> 00:02:29,411
-That simplifies to negative ten times one
-minus t over forty.
-
-35
-00:02:30,533 --> 00:02:34,266
-At ten minutes, that's negative seven
-point five liters per minute.
-
-36
-00:02:35,399 --> 00:02:40,072
-In words: ten minutes in, the tank is
-draining at seven and a half liters per
-
-37
-00:02:40,072 --> 00:02:45,229
-minute. The negative sign means the volume
-is decreasing, and the draining is slowing
-
-38
-00:02:45,229 --> 00:02:45,533
-down.
-
-39
-00:02:46,666 --> 00:02:51,451
-The average rate over the first ten
-minutes is negative eight point seven five
-
-40
-00:02:51,451 --> 00:02:56,236
-liters per minute, and the instantaneous
-rate at ten minutes is negative seven
-
-41
-00:02:56,236 --> 00:02:58,015
-point five liters per minute.
-
-42
-00:02:59,133 --> 00:03:04,163
-Watch out. The units of a derivative are
-output units per input unit. A negative
-
-43
-00:03:04,163 --> 00:03:08,753
-derivative means the quantity is
-decreasing. And an average rate uses two
-
-44
-00:03:08,753 --> 00:03:12,274
-points, while an instantaneous rate uses
-the derivative.
-
-45
-00:03:13,399 --> 00:03:19,185
-Your turn. The cost of making x units is
-five hundred plus three x plus zero point
-
-46
-00:03:19,185 --> 00:03:24,547
-zero one x squared dollars. Find and
-interpret C prime of one hundred. Pause
-
-47
-00:03:24,547 --> 00:03:26,029
-the video and try it.
-
-48
-00:03:30,566 --> 00:03:36,081
-The derivative is three plus zero point
-zero two x. At one hundred, it's five.
-
-49
-00:03:36,081 --> 00:03:39,334
-Making one more unit costs about five
-dollars.
-
-50
-00:03:39,466 --> 00:03:40,466
-Next up: Position, Velocity and
-Acceleration. If this helped, subscribe to
-
-51
-00:03:40,466 --> 00:03:44,221
-In this lesson, we'll analyze
-straight-line motion with derivatives.
-
-52
-00:03:45,366 --> 00:03:51,846
-If s of t is position, then v of t equals
-s prime of t, and a of t equals v prime of
-
-53
-00:03:51,846 --> 00:03:52,001
-t.
-
-54
-00:03:52,451 --> 00:03:57,336
-Positive velocity means moving right or
-up; negative means left or down.
-
-55
-00:03:57,466 --> 00:04:00,983
-Speed is the absolute value of velocity.
-
-56
-00:04:01,433 --> 00:04:06,020
-A velocity of negative five and a velocity
-of five have the same speed.
-
-57
-00:04:07,166 --> 00:04:12,169
-An object speeds up when velocity and
-acceleration have the same sign, and slows
-
-58
-00:04:12,169 --> 00:04:13,545
-down when they differ.
-
-59
-00:04:13,995 --> 00:04:16,213
-It's like pressing the gas versus the
-brake.
-
-60
-00:04:17,333 --> 00:04:23,676
-s of t equals t cubed minus six t squared
-plus nine t. Then v equals three t squared
-
-61
-00:04:23,676 --> 00:04:29,642
-minus twelve t plus nine, which is three
-times t minus one times t minus three.
-
-62
-00:04:30,092 --> 00:04:36,296
-The particle stops at t equals one and t
-equals three. a equals six t minus twelve,
-
-63
-00:04:36,296 --> 00:04:40,332
-so at t equals two, v is negative three
-and a is zero.
-
-64
-00:04:40,466 --> 00:04:45,562
-For total distance from zero to four, add
-the distance of each leg.
-
-65
-00:04:46,012 --> 00:04:52,199
-s of zero is zero, s of one is four, s of
-three is zero, s of four is four. Distance
-
-66
-00:04:52,199 --> 00:04:55,292
-is four plus four plus four, twelve units.
-
-67
-00:04:56,433 --> 00:05:01,995
-Your turn. For s of t equals t squared
-minus four t, is the particle speeding up
-
-68
-00:05:01,995 --> 00:05:04,219
-or slowing down at t equals one?
-
-69
-00:05:04,669 --> 00:05:06,120
-Pause the video and try it.
-
-70
-00:05:06,570 --> 00:05:11,626
-v of one is negative two, and a is two.
-Opposite signs, so it's slowing down.
-
-71
-00:05:12,766 --> 00:05:17,246
-Here's a worked example of a full motion
-analysis from a position function.
-
-72
-00:05:18,666 --> 00:05:23,789
-A particle moves along a line with
-position s of t equals t cubed minus six t
-
-73
-00:05:23,789 --> 00:05:29,378
-squared plus nine t, in meters. When is it
-at rest? When does it move left? And what
-
-74
-00:05:29,378 --> 00:05:33,237
-is the total distance travelled in the
-first four seconds?
-
-75
-00:05:34,366 --> 00:05:40,249
-Velocity is the derivative of position:
-three t squared minus twelve t plus nine.
-
-76
-00:05:40,249 --> 00:05:44,606
-That factors as three times t minus one
-times t minus three.
-
-77
-00:05:45,733 --> 00:05:50,603
-The particle is at rest when the velocity
-is zero: at one second and at three
-
-78
-00:05:50,603 --> 00:05:51,109
-seconds.
-
-79
-00:05:52,233 --> 00:05:56,868
-Between one and three, one factor is
-positive and the other negative, so the
-
-80
-00:05:56,868 --> 00:06:01,321
-velocity is negative. The particle moves
-left there, and right otherwise.
-
-81
-00:06:02,466 --> 00:06:07,731
-For total distance, find the position at
-the start, at each turn, and at the end:
-
-82
-00:06:07,731 --> 00:06:09,421
-zero, four, zero and four.
-
-83
-00:06:10,566 --> 00:06:14,790
-Add the length of each leg: four right,
-four left, four right. Twelve meters.
-
-84
-00:06:15,933 --> 00:06:21,869
-And the acceleration is the derivative of
-velocity: six t minus twelve. It's zero at
-
-85
-00:06:21,869 --> 00:06:22,717
-two seconds.
-
-86
-00:06:23,866 --> 00:06:28,675
-The particle is at rest at one and three
-seconds, moves left between them, and
-
-87
-00:06:28,675 --> 00:06:30,586
-travels twelve meters in total.
-
-88
-00:06:31,733 --> 00:06:36,449
-Watch out. Velocity is the first
-derivative of position and acceleration is
-
-89
-00:06:36,449 --> 00:06:41,731
-the second. Direction comes from the sign
-of the velocity. And total distance is not
-
-90
-00:06:41,731 --> 00:06:44,938
-displacement: split the trip at the
-turning points.
-
-91
-00:06:46,066 --> 00:06:51,345
-Your turn. For the same particle, find the
-velocity and acceleration at two seconds.
-
-92
-00:06:51,345 --> 00:06:53,042
-Pause the video and try it.
-
-93
-00:06:57,566 --> 00:07:02,710
-The velocity is twelve minus twenty four
-plus nine: negative three meters per
-
-94
-00:07:02,710 --> 00:07:05,182
-second. And the acceleration is zero.
-
-95
-00:07:06,300 --> 00:07:10,751
-In this lesson, we'll find how fast one
-quantity changes when it's linked to
-
-96
-00:07:10,751 --> 00:07:12,273
-another changing quantity.
-
-97
-00:07:13,400 --> 00:07:18,552
-Draw a picture, write an equation relating
-the quantities, differentiate both sides
-
-98
-00:07:18,552 --> 00:07:20,973
-with respect to t, then plug in values.
-
-99
-00:07:21,423 --> 00:07:24,282
-Substitute numbers only after
-differentiating.
-
-100
-00:07:25,400 --> 00:07:31,080
-A ripple's radius grows at two centimeters
-per second. How fast is the area growing
-
-101
-00:07:31,080 --> 00:07:32,312
-when r equals ten?
-
-102
-00:07:32,762 --> 00:07:39,181
-A equals pi r squared, so d A d t equals
-two pi r d r d t, which is two pi times
-
-103
-00:07:39,181 --> 00:07:43,514
-ten times two: forty pi square centimeters
-per second.
-
-104
-00:07:44,633 --> 00:07:49,858
-A ten foot ladder slides down a wall. The
-bottom moves out at one foot per second.
-
-105
-00:07:49,858 --> 00:07:53,999
-How fast does the top slide down when the
-bottom is six feet out?
-
-106
-00:07:54,449 --> 00:07:59,535
-x squared plus y squared equals one
-hundred, so two x x prime plus two y y
-
-107
-00:07:59,535 --> 00:08:05,102
-prime equals zero. With x equals six, y
-equals eight: twelve plus sixteen y prime
-
-108
-00:08:05,102 --> 00:08:09,638
-equals zero, so y prime is negative three
-fourths foot per second.
-
-109
-00:08:10,767 --> 00:08:16,029
-Water fills a cone, point down, with
-height twelve and radius six, at two cubic
-
-110
-00:08:16,029 --> 00:08:20,025
-feet per minute. How fast is the level
-rising at depth four?
-
-111
-00:08:20,475 --> 00:08:26,467
-r equals h over two, so V equals pi h
-cubed over twelve. Then d V d t equals pi
-
-112
-00:08:26,467 --> 00:08:32,458
-h squared over four times d h d t. Two
-equals four pi times d h d t, so d h d t
-
-113
-00:08:32,458 --> 00:08:37,009
-equals one over two pi, about point one
-six feet per minute.
-
-114
-00:08:38,133 --> 00:08:43,260
-One car drives north at sixty miles per
-hour, another east at eighty, from the
-
-115
-00:08:43,260 --> 00:08:47,072
-same point. How fast is the distance
-between them growing?
-
-116
-00:08:47,522 --> 00:08:52,722
-At any time, the distance is one hundred
-t, so it grows at one hundred miles per
-
-117
-00:08:52,722 --> 00:08:53,047
-hour.
-
-118
-00:08:54,167 --> 00:08:59,291
-Your turn. A square's side grows at three
-centimeters per second. How fast is its
-
-119
-00:08:59,291 --> 00:09:01,505
-area growing when the side is five?
-
-120
-00:09:01,955 --> 00:09:03,406
-Pause the video and try it.
-
-121
-00:09:03,856 --> 00:09:08,640
-A equals s squared, so A prime equals two
-s s prime, which is thirty square
-
-122
-00:09:08,640 --> 00:09:10,107
-centimeters per second.
-
-123
-00:09:11,233 --> 00:09:16,076
-Let's solve the classic related rates
-problem: a ladder sliding down a wall.
-
-124
-00:09:17,500 --> 00:09:22,904
-A five meter ladder leans against a wall.
-Its base slides away from the wall at zero
-
-125
-00:09:22,904 --> 00:09:27,923
-point six meters per second. How fast is
-the top sliding down when the base is
-
-126
-00:09:27,923 --> 00:09:29,660
-three meters from the wall?
-
-127
-00:09:30,800 --> 00:09:36,817
-Let x be the distance from the wall to the
-base, and y the height of the top. We know
-
-128
-00:09:36,817 --> 00:09:40,144
-d x d t is zero point six, and we want d y
-d t.
-
-129
-00:09:41,266 --> 00:09:46,507
-The ladder, wall and ground form a right
-triangle. So x squared plus y squared
-
-130
-00:09:46,507 --> 00:09:49,800
-equals twenty five. This is true at every
-moment.
-
-131
-00:09:50,933 --> 00:09:56,512
-Differentiate both sides with respect to
-time. Both x and y change, so each gets
-
-132
-00:09:56,512 --> 00:09:57,418
-its own rate.
-
-133
-00:09:58,566 --> 00:10:03,025
-Only now plug in the moment we care about.
-When x is three, y is four.
-
-134
-00:10:04,166 --> 00:10:10,610
-Substitute: two times three times zero
-point six, plus two times four times d y d
-
-135
-00:10:10,610 --> 00:10:11,804
-t, equals zero.
-
-136
-00:10:12,933 --> 00:10:19,291
-Solve: d y d t is negative zero point four
-five meters per second. The top slides
-
-137
-00:10:19,291 --> 00:10:22,981
-down at zero point four five meters per
-second.
-
-138
-00:10:24,100 --> 00:10:29,092
-The top of the ladder is sliding down at
-zero point four five meters per second.
-
-139
-00:10:29,233 --> 00:10:35,108
-Watch out. Differentiate before plugging
-in the values for that instant. Only true
-
-140
-00:10:35,108 --> 00:10:39,805
-constants, like the ladder's length, go in
-early. And a negative rate means the
-
-141
-00:10:39,805 --> 00:10:41,113
-quantity is shrinking.
-
-142
-00:10:41,233 --> 00:10:47,526
-Your turn. A circle's radius grows at two
-centimeters per second. How fast is its
-
-143
-00:10:47,526 --> 00:10:52,558
-area growing when the radius is five
-centimeters? Pause the video and try it.
-
-144
-00:10:57,100 --> 00:11:03,399
+00:00:10,533 --> 00:00:16,832
 The area is pi r squared, so d A d t is
 two pi r times d r d t. That's two pi
 
-145
-00:11:03,399 --> 00:11:08,470
+5
+00:00:16,832 --> 00:00:21,904
 times five times two: twenty pi square
 centimeters per second.
 
+6
+00:00:22,354 --> 00:00:26,173
+By the end of this video, you'll solve
+problems like this on your own.
+
+7
+00:00:27,300 --> 00:00:28,260
+Here's the plan.
+
+8
+00:00:28,710 --> 00:00:33,752
+We'll cover Rates of Change in Context,
+Position, Velocity and Acceleration,
+
+9
+00:00:33,752 --> 00:00:35,345
+Related Rates, and more.
+
+10
+00:00:35,795 --> 00:00:40,896
+Every topic gets a step-by-step worked
+example, and we finish with a real-world
+
+11
+00:00:40,896 --> 00:00:43,027
+problem: filming a rocket launch.
+
+12
+00:00:43,477 --> 00:00:44,565
+Let's get started.
+
+13
+00:00:46,100 --> 00:00:50,025
+In this lesson, we'll interpret
+derivatives as real-world rates.
+
+14
+00:00:51,167 --> 00:00:56,957
+If V of t is the volume of water in a
+tank, V prime of t is how fast the volume
+
+15
+00:00:56,957 --> 00:00:58,569
+is changing at time t.
+
+16
+00:00:59,019 --> 00:01:04,598
+V prime of five equals negative two means:
+at five minutes, the water is draining at
+
+17
+00:01:04,598 --> 00:01:06,059
+two liters per minute.
+
+18
+00:01:07,200 --> 00:01:10,592
+Units of a derivative are output units per
+input unit.
+
+19
+00:01:11,042 --> 00:01:16,695
+If C of x is cost in dollars for x items,
+C prime of x is in dollars per item.
+
+20
+00:01:17,833 --> 00:01:22,510
+Average rate uses two points;
+instantaneous rate is the derivative at
+
+21
+00:01:22,510 --> 00:01:23,188
+one point.
+
+22
+00:01:23,638 --> 00:01:29,075
+For P of t equals t squared plus three t,
+the average rate from one to three is
+
+23
+00:01:29,075 --> 00:01:31,553
+seven, but P prime of three is nine.
+
+24
+00:01:32,700 --> 00:01:36,625
+From a table, estimate a derivative with a
+nearby difference quotient.
+
+25
+00:01:37,075 --> 00:01:42,348
+If temperature is sixty at t equals two
+hours and sixty eight at t equals four,
+
+26
+00:01:42,348 --> 00:01:45,886
+then T prime of three is about four
+degrees per hour.
+
+27
+00:01:47,033 --> 00:01:52,479
+In economics, C prime of x is the marginal
+cost, the approximate cost of one more
+
+28
+00:01:52,479 --> 00:01:52,815
+item.
+
+29
+00:01:53,265 --> 00:01:59,043
+If C of x equals five hundred plus ten x
+minus point zero one x squared, then C
+
+30
+00:01:59,043 --> 00:02:02,481
+prime of one hundred is eight dollars per
+item.
+
+31
+00:02:03,600 --> 00:02:09,682
+Your turn. h of t is a plant's height in
+centimeters, t in days. Interpret h prime
+
+32
+00:02:09,682 --> 00:02:11,536
+of ten equals point five.
+
+33
+00:02:11,986 --> 00:02:13,437
+Pause the video and try it.
+
+34
+00:02:13,887 --> 00:02:17,428
+On day ten, the plant is growing at half a
+centimeter per day.
+
+35
+00:02:18,566 --> 00:02:22,726
+Let's interpret a derivative as a rate,
+with units, for a draining tank.
+
+36
+00:02:24,166 --> 00:02:29,715
+The volume of water in a tank, in liters,
+after t minutes is two hundred times one
+
+37
+00:02:29,715 --> 00:02:35,062
+minus t over forty, squared. Find the
+average rate of change over the first ten
+
+38
+00:02:35,062 --> 00:02:38,310
+minutes. Then find and interpret V prime
+of ten.
+
+39
+00:02:39,433 --> 00:02:44,868
+At time zero the tank holds two hundred
+liters. At ten minutes, it's two hundred
+
+40
+00:02:44,868 --> 00:02:49,353
+times zero point seven five squared: one
+twelve point five liters.
+
+41
+00:02:50,499 --> 00:02:55,723
+The average rate is the change in volume
+over the change in time: negative eight
+
+42
+00:02:55,723 --> 00:02:58,009
+point seven five liters per minute.
+
+43
+00:02:59,133 --> 00:03:04,540
+For the instantaneous rate, differentiate
+with the chain rule. Two times two hundred
+
+44
+00:03:04,540 --> 00:03:09,561
+is four hundred, times the inside, times
+the inside's derivative, negative one
+
+45
+00:03:09,561 --> 00:03:10,141
+fortieth.
+
+46
+00:03:11,266 --> 00:03:15,511
+That simplifies to negative ten times one
+minus t over forty.
+
+47
+00:03:16,633 --> 00:03:20,366
+At ten minutes, that's negative seven
+point five liters per minute.
+
+48
+00:03:21,499 --> 00:03:26,172
+In words: ten minutes in, the tank is
+draining at seven and a half liters per
+
+49
+00:03:26,172 --> 00:03:31,329
+minute. The negative sign means the volume
+is decreasing, and the draining is slowing
+
+50
+00:03:31,329 --> 00:03:31,633
+down.
+
+51
+00:03:32,766 --> 00:03:37,551
+The average rate over the first ten
+minutes is negative eight point seven five
+
+52
+00:03:37,551 --> 00:03:42,336
+liters per minute, and the instantaneous
+rate at ten minutes is negative seven
+
+53
+00:03:42,336 --> 00:03:44,115
+point five liters per minute.
+
+54
+00:03:45,233 --> 00:03:50,263
+Watch out. The units of a derivative are
+output units per input unit. A negative
+
+55
+00:03:50,263 --> 00:03:54,853
+derivative means the quantity is
+decreasing. And an average rate uses two
+
+56
+00:03:54,853 --> 00:03:58,374
+points, while an instantaneous rate uses
+the derivative.
+
+57
+00:03:59,499 --> 00:04:05,285
+Your turn. The cost of making x units is
+five hundred plus three x plus zero point
+
+58
+00:04:05,285 --> 00:04:10,647
+zero one x squared dollars. Find and
+interpret C prime of one hundred. Pause
+
+59
+00:04:10,647 --> 00:04:12,129
+the video and try it.
+
+60
+00:04:16,666 --> 00:04:22,181
+The derivative is three plus zero point
+zero two x. At one hundred, it's five.
+
+61
+00:04:22,181 --> 00:04:25,434
+Making one more unit costs about five
+dollars.
+
+62
+00:04:25,566 --> 00:04:26,566
+Next up: Position, Velocity and
+Acceleration. If this helped, subscribe to
+
+63
+00:04:26,566 --> 00:04:30,321
+In this lesson, we'll analyze
+straight-line motion with derivatives.
+
+64
+00:04:31,466 --> 00:04:37,946
+If s of t is position, then v of t equals
+s prime of t, and a of t equals v prime of
+
+65
+00:04:37,946 --> 00:04:38,101
+t.
+
+66
+00:04:38,551 --> 00:04:43,436
+Positive velocity means moving right or
+up; negative means left or down.
+
+67
+00:04:43,566 --> 00:04:47,083
+Speed is the absolute value of velocity.
+
+68
+00:04:47,533 --> 00:04:52,120
+A velocity of negative five and a velocity
+of five have the same speed.
+
+69
+00:04:53,266 --> 00:04:58,269
+An object speeds up when velocity and
+acceleration have the same sign, and slows
+
+70
+00:04:58,269 --> 00:04:59,645
+down when they differ.
+
+71
+00:05:00,095 --> 00:05:02,313
+It's like pressing the gas versus the
+brake.
+
+72
+00:05:03,433 --> 00:05:09,776
+s of t equals t cubed minus six t squared
+plus nine t. Then v equals three t squared
+
+73
+00:05:09,776 --> 00:05:15,742
+minus twelve t plus nine, which is three
+times t minus one times t minus three.
+
+74
+00:05:16,192 --> 00:05:22,396
+The particle stops at t equals one and t
+equals three. a equals six t minus twelve,
+
+75
+00:05:22,396 --> 00:05:26,432
+so at t equals two, v is negative three
+and a is zero.
+
+76
+00:05:26,566 --> 00:05:31,662
+For total distance from zero to four, add
+the distance of each leg.
+
+77
+00:05:32,112 --> 00:05:38,299
+s of zero is zero, s of one is four, s of
+three is zero, s of four is four. Distance
+
+78
+00:05:38,299 --> 00:05:41,392
+is four plus four plus four, twelve units.
+
+79
+00:05:42,533 --> 00:05:48,095
+Your turn. For s of t equals t squared
+minus four t, is the particle speeding up
+
+80
+00:05:48,095 --> 00:05:50,319
+or slowing down at t equals one?
+
+81
+00:05:50,769 --> 00:05:52,220
+Pause the video and try it.
+
+82
+00:05:52,670 --> 00:05:57,726
+v of one is negative two, and a is two.
+Opposite signs, so it's slowing down.
+
+83
+00:05:58,866 --> 00:06:03,346
+Here's a worked example of a full motion
+analysis from a position function.
+
+84
+00:06:04,766 --> 00:06:09,889
+A particle moves along a line with
+position s of t equals t cubed minus six t
+
+85
+00:06:09,889 --> 00:06:15,478
+squared plus nine t, in meters. When is it
+at rest? When does it move left? And what
+
+86
+00:06:15,478 --> 00:06:19,337
+is the total distance travelled in the
+first four seconds?
+
+87
+00:06:20,466 --> 00:06:26,349
+Velocity is the derivative of position:
+three t squared minus twelve t plus nine.
+
+88
+00:06:26,349 --> 00:06:30,706
+That factors as three times t minus one
+times t minus three.
+
+89
+00:06:31,833 --> 00:06:36,703
+The particle is at rest when the velocity
+is zero: at one second and at three
+
+90
+00:06:36,703 --> 00:06:37,209
+seconds.
+
+91
+00:06:38,333 --> 00:06:42,968
+Between one and three, one factor is
+positive and the other negative, so the
+
+92
+00:06:42,968 --> 00:06:47,421
+velocity is negative. The particle moves
+left there, and right otherwise.
+
+93
+00:06:48,566 --> 00:06:53,831
+For total distance, find the position at
+the start, at each turn, and at the end:
+
+94
+00:06:53,831 --> 00:06:55,521
+zero, four, zero and four.
+
+95
+00:06:56,666 --> 00:07:00,890
+Add the length of each leg: four right,
+four left, four right. Twelve meters.
+
+96
+00:07:02,033 --> 00:07:07,969
+And the acceleration is the derivative of
+velocity: six t minus twelve. It's zero at
+
+97
+00:07:07,969 --> 00:07:08,817
+two seconds.
+
+98
+00:07:09,966 --> 00:07:14,775
+The particle is at rest at one and three
+seconds, moves left between them, and
+
+99
+00:07:14,775 --> 00:07:16,686
+travels twelve meters in total.
+
+100
+00:07:17,833 --> 00:07:22,549
+Watch out. Velocity is the first
+derivative of position and acceleration is
+
+101
+00:07:22,549 --> 00:07:27,831
+the second. Direction comes from the sign
+of the velocity. And total distance is not
+
+102
+00:07:27,831 --> 00:07:31,038
+displacement: split the trip at the
+turning points.
+
+103
+00:07:32,166 --> 00:07:37,445
+Your turn. For the same particle, find the
+velocity and acceleration at two seconds.
+
+104
+00:07:37,445 --> 00:07:39,142
+Pause the video and try it.
+
+105
+00:07:43,666 --> 00:07:48,810
+The velocity is twelve minus twenty four
+plus nine: negative three meters per
+
+106
+00:07:48,810 --> 00:07:51,282
+second. And the acceleration is zero.
+
+107
+00:07:52,400 --> 00:07:56,851
+In this lesson, we'll find how fast one
+quantity changes when it's linked to
+
+108
+00:07:56,851 --> 00:07:58,373
+another changing quantity.
+
+109
+00:07:59,500 --> 00:08:04,652
+Draw a picture, write an equation relating
+the quantities, differentiate both sides
+
+110
+00:08:04,652 --> 00:08:07,073
+with respect to t, then plug in values.
+
+111
+00:08:07,523 --> 00:08:10,382
+Substitute numbers only after
+differentiating.
+
+112
+00:08:11,500 --> 00:08:17,180
+A ripple's radius grows at two centimeters
+per second. How fast is the area growing
+
+113
+00:08:17,180 --> 00:08:18,412
+when r equals ten?
+
+114
+00:08:18,862 --> 00:08:25,281
+A equals pi r squared, so d A d t equals
+two pi r d r d t, which is two pi times
+
+115
+00:08:25,281 --> 00:08:29,614
+ten times two: forty pi square centimeters
+per second.
+
+116
+00:08:30,733 --> 00:08:35,958
+A ten foot ladder slides down a wall. The
+bottom moves out at one foot per second.
+
+117
+00:08:35,958 --> 00:08:40,099
+How fast does the top slide down when the
+bottom is six feet out?
+
+118
+00:08:40,549 --> 00:08:45,635
+x squared plus y squared equals one
+hundred, so two x x prime plus two y y
+
+119
+00:08:45,635 --> 00:08:51,202
+prime equals zero. With x equals six, y
+equals eight: twelve plus sixteen y prime
+
+120
+00:08:51,202 --> 00:08:55,738
+equals zero, so y prime is negative three
+fourths foot per second.
+
+121
+00:08:56,867 --> 00:09:02,129
+Water fills a cone, point down, with
+height twelve and radius six, at two cubic
+
+122
+00:09:02,129 --> 00:09:06,125
+feet per minute. How fast is the level
+rising at depth four?
+
+123
+00:09:06,575 --> 00:09:12,567
+r equals h over two, so V equals pi h
+cubed over twelve. Then d V d t equals pi
+
+124
+00:09:12,567 --> 00:09:18,558
+h squared over four times d h d t. Two
+equals four pi times d h d t, so d h d t
+
+125
+00:09:18,558 --> 00:09:23,109
+equals one over two pi, about point one
+six feet per minute.
+
+126
+00:09:24,233 --> 00:09:29,360
+One car drives north at sixty miles per
+hour, another east at eighty, from the
+
+127
+00:09:29,360 --> 00:09:33,172
+same point. How fast is the distance
+between them growing?
+
+128
+00:09:33,622 --> 00:09:38,822
+At any time, the distance is one hundred
+t, so it grows at one hundred miles per
+
+129
+00:09:38,822 --> 00:09:39,147
+hour.
+
+130
+00:09:40,267 --> 00:09:45,391
+Your turn. A square's side grows at three
+centimeters per second. How fast is its
+
+131
+00:09:45,391 --> 00:09:47,605
+area growing when the side is five?
+
+132
+00:09:48,055 --> 00:09:49,506
+Pause the video and try it.
+
+133
+00:09:49,956 --> 00:09:54,740
+A equals s squared, so A prime equals two
+s s prime, which is thirty square
+
+134
+00:09:54,740 --> 00:09:56,207
+centimeters per second.
+
+135
+00:09:57,333 --> 00:10:02,176
+Let's solve the classic related rates
+problem: a ladder sliding down a wall.
+
+136
+00:10:03,600 --> 00:10:09,004
+A five meter ladder leans against a wall.
+Its base slides away from the wall at zero
+
+137
+00:10:09,004 --> 00:10:14,023
+point six meters per second. How fast is
+the top sliding down when the base is
+
+138
+00:10:14,023 --> 00:10:15,760
+three meters from the wall?
+
+139
+00:10:16,900 --> 00:10:22,917
+Let x be the distance from the wall to the
+base, and y the height of the top. We know
+
+140
+00:10:22,917 --> 00:10:26,244
+d x d t is zero point six, and we want d y
+d t.
+
+141
+00:10:27,366 --> 00:10:32,607
+The ladder, wall and ground form a right
+triangle. So x squared plus y squared
+
+142
+00:10:32,607 --> 00:10:35,900
+equals twenty five. This is true at every
+moment.
+
+143
+00:10:37,033 --> 00:10:42,612
+Differentiate both sides with respect to
+time. Both x and y change, so each gets
+
+144
+00:10:42,612 --> 00:10:43,518
+its own rate.
+
+145
+00:10:44,666 --> 00:10:49,125
+Only now plug in the moment we care about.
+When x is three, y is four.
+
 146
-00:11:09,600 --> 00:11:14,699
+00:10:50,266 --> 00:10:56,710
+Substitute: two times three times zero
+point six, plus two times four times d y d
+
+147
+00:10:56,710 --> 00:10:57,904
+t, equals zero.
+
+148
+00:10:59,033 --> 00:11:05,391
+Solve: d y d t is negative zero point four
+five meters per second. The top slides
+
+149
+00:11:05,391 --> 00:11:09,081
+down at zero point four five meters per
+second.
+
+150
+00:11:10,200 --> 00:11:15,192
+The top of the ladder is sliding down at
+zero point four five meters per second.
+
+151
+00:11:15,333 --> 00:11:21,208
+Watch out. Differentiate before plugging
+in the values for that instant. Only true
+
+152
+00:11:21,208 --> 00:11:25,905
+constants, like the ladder's length, go in
+early. And a negative rate means the
+
+153
+00:11:25,905 --> 00:11:27,213
+quantity is shrinking.
+
+154
+00:11:27,333 --> 00:11:33,626
+Your turn. A circle's radius grows at two
+centimeters per second. How fast is its
+
+155
+00:11:33,626 --> 00:11:38,658
+area growing when the radius is five
+centimeters? Pause the video and try it.
+
+156
+00:11:43,200 --> 00:11:49,499
+The area is pi r squared, so d A d t is
+two pi r times d r d t. That's two pi
+
+157
+00:11:49,499 --> 00:11:54,570
+times five times two: twenty pi square
+centimeters per second.
+
+158
+00:11:55,700 --> 00:12:00,799
 In this lesson, we'll use tangent lines to
 estimate values that are hard to compute.
 
-147
-00:11:15,833 --> 00:11:21,831
+159
+00:12:01,933 --> 00:12:07,931
 Near a point a, a curve looks like its
 tangent line. L of x equals f of a plus f
 
-148
-00:11:21,831 --> 00:11:23,855
+160
+00:12:07,931 --> 00:12:09,955
 prime of a times x minus a.
 
-149
-00:11:24,305 --> 00:11:26,161
+161
+00:12:10,405 --> 00:12:12,261
 That's the linearization of f at a.
 
-150
-00:11:27,300 --> 00:11:32,922
+162
+00:12:13,400 --> 00:12:19,022
 Estimate the square root of four point
 one. Use f of x equals root x at a equals
 
-151
-00:11:32,922 --> 00:11:33,273
+163
+00:12:19,022 --> 00:12:19,373
 four.
 
-152
-00:11:33,723 --> 00:11:39,424
+164
+00:12:19,823 --> 00:12:25,524
 f of four is two, f prime of four is one
 fourth. L of four point one is two plus
 
-153
-00:11:39,424 --> 00:11:43,771
+165
+00:12:25,524 --> 00:12:29,871
 one fourth times point one, which is two
 point zero two five.
 
-154
-00:11:44,900 --> 00:11:50,357
+166
+00:12:31,000 --> 00:12:36,457
 If the curve is concave down, the tangent
 line lies above it, so the estimate is too
 
-155
-00:11:50,357 --> 00:11:50,617
+167
+00:12:36,457 --> 00:12:36,717
 big.
 
-156
-00:11:51,067 --> 00:11:55,993
+168
+00:12:37,167 --> 00:12:42,093
 The square root is concave down, so two
 point zero two five is a slight
 
-157
-00:11:55,993 --> 00:12:00,710
+169
+00:12:42,093 --> 00:12:46,810
 overestimate. The true value is about two
 point zero two four eight.
 
-158
-00:12:01,833 --> 00:12:05,631
+170
+00:12:47,933 --> 00:12:51,731
 In differential form: d y equals f prime
 of x d x.
 
-159
-00:12:06,081 --> 00:12:09,985
+171
+00:12:52,181 --> 00:12:56,085
 It estimates the change in y caused by a
 small change d x.
 
-160
-00:12:11,133 --> 00:12:16,021
+172
+00:12:57,233 --> 00:13:02,121
 A sphere's radius is measured as ten
 centimeters, with possible error point
 
-161
-00:12:16,021 --> 00:12:18,237
+173
+00:13:02,121 --> 00:13:04,337
 one. Estimate the error in volume.
 
-162
-00:12:18,687 --> 00:12:24,401
+174
+00:13:04,787 --> 00:13:10,501
 V equals four thirds pi r cubed, so d V
 equals four pi r squared d r: four pi
 
-163
-00:12:24,401 --> 00:12:30,485
+175
+00:13:10,501 --> 00:13:16,585
 times one hundred times point one, about
 one hundred twenty six cubic centimeters.
 
-164
-00:12:31,633 --> 00:12:36,071
+176
+00:13:17,733 --> 00:13:22,171
 Your turn. Use linearization to estimate
 the cube root of eight point three.
 
-165
-00:12:36,521 --> 00:12:37,971
+177
+00:13:22,621 --> 00:13:24,071
 Pause the video and try it.
 
-166
-00:12:38,421 --> 00:12:44,292
+178
+00:13:24,521 --> 00:13:30,392
 At a equals eight, f is two and f prime is
 one twelfth. So two plus point three over
 
-167
-00:12:44,292 --> 00:12:46,528
+179
+00:13:30,392 --> 00:13:32,628
 twelve, two point zero two five.
 
-168
-00:12:47,666 --> 00:12:52,474
+180
+00:13:33,766 --> 00:13:38,574
 Here's a worked example of using a tangent
 line to estimate values without a
 
-169
-00:12:52,474 --> 00:12:53,170
+181
+00:13:38,574 --> 00:13:39,270
 calculator.
 
-170
-00:12:54,599 --> 00:12:59,893
+182
+00:13:40,699 --> 00:13:45,993
 Use linearization to estimate the square
 root of twenty six, and one point zero two
 
-171
-00:12:59,893 --> 00:13:00,722
+183
+00:13:45,993 --> 00:13:46,822
 to the fifth.
 
-172
-00:13:01,866 --> 00:13:07,356
+184
+00:13:47,966 --> 00:13:53,456
 The linearization is just the tangent
 line: f of a, plus f prime of a, times x
 
-173
-00:13:07,356 --> 00:13:10,805
+185
+00:13:53,456 --> 00:13:56,905
 minus a. Near a, it's very close to the
 function.
 
-174
-00:13:11,933 --> 00:13:17,230
+186
+00:13:58,033 --> 00:14:03,330
 For root twenty six, use f of x equals
 root x at a equals twenty five, where
 
-175
-00:13:17,230 --> 00:13:22,736
+187
+00:14:03,330 --> 00:14:08,836
 everything is easy. f of twenty five is
 five, and f prime of twenty five is one
 
-176
-00:13:22,736 --> 00:13:23,154
+188
+00:14:08,836 --> 00:14:09,254
 tenth.
 
-177
-00:13:24,299 --> 00:13:28,289
+189
+00:14:10,399 --> 00:14:14,389
 So L of twenty six is five plus one tenth:
 five point one.
 
-178
-00:13:29,433 --> 00:13:34,645
+190
+00:14:15,533 --> 00:14:20,745
 The true value is about five point zero
 nine nine. The estimate is off by less
 
-179
-00:13:34,645 --> 00:13:35,982
+191
+00:14:20,745 --> 00:14:22,082
 than one thousandth.
 
-180
-00:13:37,099 --> 00:13:43,325
+192
+00:14:23,199 --> 00:14:29,425
 For part b, use x to the fifth at a equals
 one. f of one is one and f prime of one is
 
-181
-00:13:43,325 --> 00:13:43,691
+193
+00:14:29,425 --> 00:14:29,791
 five.
 
-182
-00:13:44,833 --> 00:13:51,534
+194
+00:14:30,933 --> 00:14:37,634
 L of one point zero two is one plus five
 times zero point zero two: one point one.
 
-183
-00:13:51,534 --> 00:13:55,457
+195
+00:14:37,634 --> 00:14:41,557
 The true value is about one point one zero
 four.
 
-184
-00:13:56,599 --> 00:14:01,723
+196
+00:14:42,699 --> 00:14:47,823
 Root twenty six is about five point one,
 and one point zero two to the fifth is
 
-185
-00:14:01,723 --> 00:14:03,021
+197
+00:14:47,823 --> 00:14:49,121
 about one point one.
 
-186
-00:14:04,166 --> 00:14:08,900
+198
+00:14:50,266 --> 00:14:55,000
 Watch out. Pick a point a where the
 function and its derivative are easy to
 
-187
-00:14:08,900 --> 00:14:14,140
+199
+00:14:55,000 --> 00:15:00,240
 compute. The closer x is to a, the better
 the estimate. And if the graph is concave
 
-188
-00:14:14,140 --> 00:14:16,475
+200
+00:15:00,240 --> 00:15:02,575
 down, the tangent line overestimates.
 
-189
-00:14:17,599 --> 00:14:22,180
+201
+00:15:03,699 --> 00:15:08,280
 Your turn. Estimate the square root of
 four point one. Pause the video and try
 
-190
-00:14:22,180 --> 00:14:22,357
+202
+00:15:08,280 --> 00:15:08,457
 it.
 
-191
-00:14:26,899 --> 00:14:32,286
+203
+00:15:12,999 --> 00:15:18,386
 Use a equals four. The value is two and
 the slope is one fourth. Two plus one
 
-192
-00:14:32,286 --> 00:14:35,923
+204
+00:15:18,386 --> 00:15:22,023
 fourth of zero point one is two point zero
 two five.
 
-193
-00:14:37,066 --> 00:14:41,985
+205
+00:15:23,166 --> 00:15:28,085
 In this lesson, we'll learn L'Hôpital's
 rule, a powerful way to evaluate tricky
 
-194
-00:14:41,985 --> 00:14:42,421
+206
+00:15:28,085 --> 00:15:28,521
 limits.
 
-195
-00:14:43,566 --> 00:14:48,281
+207
+00:15:29,666 --> 00:15:34,381
 Zero over zero and infinity over infinity
 are indeterminate forms.
 
-196
-00:14:48,731 --> 00:14:52,613
+208
+00:15:34,831 --> 00:15:38,713
 The answer depends on how fast the top and
 bottom go to their limits.
 
-197
-00:14:53,733 --> 00:15:00,054
+209
+00:15:39,833 --> 00:15:46,154
 L'Hôpital's rule: if f over g gives zero
 over zero or infinity over infinity, then
 
-198
-00:15:00,054 --> 00:15:04,911
+210
+00:15:46,154 --> 00:15:51,011
 the limit of f over g equals the limit of
 f prime over g prime.
 
-199
-00:15:05,361 --> 00:15:09,116
+211
+00:15:51,461 --> 00:15:55,216
 Differentiate top and bottom separately.
 Not the quotient rule!
 
-200
-00:15:10,233 --> 00:15:16,545
+212
+00:15:56,333 --> 00:16:02,645
 The limit as x approaches zero of e to the
 x minus one minus x, over x squared, is
 
-201
-00:15:16,545 --> 00:15:17,699
+213
+00:16:02,645 --> 00:16:03,799
 zero over zero.
 
-202
-00:15:18,149 --> 00:15:24,028
+214
+00:16:04,249 --> 00:16:10,128
 Apply the rule: e to the x minus one, over
 two x. Still zero over zero, so apply
 
-203
-00:15:24,028 --> 00:15:27,408
+215
+00:16:10,128 --> 00:16:13,508
 again: e to the x over two, which is one
 half.
 
-204
-00:15:28,533 --> 00:15:34,362
+216
+00:16:14,633 --> 00:16:20,462
 The limit as x approaches infinity of x
 squared over e to the x is infinity over
 
-205
-00:15:34,362 --> 00:15:35,018
+217
+00:16:20,462 --> 00:16:21,118
 infinity.
 
-206
-00:15:35,468 --> 00:15:41,428
+218
+00:16:21,568 --> 00:16:27,528
 Two x over e to the x, then two over e to
 the x, which goes to zero. Exponentials
 
-207
-00:15:41,428 --> 00:15:42,679
+219
+00:16:27,528 --> 00:16:28,779
 beat polynomials.
 
-208
-00:15:43,799 --> 00:15:48,877
+220
+00:16:29,899 --> 00:16:34,977
 Other forms, like zero times infinity,
 must be rewritten as a fraction first.
 
-209
-00:15:49,327 --> 00:15:55,832
+221
+00:16:35,427 --> 00:16:41,932
 x ln x as x approaches zero from the right
 becomes ln x over one over x. L'Hôpital
 
-210
-00:15:55,832 --> 00:16:02,178
+222
+00:16:41,932 --> 00:16:48,278
 gives one over x over negative one over x
 squared, which is negative x, going to
 
-211
-00:16:02,178 --> 00:16:02,575
+223
+00:16:48,278 --> 00:16:48,675
 zero.
 
-212
-00:16:03,699 --> 00:16:08,478
+224
+00:16:49,799 --> 00:16:54,578
 Your turn. Find the limit as x approaches
 zero of sine three x over x.
 
-213
-00:16:08,928 --> 00:16:10,379
+225
+00:16:55,028 --> 00:16:56,479
 Pause the video and try it.
 
-214
-00:16:10,829 --> 00:16:16,316
+226
+00:16:56,929 --> 00:17:02,416
 Zero over zero. Differentiate: three
 cosine three x over one, which approaches
 
-215
-00:16:16,316 --> 00:16:16,738
+227
+00:17:02,416 --> 00:17:02,838
 three.
 
-216
-00:16:17,866 --> 00:16:22,940
+228
+00:17:03,966 --> 00:17:09,040
 Let's use L'Hôpital's rule on a limit that
 needs it twice, and on a product that must
 
-217
-00:16:22,940 --> 00:16:24,074
+229
+00:17:09,040 --> 00:17:10,174
 be rewritten first.
 
-218
-00:16:25,499 --> 00:16:31,398
+230
+00:17:11,599 --> 00:17:17,498
 Evaluate the limit as x approaches zero of
 e to the x minus one minus x, over x
 
-219
-00:16:31,398 --> 00:16:37,147
+231
+00:17:17,498 --> 00:17:23,247
 squared. Then the limit as x approaches
 zero from the right of x times l n x.
 
-220
-00:16:38,266 --> 00:16:44,177
+232
+00:17:24,366 --> 00:17:30,277
 Always check the form first. Plugging in
 zero gives zero over zero, so L'Hôpital's
 
-221
-00:16:44,177 --> 00:16:45,114
+233
+00:17:30,277 --> 00:17:31,214
 rule applies.
 
-222
-00:16:46,233 --> 00:16:51,402
+234
+00:17:32,333 --> 00:17:37,502
 Differentiate the top and the bottom
 separately. This is not the quotient rule.
 
-223
-00:16:51,402 --> 00:16:54,019
+235
+00:17:37,502 --> 00:17:40,119
 We get e to the x minus one, over two x.
 
-224
-00:16:55,166 --> 00:17:00,629
+236
+00:17:41,266 --> 00:17:46,729
 That's still zero over zero, so apply the
 rule again: e to the x over two. Now
 
-225
-00:17:00,629 --> 00:17:02,099
+237
+00:17:46,729 --> 00:17:48,199
 substitute: one half.
 
-226
-00:17:03,233 --> 00:17:08,646
+238
+00:17:49,333 --> 00:17:54,746
 Part b has the form zero times negative
 infinity. That's indeterminate, but it's
 
-227
-00:17:08,646 --> 00:17:09,931
+239
+00:17:54,746 --> 00:17:56,031
 not a quotient yet.
 
-228
-00:17:11,066 --> 00:17:17,208
+240
+00:17:57,166 --> 00:18:03,308
 Rewrite it as l n x over one over x. Now
 it's infinity over infinity, and the rule
 
-229
-00:17:17,208 --> 00:17:17,807
+241
+00:18:03,308 --> 00:18:03,907
 applies.
 
-230
-00:17:18,933 --> 00:17:24,386
+242
+00:18:05,033 --> 00:18:10,486
 Differentiate top and bottom: one over x,
 over negative one over x squared. That
 
-231
-00:17:24,386 --> 00:17:27,658
+243
+00:18:10,486 --> 00:18:13,758
 simplifies to negative x, which approaches
 zero.
 
-232
-00:17:28,799 --> 00:17:30,613
+244
+00:18:14,899 --> 00:18:16,713
 The limits are one half, and zero.
 
-233
-00:17:31,733 --> 00:17:37,048
+245
+00:18:17,833 --> 00:18:23,148
 Watch out. L'Hôpital's rule only works for
 zero over zero or infinity over infinity,
 
-234
-00:17:37,048 --> 00:17:40,971
+246
+00:18:23,148 --> 00:18:27,071
 so check the form every time.
 Differentiate the top and bottom
 
-235
-00:17:40,971 --> 00:17:46,033
+247
+00:18:27,071 --> 00:18:32,133
 separately, it's not the quotient rule.
 And rewrite products as quotients before
 
-236
-00:17:46,033 --> 00:17:46,602
+248
+00:18:32,133 --> 00:18:32,702
 using it.
 
-237
-00:17:47,733 --> 00:17:53,549
+249
+00:18:33,833 --> 00:18:39,649
 Your turn. Evaluate the limit as x
 approaches infinity of l n x over x. Pause
 
-238
-00:17:53,549 --> 00:17:55,135
+250
+00:18:39,649 --> 00:18:41,235
 the video and try it.
 
-239
-00:17:59,666 --> 00:18:04,524
+251
+00:18:45,766 --> 00:18:50,624
 It's infinity over infinity.
 Differentiate: one over x, over one. That
 
-240
-00:18:04,524 --> 00:18:05,426
+252
+00:18:50,624 --> 00:18:51,526
 goes to zero.
 
-241
-00:18:06,566 --> 00:18:10,918
+253
+00:18:52,666 --> 00:18:57,018
 Let's finish Unit Four by tracking a
 rocket launch from a camera on the ground.
 
-242
-00:18:12,366 --> 00:18:16,281
+254
+00:18:58,466 --> 00:19:02,381
 A model rocket rises straight up, with
 height five t squared meters. A camera on
 
-243
-00:18:16,281 --> 00:18:20,146
+255
+00:19:02,381 --> 00:19:06,246
 the ground is one hundred meters from the
 launch pad. At four seconds: find the
 
-244
-00:18:20,146 --> 00:18:24,110
+256
+00:19:06,246 --> 00:19:10,210
 rocket's velocity and acceleration. Find
 how fast the distance from the camera to
 
-245
-00:18:24,110 --> 00:18:27,828
+257
+00:19:10,210 --> 00:19:13,928
 the rocket is increasing. Find how fast
 the camera's angle of elevation must
 
-246
-00:18:27,828 --> 00:18:31,694
+258
+00:19:13,928 --> 00:19:17,794
 change. And use linearization to estimate
 the height at four point one seconds.
 
-247
-00:18:32,833 --> 00:18:37,805
+259
+00:19:18,933 --> 00:19:23,905
 At four seconds the height is eighty
 meters. The velocity is ten t, which is
 
-248
-00:18:37,805 --> 00:18:42,646
+260
+00:19:23,905 --> 00:19:28,746
 forty meters per second. And the
 acceleration is a constant ten meters per
 
-249
-00:18:42,646 --> 00:18:43,627
+261
+00:19:28,746 --> 00:19:29,727
 second squared.
 
-250
-00:18:44,766 --> 00:18:50,343
+262
+00:19:30,866 --> 00:19:36,443
 The camera, the pad and the rocket form a
 right triangle. The distance D satisfies D
 
-251
-00:18:50,343 --> 00:18:53,662
+263
+00:19:36,443 --> 00:19:39,762
 squared equals one hundred squared plus h
 squared.
 
-252
-00:18:54,799 --> 00:19:01,676
+264
+00:19:40,899 --> 00:19:47,776
 Differentiate with respect to time. The
 one hundred is constant. So d D d t is h
 
-253
-00:19:01,676 --> 00:19:03,567
+265
+00:19:47,776 --> 00:19:49,667
 over D, times d h d t.
 
-254
-00:19:04,699 --> 00:19:09,927
+266
+00:19:50,799 --> 00:19:56,027
 At this instant D is the square root of
 sixteen thousand four hundred, about one
 
-255
-00:19:09,927 --> 00:19:14,959
+267
+00:19:56,027 --> 00:20:01,059
 twenty eight point one. So d D d t is
 eighty over one twenty eight point one,
 
-256
-00:19:14,959 --> 00:19:18,161
+268
+00:20:01,059 --> 00:20:04,261
 times forty: about twenty five meters per
 second.
 
-257
-00:19:19,299 --> 00:19:25,543
+269
+00:20:05,399 --> 00:20:11,643
 For the angle, tangent theta is h over one
 hundred. Differentiate: secant squared
 
-258
-00:19:25,543 --> 00:19:29,859
+270
+00:20:11,643 --> 00:20:15,959
 theta times d theta d t equals one
 hundredth of d h d t.
 
-259
-00:19:30,999 --> 00:19:36,755
+271
+00:20:17,099 --> 00:20:22,855
 Cosine theta is one hundred over one
 twenty eight point one, so cosine squared
 
-260
-00:19:36,755 --> 00:19:42,805
+272
+00:20:22,855 --> 00:20:28,905
 is about zero point six one. d theta d t
 is zero point four times that: about zero
 
-261
-00:19:42,805 --> 00:19:45,314
+273
+00:20:28,905 --> 00:20:31,414
 point two four radians per second.
 
-262
-00:19:46,433 --> 00:19:51,998
+274
+00:20:32,533 --> 00:20:38,098
 Finally, the linearization: eighty plus
 forty times zero point one is eighty four
 
-263
-00:19:51,998 --> 00:19:55,777
+275
+00:20:38,098 --> 00:20:41,877
 meters. The true height is eighty four
 point zero five.
 
-264
-00:19:56,899 --> 00:20:01,755
+276
+00:20:42,999 --> 00:20:47,855
 At four seconds the rocket moves at forty
 meters per second. Its distance from the
 
-265
-00:20:01,755 --> 00:20:06,611
+277
+00:20:47,855 --> 00:20:52,711
 camera grows at about twenty five meters
 per second, the camera must tilt at about
 
-266
-00:20:06,611 --> 00:20:11,348
+278
+00:20:52,711 --> 00:20:57,448
 zero point two four radians per second,
 and the height a tenth of a second later
 
-267
-00:20:11,348 --> 00:20:13,006
+279
+00:20:57,448 --> 00:20:59,106
 is about eighty four meters.
 
-268
-00:20:14,133 --> 00:20:18,937
+280
+00:21:00,233 --> 00:21:05,037
 Watch out. Draw the triangle and label
 what changes and what stays fixed.
 
-269
-00:20:18,937 --> 00:20:24,135
+281
+00:21:05,037 --> 00:21:10,235
 Differentiate first, then substitute the
 snapshot values. And angles in related
 
-270
-00:20:24,135 --> 00:20:26,570
+282
+00:21:10,235 --> 00:21:12,670
 rates problems are always in radians.
 
-271
-00:20:27,699 --> 00:20:32,565
+283
+00:21:13,799 --> 00:21:18,665
 Your turn. For the same rocket, how fast
 is the height changing at two seconds?
 
-272
-00:20:32,565 --> 00:20:34,227
+284
+00:21:18,665 --> 00:21:20,327
 Pause the video and try it.
 
-273
-00:20:38,766 --> 00:20:43,182
+285
+00:21:24,866 --> 00:21:29,282
 The velocity is ten t, so at two seconds
 it's twenty meters per second.
 
-274
-00:20:44,299 --> 00:20:49,087
+286
+00:21:30,399 --> 00:21:35,187
 That completes this unit. Next up:
 Calculus, Unit 5: Analytical Applications
 
-275
-00:20:49,087 --> 00:20:54,127
+287
+00:21:35,187 --> 00:21:40,227
 of Derivatives. If this helped, subscribe
 to School STEM, Explained, and turn on
 
-276
-00:20:54,127 --> 00:20:56,331
+288
+00:21:40,227 --> 00:21:42,431
 notifications so you don't miss it.
 

@@ -1,1438 +1,1487 @@
 1
-00:00:00,000 --> 00:00:04,569
-In this lesson, we'll meet differential
-equations, equations that involve a
+00:00:00,000 --> 00:00:00,960
+Quick challenge.
 
 2
-00:00:04,569 --> 00:00:06,336
-function and its derivatives.
+00:00:01,410 --> 00:00:06,886
+A substance decays with k equal to
+negative zero point one per year. Find its
 
 3
-00:00:07,467 --> 00:00:11,840
-A differential equation relates an unknown
-function to its rate of change.
+00:00:06,886 --> 00:00:07,597
+half life.
 
 4
-00:00:12,290 --> 00:00:17,794
-d y d x equals three y says the rate is
-always three times the current value.
-
-5
-00:00:18,933 --> 00:00:24,160
-To check a solution, substitute it in. Is
-y equals e to the three x a solution?
-
-6
-00:00:24,610 --> 00:00:28,898
-y prime is three e to the three x, which
-equals three y. Yes.
-
-7
-00:00:30,033 --> 00:00:34,833
-The general solution includes a constant:
-y equals C e to the three x.
-
-8
-00:00:35,283 --> 00:00:39,102
-Each value of C gives a different curve, a
-family of solutions.
-
-9
-00:00:40,233 --> 00:00:45,695
-An initial condition picks one. If y of
-zero equals five, then C equals five.
-
-10
-00:00:46,145 --> 00:00:49,451
-That's a particular solution to the
-initial value problem.
-
-11
-00:00:50,600 --> 00:00:56,926
-Differential equations model the world. A
-population growing in proportion to its
-
-12
-00:00:56,926 --> 00:00:59,581
-size satisfies d P d t equals k P.
-
-13
-00:01:00,031 --> 00:01:05,993
-Newton's law of cooling says d T d t
-equals negative k times T minus the room
-
-14
-00:01:05,993 --> 00:01:06,922
-temperature.
-
-15
-00:01:08,067 --> 00:01:13,251
-Your turn. Is y equals x squared a
-solution of x y prime equals two y?
-
-16
-00:01:13,701 --> 00:01:15,151
-Pause the video and try it.
-
-17
-00:01:15,601 --> 00:01:20,593
-x times two x is two x squared, and two y
-is two x squared. Yes.
-
-18
-00:01:21,733 --> 00:01:26,520
-Let's check whether functions solve a
-differential equation, and use an initial
-
-19
-00:01:26,520 --> 00:01:28,944
-condition to find a particular solution.
-
-20
-00:01:30,366 --> 00:01:35,499
-Show that y equals e to the negative two x
-plus three solves y prime plus two y
-
-21
-00:01:35,499 --> 00:01:40,826
-equals six. Show that y equals sine two x
-solves y double prime plus four y equals
-
-22
-00:01:40,826 --> 00:01:45,958
-zero. And given that y equals C e to the
-three x solves y prime equals three y,
-
-23
-00:01:45,958 --> 00:01:49,012
-find the solution with y of zero equal to
-five.
-
-24
-00:01:50,133 --> 00:01:55,770
-To check a solution, differentiate it and
-plug in. Here y prime is negative two e to
-
-25
-00:01:55,770 --> 00:01:57,045
-the negative two x.
-
-26
-00:01:58,166 --> 00:02:02,913
-Substitute into the left side. The
-exponential terms cancel and we get six,
-
-27
-00:02:02,913 --> 00:02:05,825
-which matches the right side. It's a
-solution.
-
-28
-00:02:06,966 --> 00:02:13,013
-Part b involves a second derivative. y
-prime is two cosine two x, and y double
-
-29
-00:02:13,013 --> 00:02:15,649
-prime is negative four sine two x.
-
-30
-00:02:16,766 --> 00:02:22,249
-Substitute: negative four sine two x plus
-four sine two x is zero. It works.
-
-31
-00:02:23,366 --> 00:02:29,388
-For part c, the general solution has a
-constant C. Plug in x equals zero: C times
-
-32
-00:02:29,388 --> 00:02:30,577
-one equals five.
-
-33
-00:02:31,700 --> 00:02:34,878
-So the particular solution is five e to
-the three x.
-
-34
-00:02:36,000 --> 00:02:41,445
-Both functions are solutions, and the
-particular solution is y equals five e to
-
-35
-00:02:41,445 --> 00:02:42,272
-the three x.
-
-36
-00:02:43,400 --> 00:02:48,440
-Watch out. The solution of a differential
-equation is a function, not a number. To
-
-37
-00:02:48,440 --> 00:02:53,481
-verify one, differentiate, substitute and
-simplify. And the general solution has a
-
-38
-00:02:53,481 --> 00:02:56,370
-constant, which an initial condition pins
-down.
-
-39
-00:02:57,500 --> 00:03:02,999
-Your turn. Is y equals x squared a
-solution of x y prime equals two y? Pause
-
-40
-00:03:02,999 --> 00:03:04,518
-the video and try it.
-
-41
-00:03:09,066 --> 00:03:15,189
-y prime is two x. x times two x is two x
-squared, and two y is two x squared. Yes,
-
-42
-00:03:15,189 --> 00:03:16,384
-it's a solution.
-
-43
-00:03:17,533 --> 00:03:21,650
-In this lesson, we'll visualize
-differential equations with slope fields.
-
-44
-00:03:22,800 --> 00:03:26,021
-A differential equation tells you the
-slope at every point.
-
-45
-00:03:26,471 --> 00:03:30,802
-Draw a short segment with that slope at
-many points, and you have a slope field.
-
-46
-00:03:31,933 --> 00:03:38,841
-For d y d x equals x plus y: at zero, zero
-the slope is zero. At one, zero it's one.
-
-47
-00:03:38,841 --> 00:03:42,130
-At zero, negative one it's negative one.
-
-48
-00:03:42,580 --> 00:03:43,839
-Repeat across a grid.
-
-49
-00:03:44,966 --> 00:03:49,169
-A solution curve follows the segments,
-like a leaf floating on a current.
-
-50
-00:03:49,619 --> 00:03:52,776
-Start at the initial condition and flow
-along the field.
-
-51
-00:03:53,900 --> 00:03:59,469
-To match a field to an equation, check
-easy places. If slopes depend only on x,
-
-52
-00:03:59,469 --> 00:04:02,006
-each column of segments is parallel.
-
-53
-00:04:02,456 --> 00:04:05,635
-If slopes depend only on y, each row is
-parallel.
-
-54
-00:04:06,766 --> 00:04:11,491
-Where the slope is always zero along a
-horizontal line, that line is an
-
-55
-00:04:11,491 --> 00:04:12,889
-equilibrium solution.
-
-56
-00:04:13,339 --> 00:04:19,914
-For d y d x equals y times two minus y, y
-equals zero and y equals two are
-
-57
-00:04:19,914 --> 00:04:20,891
-equilibria.
-
-58
-00:04:22,033 --> 00:04:27,238
-Your turn. For d y d x equals x minus y,
-what's the slope at two, three?
-
-59
-00:04:27,688 --> 00:04:29,139
-Pause the video and try it.
-
-60
-00:04:29,589 --> 00:04:31,402
-Two minus three, negative one.
-
-61
-00:04:31,533 --> 00:04:32,533
-Next time, we'll solve differential
-equations by separating variables. If this
-
-62
-00:04:32,533 --> 00:04:36,893
-Here's a worked example of building a
-slope field, and spotting a solution
-
-63
-00:04:36,893 --> 00:04:37,482
-inside it.
-
-64
-00:04:38,900 --> 00:04:44,198
-For the differential equation d y d x
-equals x minus y, find the slopes at
-
-65
-00:04:44,198 --> 00:04:47,348
-several points and describe the slope
-field.
-
-66
-00:04:48,466 --> 00:04:54,471
-At each point, the slope is x minus y. At
-the origin it's zero. At one, zero it's
-
-67
-00:04:54,471 --> 00:04:58,770
-one. At zero, one it's negative one. At
-two, one it's one.
-
-68
-00:04:59,900 --> 00:05:05,622
-The slope is zero wherever y equals x. So
-along that diagonal line, every little
-
-69
-00:05:05,622 --> 00:05:07,196
-segment is horizontal.
-
-70
-00:05:08,333 --> 00:05:14,288
-The slope is one wherever y equals x minus
-one. That's a line parallel to the first,
-
-71
-00:05:14,288 --> 00:05:15,352
-one unit lower.
-
-72
-00:05:16,500 --> 00:05:21,982
-Here's something neat. The line y equals x
-minus one has slope one, and the equation
-
-73
-00:05:21,982 --> 00:05:26,420
-demands slope one along it. So this line
-is itself a solution curve.
-
-74
-00:05:27,566 --> 00:05:33,609
-Above the line y equals x, x minus y is
-negative, so the segments tilt down. Below
-
-75
-00:05:33,609 --> 00:05:34,862
-it, they tilt up.
-
-76
-00:05:36,000 --> 00:05:41,476
-Following the segments, every solution
-curve bends towards the line y equals x
-
-77
-00:05:41,476 --> 00:05:43,232
-minus one as x increases.
-
-78
-00:05:44,366 --> 00:05:49,832
-The segments are flat along y equals x,
-and the line y equals x minus one is a
-
-79
-00:05:49,832 --> 00:05:52,494
-solution that all the others approach.
-
-80
-00:05:53,633 --> 00:05:58,666
-Watch out. Each little segment has the
-slope given by the equation at that point.
-
-81
-00:05:58,666 --> 00:06:03,885
-Find where the slope is zero first. And a
-solution curve is tangent to every segment
-
-82
-00:06:03,885 --> 00:06:05,004
-it passes through.
-
-83
-00:06:06,133 --> 00:06:12,019
-Your turn. For d y d x equals x y, what is
-the slope at two, three? And where is the
-
-84
-00:06:12,019 --> 00:06:14,752
-slope zero? Pause the video and try it.
-
-85
-00:06:19,300 --> 00:06:25,560
-At two, three the slope is six. The slope
-is zero along both axes, where x is zero
-
-86
-00:06:25,560 --> 00:06:26,553
-or y is zero.
-
-87
-00:06:27,700 --> 00:06:32,432
-In this lesson, we'll solve differential
-equations exactly by separating the
-
-88
-00:06:32,432 --> 00:06:33,055
-variables.
-
-89
-00:06:34,200 --> 00:06:40,084
-If d y d x equals a function of x times a
-function of y, move all the y's to one
-
-90
-00:06:40,084 --> 00:06:42,584
-side and all the x's to the other.
-
-91
-00:06:43,034 --> 00:06:44,506
-Then integrate both sides.
-
-92
-00:06:45,633 --> 00:06:51,607
-Solve d y d x equals x over y. Separate: y
-d y equals x d x.
-
-93
-00:06:52,057 --> 00:06:57,572
-Integrate: y squared over two equals x
-squared over two plus C. So y squared
-
-94
-00:06:57,572 --> 00:07:00,910
-minus x squared equals a constant:
-hyperbolas.
-
-95
-00:07:02,033 --> 00:07:06,535
-With y of zero equals three: nine minus
-zero equals the constant.
-
-96
-00:07:06,985 --> 00:07:12,440
-y squared equals x squared plus nine, and
-since y starts positive, y equals the
-
-97
-00:07:12,440 --> 00:07:14,857
-square root of x squared plus nine.
-
-98
-00:07:16,000 --> 00:07:22,549
-Solve d y d x equals two x y. Separate: d
-y over y equals two x d x.
-
-99
-00:07:22,999 --> 00:07:28,695
-ln absolute y equals x squared plus C, so
-y equals A e to the x squared.
-
-100
-00:07:29,833 --> 00:07:36,532
-Dividing by y assumes y isn't zero. Check:
-y equals zero also solves the equation.
-
-101
-00:07:36,982 --> 00:07:39,094
-Here it's included when A equals zero.
-
-102
-00:07:40,233 --> 00:07:45,737
-Your turn. Solve d y d x equals y squared
-with y of zero equals one.
-
-103
-00:07:46,187 --> 00:07:47,638
-Pause the video and try it.
-
-104
-00:07:48,088 --> 00:07:54,891
-Negative one over y equals x plus C, with
-C equal to negative one. So y equals one
-
-105
-00:07:54,891 --> 00:07:56,301
-over one minus x.
-
-106
-00:07:57,433 --> 00:08:01,337
-Let's solve two initial value problems by
-separating variables.
-
-107
-00:08:02,766 --> 00:08:09,533
-Solve d y d x equals two x y, with y of
-zero equal to three. Then solve d y d x
-
-108
-00:08:09,533 --> 00:08:14,158
-equals x over y, with y of zero equal to
-negative two.
-
-109
-00:08:15,300 --> 00:08:19,800
-Separate the variables: everything with y
-on the left, everything with x on the
-
-110
-00:08:19,800 --> 00:08:20,142
-right.
-
-111
-00:08:21,266 --> 00:08:26,790
-Integrate both sides. The left gives l n
-absolute value y. The right gives x
-
-112
-00:08:26,790 --> 00:08:27,880
-squared plus C.
-
-113
-00:08:29,000 --> 00:08:34,280
-Exponentiate: y is A times e to the x
-squared, where A absorbs the constant.
-
-114
-00:08:34,280 --> 00:08:36,850
-Since y of zero is three, A is three.
-
-115
-00:08:38,000 --> 00:08:43,184
-For part b, multiply both sides by y: y d
-y equals x d x.
-
-116
-00:08:44,333 --> 00:08:50,011
-Integrate: y squared over two equals x
-squared over two plus C. Multiply by two
-
-117
-00:08:50,011 --> 00:08:51,736
-and rename the constant.
-
-118
-00:08:52,866 --> 00:08:58,462
-Plug in the condition: K is four. Now y is
-plus or minus root x squared plus four.
-
-119
-00:08:58,462 --> 00:09:02,829
-Since y of zero is negative two, we must
-take the negative root.
-
-120
-00:09:03,966 --> 00:09:09,761
-The solutions are y equals three e to the
-x squared, and y equals negative root x
-
-121
-00:09:09,761 --> 00:09:11,049
-squared plus four.
-
-122
-00:09:12,166 --> 00:09:17,374
-Watch out. Separate first, then integrate
-both sides. You only need one constant of
-
-123
-00:09:17,374 --> 00:09:22,455
-integration. And use the initial condition
-to choose the correct sign of a square
-
-124
-00:09:22,455 --> 00:09:22,769
-root.
-
-125
-00:09:23,900 --> 00:09:29,816
-Your turn. Find the general solution of d
-y d x equals y squared. Pause the video
-
-126
-00:09:29,816 --> 00:09:30,620
-and try it.
-
-127
-00:09:35,166 --> 00:09:42,179
-Separate: one over y squared d y equals d
-x. Integrate: negative one over y equals x
-
-128
-00:09:42,179 --> 00:09:45,769
-plus C. So y is negative one over x plus
-C.
-
-129
-00:09:46,900 --> 00:09:51,546
-In this lesson, we'll solve the most
-important differential equation of all:
-
-130
-00:09:51,546 --> 00:09:53,257
-rate proportional to amount.
-
-131
-00:09:54,400 --> 00:10:00,715
-d y d t equals k y. If k is positive, the
-quantity grows; if negative, it decays.
-
-132
-00:10:01,165 --> 00:10:05,346
-Bacteria, compound interest and
-radioactive atoms all follow it.
-
-133
-00:10:06,467 --> 00:10:12,381
-Separate and integrate: the solution is y
-equals y zero e to the k t, where y zero
-
-134
-00:10:12,381 --> 00:10:14,040
-is the starting amount.
-
-135
-00:10:14,490 --> 00:10:16,453
-Every solution is an exponential.
-
-136
-00:10:17,600 --> 00:10:21,291
-A culture grows from one hundred to three
-hundred in two hours.
-
-137
-00:10:21,741 --> 00:10:27,381
-Three hundred equals one hundred e to the
-two k, so k equals ln three over two,
-
-138
-00:10:27,381 --> 00:10:28,951
-about point five five.
-
-139
-00:10:30,100 --> 00:10:35,950
-Half-life is the time to fall to half: t
-equals ln two over the absolute value of
-
-140
-00:10:35,950 --> 00:10:36,095
-k.
-
-141
-00:10:36,545 --> 00:10:42,305
-Carbon fourteen has a half-life of five
-thousand seven hundred thirty years, so k
-
-142
-00:10:42,305 --> 00:10:45,931
-is about negative point zero zero zero one
-two one.
-
-143
-00:10:47,067 --> 00:10:53,559
-Newton's law of cooling, d T d t equals
-negative k times T minus T room, gives T
-
-144
-00:10:53,559 --> 00:10:59,077
-equals T room plus T zero minus T room,
-times e to the negative k t.
-
-145
-00:10:59,527 --> 00:11:02,706
-The difference from room temperature
-decays exponentially.
-
-146
-00:11:03,833 --> 00:11:09,477
-Your turn. A substance decays with k
-equals negative point zero five per year.
-
-147
-00:11:09,477 --> 00:11:10,852
-Find its half-life.
-
-148
-00:11:11,302 --> 00:11:12,753
-Pause the video and try it.
-
-149
-00:11:13,203 --> 00:11:17,363
-ln two over point zero five, about
-thirteen point nine years.
-
-150
-00:11:18,500 --> 00:11:23,129
-Here's a worked example of an exponential
-growth model built from two measurements.
-
-151
-00:11:24,567 --> 00:11:29,833
-A culture grows at a rate proportional to
-its size. It has five hundred bacteria at
-
-152
-00:11:29,833 --> 00:11:35,036
-time zero and two thousand at three hours.
-Find a formula for the population, find
-
-153
-00:11:35,036 --> 00:11:39,351
-the population at five hours, and find
-when it reaches ten thousand.
-
-154
-00:11:39,500 --> 00:11:47,736
-A rate proportional to the amount means d
-P d t equals k P. Its solution is always P
-
-155
-00:11:47,736 --> 00:11:51,785
-zero e to the k t. Here P zero is five
-hundred.
-
-156
-00:11:52,933 --> 00:11:58,498
-Use the second data point. Two thousand
-equals five hundred e to the three k, so e
-
-157
-00:11:58,498 --> 00:12:00,059
-to the three k is four.
-
-158
-00:12:01,200 --> 00:12:07,107
-Take the natural log: k is l n four over
-three, about zero point four six two per
-
-159
-00:12:07,107 --> 00:12:07,472
-hour.
-
-160
-00:12:08,600 --> 00:12:13,101
-So the model is five hundred e to the zero
-point four six two t.
-
-161
-00:12:14,233 --> 00:12:17,839
-At five hours, that's about five thousand
-and forty bacteria.
-
-162
-00:12:18,967 --> 00:12:25,739
-For ten thousand, e to the k t is twenty.
-So t is l n twenty over k, about six point
-
-163
-00:12:25,739 --> 00:12:26,625
-five hours.
-
-164
-00:12:27,767 --> 00:12:33,281
-The model is five hundred e to the zero
-point four six two t. There are about five
-
-165
-00:12:33,281 --> 00:12:38,862
-thousand and forty bacteria at five hours,
-and ten thousand at about six and a half
-
-166
-00:12:38,862 --> 00:12:39,265
-hours.
-
-167
-00:12:40,400 --> 00:12:46,391
-Watch out. The phrase rate proportional to
-the amount means d P d t equals k P. Find
-
-168
-00:12:46,391 --> 00:12:52,167
-k from a second data point. And keep k
-exact until the very end to avoid rounding
-
-169
-00:12:52,167 --> 00:12:52,667
-errors.
-
-170
-00:12:53,800 --> 00:12:59,588
-Your turn. A substance decays with k equal
-to negative zero point one per year. Find
-
-171
-00:12:59,588 --> 00:13:02,483
-its half life. Pause the video and try it.
-
-172
-00:13:07,000 --> 00:13:11,971
+00:00:08,733 --> 00:00:13,704
 The half life is l n two over zero point
 one, about six point nine years.
 
+5
+00:00:14,154 --> 00:00:17,973
+By the end of this video, you'll solve
+problems like this on your own.
+
+6
+00:00:19,100 --> 00:00:20,060
+Here's the plan.
+
+7
+00:00:20,510 --> 00:00:25,456
+We'll cover What a Differential Equation
+Is, Slope Fields, Separation of Variables,
+
+8
+00:00:25,456 --> 00:00:25,993
+and more.
+
+9
+00:00:26,443 --> 00:00:31,548
+Every topic gets a step-by-step worked
+example, and we finish with a real-world
+
+10
+00:00:31,548 --> 00:00:33,035
+problem: a mixing tank.
+
+11
+00:00:33,485 --> 00:00:34,573
+Let's get started.
+
+12
+00:00:36,100 --> 00:00:40,669
+In this lesson, we'll meet differential
+equations, equations that involve a
+
+13
+00:00:40,669 --> 00:00:42,436
+function and its derivatives.
+
+14
+00:00:43,567 --> 00:00:47,940
+A differential equation relates an unknown
+function to its rate of change.
+
+15
+00:00:48,390 --> 00:00:53,894
+d y d x equals three y says the rate is
+always three times the current value.
+
+16
+00:00:55,033 --> 00:01:00,260
+To check a solution, substitute it in. Is
+y equals e to the three x a solution?
+
+17
+00:01:00,710 --> 00:01:04,998
+y prime is three e to the three x, which
+equals three y. Yes.
+
+18
+00:01:06,133 --> 00:01:10,933
+The general solution includes a constant:
+y equals C e to the three x.
+
+19
+00:01:11,383 --> 00:01:15,202
+Each value of C gives a different curve, a
+family of solutions.
+
+20
+00:01:16,333 --> 00:01:21,795
+An initial condition picks one. If y of
+zero equals five, then C equals five.
+
+21
+00:01:22,245 --> 00:01:25,551
+That's a particular solution to the
+initial value problem.
+
+22
+00:01:26,700 --> 00:01:33,026
+Differential equations model the world. A
+population growing in proportion to its
+
+23
+00:01:33,026 --> 00:01:35,681
+size satisfies d P d t equals k P.
+
+24
+00:01:36,131 --> 00:01:42,093
+Newton's law of cooling says d T d t
+equals negative k times T minus the room
+
+25
+00:01:42,093 --> 00:01:43,022
+temperature.
+
+26
+00:01:44,167 --> 00:01:49,351
+Your turn. Is y equals x squared a
+solution of x y prime equals two y?
+
+27
+00:01:49,801 --> 00:01:51,251
+Pause the video and try it.
+
+28
+00:01:51,701 --> 00:01:56,693
+x times two x is two x squared, and two y
+is two x squared. Yes.
+
+29
+00:01:57,833 --> 00:02:02,620
+Let's check whether functions solve a
+differential equation, and use an initial
+
+30
+00:02:02,620 --> 00:02:05,044
+condition to find a particular solution.
+
+31
+00:02:06,466 --> 00:02:11,599
+Show that y equals e to the negative two x
+plus three solves y prime plus two y
+
+32
+00:02:11,599 --> 00:02:16,926
+equals six. Show that y equals sine two x
+solves y double prime plus four y equals
+
+33
+00:02:16,926 --> 00:02:22,058
+zero. And given that y equals C e to the
+three x solves y prime equals three y,
+
+34
+00:02:22,058 --> 00:02:25,112
+find the solution with y of zero equal to
+five.
+
+35
+00:02:26,233 --> 00:02:31,870
+To check a solution, differentiate it and
+plug in. Here y prime is negative two e to
+
+36
+00:02:31,870 --> 00:02:33,145
+the negative two x.
+
+37
+00:02:34,266 --> 00:02:39,013
+Substitute into the left side. The
+exponential terms cancel and we get six,
+
+38
+00:02:39,013 --> 00:02:41,925
+which matches the right side. It's a
+solution.
+
+39
+00:02:43,066 --> 00:02:49,113
+Part b involves a second derivative. y
+prime is two cosine two x, and y double
+
+40
+00:02:49,113 --> 00:02:51,749
+prime is negative four sine two x.
+
+41
+00:02:52,866 --> 00:02:58,349
+Substitute: negative four sine two x plus
+four sine two x is zero. It works.
+
+42
+00:02:59,466 --> 00:03:05,488
+For part c, the general solution has a
+constant C. Plug in x equals zero: C times
+
+43
+00:03:05,488 --> 00:03:06,677
+one equals five.
+
+44
+00:03:07,800 --> 00:03:10,978
+So the particular solution is five e to
+the three x.
+
+45
+00:03:12,100 --> 00:03:17,545
+Both functions are solutions, and the
+particular solution is y equals five e to
+
+46
+00:03:17,545 --> 00:03:18,372
+the three x.
+
+47
+00:03:19,500 --> 00:03:24,540
+Watch out. The solution of a differential
+equation is a function, not a number. To
+
+48
+00:03:24,540 --> 00:03:29,581
+verify one, differentiate, substitute and
+simplify. And the general solution has a
+
+49
+00:03:29,581 --> 00:03:32,470
+constant, which an initial condition pins
+down.
+
+50
+00:03:33,600 --> 00:03:39,099
+Your turn. Is y equals x squared a
+solution of x y prime equals two y? Pause
+
+51
+00:03:39,099 --> 00:03:40,618
+the video and try it.
+
+52
+00:03:45,166 --> 00:03:51,289
+y prime is two x. x times two x is two x
+squared, and two y is two x squared. Yes,
+
+53
+00:03:51,289 --> 00:03:52,484
+it's a solution.
+
+54
+00:03:53,633 --> 00:03:57,750
+In this lesson, we'll visualize
+differential equations with slope fields.
+
+55
+00:03:58,900 --> 00:04:02,121
+A differential equation tells you the
+slope at every point.
+
+56
+00:04:02,571 --> 00:04:06,902
+Draw a short segment with that slope at
+many points, and you have a slope field.
+
+57
+00:04:08,033 --> 00:04:14,941
+For d y d x equals x plus y: at zero, zero
+the slope is zero. At one, zero it's one.
+
+58
+00:04:14,941 --> 00:04:18,230
+At zero, negative one it's negative one.
+
+59
+00:04:18,680 --> 00:04:19,939
+Repeat across a grid.
+
+60
+00:04:21,066 --> 00:04:25,269
+A solution curve follows the segments,
+like a leaf floating on a current.
+
+61
+00:04:25,719 --> 00:04:28,876
+Start at the initial condition and flow
+along the field.
+
+62
+00:04:30,000 --> 00:04:35,569
+To match a field to an equation, check
+easy places. If slopes depend only on x,
+
+63
+00:04:35,569 --> 00:04:38,106
+each column of segments is parallel.
+
+64
+00:04:38,556 --> 00:04:41,735
+If slopes depend only on y, each row is
+parallel.
+
+65
+00:04:42,866 --> 00:04:47,591
+Where the slope is always zero along a
+horizontal line, that line is an
+
+66
+00:04:47,591 --> 00:04:48,989
+equilibrium solution.
+
+67
+00:04:49,439 --> 00:04:56,014
+For d y d x equals y times two minus y, y
+equals zero and y equals two are
+
+68
+00:04:56,014 --> 00:04:56,991
+equilibria.
+
+69
+00:04:58,133 --> 00:05:03,338
+Your turn. For d y d x equals x minus y,
+what's the slope at two, three?
+
+70
+00:05:03,788 --> 00:05:05,239
+Pause the video and try it.
+
+71
+00:05:05,689 --> 00:05:07,502
+Two minus three, negative one.
+
+72
+00:05:07,633 --> 00:05:08,633
+Next time, we'll solve differential
+equations by separating variables. If this
+
+73
+00:05:08,633 --> 00:05:12,993
+Here's a worked example of building a
+slope field, and spotting a solution
+
+74
+00:05:12,993 --> 00:05:13,582
+inside it.
+
+75
+00:05:15,000 --> 00:05:20,298
+For the differential equation d y d x
+equals x minus y, find the slopes at
+
+76
+00:05:20,298 --> 00:05:23,448
+several points and describe the slope
+field.
+
+77
+00:05:24,566 --> 00:05:30,571
+At each point, the slope is x minus y. At
+the origin it's zero. At one, zero it's
+
+78
+00:05:30,571 --> 00:05:34,870
+one. At zero, one it's negative one. At
+two, one it's one.
+
+79
+00:05:36,000 --> 00:05:41,722
+The slope is zero wherever y equals x. So
+along that diagonal line, every little
+
+80
+00:05:41,722 --> 00:05:43,296
+segment is horizontal.
+
+81
+00:05:44,433 --> 00:05:50,388
+The slope is one wherever y equals x minus
+one. That's a line parallel to the first,
+
+82
+00:05:50,388 --> 00:05:51,452
+one unit lower.
+
+83
+00:05:52,600 --> 00:05:58,082
+Here's something neat. The line y equals x
+minus one has slope one, and the equation
+
+84
+00:05:58,082 --> 00:06:02,520
+demands slope one along it. So this line
+is itself a solution curve.
+
+85
+00:06:03,666 --> 00:06:09,709
+Above the line y equals x, x minus y is
+negative, so the segments tilt down. Below
+
+86
+00:06:09,709 --> 00:06:10,962
+it, they tilt up.
+
+87
+00:06:12,100 --> 00:06:17,576
+Following the segments, every solution
+curve bends towards the line y equals x
+
+88
+00:06:17,576 --> 00:06:19,332
+minus one as x increases.
+
+89
+00:06:20,466 --> 00:06:25,932
+The segments are flat along y equals x,
+and the line y equals x minus one is a
+
+90
+00:06:25,932 --> 00:06:28,594
+solution that all the others approach.
+
+91
+00:06:29,733 --> 00:06:34,766
+Watch out. Each little segment has the
+slope given by the equation at that point.
+
+92
+00:06:34,766 --> 00:06:39,985
+Find where the slope is zero first. And a
+solution curve is tangent to every segment
+
+93
+00:06:39,985 --> 00:06:41,104
+it passes through.
+
+94
+00:06:42,233 --> 00:06:48,119
+Your turn. For d y d x equals x y, what is
+the slope at two, three? And where is the
+
+95
+00:06:48,119 --> 00:06:50,852
+slope zero? Pause the video and try it.
+
+96
+00:06:55,400 --> 00:07:01,660
+At two, three the slope is six. The slope
+is zero along both axes, where x is zero
+
+97
+00:07:01,660 --> 00:07:02,653
+or y is zero.
+
+98
+00:07:03,800 --> 00:07:08,532
+In this lesson, we'll solve differential
+equations exactly by separating the
+
+99
+00:07:08,532 --> 00:07:09,155
+variables.
+
+100
+00:07:10,300 --> 00:07:16,184
+If d y d x equals a function of x times a
+function of y, move all the y's to one
+
+101
+00:07:16,184 --> 00:07:18,684
+side and all the x's to the other.
+
+102
+00:07:19,134 --> 00:07:20,606
+Then integrate both sides.
+
+103
+00:07:21,733 --> 00:07:27,707
+Solve d y d x equals x over y. Separate: y
+d y equals x d x.
+
+104
+00:07:28,157 --> 00:07:33,672
+Integrate: y squared over two equals x
+squared over two plus C. So y squared
+
+105
+00:07:33,672 --> 00:07:37,010
+minus x squared equals a constant:
+hyperbolas.
+
+106
+00:07:38,133 --> 00:07:42,635
+With y of zero equals three: nine minus
+zero equals the constant.
+
+107
+00:07:43,085 --> 00:07:48,540
+y squared equals x squared plus nine, and
+since y starts positive, y equals the
+
+108
+00:07:48,540 --> 00:07:50,957
+square root of x squared plus nine.
+
+109
+00:07:52,100 --> 00:07:58,649
+Solve d y d x equals two x y. Separate: d
+y over y equals two x d x.
+
+110
+00:07:59,099 --> 00:08:04,795
+ln absolute y equals x squared plus C, so
+y equals A e to the x squared.
+
+111
+00:08:05,933 --> 00:08:12,632
+Dividing by y assumes y isn't zero. Check:
+y equals zero also solves the equation.
+
+112
+00:08:13,082 --> 00:08:15,194
+Here it's included when A equals zero.
+
+113
+00:08:16,333 --> 00:08:21,837
+Your turn. Solve d y d x equals y squared
+with y of zero equals one.
+
+114
+00:08:22,287 --> 00:08:23,738
+Pause the video and try it.
+
+115
+00:08:24,188 --> 00:08:30,991
+Negative one over y equals x plus C, with
+C equal to negative one. So y equals one
+
+116
+00:08:30,991 --> 00:08:32,401
+over one minus x.
+
+117
+00:08:33,533 --> 00:08:37,437
+Let's solve two initial value problems by
+separating variables.
+
+118
+00:08:38,866 --> 00:08:45,633
+Solve d y d x equals two x y, with y of
+zero equal to three. Then solve d y d x
+
+119
+00:08:45,633 --> 00:08:50,258
+equals x over y, with y of zero equal to
+negative two.
+
+120
+00:08:51,400 --> 00:08:55,900
+Separate the variables: everything with y
+on the left, everything with x on the
+
+121
+00:08:55,900 --> 00:08:56,242
+right.
+
+122
+00:08:57,366 --> 00:09:02,890
+Integrate both sides. The left gives l n
+absolute value y. The right gives x
+
+123
+00:09:02,890 --> 00:09:03,980
+squared plus C.
+
+124
+00:09:05,100 --> 00:09:10,380
+Exponentiate: y is A times e to the x
+squared, where A absorbs the constant.
+
+125
+00:09:10,380 --> 00:09:12,950
+Since y of zero is three, A is three.
+
+126
+00:09:14,100 --> 00:09:19,284
+For part b, multiply both sides by y: y d
+y equals x d x.
+
+127
+00:09:20,433 --> 00:09:26,111
+Integrate: y squared over two equals x
+squared over two plus C. Multiply by two
+
+128
+00:09:26,111 --> 00:09:27,836
+and rename the constant.
+
+129
+00:09:28,966 --> 00:09:34,562
+Plug in the condition: K is four. Now y is
+plus or minus root x squared plus four.
+
+130
+00:09:34,562 --> 00:09:38,929
+Since y of zero is negative two, we must
+take the negative root.
+
+131
+00:09:40,066 --> 00:09:45,861
+The solutions are y equals three e to the
+x squared, and y equals negative root x
+
+132
+00:09:45,861 --> 00:09:47,149
+squared plus four.
+
+133
+00:09:48,266 --> 00:09:53,474
+Watch out. Separate first, then integrate
+both sides. You only need one constant of
+
+134
+00:09:53,474 --> 00:09:58,555
+integration. And use the initial condition
+to choose the correct sign of a square
+
+135
+00:09:58,555 --> 00:09:58,869
+root.
+
+136
+00:10:00,000 --> 00:10:05,916
+Your turn. Find the general solution of d
+y d x equals y squared. Pause the video
+
+137
+00:10:05,916 --> 00:10:06,720
+and try it.
+
+138
+00:10:11,266 --> 00:10:18,279
+Separate: one over y squared d y equals d
+x. Integrate: negative one over y equals x
+
+139
+00:10:18,279 --> 00:10:21,869
+plus C. So y is negative one over x plus
+C.
+
+140
+00:10:23,000 --> 00:10:27,646
+In this lesson, we'll solve the most
+important differential equation of all:
+
+141
+00:10:27,646 --> 00:10:29,357
+rate proportional to amount.
+
+142
+00:10:30,500 --> 00:10:36,815
+d y d t equals k y. If k is positive, the
+quantity grows; if negative, it decays.
+
+143
+00:10:37,265 --> 00:10:41,446
+Bacteria, compound interest and
+radioactive atoms all follow it.
+
+144
+00:10:42,567 --> 00:10:48,481
+Separate and integrate: the solution is y
+equals y zero e to the k t, where y zero
+
+145
+00:10:48,481 --> 00:10:50,140
+is the starting amount.
+
+146
+00:10:50,590 --> 00:10:52,553
+Every solution is an exponential.
+
+147
+00:10:53,700 --> 00:10:57,391
+A culture grows from one hundred to three
+hundred in two hours.
+
+148
+00:10:57,841 --> 00:11:03,481
+Three hundred equals one hundred e to the
+two k, so k equals ln three over two,
+
+149
+00:11:03,481 --> 00:11:05,051
+about point five five.
+
+150
+00:11:06,200 --> 00:11:12,050
+Half-life is the time to fall to half: t
+equals ln two over the absolute value of
+
+151
+00:11:12,050 --> 00:11:12,195
+k.
+
+152
+00:11:12,645 --> 00:11:18,405
+Carbon fourteen has a half-life of five
+thousand seven hundred thirty years, so k
+
+153
+00:11:18,405 --> 00:11:22,031
+is about negative point zero zero zero one
+two one.
+
+154
+00:11:23,167 --> 00:11:29,659
+Newton's law of cooling, d T d t equals
+negative k times T minus T room, gives T
+
+155
+00:11:29,659 --> 00:11:35,177
+equals T room plus T zero minus T room,
+times e to the negative k t.
+
+156
+00:11:35,627 --> 00:11:38,806
+The difference from room temperature
+decays exponentially.
+
+157
+00:11:39,933 --> 00:11:45,577
+Your turn. A substance decays with k
+equals negative point zero five per year.
+
+158
+00:11:45,577 --> 00:11:46,952
+Find its half-life.
+
+159
+00:11:47,402 --> 00:11:48,853
+Pause the video and try it.
+
+160
+00:11:49,303 --> 00:11:53,463
+ln two over point zero five, about
+thirteen point nine years.
+
+161
+00:11:54,600 --> 00:11:59,229
+Here's a worked example of an exponential
+growth model built from two measurements.
+
+162
+00:12:00,667 --> 00:12:05,933
+A culture grows at a rate proportional to
+its size. It has five hundred bacteria at
+
+163
+00:12:05,933 --> 00:12:11,136
+time zero and two thousand at three hours.
+Find a formula for the population, find
+
+164
+00:12:11,136 --> 00:12:15,451
+the population at five hours, and find
+when it reaches ten thousand.
+
+165
+00:12:15,600 --> 00:12:23,836
+A rate proportional to the amount means d
+P d t equals k P. Its solution is always P
+
+166
+00:12:23,836 --> 00:12:27,885
+zero e to the k t. Here P zero is five
+hundred.
+
+167
+00:12:29,033 --> 00:12:34,598
+Use the second data point. Two thousand
+equals five hundred e to the three k, so e
+
+168
+00:12:34,598 --> 00:12:36,159
+to the three k is four.
+
+169
+00:12:37,300 --> 00:12:43,207
+Take the natural log: k is l n four over
+three, about zero point four six two per
+
+170
+00:12:43,207 --> 00:12:43,572
+hour.
+
+171
+00:12:44,700 --> 00:12:49,201
+So the model is five hundred e to the zero
+point four six two t.
+
+172
+00:12:50,333 --> 00:12:53,939
+At five hours, that's about five thousand
+and forty bacteria.
+
 173
-00:13:13,100 --> 00:13:18,048
+00:12:55,067 --> 00:13:01,839
+For ten thousand, e to the k t is twenty.
+So t is l n twenty over k, about six point
+
+174
+00:13:01,839 --> 00:13:02,725
+five hours.
+
+175
+00:13:03,867 --> 00:13:09,381
+The model is five hundred e to the zero
+point four six two t. There are about five
+
+176
+00:13:09,381 --> 00:13:14,962
+thousand and forty bacteria at five hours,
+and ten thousand at about six and a half
+
+177
+00:13:14,962 --> 00:13:15,365
+hours.
+
+178
+00:13:16,500 --> 00:13:22,491
+Watch out. The phrase rate proportional to
+the amount means d P d t equals k P. Find
+
+179
+00:13:22,491 --> 00:13:28,267
+k from a second data point. And keep k
+exact until the very end to avoid rounding
+
+180
+00:13:28,267 --> 00:13:28,767
+errors.
+
+181
+00:13:29,900 --> 00:13:35,688
+Your turn. A substance decays with k equal
+to negative zero point one per year. Find
+
+182
+00:13:35,688 --> 00:13:38,583
+its half life. Pause the video and try it.
+
+183
+00:13:43,100 --> 00:13:48,071
+The half life is l n two over zero point
+one, about six point nine years.
+
+184
+00:13:49,200 --> 00:13:54,148
 In this lesson, a BC topic, we'll
 approximate a solution numerically, step
 
-174
-00:13:18,048 --> 00:13:18,583
+185
+00:13:54,148 --> 00:13:54,683
 by step.
 
-175
-00:13:19,700 --> 00:13:24,251
+186
+00:13:55,800 --> 00:14:00,351
 Start at the initial point. Follow the
 tangent line for a short step, then
 
-176
-00:13:24,251 --> 00:13:26,527
+187
+00:14:00,351 --> 00:14:02,627
 recompute the slope there and repeat.
 
-177
-00:13:26,977 --> 00:13:30,454
+188
+00:14:03,077 --> 00:14:06,554
 It's like walking a path by checking the
 compass every few steps.
 
-178
-00:13:31,600 --> 00:13:38,349
+189
+00:14:07,700 --> 00:14:14,449
 With step size h: the next x is x plus h,
 and the next y is y plus h times the slope
 
-179
-00:13:38,349 --> 00:13:39,152
+190
+00:14:14,449 --> 00:14:15,252
 f of x, y.
 
-180
-00:13:39,602 --> 00:13:43,271
+191
+00:14:15,702 --> 00:14:19,371
 y new equals y old plus h times d y d x.
 
-181
-00:13:44,400 --> 00:13:51,478
+192
+00:14:20,500 --> 00:14:27,578
 Approximate y of one for d y d x equals x
 plus y, y of zero equals one, using h
 
-182
-00:13:51,478 --> 00:13:52,912
+193
+00:14:27,578 --> 00:14:29,012
 equals one half.
 
-183
-00:13:53,362 --> 00:13:59,448
+194
+00:14:29,462 --> 00:14:35,548
 First step: slope one, so y at one half is
 one point five. Second step: slope two, so
 
-184
-00:13:59,448 --> 00:14:03,815
+195
+00:14:35,548 --> 00:14:39,915
 y at one is one point five plus one, which
 is two point five.
 
-185
-00:14:04,933 --> 00:14:10,380
+196
+00:14:41,033 --> 00:14:46,480
 The true value is two e minus two, about
 three point four four. Smaller steps give
 
-186
-00:14:10,380 --> 00:14:11,376
+197
+00:14:46,480 --> 00:14:47,476
 better answers.
 
-187
-00:14:11,826 --> 00:14:15,901
+198
+00:14:47,926 --> 00:14:52,001
 With h equals point one, Euler gives about
 three point one nine.
 
-188
-00:14:17,033 --> 00:14:21,659
+199
+00:14:53,133 --> 00:14:57,759
 If the solution is concave up, the tangent
 lines lie below it, and Euler
 
-189
-00:14:21,659 --> 00:14:22,623
+200
+00:14:57,759 --> 00:14:58,723
 underestimates.
 
-190
-00:14:23,073 --> 00:14:27,019
+201
+00:14:59,173 --> 00:15:03,119
 Here, y double prime is positive, so our
 estimates are too low.
 
-191
-00:14:28,167 --> 00:14:33,619
+202
+00:15:04,267 --> 00:15:09,719
 Your turn. Take one Euler step of size
 point two for d y d x equals two x,
 
-192
-00:14:33,619 --> 00:14:35,313
+203
+00:15:09,719 --> 00:15:11,413
 starting at one, three.
 
-193
-00:14:35,763 --> 00:14:37,214
+204
+00:15:11,863 --> 00:15:13,314
 Pause the video and try it.
 
-194
-00:14:37,664 --> 00:14:43,211
+205
+00:15:13,764 --> 00:15:19,311
 The slope is two, so y becomes three plus
 point four, which is three point four at x
 
-195
-00:14:43,211 --> 00:14:44,597
+206
+00:15:19,311 --> 00:15:20,697
 equals one point two.
 
-196
-00:14:45,733 --> 00:14:50,641
+207
+00:15:21,833 --> 00:15:26,741
 Let's approximate a solution with Euler's
 method, and see how the step size affects
 
-197
-00:14:50,641 --> 00:14:51,173
+208
+00:15:26,741 --> 00:15:27,273
 accuracy.
 
-198
-00:14:52,600 --> 00:14:58,983
+209
+00:15:28,700 --> 00:15:35,083
 For d y d x equals x plus y, with y of
 zero equal to one, estimate y of one using
 
-199
-00:14:58,983 --> 00:15:04,973
+210
+00:15:35,083 --> 00:15:41,073
 a step size of zero point five, and then a
 step size of zero point two five.
 
-200
-00:15:06,100 --> 00:15:12,066
+211
+00:15:42,200 --> 00:15:48,166
 Euler's method follows the tangent line
 for a short step: new y equals old y, plus
 
-201
-00:15:12,066 --> 00:15:14,249
+212
+00:15:48,166 --> 00:15:50,349
 the step size times the slope.
 
-202
-00:15:15,366 --> 00:15:21,778
+213
+00:15:51,466 --> 00:15:57,878
 With step zero point five, start at zero,
 one. The slope is one. So y at zero point
 
-203
-00:15:21,778 --> 00:15:25,564
+214
+00:15:57,878 --> 00:16:01,664
 five is one plus zero point five: one
 point five.
 
-204
-00:15:26,700 --> 00:15:32,539
+215
+00:16:02,800 --> 00:16:08,639
 At zero point five, one point five, the
 slope is two. So y at one is one point
 
-205
-00:15:32,539 --> 00:15:34,785
+216
+00:16:08,639 --> 00:16:10,885
 five plus one: two point five.
 
-206
-00:15:35,933 --> 00:15:41,822
+217
+00:16:12,033 --> 00:16:17,922
 Now with step zero point two five, four
 steps. The y values go one, one point two
 
-207
-00:15:41,822 --> 00:15:47,711
+218
+00:16:17,922 --> 00:16:23,811
 five, one point six two five, two point
 one five six, and finally two point eight
 
-208
-00:15:47,711 --> 00:15:48,584
+219
+00:16:23,811 --> 00:16:24,684
 eight three.
 
-209
-00:15:49,733 --> 00:15:55,814
+220
+00:16:25,833 --> 00:16:31,914
 The exact solution is two e to the x minus
 x minus one, so y of one is about three
 
-210
-00:15:55,814 --> 00:15:57,520
+221
+00:16:31,914 --> 00:16:33,620
 point four three seven.
 
-211
-00:15:58,666 --> 00:16:03,713
+222
+00:16:34,766 --> 00:16:39,813
 The smaller step gives a better estimate.
 Both are too low, because the solution
 
-212
-00:16:03,713 --> 00:16:07,434
+223
+00:16:39,813 --> 00:16:43,534
 curve is concave up and bends away above
 each tangent line.
 
-213
-00:16:08,566 --> 00:16:14,034
+224
+00:16:44,666 --> 00:16:50,134
 With step zero point five the estimate is
 two point five. With step zero point two
 
-214
-00:16:14,034 --> 00:16:19,235
+225
+00:16:50,134 --> 00:16:55,335
 five it's about two point eight eight
 three, closer to the true value of three
 
-215
-00:16:19,235 --> 00:16:20,769
+226
+00:16:55,335 --> 00:16:56,869
 point four three seven.
 
-216
-00:16:21,900 --> 00:16:27,059
+227
+00:16:58,000 --> 00:17:03,159
 Watch out. Make a table with x, y, the
 slope and the new y. Recompute the slope
 
-217
-00:16:27,059 --> 00:16:32,218
+228
+00:17:03,159 --> 00:17:08,318
 at every step using the new point. And
 when the solution is concave up, Euler's
 
-218
-00:16:32,218 --> 00:16:33,654
+229
+00:17:08,318 --> 00:17:09,754
 method underestimates.
 
-219
-00:16:34,800 --> 00:16:40,632
+230
+00:17:10,900 --> 00:17:16,732
 Your turn. For y prime equals y with y of
 zero equal to one, take one Euler step
 
-220
-00:16:40,632 --> 00:16:44,058
+231
+00:17:16,732 --> 00:17:20,158
 with step size one. Pause the video and
 try it.
 
-221
-00:16:48,600 --> 00:16:54,567
+232
+00:17:24,700 --> 00:17:30,667
 The slope at the start is one. So y of one
 is about one plus one: two. The true value
 
-222
-00:16:54,567 --> 00:16:56,813
+233
+00:17:30,667 --> 00:17:32,913
 is e, about two point seven two.
 
-223
-00:16:57,933 --> 00:17:01,965
+234
+00:17:34,033 --> 00:17:38,065
 In this lesson, a BC topic, we'll model
 growth that levels off.
 
-224
-00:17:03,100 --> 00:17:09,004
+235
+00:17:39,200 --> 00:17:45,104
 Real populations run out of room or food.
 Growth slows as the population nears a
 
-225
-00:17:09,004 --> 00:17:11,292
+236
+00:17:45,104 --> 00:17:47,392
 limit, the carrying capacity L.
 
-226
-00:17:11,742 --> 00:17:13,854
+237
+00:17:47,842 --> 00:17:49,954
 Exponential growth can't capture that.
 
-227
-00:17:15,000 --> 00:17:20,909
+238
+00:17:51,100 --> 00:17:57,009
 The logistic equation is d P d t equals k
 P times one minus P over L.
 
-228
-00:17:21,359 --> 00:17:26,116
+239
+00:17:57,459 --> 00:18:02,216
 When P is small, it's nearly exponential.
 When P nears L, growth stops.
 
-229
-00:17:27,233 --> 00:17:33,255
+240
+00:18:03,333 --> 00:18:09,355
 Using partial fractions and separation,
 the solution is P equals L over one plus A
 
-230
-00:17:33,255 --> 00:17:34,870
+241
+00:18:09,355 --> 00:18:10,970
 e to the negative k t.
 
-231
-00:17:35,320 --> 00:17:37,838
+242
+00:18:11,420 --> 00:18:13,938
 As t goes to infinity, P approaches L.
 
-232
-00:17:38,966 --> 00:17:41,654
+243
+00:18:15,066 --> 00:18:17,754
 Growth is fastest when P equals L over
 two.
 
-233
-00:17:42,104 --> 00:17:44,558
+244
+00:18:18,204 --> 00:18:20,658
 That's the inflection point of the
 S-shaped curve.
 
-234
-00:17:45,700 --> 00:17:51,228
+245
+00:18:21,800 --> 00:18:27,328
 A rumor spreads in a school of one
 thousand by d P d t equals point eight P
 
-235
-00:17:51,228 --> 00:17:55,577
+246
+00:18:27,328 --> 00:18:31,677
 times one minus P over one thousand. Ten
 students start it.
 
-236
-00:17:56,027 --> 00:18:01,357
+247
+00:18:32,127 --> 00:18:37,457
 A equals ninety nine, so P equals one
 thousand over one plus ninety nine e to
 
-237
-00:18:01,357 --> 00:18:06,203
+248
+00:18:37,457 --> 00:18:42,303
 the negative point eight t. It spreads
 fastest when five hundred know.
 
-238
-00:18:07,333 --> 00:18:13,358
+249
+00:18:43,433 --> 00:18:49,458
 Your turn. For d P d t equals point three
 P times one minus P over two hundred, what
 
-239
-00:18:13,358 --> 00:18:17,232
+250
+00:18:49,458 --> 00:18:53,332
 is the carrying capacity, and where is
 growth fastest?
 
-240
-00:18:17,682 --> 00:18:19,132
+251
+00:18:53,782 --> 00:18:55,232
 Pause the video and try it.
 
-241
-00:18:19,582 --> 00:18:24,105
+252
+00:18:55,682 --> 00:19:00,205
 Carrying capacity two hundred; fastest
 growth at P equals one hundred.
 
-242
-00:18:25,233 --> 00:18:29,115
+253
+00:19:01,333 --> 00:19:05,215
 Here's a worked example that reads key
 facts straight from a logistic
 
-243
-00:18:29,115 --> 00:18:30,353
+254
+00:19:05,215 --> 00:19:06,453
 differential equation.
 
-244
-00:18:31,800 --> 00:18:36,765
+255
+00:19:07,900 --> 00:19:12,865
 A fish population in a lake satisfies d P
 d t equals zero point four P times one
 
-245
-00:18:36,765 --> 00:18:41,171
+256
+00:19:12,865 --> 00:19:17,271
 minus P over one thousand, with one
 hundred fish at time zero. Find the
 
-246
-00:18:41,171 --> 00:18:45,577
+257
+00:19:17,271 --> 00:19:21,677
 carrying capacity. Find when the
 population is growing fastest, and how
 
-247
-00:18:45,577 --> 00:18:50,232
+258
+00:19:21,677 --> 00:19:26,332
 fast. Then write the solution and find
 when the population is five hundred.
 
-248
-00:18:51,366 --> 00:18:56,806
+259
+00:19:27,466 --> 00:19:32,906
 Match the standard logistic form. k is
 zero point four and L is one thousand.
 
-249
-00:18:57,933 --> 00:19:02,808
+260
+00:19:34,033 --> 00:19:38,908
 Growth stops when P equals one thousand.
 That's the carrying capacity: the
 
-250
-00:19:02,808 --> 00:19:04,653
+261
+00:19:38,908 --> 00:19:40,753
 population levels off there.
 
-251
-00:19:05,800 --> 00:19:11,651
+262
+00:19:41,900 --> 00:19:47,751
 The right side is a downward parabola in
 P, with zeros at zero and one thousand.
 
-252
-00:19:11,651 --> 00:19:15,016
+263
+00:19:47,751 --> 00:19:51,116
 Its maximum is halfway: P equals five
 hundred.
 
-253
-00:19:16,133 --> 00:19:21,186
+264
+00:19:52,233 --> 00:19:57,286
 At that moment the growth rate is zero
 point four times five hundred times one
 
-254
-00:19:21,186 --> 00:19:23,258
+265
+00:19:57,286 --> 00:19:59,358
 half: one hundred fish per year.
 
-255
-00:19:24,400 --> 00:19:30,209
+266
+00:20:00,500 --> 00:20:06,309
 The solution of a logistic equation is L
 over one plus A e to the negative k t,
 
-256
-00:19:30,209 --> 00:19:35,872
+267
+00:20:06,309 --> 00:20:11,972
 where A is L minus P zero, over P zero.
 That's nine hundred over one hundred:
 
-257
-00:19:35,872 --> 00:19:36,240
+268
+00:20:11,972 --> 00:20:12,340
 nine.
 
-258
-00:19:37,366 --> 00:19:42,215
+269
+00:20:13,466 --> 00:20:18,315
 For P equal to five hundred, the
 denominator must be two. So e to the
 
-259
-00:19:42,215 --> 00:19:47,836
+270
+00:20:18,315 --> 00:20:23,936
 negative zero point four t is one ninth,
 and t is l n nine over zero point four:
 
-260
-00:19:47,836 --> 00:19:49,804
+271
+00:20:23,936 --> 00:20:25,904
 about five and a half years.
 
-261
-00:19:50,933 --> 00:19:56,083
+272
+00:20:27,033 --> 00:20:32,183
 The carrying capacity is one thousand. The
 population grows fastest, at one hundred
 
-262
-00:19:56,083 --> 00:20:00,737
+273
+00:20:32,183 --> 00:20:36,837
 fish per year, when it reaches five
 hundred, which happens after about five
 
-263
-00:20:00,737 --> 00:20:01,792
+274
+00:20:36,837 --> 00:20:37,892
 and a half years.
 
-264
-00:20:02,933 --> 00:20:08,054
+275
+00:20:39,033 --> 00:20:44,154
 Watch out. The carrying capacity is where
 the growth rate is zero, apart from P
 
-265
-00:20:08,054 --> 00:20:13,499
+276
+00:20:44,154 --> 00:20:49,599
 equals zero. Growth is fastest at half the
 carrying capacity. And that same point is
 
-266
-00:20:13,499 --> 00:20:16,416
+277
+00:20:49,599 --> 00:20:52,516
 the inflection point of the population
 curve.
 
-267
-00:20:17,533 --> 00:20:23,351
+278
+00:20:53,633 --> 00:20:59,451
 Your turn. For d P d t equals zero point
 two P times one minus P over six hundred,
 
-268
-00:20:23,351 --> 00:20:29,169
+279
+00:20:59,451 --> 00:21:05,269
 what is the carrying capacity, and at what
 population is growth fastest? Pause the
 
-269
-00:20:29,169 --> 00:20:30,376
+280
+00:21:05,269 --> 00:21:06,476
 video and try it.
 
-270
-00:20:34,900 --> 00:20:39,550
+281
+00:21:11,000 --> 00:21:15,650
 The carrying capacity is six hundred, and
 growth is fastest at three hundred.
 
-271
-00:20:40,700 --> 00:20:45,577
+282
+00:21:16,800 --> 00:21:21,677
 Let's finish Unit Seven by setting up and
 solving a differential equation for salt
 
-272
-00:20:45,577 --> 00:20:46,588
+283
+00:21:21,677 --> 00:21:22,688
 in a mixing tank.
 
-273
-00:20:48,033 --> 00:20:51,770
+284
+00:21:24,133 --> 00:21:27,870
 A tank holds one hundred liters of water
 with twenty kilograms of dissolved salt.
 
-274
-00:20:51,770 --> 00:20:55,508
+285
+00:21:27,870 --> 00:21:31,608
 Brine with zero point one kilograms per
 liter flows in at five liters per minute,
 
-275
-00:20:55,508 --> 00:20:59,291
+286
+00:21:31,608 --> 00:21:35,391
 and the mixture flows out at five liters
 per minute. Write a differential equation
 
-276
-00:20:59,291 --> 00:21:02,705
+287
+00:21:35,391 --> 00:21:38,805
 for the amount of salt. Find the
 equilibrium. Solve the equation. Find the
 
-277
-00:21:02,705 --> 00:21:06,442
+288
+00:21:38,805 --> 00:21:42,542
 salt after twenty minutes. And estimate
 the salt after ten minutes with one Euler
 
-278
-00:21:06,442 --> 00:21:07,319
+289
+00:21:42,542 --> 00:21:43,419
 step, then compare.
 
-279
-00:21:08,467 --> 00:21:14,066
+290
+00:21:44,567 --> 00:21:50,166
 Salt comes in at zero point one kilograms
 per liter times five liters per minute:
 
-280
-00:21:14,066 --> 00:21:19,804
+291
+00:21:50,166 --> 00:21:55,904
 zero point five kilograms per minute. It
 leaves at the tank's concentration, S over
 
-281
-00:21:19,804 --> 00:21:23,123
+292
+00:21:55,904 --> 00:21:59,223
 one hundred, times five: zero point zero
 five S.
 
-282
-00:21:24,267 --> 00:21:30,686
+293
+00:22:00,367 --> 00:22:06,786
 So d S d t equals zero point five minus
 zero point zero five S, starting at
 
-283
-00:21:30,686 --> 00:21:31,285
+294
+00:22:06,786 --> 00:22:07,385
 twenty.
 
-284
-00:21:32,433 --> 00:21:38,033
+295
+00:22:08,533 --> 00:22:14,133
 The equilibrium is where the rate is zero:
 S equals ten kilograms. Above ten, the
 
-285
-00:21:38,033 --> 00:21:41,628
+296
+00:22:14,133 --> 00:22:17,728
 rate is negative, so the salt decreases
 towards ten.
 
-286
-00:21:42,767 --> 00:21:48,121
+297
+00:22:18,867 --> 00:22:24,221
 To solve, factor out negative zero point
 zero five, then separate the variables.
 
-287
-00:21:49,267 --> 00:21:55,182
+298
+00:22:25,367 --> 00:22:31,282
 Integrate and exponentiate: S equals ten
 plus A e to the negative zero point zero
 
-288
-00:21:55,182 --> 00:21:58,760
+299
+00:22:31,282 --> 00:22:34,860
 five t. The initial condition gives A
 equals ten.
 
-289
-00:21:59,900 --> 00:22:04,910
+300
+00:22:36,000 --> 00:22:41,010
 After twenty minutes: ten plus ten e to
 the negative one, about thirteen point
 
-290
-00:22:04,910 --> 00:22:05,937
+301
+00:22:41,010 --> 00:22:42,037
 seven kilograms.
 
-291
-00:22:07,067 --> 00:22:12,395
+302
+00:22:43,167 --> 00:22:48,495
 With one Euler step of size ten, the
 starting slope is zero point five minus
 
-292
-00:22:12,395 --> 00:22:17,864
+303
+00:22:48,495 --> 00:22:53,964
 one, negative zero point five. So S is
 about fifteen. The exact value is about
 
-293
-00:22:17,864 --> 00:22:21,509
+304
+00:22:53,964 --> 00:22:57,609
 sixteen point one. The big step overshoots
 the drop.
 
-294
-00:22:22,633 --> 00:22:28,261
+305
+00:22:58,733 --> 00:23:04,361
 The salt is ten plus ten e to the negative
 zero point zero five t kilograms. It
 
-295
-00:22:28,261 --> 00:22:33,959
+306
+00:23:04,361 --> 00:23:10,059
 settles towards ten kilograms, and is
 about thirteen point seven kilograms after
 
-296
-00:22:33,959 --> 00:22:35,028
+307
+00:23:10,059 --> 00:23:11,128
 twenty minutes.
 
-297
-00:22:36,167 --> 00:22:41,229
+308
+00:23:12,267 --> 00:23:17,329
 Watch out. For mixing problems, the rate
 of change is the rate in minus the rate
 
-298
-00:22:41,229 --> 00:22:46,165
+309
+00:23:17,329 --> 00:23:22,265
 out. Find the equilibrium by setting the
 derivative to zero. And factor before
 
-299
-00:22:46,165 --> 00:22:49,329
+310
+00:23:22,265 --> 00:23:25,429
 separating, so the integral is a simple
 logarithm.
 
-300
-00:22:50,467 --> 00:22:55,202
+311
+00:23:26,567 --> 00:23:31,302
 Your turn. For the same tank, when does
 the salt reach twelve kilograms? Pause the
 
-301
-00:22:55,202 --> 00:22:56,184
+312
+00:23:31,302 --> 00:23:32,284
 video and try it.
 
-302
-00:23:00,733 --> 00:23:07,391
+313
+00:23:36,833 --> 00:23:43,491
 Ten e to the negative zero point zero five
 t equals two. So t is l n five over zero
 
-303
-00:23:07,391 --> 00:23:10,760
+314
+00:23:43,491 --> 00:23:46,860
 point zero five: about thirty two minutes.
 
-304
-00:23:11,900 --> 00:23:16,244
+315
+00:23:48,000 --> 00:23:52,344
 That completes this unit. Next up:
 Calculus, Unit 8: Applications of
 
-305
-00:23:16,244 --> 00:23:21,163
+316
+00:23:52,344 --> 00:23:57,263
 Integration. If this helped, subscribe to
 School STEM, Explained, and turn on
 
-306
-00:23:21,163 --> 00:23:23,399
+317
+00:23:57,263 --> 00:23:59,499
 notifications so you don't miss it.
 

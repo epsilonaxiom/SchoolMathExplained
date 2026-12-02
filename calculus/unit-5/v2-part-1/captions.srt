@@ -1,807 +1,857 @@
 1
-00:00:00,000 --> 00:00:04,480
-In this lesson, we'll learn the mean value
-theorem, which links average and
+00:00:00,000 --> 00:00:00,960
+Quick challenge.
 
 2
-00:00:04,480 --> 00:00:05,675
-instantaneous rates.
+00:00:01,410 --> 00:00:06,487
+Find the inflection point of f of x equals
+x cubed minus six x squared.
 
 3
-00:00:06,800 --> 00:00:12,767
-If f is continuous on a closed interval
-from a to b and differentiable inside it,
-
-4
-00:00:12,767 --> 00:00:18,733
-then some c between a and b has f prime of
-c equal to f of b minus f of a, over b
-
-5
-00:00:18,733 --> 00:00:19,323
-minus a.
-
-6
-00:00:19,773 --> 00:00:23,079
-Somewhere, the instantaneous rate equals
-the average rate.
-
-7
-00:00:24,200 --> 00:00:28,887
-Geometrically, some tangent line is
-parallel to the secant line joining the
-
-8
-00:00:28,887 --> 00:00:29,512
-endpoints.
-
-9
-00:00:29,962 --> 00:00:33,887
-Slide a line parallel to the secant until
-it just touches the curve.
-
-10
-00:00:35,033 --> 00:00:40,717
-For f of x equals x squared on zero to
-two, the average rate is four minus zero,
-
-11
-00:00:40,717 --> 00:00:42,351
-over two, which is two.
-
-12
-00:00:42,801 --> 00:00:47,579
-Set f prime of c equal to two: two c
-equals two, so c equals one.
-
-13
-00:00:48,700 --> 00:00:54,627
-Both hypotheses matter. The absolute value
-of x on negative one to one has average
-
-14
-00:00:54,627 --> 00:00:57,447
-rate zero, but no point has slope zero.
-
-15
-00:00:57,897 --> 00:00:59,987
-It fails differentiability at zero.
-
-16
-00:01:01,133 --> 00:01:06,249
-A driver covers one hundred twenty miles
-in one and a half hours. The average speed
-
-17
-00:01:06,249 --> 00:01:07,789
-is eighty miles per hour.
-
-18
-00:01:08,239 --> 00:01:13,018
-By the mean value theorem, at some instant
-the speedometer read exactly eighty.
-
-19
-00:01:14,167 --> 00:01:18,732
-Your turn. Find c for f of x equals x
-cubed on zero to three.
-
-20
-00:01:19,182 --> 00:01:20,633
-Pause the video and try it.
-
-21
-00:01:21,083 --> 00:01:26,027
-The average rate is twenty seven over
-three, which is nine. Three c squared
-
-22
-00:01:26,027 --> 00:01:28,400
-equals nine, so c equals root three.
-
-23
-00:01:29,533 --> 00:01:33,935
-Let's check the conditions of the mean
-value theorem and find the point it
-
-24
-00:01:33,935 --> 00:01:34,589
-guarantees.
-
-25
-00:01:36,033 --> 00:01:41,883
-Verify that the mean value theorem applies
-to f of x equals x cubed minus three x on
-
-26
-00:01:41,883 --> 00:01:46,828
-the interval from zero to two, and find
-the value c that it guarantees.
-
-27
-00:01:47,966 --> 00:01:53,200
-f is a polynomial, so it's continuous on
-the closed interval and differentiable on
-
-28
-00:01:53,200 --> 00:01:55,689
-the open interval. The theorem applies.
-
-29
-00:01:56,833 --> 00:01:59,542
-f of zero is zero, and f of two is two.
-
-30
-00:02:00,666 --> 00:02:04,336
-The average rate of change, the slope of
-the secant line, is one.
-
-31
-00:02:05,466 --> 00:02:10,956
-The theorem says the instantaneous rate
-equals the average rate somewhere. Set f
-
-32
-00:02:10,956 --> 00:02:14,661
-prime of c, three c squared minus three,
-equal to one.
-
-33
-00:02:15,800 --> 00:02:21,282
-c squared is four thirds, so c is plus or
-minus about one point one five five.
-
-34
-00:02:22,400 --> 00:02:28,076
-Only the positive value is inside the
-interval. So c is about one point one five
-
-35
-00:02:28,076 --> 00:02:32,405
-five. There, the tangent line is parallel
-to the secant line.
-
-36
-00:02:32,533 --> 00:02:39,040
-The mean value theorem applies, and c is
-two over root three, about one point one
-
-37
-00:02:39,040 --> 00:02:39,720
-five five.
-
-38
-00:02:40,866 --> 00:02:45,353
-Watch out. State both hypotheses:
-continuous on the closed interval and
-
-39
-00:02:45,353 --> 00:02:50,156
-differentiable on the open one. The
-theorem matches the average slope to the
-
-40
-00:02:50,156 --> 00:02:54,264
-instantaneous slope. And c must lie
-strictly inside the interval.
-
-41
-00:02:55,400 --> 00:03:00,377
-Your turn. Find the mean value theorem's c
-for f of x equals x squared on the
-
-42
-00:03:00,377 --> 00:03:03,933
-interval from one to three. Pause the
-video and try it.
-
-43
-00:03:08,466 --> 00:03:13,800
-The average slope is eight over two, four.
-Set two c equal to four, so c is two.
-
-44
-00:03:14,933 --> 00:03:19,370
-In this lesson, we'll find the largest and
-smallest values a function takes.
-
-45
-00:03:20,500 --> 00:03:25,354
-The extreme value theorem says a
-continuous function on a closed interval
-
-46
-00:03:25,354 --> 00:03:29,012
-always has an absolute maximum and an
-absolute minimum.
-
-47
-00:03:29,462 --> 00:03:32,640
-They occur either at critical points or at
-the endpoints.
-
-48
-00:03:33,766 --> 00:03:38,588
-A critical point is where f prime equals
-zero or f prime does not exist.
-
-49
-00:03:39,038 --> 00:03:44,179
-Every local max or min of a differentiable
-function happens at a critical point.
-
-50
-00:03:45,300 --> 00:03:49,746
-The closed interval method: find the
-critical points inside the interval,
-
-51
-00:03:49,746 --> 00:03:52,852
-evaluate f there and at the endpoints, and
-compare.
-
-52
-00:03:53,302 --> 00:03:56,416
-The biggest value is the max; the smallest
-is the min.
-
-53
-00:03:57,533 --> 00:04:03,549
-Find the extremes of f of x equals x cubed
-minus three x on negative two to three.
-
-54
-00:04:03,999 --> 00:04:09,770
-f prime is three x squared minus three,
-zero at plus or minus one. f of negative
-
-55
-00:04:09,770 --> 00:04:15,758
-two is negative two, f of negative one is
-two, f of one is negative two, f of three
-
-56
-00:04:15,758 --> 00:04:18,932
-is eighteen. Max eighteen, min negative
-two.
-
-57
-00:04:20,066 --> 00:04:24,096
-Don't forget the endpoints. On this
-interval, the max is at the right
-
-58
-00:04:24,096 --> 00:04:26,082
-endpoint, not at a critical point.
-
-59
-00:04:26,532 --> 00:04:28,367
-Critical points alone can miss it.
-
-60
-00:04:29,500 --> 00:04:34,001
-Your turn. Find the critical points of f
-of x equals x to the two thirds.
-
-61
-00:04:34,451 --> 00:04:35,902
-Pause the video and try it.
-
-62
-00:04:36,352 --> 00:04:42,230
-f prime is two thirds x to the negative
-one third, which never equals zero but is
-
-63
-00:04:42,230 --> 00:04:44,842
-undefined at zero. So x equals zero.
-
-64
-00:04:45,966 --> 00:04:50,586
-Here's a worked example of the closed
-interval method for finding absolute
-
-65
-00:04:50,586 --> 00:04:51,086
-extrema.
-
-66
-00:04:52,533 --> 00:04:58,690
-Find the absolute maximum and minimum of f
-of x equals x cubed minus three x squared
-
-67
-00:04:58,690 --> 00:05:03,455
-minus nine x plus five, on the interval
-from negative two to six.
-
-68
-00:05:04,599 --> 00:05:10,730
-Differentiate: three x squared minus six x
-minus nine. Factor: three times x minus
-
-69
-00:05:10,730 --> 00:05:12,450
-three times x plus one.
-
-70
-00:05:13,599 --> 00:05:18,143
-The critical points are negative one and
-three. Both lie inside the interval.
-
-71
-00:05:19,266 --> 00:05:24,691
-Evaluate f at the critical points. f of
-negative one is ten. f of three is
-
-72
-00:05:24,691 --> 00:05:26,157
-negative twenty two.
-
-73
-00:05:27,299 --> 00:05:32,142
-Now the endpoints. f of negative two is
-three, and f of six is fifty nine.
-
-74
-00:05:33,266 --> 00:05:37,725
-Compare all four values: three, ten,
-negative twenty two and fifty nine.
-
-75
-00:05:38,866 --> 00:05:44,306
-The largest is fifty nine, at the endpoint
-six. The smallest is negative twenty two,
-
-76
-00:05:44,306 --> 00:05:46,119
-at the critical point three.
-
-77
-00:05:47,266 --> 00:05:52,682
-The absolute maximum is fifty nine at x
-equals six, and the absolute minimum is
-
-78
-00:05:52,682 --> 00:05:55,287
-negative twenty two at x equals three.
-
-79
-00:05:56,433 --> 00:06:01,383
-Watch out. The candidates are the critical
-points and the endpoints. Discard any
-
-80
-00:06:01,383 --> 00:06:06,395
-critical point outside the interval. And
-compare the values of f, not of f prime.
-
-81
-00:06:07,533 --> 00:06:13,399
-Your turn. Find the critical point of f of
-x equals x squared minus four x. Pause the
-
-82
-00:06:13,399 --> 00:06:14,573
-video and try it.
-
-83
-00:06:19,099 --> 00:06:23,579
-The derivative is two x minus four, which
-is zero at x equals two.
-
-84
-00:06:24,700 --> 00:06:29,451
-In this lesson, we'll use the derivative's
-sign to find where a function rises and
-
-85
-00:06:29,451 --> 00:06:29,799
-falls.
-
-86
-00:06:30,933 --> 00:06:36,003
-If f prime is positive on an interval, f
-is increasing there. If f prime is
-
-87
-00:06:36,003 --> 00:06:37,760
-negative, f is decreasing.
-
-88
-00:06:38,210 --> 00:06:40,919
-This is a consequence of the mean value
-theorem.
-
-89
-00:06:42,067 --> 00:06:46,952
-Find critical points, then test the sign
-of f prime in each interval between them.
-
-90
-00:06:47,402 --> 00:06:48,554
-That's a sign chart.
-
-91
-00:06:49,700 --> 00:06:55,442
-The first derivative test: if f prime
-changes from positive to negative at c, f
-
-92
-00:06:55,442 --> 00:06:59,876
-has a local max at c. From negative to
-positive, a local min.
-
-93
-00:07:00,326 --> 00:07:02,481
-No sign change means no extremum.
-
-94
-00:07:03,600 --> 00:07:09,605
-f of x equals x to the fourth minus four x
-cubed. f prime is four x cubed minus
-
-95
-00:07:09,605 --> 00:07:13,861
-twelve x squared, or four x squared times
-x minus three.
-
-96
-00:07:14,311 --> 00:07:19,851
-Critical points zero and three. f prime is
-negative, negative, positive. So no
-
-97
-00:07:19,851 --> 00:07:25,319
-extremum at zero, and a local min at
-three, where f is negative twenty seven.
-
-98
-00:07:26,467 --> 00:07:31,075
-From the graph of f prime: f increases
-where f prime is above the axis.
-
-99
-00:07:31,525 --> 00:07:35,343
-f has a local max where f prime crosses
-from above to below.
-
-100
-00:07:36,467 --> 00:07:40,989
-Your turn. Where is f of x equals x e to
-the negative x increasing?
-
-101
-00:07:41,439 --> 00:07:42,890
-Pause the video and try it.
-
-102
-00:07:43,340 --> 00:07:49,249
-f prime is e to the negative x times one
-minus x, positive when x is less than one.
-
-103
-00:07:50,366 --> 00:07:55,586
-Let's use a sign chart for the derivative
-to find where a function rises and falls,
-
-104
-00:07:55,586 --> 00:07:57,662
-and classify its critical points.
-
-105
-00:07:59,099 --> 00:08:04,495
-Find where f of x equals x to the fourth
-minus four x cubed is increasing and
-
-106
-00:08:04,495 --> 00:08:07,227
-decreasing, and find its local extrema.
-
-107
-00:08:07,366 --> 00:08:12,249
-Differentiate and factor: four x squared
-times x minus three.
-
-108
-00:08:13,366 --> 00:08:15,457
-The critical points are zero and three.
-
-109
-00:08:16,599 --> 00:08:21,793
-Test a point in each interval. At negative
-one, the derivative is negative. At one,
-
-110
-00:08:21,793 --> 00:08:26,861
-it's still negative, because x squared
-can't be negative. At four, it's positive.
-
-111
-00:08:27,999 --> 00:08:32,330
-So f is decreasing all the way up to
-three, and increasing after three.
-
-112
-00:08:33,466 --> 00:08:38,134
-At three, the derivative changes from
-negative to positive. That's a local
-
-113
-00:08:38,134 --> 00:08:40,783
-minimum, with value negative twenty seven.
-
-114
-00:08:41,933 --> 00:08:46,877
-At zero, the derivative doesn't change
-sign. So there's no maximum or minimum
-
-115
-00:08:46,877 --> 00:08:48,418
-there, just a flat spot.
-
-116
-00:08:49,566 --> 00:08:54,624
-f decreases until three and increases
-afterwards, with a local minimum of
-
-117
-00:08:54,624 --> 00:08:58,782
-negative twenty seven at three. There's no
-extremum at zero.
-
-118
-00:08:59,899 --> 00:09:04,661
-Watch out. A positive derivative means
-increasing and a negative one means
-
-119
-00:09:04,661 --> 00:09:09,745
-decreasing. A change from negative to
-positive is a local minimum, and positive
-
-120
-00:09:09,745 --> 00:09:14,828
-to negative is a local maximum. And a
-critical point with no sign change is not
-
-121
-00:09:14,828 --> 00:09:15,601
-an extremum.
-
-122
-00:09:16,733 --> 00:09:22,459
-Your turn. Where is f of x equals x cubed
-minus three x increasing? Pause the video
-
-123
-00:09:22,459 --> 00:09:23,218
-and try it.
-
-124
-00:09:27,766 --> 00:09:33,851
-The derivative is three times x minus one
-times x plus one. It's positive when x is
-
-125
-00:09:33,851 --> 00:09:37,003
-less than negative one or greater than
-one.
-
-126
-00:09:38,133 --> 00:09:42,186
-In this lesson, we'll use the second
-derivative to see how a graph bends.
-
-127
-00:09:43,333 --> 00:09:48,722
-If f double prime is positive, f is
-concave up, like a cup. If it's negative,
-
-128
-00:09:48,722 --> 00:09:50,821
-f is concave down, like a cap.
-
-129
-00:09:51,271 --> 00:09:53,703
-Concave up means the slopes are
-increasing.
-
-130
-00:09:54,833 --> 00:09:57,670
-An inflection point is where concavity
-changes.
-
-131
-00:09:58,120 --> 00:10:00,275
-The tangent line crosses the curve there.
-
-132
-00:10:01,400 --> 00:10:07,599
-For f of x equals x cubed minus six x
-squared, f double prime equals six x minus
-
-133
-00:10:07,599 --> 00:10:08,141
-twelve.
-
-134
-00:10:08,591 --> 00:10:13,839
-It's zero at two and changes sign there,
-so two, negative sixteen is an inflection
-
-135
-00:10:13,839 --> 00:10:14,223
-point.
-
-136
-00:10:15,366 --> 00:10:20,587
-The second derivative test: at a critical
-point c, if f double prime of c is
-
-137
-00:10:20,587 --> 00:10:24,433
-positive, there's a local min. If
-negative, a local max.
-
-138
-00:10:24,883 --> 00:10:30,326
-For that same f, f prime is zero at zero
-and four. f double prime of zero is
-
-139
-00:10:30,326 --> 00:10:34,910
-negative twelve, a max. f double prime of
-four is twelve, a min.
-
-140
-00:10:36,033 --> 00:10:39,254
-If f double prime of c is zero, the test
-says nothing.
-
-141
-00:10:39,704 --> 00:10:45,056
-x to the fourth and x cubed both have f
-double prime of zero equal to zero, but
-
-142
-00:10:45,056 --> 00:10:50,136
-one has a min and the other doesn't. Use
-the first derivative test instead.
-
-143
-00:10:51,266 --> 00:10:54,978
-Your turn. Where is f of x equals ln x
-concave down?
-
-144
-00:10:55,428 --> 00:10:56,879
-Pause the video and try it.
-
-145
-00:10:57,329 --> 00:11:02,942
-f double prime is negative one over x
-squared, always negative. So it's concave
-
-146
-00:11:02,942 --> 00:11:05,286
-down for all x greater than zero.
-
-147
-00:11:06,433 --> 00:11:10,730
-Here's a worked example of using the
-second derivative for concavity,
-
-148
-00:11:10,730 --> 00:11:13,345
-inflection points and classifying extrema.
-
-149
-00:11:14,766 --> 00:11:19,662
-For f of x equals x to the fourth minus
-four x cubed, find the concavity and
-
-150
-00:11:19,662 --> 00:11:24,750
-inflection points, and apply the second
-derivative test at the critical points.
-
-151
-00:11:25,900 --> 00:11:31,258
-The second derivative is twelve x squared
-minus twenty four x, which factors as
-
-152
-00:11:31,258 --> 00:11:33,089
-twelve x times x minus two.
-
-153
-00:11:34,233 --> 00:11:38,137
-It's zero at zero and two. Those are
-possible inflection points.
-
-154
-00:11:39,266 --> 00:11:43,865
-Check the sign. For negative x it's
-positive. Between zero and two it's
-
-155
-00:11:43,865 --> 00:11:46,456
-negative. After two it's positive again.
-
-156
-00:11:47,600 --> 00:11:52,976
-So the graph is concave up before zero and
-after two, and concave down in between.
-
-157
-00:11:54,100 --> 00:11:59,951
-The concavity changes at both points, so
-both are inflection points: zero, zero and
-
-158
-00:11:59,951 --> 00:12:01,502
-two, negative sixteen.
-
-159
-00:12:02,633 --> 00:12:07,768
-Now the second derivative test. At the
-critical point three, f double prime is
-
-160
-00:12:07,768 --> 00:12:12,969
-thirty six, positive, so it's a local
-minimum. At zero, f double prime is zero,
-
-161
-00:12:12,969 --> 00:12:14,878
-so the test tells us nothing.
-
-162
-00:12:16,000 --> 00:12:21,278
-The inflection points are zero, zero and
-two, negative sixteen. And the second
-
-163
-00:12:21,278 --> 00:12:24,661
-derivative test confirms a local minimum
-at three.
-
-164
-00:12:25,800 --> 00:12:30,211
-Watch out. A positive second derivative
-means concave up, like a cup. An
-
-165
-00:12:30,211 --> 00:12:35,051
-inflection point needs a sign change in
-the second derivative, not just a zero.
-
-166
-00:12:35,051 --> 00:12:40,136
-And if the second derivative is zero at a
-critical point, the test is inconclusive.
-
-167
-00:12:41,266 --> 00:12:47,060
-Your turn. Find the inflection point of f
-of x equals x cubed minus six x squared.
-
-168
-00:12:47,060 --> 00:12:48,968
-Pause the video and try it.
-
-169
-00:12:53,500 --> 00:12:58,883
+00:00:07,633 --> 00:00:13,017
 The second derivative is six x minus
 twelve, zero at two, and it changes sign
 
-170
-00:12:58,883 --> 00:13:01,820
+4
+00:00:13,017 --> 00:00:15,953
 there. The point is two, negative sixteen.
 
+5
+00:00:16,403 --> 00:00:20,222
+By the end of this video, you'll solve
+problems like this on your own.
+
+6
+00:00:21,367 --> 00:00:22,327
+Here's the plan.
+
+7
+00:00:22,777 --> 00:00:27,079
+We'll cover The Mean Value Theorem,
+Extreme Values and Critical Points,
+
+8
+00:00:27,079 --> 00:00:31,623
+Increasing, Decreasing and the First
+Derivative Test, and Concavity and the
+
+9
+00:00:31,623 --> 00:00:33,017
+Second Derivative Test.
+
+10
+00:00:33,467 --> 00:00:36,325
+Every topic gets a step-by-step worked
+example.
+
+11
+00:00:36,775 --> 00:00:37,863
+Let's get started.
+
+12
+00:00:39,400 --> 00:00:43,880
+In this lesson, we'll learn the mean value
+theorem, which links average and
+
+13
+00:00:43,880 --> 00:00:45,075
+instantaneous rates.
+
+14
+00:00:46,200 --> 00:00:52,167
+If f is continuous on a closed interval
+from a to b and differentiable inside it,
+
+15
+00:00:52,167 --> 00:00:58,133
+then some c between a and b has f prime of
+c equal to f of b minus f of a, over b
+
+16
+00:00:58,133 --> 00:00:58,723
+minus a.
+
+17
+00:00:59,173 --> 00:01:02,479
+Somewhere, the instantaneous rate equals
+the average rate.
+
+18
+00:01:03,600 --> 00:01:08,287
+Geometrically, some tangent line is
+parallel to the secant line joining the
+
+19
+00:01:08,287 --> 00:01:08,912
+endpoints.
+
+20
+00:01:09,362 --> 00:01:13,287
+Slide a line parallel to the secant until
+it just touches the curve.
+
+21
+00:01:14,433 --> 00:01:20,117
+For f of x equals x squared on zero to
+two, the average rate is four minus zero,
+
+22
+00:01:20,117 --> 00:01:21,751
+over two, which is two.
+
+23
+00:01:22,201 --> 00:01:26,979
+Set f prime of c equal to two: two c
+equals two, so c equals one.
+
+24
+00:01:28,100 --> 00:01:34,027
+Both hypotheses matter. The absolute value
+of x on negative one to one has average
+
+25
+00:01:34,027 --> 00:01:36,847
+rate zero, but no point has slope zero.
+
+26
+00:01:37,297 --> 00:01:39,387
+It fails differentiability at zero.
+
+27
+00:01:40,533 --> 00:01:45,649
+A driver covers one hundred twenty miles
+in one and a half hours. The average speed
+
+28
+00:01:45,649 --> 00:01:47,189
+is eighty miles per hour.
+
+29
+00:01:47,639 --> 00:01:52,418
+By the mean value theorem, at some instant
+the speedometer read exactly eighty.
+
+30
+00:01:53,567 --> 00:01:58,132
+Your turn. Find c for f of x equals x
+cubed on zero to three.
+
+31
+00:01:58,582 --> 00:02:00,033
+Pause the video and try it.
+
+32
+00:02:00,483 --> 00:02:05,427
+The average rate is twenty seven over
+three, which is nine. Three c squared
+
+33
+00:02:05,427 --> 00:02:07,800
+equals nine, so c equals root three.
+
+34
+00:02:08,933 --> 00:02:13,335
+Let's check the conditions of the mean
+value theorem and find the point it
+
+35
+00:02:13,335 --> 00:02:13,989
+guarantees.
+
+36
+00:02:15,433 --> 00:02:21,283
+Verify that the mean value theorem applies
+to f of x equals x cubed minus three x on
+
+37
+00:02:21,283 --> 00:02:26,228
+the interval from zero to two, and find
+the value c that it guarantees.
+
+38
+00:02:27,366 --> 00:02:32,600
+f is a polynomial, so it's continuous on
+the closed interval and differentiable on
+
+39
+00:02:32,600 --> 00:02:35,089
+the open interval. The theorem applies.
+
+40
+00:02:36,233 --> 00:02:38,942
+f of zero is zero, and f of two is two.
+
+41
+00:02:40,066 --> 00:02:43,736
+The average rate of change, the slope of
+the secant line, is one.
+
+42
+00:02:44,866 --> 00:02:50,356
+The theorem says the instantaneous rate
+equals the average rate somewhere. Set f
+
+43
+00:02:50,356 --> 00:02:54,061
+prime of c, three c squared minus three,
+equal to one.
+
+44
+00:02:55,200 --> 00:03:00,682
+c squared is four thirds, so c is plus or
+minus about one point one five five.
+
+45
+00:03:01,800 --> 00:03:07,476
+Only the positive value is inside the
+interval. So c is about one point one five
+
+46
+00:03:07,476 --> 00:03:11,805
+five. There, the tangent line is parallel
+to the secant line.
+
+47
+00:03:11,933 --> 00:03:18,440
+The mean value theorem applies, and c is
+two over root three, about one point one
+
+48
+00:03:18,440 --> 00:03:19,120
+five five.
+
+49
+00:03:20,266 --> 00:03:24,753
+Watch out. State both hypotheses:
+continuous on the closed interval and
+
+50
+00:03:24,753 --> 00:03:29,556
+differentiable on the open one. The
+theorem matches the average slope to the
+
+51
+00:03:29,556 --> 00:03:33,664
+instantaneous slope. And c must lie
+strictly inside the interval.
+
+52
+00:03:34,800 --> 00:03:39,777
+Your turn. Find the mean value theorem's c
+for f of x equals x squared on the
+
+53
+00:03:39,777 --> 00:03:43,333
+interval from one to three. Pause the
+video and try it.
+
+54
+00:03:47,866 --> 00:03:53,200
+The average slope is eight over two, four.
+Set two c equal to four, so c is two.
+
+55
+00:03:54,333 --> 00:03:58,770
+In this lesson, we'll find the largest and
+smallest values a function takes.
+
+56
+00:03:59,900 --> 00:04:04,754
+The extreme value theorem says a
+continuous function on a closed interval
+
+57
+00:04:04,754 --> 00:04:08,412
+always has an absolute maximum and an
+absolute minimum.
+
+58
+00:04:08,862 --> 00:04:12,040
+They occur either at critical points or at
+the endpoints.
+
+59
+00:04:13,166 --> 00:04:17,988
+A critical point is where f prime equals
+zero or f prime does not exist.
+
+60
+00:04:18,438 --> 00:04:23,579
+Every local max or min of a differentiable
+function happens at a critical point.
+
+61
+00:04:24,700 --> 00:04:29,146
+The closed interval method: find the
+critical points inside the interval,
+
+62
+00:04:29,146 --> 00:04:32,252
+evaluate f there and at the endpoints, and
+compare.
+
+63
+00:04:32,702 --> 00:04:35,816
+The biggest value is the max; the smallest
+is the min.
+
+64
+00:04:36,933 --> 00:04:42,949
+Find the extremes of f of x equals x cubed
+minus three x on negative two to three.
+
+65
+00:04:43,399 --> 00:04:49,170
+f prime is three x squared minus three,
+zero at plus or minus one. f of negative
+
+66
+00:04:49,170 --> 00:04:55,158
+two is negative two, f of negative one is
+two, f of one is negative two, f of three
+
+67
+00:04:55,158 --> 00:04:58,332
+is eighteen. Max eighteen, min negative
+two.
+
+68
+00:04:59,466 --> 00:05:03,496
+Don't forget the endpoints. On this
+interval, the max is at the right
+
+69
+00:05:03,496 --> 00:05:05,482
+endpoint, not at a critical point.
+
+70
+00:05:05,932 --> 00:05:07,767
+Critical points alone can miss it.
+
+71
+00:05:08,900 --> 00:05:13,401
+Your turn. Find the critical points of f
+of x equals x to the two thirds.
+
+72
+00:05:13,851 --> 00:05:15,302
+Pause the video and try it.
+
+73
+00:05:15,752 --> 00:05:21,630
+f prime is two thirds x to the negative
+one third, which never equals zero but is
+
+74
+00:05:21,630 --> 00:05:24,242
+undefined at zero. So x equals zero.
+
+75
+00:05:25,366 --> 00:05:29,986
+Here's a worked example of the closed
+interval method for finding absolute
+
+76
+00:05:29,986 --> 00:05:30,486
+extrema.
+
+77
+00:05:31,933 --> 00:05:38,090
+Find the absolute maximum and minimum of f
+of x equals x cubed minus three x squared
+
+78
+00:05:38,090 --> 00:05:42,855
+minus nine x plus five, on the interval
+from negative two to six.
+
+79
+00:05:43,999 --> 00:05:50,130
+Differentiate: three x squared minus six x
+minus nine. Factor: three times x minus
+
+80
+00:05:50,130 --> 00:05:51,850
+three times x plus one.
+
+81
+00:05:52,999 --> 00:05:57,543
+The critical points are negative one and
+three. Both lie inside the interval.
+
+82
+00:05:58,666 --> 00:06:04,091
+Evaluate f at the critical points. f of
+negative one is ten. f of three is
+
+83
+00:06:04,091 --> 00:06:05,557
+negative twenty two.
+
+84
+00:06:06,699 --> 00:06:11,542
+Now the endpoints. f of negative two is
+three, and f of six is fifty nine.
+
+85
+00:06:12,666 --> 00:06:17,125
+Compare all four values: three, ten,
+negative twenty two and fifty nine.
+
+86
+00:06:18,266 --> 00:06:23,706
+The largest is fifty nine, at the endpoint
+six. The smallest is negative twenty two,
+
+87
+00:06:23,706 --> 00:06:25,519
+at the critical point three.
+
+88
+00:06:26,666 --> 00:06:32,082
+The absolute maximum is fifty nine at x
+equals six, and the absolute minimum is
+
+89
+00:06:32,082 --> 00:06:34,687
+negative twenty two at x equals three.
+
+90
+00:06:35,833 --> 00:06:40,783
+Watch out. The candidates are the critical
+points and the endpoints. Discard any
+
+91
+00:06:40,783 --> 00:06:45,795
+critical point outside the interval. And
+compare the values of f, not of f prime.
+
+92
+00:06:46,933 --> 00:06:52,799
+Your turn. Find the critical point of f of
+x equals x squared minus four x. Pause the
+
+93
+00:06:52,799 --> 00:06:53,973
+video and try it.
+
+94
+00:06:58,499 --> 00:07:02,979
+The derivative is two x minus four, which
+is zero at x equals two.
+
+95
+00:07:04,100 --> 00:07:08,851
+In this lesson, we'll use the derivative's
+sign to find where a function rises and
+
+96
+00:07:08,851 --> 00:07:09,199
+falls.
+
+97
+00:07:10,333 --> 00:07:15,403
+If f prime is positive on an interval, f
+is increasing there. If f prime is
+
+98
+00:07:15,403 --> 00:07:17,160
+negative, f is decreasing.
+
+99
+00:07:17,610 --> 00:07:20,319
+This is a consequence of the mean value
+theorem.
+
+100
+00:07:21,467 --> 00:07:26,352
+Find critical points, then test the sign
+of f prime in each interval between them.
+
+101
+00:07:26,802 --> 00:07:27,954
+That's a sign chart.
+
+102
+00:07:29,100 --> 00:07:34,842
+The first derivative test: if f prime
+changes from positive to negative at c, f
+
+103
+00:07:34,842 --> 00:07:39,276
+has a local max at c. From negative to
+positive, a local min.
+
+104
+00:07:39,726 --> 00:07:41,881
+No sign change means no extremum.
+
+105
+00:07:43,000 --> 00:07:49,005
+f of x equals x to the fourth minus four x
+cubed. f prime is four x cubed minus
+
+106
+00:07:49,005 --> 00:07:53,261
+twelve x squared, or four x squared times
+x minus three.
+
+107
+00:07:53,711 --> 00:07:59,251
+Critical points zero and three. f prime is
+negative, negative, positive. So no
+
+108
+00:07:59,251 --> 00:08:04,719
+extremum at zero, and a local min at
+three, where f is negative twenty seven.
+
+109
+00:08:05,867 --> 00:08:10,475
+From the graph of f prime: f increases
+where f prime is above the axis.
+
+110
+00:08:10,925 --> 00:08:14,743
+f has a local max where f prime crosses
+from above to below.
+
+111
+00:08:15,867 --> 00:08:20,389
+Your turn. Where is f of x equals x e to
+the negative x increasing?
+
+112
+00:08:20,839 --> 00:08:22,290
+Pause the video and try it.
+
+113
+00:08:22,740 --> 00:08:28,649
+f prime is e to the negative x times one
+minus x, positive when x is less than one.
+
+114
+00:08:29,766 --> 00:08:34,986
+Let's use a sign chart for the derivative
+to find where a function rises and falls,
+
+115
+00:08:34,986 --> 00:08:37,062
+and classify its critical points.
+
+116
+00:08:38,499 --> 00:08:43,895
+Find where f of x equals x to the fourth
+minus four x cubed is increasing and
+
+117
+00:08:43,895 --> 00:08:46,627
+decreasing, and find its local extrema.
+
+118
+00:08:46,766 --> 00:08:51,649
+Differentiate and factor: four x squared
+times x minus three.
+
+119
+00:08:52,766 --> 00:08:54,857
+The critical points are zero and three.
+
+120
+00:08:55,999 --> 00:09:01,193
+Test a point in each interval. At negative
+one, the derivative is negative. At one,
+
+121
+00:09:01,193 --> 00:09:06,261
+it's still negative, because x squared
+can't be negative. At four, it's positive.
+
+122
+00:09:07,399 --> 00:09:11,730
+So f is decreasing all the way up to
+three, and increasing after three.
+
+123
+00:09:12,866 --> 00:09:17,534
+At three, the derivative changes from
+negative to positive. That's a local
+
+124
+00:09:17,534 --> 00:09:20,183
+minimum, with value negative twenty seven.
+
+125
+00:09:21,333 --> 00:09:26,277
+At zero, the derivative doesn't change
+sign. So there's no maximum or minimum
+
+126
+00:09:26,277 --> 00:09:27,818
+there, just a flat spot.
+
+127
+00:09:28,966 --> 00:09:34,024
+f decreases until three and increases
+afterwards, with a local minimum of
+
+128
+00:09:34,024 --> 00:09:38,182
+negative twenty seven at three. There's no
+extremum at zero.
+
+129
+00:09:39,299 --> 00:09:44,061
+Watch out. A positive derivative means
+increasing and a negative one means
+
+130
+00:09:44,061 --> 00:09:49,145
+decreasing. A change from negative to
+positive is a local minimum, and positive
+
+131
+00:09:49,145 --> 00:09:54,228
+to negative is a local maximum. And a
+critical point with no sign change is not
+
+132
+00:09:54,228 --> 00:09:55,001
+an extremum.
+
+133
+00:09:56,133 --> 00:10:01,859
+Your turn. Where is f of x equals x cubed
+minus three x increasing? Pause the video
+
+134
+00:10:01,859 --> 00:10:02,618
+and try it.
+
+135
+00:10:07,166 --> 00:10:13,251
+The derivative is three times x minus one
+times x plus one. It's positive when x is
+
+136
+00:10:13,251 --> 00:10:16,403
+less than negative one or greater than
+one.
+
+137
+00:10:17,533 --> 00:10:21,586
+In this lesson, we'll use the second
+derivative to see how a graph bends.
+
+138
+00:10:22,733 --> 00:10:28,122
+If f double prime is positive, f is
+concave up, like a cup. If it's negative,
+
+139
+00:10:28,122 --> 00:10:30,221
+f is concave down, like a cap.
+
+140
+00:10:30,671 --> 00:10:33,103
+Concave up means the slopes are
+increasing.
+
+141
+00:10:34,233 --> 00:10:37,070
+An inflection point is where concavity
+changes.
+
+142
+00:10:37,520 --> 00:10:39,675
+The tangent line crosses the curve there.
+
+143
+00:10:40,800 --> 00:10:46,999
+For f of x equals x cubed minus six x
+squared, f double prime equals six x minus
+
+144
+00:10:46,999 --> 00:10:47,541
+twelve.
+
+145
+00:10:47,991 --> 00:10:53,239
+It's zero at two and changes sign there,
+so two, negative sixteen is an inflection
+
+146
+00:10:53,239 --> 00:10:53,623
+point.
+
+147
+00:10:54,766 --> 00:10:59,987
+The second derivative test: at a critical
+point c, if f double prime of c is
+
+148
+00:10:59,987 --> 00:11:03,833
+positive, there's a local min. If
+negative, a local max.
+
+149
+00:11:04,283 --> 00:11:09,726
+For that same f, f prime is zero at zero
+and four. f double prime of zero is
+
+150
+00:11:09,726 --> 00:11:14,310
+negative twelve, a max. f double prime of
+four is twelve, a min.
+
+151
+00:11:15,433 --> 00:11:18,654
+If f double prime of c is zero, the test
+says nothing.
+
+152
+00:11:19,104 --> 00:11:24,456
+x to the fourth and x cubed both have f
+double prime of zero equal to zero, but
+
+153
+00:11:24,456 --> 00:11:29,536
+one has a min and the other doesn't. Use
+the first derivative test instead.
+
+154
+00:11:30,666 --> 00:11:34,378
+Your turn. Where is f of x equals ln x
+concave down?
+
+155
+00:11:34,828 --> 00:11:36,279
+Pause the video and try it.
+
+156
+00:11:36,729 --> 00:11:42,342
+f double prime is negative one over x
+squared, always negative. So it's concave
+
+157
+00:11:42,342 --> 00:11:44,686
+down for all x greater than zero.
+
+158
+00:11:45,833 --> 00:11:50,130
+Here's a worked example of using the
+second derivative for concavity,
+
+159
+00:11:50,130 --> 00:11:52,745
+inflection points and classifying extrema.
+
+160
+00:11:54,166 --> 00:11:59,062
+For f of x equals x to the fourth minus
+four x cubed, find the concavity and
+
+161
+00:11:59,062 --> 00:12:04,150
+inflection points, and apply the second
+derivative test at the critical points.
+
+162
+00:12:05,300 --> 00:12:10,658
+The second derivative is twelve x squared
+minus twenty four x, which factors as
+
+163
+00:12:10,658 --> 00:12:12,489
+twelve x times x minus two.
+
+164
+00:12:13,633 --> 00:12:17,537
+It's zero at zero and two. Those are
+possible inflection points.
+
+165
+00:12:18,666 --> 00:12:23,265
+Check the sign. For negative x it's
+positive. Between zero and two it's
+
+166
+00:12:23,265 --> 00:12:25,856
+negative. After two it's positive again.
+
+167
+00:12:27,000 --> 00:12:32,376
+So the graph is concave up before zero and
+after two, and concave down in between.
+
+168
+00:12:33,500 --> 00:12:39,351
+The concavity changes at both points, so
+both are inflection points: zero, zero and
+
+169
+00:12:39,351 --> 00:12:40,902
+two, negative sixteen.
+
+170
+00:12:42,033 --> 00:12:47,168
+Now the second derivative test. At the
+critical point three, f double prime is
+
 171
-00:13:02,966 --> 00:13:07,574
+00:12:47,168 --> 00:12:52,369
+thirty six, positive, so it's a local
+minimum. At zero, f double prime is zero,
+
+172
+00:12:52,369 --> 00:12:54,278
+so the test tells us nothing.
+
+173
+00:12:55,400 --> 00:13:00,678
+The inflection points are zero, zero and
+two, negative sixteen. And the second
+
+174
+00:13:00,678 --> 00:13:04,061
+derivative test confirms a local minimum
+at three.
+
+175
+00:13:05,200 --> 00:13:09,611
+Watch out. A positive second derivative
+means concave up, like a cup. An
+
+176
+00:13:09,611 --> 00:13:14,451
+inflection point needs a sign change in
+the second derivative, not just a zero.
+
+177
+00:13:14,451 --> 00:13:19,536
+And if the second derivative is zero at a
+critical point, the test is inconclusive.
+
+178
+00:13:20,666 --> 00:13:26,460
+Your turn. Find the inflection point of f
+of x equals x cubed minus six x squared.
+
+179
+00:13:26,460 --> 00:13:28,368
+Pause the video and try it.
+
+180
+00:13:32,900 --> 00:13:38,283
+The second derivative is six x minus
+twelve, zero at two, and it changes sign
+
+181
+00:13:38,283 --> 00:13:41,220
+there. The point is two, negative sixteen.
+
+182
+00:13:42,366 --> 00:13:46,974
 Next up: Curve Sketching. If this helped,
 subscribe to School STEM, Explained.
 
