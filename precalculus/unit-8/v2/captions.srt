@@ -3,936 +3,936 @@
 Quick challenge.
 
 2
-00:00:01,410 --> 00:00:04,375
+00:00:01,410 --> 00:00:04,397
 Find the inverse of the matrix two, one,
 one, one.
 
 3
-00:00:05,500 --> 00:00:10,757
+00:00:05,533 --> 00:00:10,790
 The determinant is one. Swap the two and
 the one on the diagonal, and negate the
 
 4
-00:00:10,757 --> 00:00:13,713
+00:00:10,790 --> 00:00:13,747
 others: one, negative one, negative one,
 two.
 
 5
-00:00:14,163 --> 00:00:17,982
+00:00:14,197 --> 00:00:18,207
 By the end of this video, you'll solve
 problems like this on your own.
 
 6
-00:00:19,100 --> 00:00:20,060
+00:00:19,333 --> 00:00:20,293
 Here's the plan.
 
 7
-00:00:20,510 --> 00:00:25,354
+00:00:20,743 --> 00:00:25,588
 We'll cover Matrices and Matrix
 Operations, Inverse Matrices and Solving
 
 8
-00:00:25,354 --> 00:00:28,382
+00:00:25,588 --> 00:00:28,615
 Systems, Determinants, and Partial
 Fractions.
 
 9
-00:00:28,832 --> 00:00:33,972
+00:00:29,065 --> 00:00:34,206
 Every topic gets a step-by-step worked
 example, and we finish with a real-world
 
 10
-00:00:33,972 --> 00:00:36,640
+00:00:34,206 --> 00:00:36,873
 problem: a three-variable coffee problem.
 
 11
-00:00:37,090 --> 00:00:38,178
+00:00:37,323 --> 00:00:38,433
 Let's get started.
 
 12
-00:00:39,700 --> 00:00:44,308
+00:00:39,966 --> 00:00:44,574
 In this lesson, we'll learn what matrices
 are and how to add and multiply them.
 
 13
-00:00:45,433 --> 00:00:50,447
+00:00:45,699 --> 00:00:50,713
 A matrix is a rectangular array of
 numbers. Its size is rows by columns.
 
 14
-00:00:50,897 --> 00:00:54,139
+00:00:51,163 --> 00:00:54,405
 A two by three matrix has two rows and
 three columns.
 
 15
-00:00:55,267 --> 00:01:01,621
+00:00:55,533 --> 00:01:01,887
 Add matrices of the same size entry by
 entry. Multiply by a scalar by multiplying
 
 16
-00:01:01,621 --> 00:01:02,563
+00:01:01,887 --> 00:01:02,829
 every entry.
 
 17
-00:01:03,013 --> 00:01:07,066
+00:01:03,279 --> 00:01:07,332
 Two times the matrix one, two, three, four
 is two, four, six, eight.
 
 18
-00:01:08,200 --> 00:01:13,384
+00:01:08,466 --> 00:01:13,650
 To multiply A times B, each entry is a row
 of A dotted with a column of B.
 
 19
-00:01:13,834 --> 00:01:18,924
+00:01:14,100 --> 00:01:19,190
 One, two; three, four times five, six;
 seven, eight gives nineteen, twenty two;
 
 20
-00:01:18,924 --> 00:01:20,149
+00:01:19,190 --> 00:01:20,415
 forty three, fifty.
 
 21
-00:01:21,267 --> 00:01:27,304
+00:01:21,533 --> 00:01:27,570
 A times B needs A's columns to match B's
 rows. And usually A B does not equal B A.
 
 22
-00:01:27,754 --> 00:01:33,653
+00:01:28,020 --> 00:01:33,919
 The identity matrix, ones on the diagonal,
 acts like the number one: A times I equals
 
 23
-00:01:33,653 --> 00:01:33,791
+00:01:33,919 --> 00:01:34,057
 A.
 
 24
-00:01:34,933 --> 00:01:40,193
+00:01:35,199 --> 00:01:40,459
 A store sells shirts at twenty dollars and
 hats at fifteen. Monday it sold three
 
 25
-00:01:40,193 --> 00:01:43,744
+00:01:40,459 --> 00:01:44,010
 shirts and two hats; Tuesday, one shirt
 and four hats.
 
 26
-00:01:44,194 --> 00:01:48,920
+00:01:44,460 --> 00:01:49,186
 The sales matrix times the price vector
 gives ninety dollars Monday and eighty
 
 27
-00:01:48,920 --> 00:01:49,890
+00:01:49,186 --> 00:01:50,156
 dollars Tuesday.
 
 28
-00:01:51,033 --> 00:01:54,639
+00:01:51,299 --> 00:01:54,905
 Your turn. Multiply two, zero; one, three
 times one; four.
 
 29
-00:01:55,089 --> 00:01:56,539
+00:01:55,355 --> 00:01:56,805
 Pause the video and try it.
 
 30
-00:01:56,989 --> 00:02:02,845
+00:01:57,255 --> 00:02:03,111
 Two times one plus zero times four is two.
 One times one plus three times four is
 
 31
-00:02:02,845 --> 00:02:04,797
+00:02:03,111 --> 00:02:05,063
 thirteen. So two; thirteen.
 
 32
-00:02:05,933 --> 00:02:10,413
+00:02:06,200 --> 00:02:10,680
 Let's combine two matrices, multiply them,
 and see that the order matters.
 
 33
-00:02:11,833 --> 00:02:17,459
+00:02:12,100 --> 00:02:17,726
 Let A be the matrix with rows two,
 negative one and three, four. Let B be the
 
 34
-00:02:17,459 --> 00:02:23,378
+00:02:17,726 --> 00:02:23,645
 matrix with rows zero, five and negative
 two, one. Find two A minus B, A B, and B
 
 35
-00:02:23,378 --> 00:02:23,524
+00:02:23,645 --> 00:02:23,791
 A.
 
 36
-00:02:24,666 --> 00:02:26,821
+00:02:24,933 --> 00:02:27,088
 Two A multiplies every entry by two.
 
 37
-00:02:27,966 --> 00:02:32,020
+00:02:28,233 --> 00:02:32,287
 Subtract B entry by entry: four, negative
 seven, eight, seven.
 
 38
-00:02:33,166 --> 00:02:39,362
+00:02:33,433 --> 00:02:39,629
 For A B, multiply rows of A by columns of
 B. Row one gives zero plus two, which is
 
 39
-00:02:39,362 --> 00:02:42,233
+00:02:39,629 --> 00:02:42,500
 two, and ten minus one, which is nine.
 
 40
-00:02:43,366 --> 00:02:48,273
+00:02:43,633 --> 00:02:48,540
 Row two gives zero minus eight, negative
 eight, and fifteen plus four, nineteen.
 
 41
-00:02:49,400 --> 00:02:54,328
+00:02:49,667 --> 00:02:54,595
 For B A, B goes first. The result is
 fifteen, twenty, negative one, six.
 
 42
-00:02:55,466 --> 00:03:00,010
+00:02:55,733 --> 00:03:00,277
 The two products are different. Matrix
 multiplication is not commutative.
 
 43
-00:03:01,133 --> 00:03:06,604
+00:03:01,400 --> 00:03:06,871
 Two A minus B is four, negative seven,
 eight, seven. A B is two, nine, negative
 
 44
-00:03:06,604 --> 00:03:10,968
+00:03:06,871 --> 00:03:11,235
 eight, nineteen. And B A is fifteen,
 twenty, negative one, six.
 
 45
-00:03:12,100 --> 00:03:17,705
+00:03:12,367 --> 00:03:17,972
 Watch out. Addition and subtraction work
 entry by entry. Multiplication is row
 
 46
-00:03:17,705 --> 00:03:22,233
+00:03:17,972 --> 00:03:22,500
 times column, then add. And A B is usually
 not the same as B A.
 
 47
-00:03:23,366 --> 00:03:28,682
+00:03:23,633 --> 00:03:28,949
 Your turn. Multiply the matrix one, two,
 three, four by the column one, one. Pause
 
 48
-00:03:28,682 --> 00:03:30,044
+00:03:28,949 --> 00:03:30,311
 the video and try it.
 
 49
-00:03:34,566 --> 00:03:39,217
+00:03:34,833 --> 00:03:39,484
 Row one gives one plus two, three. Row two
 gives three plus four, seven.
 
 50
-00:03:40,366 --> 00:03:45,081
+00:03:40,633 --> 00:03:45,348
 In this lesson, we'll use inverse matrices
 to solve systems of equations.
 
 51
-00:03:46,199 --> 00:03:51,228
+00:03:46,466 --> 00:03:51,495
 The inverse of A, written A inverse,
 satisfies A times A inverse equals the
 
 52
-00:03:51,228 --> 00:03:51,831
+00:03:51,495 --> 00:03:52,098
 identity.
 
 53
-00:03:52,281 --> 00:03:54,649
+00:03:52,548 --> 00:03:54,916
 It plays the role of one over a for
 numbers.
 
 54
-00:03:55,799 --> 00:04:02,454
+00:03:56,066 --> 00:04:02,721
 For a two by two matrix a, b; c, d, the
 inverse is one over a d minus b c, times
 
 55
-00:04:02,454 --> 00:04:04,866
+00:04:02,721 --> 00:04:05,133
 d, negative b; negative c, a.
 
 56
-00:04:05,316 --> 00:04:09,775
+00:04:05,583 --> 00:04:10,042
 Swap the diagonal, negate the off
 diagonal, divide by the determinant.
 
 57
-00:04:10,899 --> 00:04:17,057
+00:04:11,166 --> 00:04:17,324
 The system two x plus y equals five, and
 three x plus two y equals eight, becomes A
 
 58
-00:04:17,057 --> 00:04:19,283
+00:04:17,324 --> 00:04:19,550
 times x, y equals five, eight.
 
 59
-00:04:19,733 --> 00:04:21,163
+00:04:20,000 --> 00:04:21,430
 A is two, one; three, two.
 
 60
-00:04:22,299 --> 00:04:27,760
+00:04:22,566 --> 00:04:28,027
 Here, a d minus b c is four minus three,
 which is one. So A inverse is two,
 
 61
-00:04:27,760 --> 00:04:30,235
+00:04:28,027 --> 00:04:30,502
 negative one; negative three, two.
 
 62
-00:04:30,685 --> 00:04:36,413
+00:04:30,952 --> 00:04:36,680
 Multiply A inverse by five, eight: ten
 minus eight is two, and negative fifteen
 
 63
-00:04:36,413 --> 00:04:40,328
+00:04:36,680 --> 00:04:40,595
 plus sixteen is one. So x equals two and y
 equals one.
 
 64
-00:04:41,466 --> 00:04:44,389
+00:04:41,733 --> 00:04:44,656
 If a d minus b c is zero, there's no
 inverse.
 
 65
-00:04:44,839 --> 00:04:47,953
+00:04:45,106 --> 00:04:48,220
 Then the system has no solution or
 infinitely many.
 
 66
-00:04:49,099 --> 00:04:52,278
+00:04:49,366 --> 00:04:52,545
 Your turn. Find the inverse of four,
 seven; two, six.
 
 67
-00:04:52,728 --> 00:04:54,179
+00:04:52,995 --> 00:04:54,446
 Pause the video and try it.
 
 68
-00:04:54,629 --> 00:04:59,775
+00:04:54,896 --> 00:05:00,042
 The determinant is ten, so the inverse is
 one tenth times six, negative seven;
 
 69
-00:04:59,775 --> 00:05:01,029
+00:05:00,042 --> 00:05:01,296
 negative two, four.
 
 70
-00:05:02,166 --> 00:05:06,902
+00:05:02,433 --> 00:05:07,169
 Here's a worked example of solving a
 system by finding an inverse matrix.
 
 71
-00:05:08,333 --> 00:05:13,970
+00:05:08,600 --> 00:05:14,237
 Solve the system three x plus two y equals
 seven, and five x plus four y equals
 
 72
-00:05:13,970 --> 00:05:16,397
+00:05:14,237 --> 00:05:16,664
 thirteen, using an inverse matrix.
 
 73
-00:05:17,533 --> 00:05:21,031
+00:05:17,800 --> 00:05:21,298
 Write the system as a matrix equation, A X
 equals B.
 
 74
-00:05:22,166 --> 00:05:27,691
+00:05:22,433 --> 00:05:27,958
 The determinant of A is twelve minus ten:
 two. It's not zero, so the inverse exists.
 
 75
-00:05:28,833 --> 00:05:33,508
+00:05:29,100 --> 00:05:33,775
 For a two by two inverse, swap the
 diagonal entries, negate the other two,
 
 76
-00:05:33,508 --> 00:05:35,403
+00:05:33,775 --> 00:05:35,670
 and divide by the determinant.
 
 77
-00:05:36,533 --> 00:05:41,845
+00:05:36,800 --> 00:05:42,112
 Multiply both sides on the left by the
 inverse. X equals A inverse times B.
 
 78
-00:05:42,966 --> 00:05:48,338
+00:05:43,233 --> 00:05:48,605
 Row one: twenty eight minus twenty six is
 two. Row two: negative thirty five plus
 
 79
-00:05:48,338 --> 00:05:49,665
+00:05:48,605 --> 00:05:49,932
 thirty nine is four.
 
 80
-00:05:50,799 --> 00:05:53,338
+00:05:51,066 --> 00:05:53,605
 Divide by two. x is one and y is two.
 
 81
-00:05:54,466 --> 00:05:57,431
+00:05:54,733 --> 00:05:57,698
 The solution is x equals one, y equals
 two.
 
 82
-00:05:58,566 --> 00:06:03,662
+00:05:58,833 --> 00:06:03,929
 Watch out. If the determinant is zero,
 there is no inverse. The solution is A
 
 83
-00:06:03,662 --> 00:06:08,891
+00:06:03,929 --> 00:06:09,158
 inverse times B, in that order. And always
 check by substituting back into both
 
 84
-00:06:08,891 --> 00:06:09,553
+00:06:09,158 --> 00:06:09,820
 equations.
 
 85
-00:06:10,699 --> 00:06:15,824
+00:06:10,966 --> 00:06:16,091
 Your turn. Find the inverse of the matrix
 two, one, one, one. Pause the video and
 
 86
-00:06:15,824 --> 00:06:16,267
+00:06:16,091 --> 00:06:16,534
 try it.
 
 87
-00:06:20,799 --> 00:06:26,056
+00:06:21,066 --> 00:06:26,323
 The determinant is one. Swap the two and
 the one on the diagonal, and negate the
 
 88
-00:06:26,056 --> 00:06:29,013
+00:06:26,323 --> 00:06:29,280
 others: one, negative one, negative one,
 two.
 
 89
-00:06:30,133 --> 00:06:33,738
+00:06:30,400 --> 00:06:34,197
 In this lesson, we'll compute determinants
 and see what they tell us.
 
 90
-00:06:34,866 --> 00:06:38,237
+00:06:35,333 --> 00:06:38,704
 The determinant of a, b; c, d is a d minus
 b c.
 
 91
-00:06:38,687 --> 00:06:43,060
+00:06:39,154 --> 00:06:43,591
 The determinant of three, five; one, two
 is six minus five, which is one.
 
 92
-00:06:44,200 --> 00:06:49,072
+00:06:44,733 --> 00:06:49,606
 For a three by three matrix, expand along
 the top row: each entry times the
 
 93
-00:06:49,072 --> 00:06:52,776
+00:06:49,606 --> 00:06:53,309
 determinant of what's left, with signs
 plus, minus, plus.
 
 94
-00:06:53,226 --> 00:06:55,594
+00:06:53,759 --> 00:06:56,298
 These smaller determinants are called
 minors.
 
 95
-00:06:56,733 --> 00:07:01,533
+00:06:57,433 --> 00:07:02,233
 Find the determinant of one, two, three;
 zero, four, five; one, zero, six.
 
 96
-00:07:01,983 --> 00:07:07,195
+00:07:02,683 --> 00:07:07,896
 One times twenty four, minus two times
 negative five, plus three times negative
 
 97
-00:07:07,195 --> 00:07:11,220
+00:07:07,896 --> 00:07:11,921
 four: twenty four plus ten minus twelve,
 which is twenty two.
 
 98
-00:07:12,366 --> 00:07:18,142
-The determinant measures area. A triangle
-with vertices zero, zero; four, one; and
+00:07:13,067 --> 00:07:14,752
+The determinant measures area.
 
 99
-00:07:18,142 --> 00:07:23,989
-one, three has area one half the absolute
-value of four times three minus one times
+00:07:15,202 --> 00:07:21,235
+A triangle with vertices zero, zero; four,
+one; and one, three has area one half the
 
 100
-00:07:23,989 --> 00:07:24,270
-one.
+00:07:21,235 --> 00:07:25,186
+absolute value of four times three minus
+one times one.
 
 101
-00:07:24,720 --> 00:07:25,894
+00:07:25,636 --> 00:07:26,873
 That's eleven halves.
 
 102
-00:07:27,033 --> 00:07:32,484
+00:07:28,000 --> 00:07:33,451
 Cramer's rule solves a system with
 determinants. For two x plus y equals five
 
 103
-00:07:32,484 --> 00:07:35,033
+00:07:33,451 --> 00:07:36,000
 and three x plus two y equals eight:
 
 104
-00:07:35,483 --> 00:07:40,445
+00:07:36,450 --> 00:07:40,887
 x equals the determinant of five, one;
-eight, two over one, which is two. y
+eight, two over one, which is two.
 
 105
-00:07:40,445 --> 00:07:45,275
-equals the determinant of two, five;
+00:07:41,337 --> 00:07:45,903
+y equals the determinant of two, five;
 three, eight over one, which is one.
 
 106
-00:07:46,400 --> 00:07:50,261
+00:07:47,033 --> 00:07:50,937
 Your turn. Find the determinant of six,
 negative two; three, one.
 
 107
-00:07:50,711 --> 00:07:52,162
+00:07:51,387 --> 00:07:52,923
 Pause the video and try it.
 
 108
-00:07:52,612 --> 00:07:54,340
+00:07:53,373 --> 00:07:55,101
 Six plus six equals twelve.
 
 109
-00:07:55,466 --> 00:07:59,687
+00:07:56,233 --> 00:08:00,454
 Let's evaluate a three by three
 determinant, then solve a system with
 
 110
-00:07:59,687 --> 00:08:00,543
+00:08:00,454 --> 00:08:01,310
 Cramer's rule.
 
 111
-00:08:01,966 --> 00:08:08,078
+00:08:02,733 --> 00:08:08,845
 Evaluate the determinant with rows one two
 three, zero four five, and one zero six.
 
 112
-00:08:08,078 --> 00:08:13,970
+00:08:08,845 --> 00:08:14,737
 Then solve two x plus three y equals eight
 and x minus y equals negative one, by
 
 113
-00:08:13,970 --> 00:08:15,001
+00:08:14,737 --> 00:08:15,768
 Cramer's rule.
 
 114
-00:08:16,133 --> 00:08:21,664
+00:08:16,900 --> 00:08:22,431
 Expand along the first row. Each entry
 multiplies the two by two determinant left
 
 115
-00:08:21,664 --> 00:08:26,991
+00:08:22,431 --> 00:08:27,758
 when you cross out its row and column. The
 signs alternate: plus, minus, plus.
 
 116
-00:08:28,133 --> 00:08:32,442
+00:08:28,900 --> 00:08:33,209
 The small determinants are twenty four,
 negative five and negative four.
 
 117
-00:08:33,566 --> 00:08:36,531
+00:08:34,333 --> 00:08:37,298
 Twenty four plus ten minus twelve is
 twenty two.
 
 118
-00:08:37,666 --> 00:08:42,823
+00:08:38,433 --> 00:08:43,590
 For Cramer's rule, first find D, the
 determinant of the coefficients: negative
 
 119
-00:08:42,823 --> 00:08:45,005
+00:08:43,590 --> 00:08:45,772
 two minus three is negative five.
 
 120
-00:08:46,133 --> 00:08:52,149
+00:08:46,900 --> 00:08:52,916
 For D x, replace the x column with the
 constants: negative five. For D y, replace
 
 121
-00:08:52,149 --> 00:08:54,154
+00:08:52,916 --> 00:08:54,921
 the y column: negative ten.
 
 122
-00:08:55,299 --> 00:09:00,355
+00:08:56,066 --> 00:09:01,122
 x is D x over D, which is one. y is D y
 over D, which is two.
 
 123
-00:09:01,499 --> 00:09:06,788
+00:09:02,266 --> 00:09:07,555
 The determinant is twenty two, and the
 solution of the system is x equals one, y
 
 124
-00:09:06,788 --> 00:09:07,515
+00:09:07,555 --> 00:09:08,282
 equals two.
 
 125
-00:09:08,633 --> 00:09:14,257
+00:09:09,400 --> 00:09:15,024
 Watch out. The signs alternate plus,
 minus, plus across the first row. A two by
 
 126
-00:09:14,257 --> 00:09:19,669
+00:09:15,024 --> 00:09:20,436
 two determinant is a d minus b c. And
 Cramer's rule only works when D is not
 
 127
-00:09:19,669 --> 00:09:20,025
+00:09:20,436 --> 00:09:20,792
 zero.
 
 128
-00:09:21,166 --> 00:09:26,293
+00:09:21,933 --> 00:09:27,060
 Your turn. Evaluate the determinant four,
 three, two, five. Pause the video and try
 
 129
-00:09:26,293 --> 00:09:26,478
+00:09:27,060 --> 00:09:27,245
 it.
 
 130
-00:09:30,999 --> 00:09:34,093
+00:09:31,766 --> 00:09:34,860
 Four times five minus three times two is
 fourteen.
 
 131
-00:09:35,233 --> 00:09:40,171
+00:09:36,000 --> 00:09:40,938
 In this lesson, we'll split a complicated
 fraction into simple ones. It's a tool
 
 132
-00:09:40,171 --> 00:09:41,590
+00:09:40,938 --> 00:09:42,357
 you'll use in calculus.
 
 133
-00:09:42,733 --> 00:09:49,214
+00:09:43,500 --> 00:09:49,981
 Adding one over x minus one plus two over
 x plus two gives three x over x minus one
 
 134
-00:09:49,214 --> 00:09:50,541
+00:09:49,981 --> 00:09:51,308
 times x plus two.
 
 135
-00:09:50,991 --> 00:09:53,060
+00:09:51,758 --> 00:09:53,827
 Partial fractions runs that backward.
 
 136
-00:09:54,200 --> 00:10:01,319
+00:09:54,967 --> 00:10:02,086
 Decompose five x minus one over x minus
 one times x plus one. Write it as A over x
 
 137
-00:10:01,319 --> 00:10:04,184
+00:10:02,086 --> 00:10:04,951
 minus one plus B over x plus one.
 
 138
-00:10:04,634 --> 00:10:10,695
+00:10:05,401 --> 00:10:11,462
 Clear denominators: five x minus one
 equals A times x plus one plus B times x
 
 139
-00:10:10,695 --> 00:10:11,482
+00:10:11,462 --> 00:10:12,249
 minus one.
 
 140
-00:10:12,600 --> 00:10:18,697
+00:10:13,367 --> 00:10:19,464
 Plug in x equals one: four equals two A,
 so A equals two. Plug in x equals negative
 
 141
-00:10:18,697 --> 00:10:23,032
+00:10:19,464 --> 00:10:23,799
 one: negative six equals negative two B,
 so B equals three.
 
 142
-00:10:23,482 --> 00:10:27,364
+00:10:24,249 --> 00:10:28,131
 So it's two over x minus one plus three
 over x plus one.
 
 143
-00:10:28,500 --> 00:10:33,979
+00:10:29,267 --> 00:10:34,746
 For a repeated factor, include every
 power. x plus three over x minus one
 
 144
-00:10:33,979 --> 00:10:38,633
+00:10:34,746 --> 00:10:39,400
 squared is A over x minus one plus B over
 x minus one squared.
 
 145
-00:10:39,083 --> 00:10:41,835
+00:10:39,850 --> 00:10:42,602
 Matching gives A equals one and B equals
 four.
 
 146
-00:10:42,966 --> 00:10:49,160
+00:10:43,733 --> 00:10:49,927
 For an irreducible quadratic factor, use a
 linear top. One over x times x squared
 
 147
-00:10:49,160 --> 00:10:53,825
+00:10:49,927 --> 00:10:54,592
 plus one is A over x plus B x plus C over
 x squared plus one.
 
 148
-00:10:54,275 --> 00:10:59,075
+00:10:55,042 --> 00:10:59,842
 Solving gives A equals one, B equals
 negative one, and C equals zero.
 
 149
-00:11:00,200 --> 00:11:03,890
+00:11:00,967 --> 00:11:04,657
 Your turn. Decompose one over x times x
 minus one.
 
 150
-00:11:04,340 --> 00:11:05,791
+00:11:05,107 --> 00:11:06,558
 Pause the video and try it.
 
 151
-00:11:06,241 --> 00:11:09,676
+00:11:07,008 --> 00:11:10,443
 Negative one over x plus one over x minus
 one.
 
 152
-00:11:10,800 --> 00:11:14,875
+00:11:11,566 --> 00:11:15,641
 Here's a worked example of splitting one
 fraction into two simpler ones.
 
 153
-00:11:16,300 --> 00:11:22,725
+00:11:17,066 --> 00:11:23,491
 Find the partial fraction decomposition of
 five x minus one, over x plus one times x
 
 154
-00:11:22,725 --> 00:11:23,489
+00:11:23,491 --> 00:11:24,255
 minus two.
 
 155
-00:11:24,633 --> 00:11:30,068
+00:11:25,399 --> 00:11:30,834
 Each linear factor in the denominator gets
 its own fraction with an unknown constant
 
 156
-00:11:30,068 --> 00:11:30,521
+00:11:30,834 --> 00:11:31,287
 on top.
 
 157
-00:11:31,667 --> 00:11:35,741
+00:11:32,433 --> 00:11:36,507
 Multiply both sides by the full
 denominator to clear the fractions.
 
 158
-00:11:36,867 --> 00:11:42,342
+00:11:37,633 --> 00:11:43,108
 Now choose convenient x values. At x
 equals two, the A term disappears: nine
 
 159
-00:11:42,342 --> 00:11:44,504
+00:11:43,108 --> 00:11:45,270
 equals three B, so B is three.
 
 160
-00:11:45,633 --> 00:11:51,215
+00:11:46,399 --> 00:11:51,981
 At x equals negative one, the B term
 disappears: negative six equals negative
 
 161
-00:11:51,215 --> 00:11:52,737
+00:11:51,981 --> 00:11:53,503
 three A, so A is two.
 
 162
-00:11:53,867 --> 00:11:59,072
+00:11:54,633 --> 00:11:59,838
 So the decomposition is two over x plus
 one, plus three over x minus two.
 
 163
-00:12:00,200 --> 00:12:05,676
+00:12:00,966 --> 00:12:06,442
 Check by adding them back: two x minus
 four plus three x plus three is five x
 
 164
-00:12:05,676 --> 00:12:06,387
+00:12:06,442 --> 00:12:07,153
 minus one.
 
 165
-00:12:07,533 --> 00:12:12,440
+00:12:08,299 --> 00:12:13,206
 The decomposition is two over x plus one,
 plus three over x minus two.
 
 166
-00:12:13,567 --> 00:12:18,409
+00:12:14,333 --> 00:12:19,175
 Watch out. Factor the denominator
 completely first. Plug in the zeros of the
 
 167
-00:12:18,409 --> 00:12:23,060
+00:12:19,175 --> 00:12:23,826
 factors to find each constant quickly. And
 recombine at the end to check.
 
 168
-00:12:24,200 --> 00:12:29,512
+00:12:24,966 --> 00:12:30,278
 Your turn. Decompose one over x times x
 plus one. Pause the video and try it.
 
 169
-00:12:34,033 --> 00:12:40,452
+00:12:34,799 --> 00:12:41,218
 One equals A times x plus one, plus B x.
 At zero, A is one. At negative one, B is
 
 170
-00:12:40,452 --> 00:12:45,127
+00:12:41,218 --> 00:12:45,893
 negative one. So it's one over x minus one
 over x plus one.
 
 171
-00:12:46,266 --> 00:12:50,341
+00:12:47,033 --> 00:12:51,108
 Let's finish Unit Eight with a three
 variable system from a coffee shop.
 
 172
-00:12:51,766 --> 00:12:55,940
+00:12:52,533 --> 00:12:56,707
 A café sells small coffees for two
 dollars, medium for three and large for
 
 173
-00:12:55,940 --> 00:13:00,340
+00:12:56,707 --> 00:13:01,107
 four. One morning it sells one hundred
 cups for two hundred ninety dollars. It
 
 174
-00:13:00,340 --> 00:13:04,853
+00:13:01,107 --> 00:13:05,620
 sells as many mediums as smalls and larges
 combined. Write a system and a matrix
 
 175
-00:13:04,853 --> 00:13:09,309
+00:13:05,620 --> 00:13:10,076
 equation. Decide whether it has exactly
 one solution. And find how many of each
 
 176
-00:13:09,309 --> 00:13:10,155
+00:13:10,076 --> 00:13:10,922
 size were sold.
 
 177
-00:13:11,299 --> 00:13:17,145
+00:13:12,066 --> 00:13:17,912
 Each fact gives an equation. The cups add
 to one hundred. The money adds to two
 
 178
-00:13:17,145 --> 00:13:22,620
+00:13:17,912 --> 00:13:23,387
 ninety. And m equals s plus l, which
 rearranges to s minus m plus l equals
 
 179
-00:13:22,620 --> 00:13:22,990
+00:13:23,387 --> 00:13:23,757
 zero.
 
 180
-00:13:24,133 --> 00:13:28,847
+00:13:24,900 --> 00:13:29,614
 As a matrix equation, the coefficients
 form A and the constants form B.
 
 181
-00:13:29,966 --> 00:13:35,116
+00:13:30,733 --> 00:13:35,883
 Expand the determinant along the first
 row: seven plus two minus five is four.
 
 182
-00:13:35,116 --> 00:13:38,286
+00:13:35,883 --> 00:13:39,053
 It's not zero, so there is exactly one
 solution.
 
 183
-00:13:39,433 --> 00:13:44,055
+00:13:40,200 --> 00:13:44,822
 Use Cramer's rule for m. Replace the
 middle column with the constants. The
 
 184
-00:13:44,055 --> 00:13:46,366
+00:13:44,822 --> 00:13:47,133
 determinant works out to two hundred.
 
 185
-00:13:47,499 --> 00:13:50,358
+00:13:48,266 --> 00:13:51,125
 So m is two hundred over four: fifty
 mediums.
 
 186
-00:13:51,499 --> 00:13:56,577
+00:13:52,266 --> 00:13:57,344
 Substitute back. s plus l is fifty, and
 two s plus four l is one forty.
 
 187
-00:13:57,699 --> 00:14:03,928
+00:13:58,466 --> 00:14:04,695
 Divide the second by two: s plus two l is
 seventy. Subtract s plus l equals fifty,
 
 188
-00:14:03,928 --> 00:14:06,510
+00:14:04,695 --> 00:14:07,277
 and l is twenty. Then s is thirty.
 
 189
-00:14:07,633 --> 00:14:11,857
+00:14:08,400 --> 00:14:12,624
 The café sold thirty small, fifty medium
 and twenty large coffees.
 
 190
-00:14:12,999 --> 00:14:17,835
+00:14:13,766 --> 00:14:18,602
 Watch out. Three unknowns need three
 equations. A nonzero determinant means
 
 191
-00:14:17,835 --> 00:14:22,541
+00:14:18,602 --> 00:14:23,308
 exactly one solution. And check your
 answer against every sentence of the
 
 192
-00:14:22,541 --> 00:14:24,605
+00:14:23,308 --> 00:14:25,372
 problem, not just the equations.
 
 193
-00:14:25,733 --> 00:14:30,714
+00:14:26,500 --> 00:14:31,481
 Your turn. For the same system, set up
 Cramer's rule to find s. Pause the video
 
 194
-00:14:30,714 --> 00:14:31,407
+00:14:31,481 --> 00:14:32,174
 and try it.
 
 195
-00:14:35,933 --> 00:14:40,797
+00:14:36,700 --> 00:14:41,564
 Replace the first column with the
 constants. That determinant is one hundred
 
 196
-00:14:40,797 --> 00:14:43,549
+00:14:41,564 --> 00:14:44,316
 twenty, and one twenty over four is
 thirty.
 
 197
-00:14:44,666 --> 00:14:49,588
+00:14:45,433 --> 00:14:50,355
 That completes this unit. Next up:
 Pre-calculus, Unit 9: Conic Sections. If
 
 198
-00:14:49,588 --> 00:14:54,706
+00:14:50,355 --> 00:14:55,473
 this helped, subscribe to School STEM,
 Explained, and turn on notifications so
 
 199
-00:14:54,706 --> 00:14:55,887
+00:14:55,473 --> 00:14:56,654
 you don't miss it.
 

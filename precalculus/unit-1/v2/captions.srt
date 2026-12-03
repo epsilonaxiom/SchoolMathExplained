@@ -17,1489 +17,1515 @@ two and take the cube root. The inverse is
 the cube root of x minus two.
 
 5
-00:00:14,967 --> 00:00:18,786
+00:00:14,967 --> 00:00:18,978
 By the end of this video, you'll solve
 problems like this on your own.
 
 6
-00:00:19,933 --> 00:00:20,893
+00:00:20,100 --> 00:00:21,060
 Here's the plan.
 
 7
-00:00:21,343 --> 00:00:25,567
+00:00:21,510 --> 00:00:25,734
 We'll cover What Makes a Function,
 Reviewed, Even and Odd Functions,
 
 8
-00:00:25,567 --> 00:00:28,362
+00:00:25,734 --> 00:00:28,529
 Increasing, Decreasing and Extrema, and
 more.
 
 9
-00:00:28,812 --> 00:00:34,062
+00:00:28,979 --> 00:00:34,229
 Every topic gets a step-by-step worked
 example, and we finish with a real-world
 
 10
-00:00:34,062 --> 00:00:36,321
+00:00:34,229 --> 00:00:36,488
 problem: analyzing a drone flight.
 
 11
-00:00:36,771 --> 00:00:37,859
+00:00:36,938 --> 00:00:38,047
 Let's get started.
 
 12
-00:00:39,400 --> 00:00:44,008
+00:00:39,566 --> 00:00:44,174
 Welcome to Pre-calculus. In this first
 lesson, we'll review exactly what a
 
 13
-00:00:44,008 --> 00:00:44,755
+00:00:44,174 --> 00:00:44,921
 function is.
 
 14
-00:00:45,900 --> 00:00:49,164
+00:00:46,066 --> 00:00:49,330
 A function assigns each input exactly one
 output.
 
 15
-00:00:49,614 --> 00:00:54,862
+00:00:49,780 --> 00:00:55,028
 The pairs one to four, two to five, three
 to four form a function. But if one went
 
 16
-00:00:54,862 --> 00:00:57,102
+00:00:55,028 --> 00:00:57,268
 to both four and six, it would not.
 
 17
-00:00:58,233 --> 00:01:03,371
+00:00:58,399 --> 00:01:03,537
 On a graph, use the vertical line test. If
 any vertical line hits the graph twice, it
 
 18
-00:01:03,371 --> 00:01:04,399
+00:01:03,537 --> 00:01:04,565
 isn't a function.
 
 19
-00:01:04,849 --> 00:01:10,417
+00:01:05,015 --> 00:01:10,583
 A parabola opening up passes. A sideways
 parabola, x equals y squared, fails.
 
 20
-00:01:11,533 --> 00:01:17,686
+00:01:11,699 --> 00:01:17,852
 f of x names the output. If f of x equals
 x squared minus three x, then f of four is
 
 21
-00:01:17,686 --> 00:01:20,323
+00:01:17,852 --> 00:01:20,489
 sixteen minus twelve, which is four.
 
 22
-00:01:20,773 --> 00:01:25,852
+00:01:20,939 --> 00:01:26,018
 f of a plus one means replace x with a
 plus one everywhere: a squared minus a
 
 23
-00:01:25,852 --> 00:01:26,511
+00:01:26,018 --> 00:01:26,677
 minus two.
 
 24
-00:01:27,633 --> 00:01:32,954
+00:01:27,799 --> 00:01:33,120
 The domain is every input the function
 accepts. Watch for two problems: dividing
 
 25
-00:01:32,954 --> 00:01:35,548
+00:01:33,120 --> 00:01:35,714
 by zero, and square roots of negatives.
 
 26
-00:01:35,998 --> 00:01:41,438
+00:01:36,164 --> 00:01:41,604
 For one over x minus two, x can't be two.
 For the square root of x plus three, x
 
 27
-00:01:41,438 --> 00:01:43,614
+00:01:41,604 --> 00:01:43,780
 must be at least negative three.
 
 28
-00:01:44,733 --> 00:01:47,485
+00:01:44,899 --> 00:01:47,651
 The range is every output the function
 produces.
 
 29
-00:01:47,935 --> 00:01:53,534
+00:01:48,101 --> 00:01:53,700
 f of x equals x squared plus one has range
 y greater than or equal to one, since
 
 30
-00:01:53,534 --> 00:01:55,423
+00:01:53,700 --> 00:01:55,589
 squares are never negative.
 
 31
-00:01:56,567 --> 00:02:01,857
+00:01:56,733 --> 00:02:02,023
 Your turn. Find the domain of g of x
 equals the square root of five minus x.
 
 32
-00:02:02,307 --> 00:02:03,758
+00:02:02,473 --> 00:02:03,924
 Pause the video and try it.
 
 33
-00:02:04,208 --> 00:02:09,179
+00:02:04,374 --> 00:02:09,345
 Five minus x must be at least zero, so x
 is less than or equal to five.
 
 34
-00:02:10,300 --> 00:02:15,185
+00:02:10,466 --> 00:02:15,351
 Let's find the domain of a function that
 has both a square root and a denominator.
 
 35
-00:02:16,633 --> 00:02:22,583
+00:02:16,799 --> 00:02:22,749
 Find the domain of f of x equals the
 square root of x plus three, over x minus
 
 36
-00:02:22,583 --> 00:02:24,719
+00:02:22,749 --> 00:02:24,885
 two. Then evaluate f of six.
 
 37
-00:02:25,867 --> 00:02:30,770
+00:02:26,033 --> 00:02:30,936
 The inside of a square root can't be
 negative. So x plus three is at least
 
 38
-00:02:30,770 --> 00:02:33,355
+00:02:30,936 --> 00:02:33,521
 zero, and x is at least negative three.
 
 39
-00:02:34,500 --> 00:02:37,615
+00:02:34,666 --> 00:02:37,781
 The denominator can't be zero, so x is not
 two.
 
 40
-00:02:38,733 --> 00:02:40,632
+00:02:38,899 --> 00:02:40,798
 Both conditions must hold at once.
 
 41
-00:02:41,767 --> 00:02:47,053
+00:02:41,933 --> 00:02:47,219
 In interval notation: from negative three,
 included, up to two, then from two to
 
 42
-00:02:47,053 --> 00:02:49,233
+00:02:47,219 --> 00:02:49,399
 infinity. Two itself is left out.
 
 43
-00:02:50,367 --> 00:02:54,996
+00:02:50,533 --> 00:02:55,162
 Six is in the domain. f of six is root
 nine over four: three fourths.
 
 44
-00:02:56,133 --> 00:03:01,356
+00:02:56,299 --> 00:03:01,522
 The domain is negative three to two, union
 two to infinity, and f of six is three
 
 45
-00:03:01,356 --> 00:03:01,872
+00:03:01,522 --> 00:03:02,038
 fourths.
 
 46
-00:03:03,000 --> 00:03:08,146
+00:03:03,166 --> 00:03:08,312
 Watch out. For a square root, the inside
 must be at least zero. For a fraction, the
 
 47
-00:03:08,146 --> 00:03:12,920
+00:03:08,312 --> 00:03:13,086
 bottom can't be zero. And use a square
 bracket when the endpoint is included.
 
 48
-00:03:14,067 --> 00:03:19,409
+00:03:14,233 --> 00:03:19,575
 Your turn. Find the domain of one over the
 square root of x minus five. Pause the
 
 49
-00:03:19,409 --> 00:03:20,531
+00:03:19,575 --> 00:03:20,697
 video and try it.
 
 50
-00:03:25,067 --> 00:03:30,150
+00:03:25,233 --> 00:03:30,316
 The root is in the denominator, so the
 inside must be strictly positive. x is
 
 51
-00:03:30,150 --> 00:03:31,339
+00:03:30,316 --> 00:03:31,505
 greater than five.
 
 52
-00:03:32,466 --> 00:03:36,930
+00:03:32,633 --> 00:03:37,097
 In this lesson, we'll learn to spot
 symmetry in a function's graph and in its
 
 53
-00:03:36,930 --> 00:03:37,394
+00:03:37,097 --> 00:03:37,561
 formula.
 
 54
-00:03:38,533 --> 00:03:43,247
+00:03:38,700 --> 00:03:43,414
 A function is even if f of negative x
 equals f of x for every x.
 
 55
-00:03:43,697 --> 00:03:48,668
+00:03:43,864 --> 00:03:48,835
 Its graph is a mirror image across the y
 axis, like y equals x squared.
 
 56
-00:03:49,799 --> 00:03:54,343
+00:03:49,966 --> 00:03:54,510
 A function is odd if f of negative x
 equals negative f of x.
 
 57
-00:03:54,793 --> 00:04:00,233
+00:03:54,960 --> 00:04:00,400
 Its graph looks the same after a half turn
 about the origin, like y equals x cubed.
 
 58
-00:04:01,366 --> 00:04:07,382
+00:04:01,533 --> 00:04:07,549
 To test, plug in negative x and simplify.
 Take f of x equals x to the fourth minus
 
 59
-00:04:07,382 --> 00:04:08,555
+00:04:07,549 --> 00:04:08,722
 three x squared.
 
 60
-00:04:09,005 --> 00:04:14,752
+00:04:09,172 --> 00:04:14,919
 f of negative x is x to the fourth minus
 three x squared, the same thing, so f is
 
 61
-00:04:14,752 --> 00:04:15,107
+00:04:14,919 --> 00:04:15,274
 even.
 
 62
-00:04:16,233 --> 00:04:19,326
+00:04:16,400 --> 00:04:19,493
 Now g of x equals x cubed plus x squared.
 
 63
-00:04:19,776 --> 00:04:25,879
+00:04:19,943 --> 00:04:26,046
 g of negative x is negative x cubed plus x
 squared. That's neither g of x nor
 
 64
-00:04:25,879 --> 00:04:29,525
+00:04:26,046 --> 00:04:29,692
 negative g of x, so g is neither even nor
 odd.
 
 65
-00:04:30,666 --> 00:04:35,898
+00:04:30,833 --> 00:04:36,065
 Symmetry saves work. Graph half of an even
 or odd function, then reflect to get the
 
 66
-00:04:35,898 --> 00:04:36,213
+00:04:36,065 --> 00:04:36,380
 rest.
 
 67
-00:04:36,663 --> 00:04:41,740
+00:04:36,830 --> 00:04:41,907
 And sine is odd while cosine is even,
 facts you'll use all through trigonometry.
 
 68
-00:04:42,866 --> 00:04:48,349
+00:04:43,033 --> 00:04:48,516
 Your turn. Is h of x equals x to the fifth
 minus two x even, odd, or neither?
 
 69
-00:04:48,799 --> 00:04:50,249
+00:04:48,966 --> 00:04:50,416
 Pause the video and try it.
 
 70
-00:04:50,699 --> 00:04:56,981
+00:04:50,866 --> 00:04:57,148
 h of negative x equals negative x to the
 fifth plus two x, which is negative h of
 
 71
-00:04:56,981 --> 00:04:58,145
+00:04:57,148 --> 00:04:58,312
 x. So h is odd.
 
 72
-00:04:59,266 --> 00:05:02,850
+00:04:59,433 --> 00:05:03,017
 Here's a worked example of testing three
 functions for symmetry.
 
 73
-00:05:04,366 --> 00:05:10,164
+00:05:04,533 --> 00:05:10,331
 Decide whether each function is even, odd
 or neither: f of x equals x cubed minus
 
 74
-00:05:10,164 --> 00:05:15,747
+00:05:10,331 --> 00:05:15,914
 four x, g of x equals x to the fourth
 minus two x squared plus one, and h of x
 
 75
-00:05:15,747 --> 00:05:17,465
+00:05:15,914 --> 00:05:17,632
 equals x squared plus x.
 
 76
-00:05:18,599 --> 00:05:23,889
+00:05:18,766 --> 00:05:24,056
 The test is always the same: replace x
 with negative x. If you get the original
 
 77
-00:05:23,889 --> 00:05:27,303
+00:05:24,056 --> 00:05:27,470
 back, it's even. If you get its opposite,
 it's odd.
 
 78
-00:05:28,433 --> 00:05:34,229
+00:05:28,600 --> 00:05:34,396
 For f: negative x cubed is negative x
 cubed, and minus four times negative x is
 
 79
-00:05:34,229 --> 00:05:35,110
+00:05:34,396 --> 00:05:35,277
 plus four x.
 
 80
-00:05:36,233 --> 00:05:39,966
+00:05:36,400 --> 00:05:40,133
 Every sign flipped, so that's negative f
 of x. f is odd.
 
 81
-00:05:41,099 --> 00:05:46,774
+00:05:41,266 --> 00:05:46,941
 For g, even powers erase the negative
 sign. We get g of x back, so g is even.
 
 82
-00:05:47,899 --> 00:05:51,953
+00:05:48,066 --> 00:05:52,120
 For h, we get x squared minus x. Only one
 sign changed.
 
 83
-00:05:53,099 --> 00:05:57,622
+00:05:53,266 --> 00:05:57,789
 That's not h of x, and it's not negative h
 of x. So h is neither.
 
 84
-00:05:58,766 --> 00:06:01,326
+00:05:58,933 --> 00:06:01,493
 f is odd, g is even, and h is neither.
 
 85
-00:06:02,466 --> 00:06:07,812
+00:06:02,633 --> 00:06:07,979
 Watch out. Even functions are symmetric
 about the y axis, and odd functions about
 
 86
-00:06:07,812 --> 00:06:12,961
+00:06:07,979 --> 00:06:13,128
 the origin. For polynomials, a constant
 term counts as an even power. And many
 
 87
-00:06:12,961 --> 00:06:14,413
+00:06:13,128 --> 00:06:14,580
 functions are neither.
 
 88
-00:06:15,533 --> 00:06:20,659
+00:06:15,700 --> 00:06:20,826
 Your turn. Is the absolute value of x,
 plus three, even, odd or neither? Pause
 
 89
-00:06:20,659 --> 00:06:22,039
+00:06:20,826 --> 00:06:22,206
 the video and try it.
 
 90
-00:06:26,566 --> 00:06:31,943
+00:06:26,733 --> 00:06:32,110
 The absolute value of negative x equals
 the absolute value of x. So we get the
 
 91
-00:06:31,943 --> 00:06:34,011
+00:06:32,110 --> 00:06:34,178
 same function back. It's even.
 
 92
-00:06:35,133 --> 00:06:39,570
+00:06:35,300 --> 00:06:39,737
 In this lesson, we'll describe where a
 graph rises, falls, and turns around.
 
 93
-00:06:40,700 --> 00:06:45,850
+00:06:40,867 --> 00:06:46,017
 A function is increasing on an interval if
 its graph rises from left to right there,
 
 94
-00:06:45,850 --> 00:06:47,505
+00:06:46,017 --> 00:06:47,672
 and decreasing if it falls.
 
 95
-00:06:47,955 --> 00:06:50,750
+00:06:48,122 --> 00:06:50,917
 We always describe intervals using x
 values.
 
 96
-00:06:51,900 --> 00:06:57,963
+00:06:52,067 --> 00:06:58,130
 This cubic rises until x equals negative
 one, falls until x equals one, then rises
 
 97
-00:06:57,963 --> 00:06:58,406
+00:06:58,130 --> 00:06:58,573
 again.
 
 98
-00:06:58,856 --> 00:07:04,259
+00:06:59,023 --> 00:07:04,426
 So it's increasing on negative infinity to
 negative one and on one to infinity, and
 
 99
-00:07:04,259 --> 00:07:06,472
+00:07:04,426 --> 00:07:06,639
 decreasing on negative one to one.
 
 100
-00:07:07,600 --> 00:07:12,635
+00:07:07,767 --> 00:07:12,802
 The turning points are relative extrema.
 At x equals negative one, there's a
 
 101
-00:07:12,635 --> 00:07:14,490
+00:07:12,802 --> 00:07:14,657
 relative maximum, a hilltop.
 
 102
-00:07:14,940 --> 00:07:18,098
+00:07:15,107 --> 00:07:18,265
 At x equals one, there's a relative
 minimum, a valley.
 
 103
-00:07:19,233 --> 00:07:23,798
+00:07:19,400 --> 00:07:23,965
 An absolute maximum is the highest point
 on the whole graph, or on a given
 
 104
-00:07:23,798 --> 00:07:24,353
+00:07:23,965 --> 00:07:24,520
 interval.
 
 105
-00:07:24,803 --> 00:07:29,655
+00:07:24,970 --> 00:07:29,822
 On the interval from negative two to
 three, this cubic's absolute max is at the
 
 106
-00:07:29,655 --> 00:07:32,910
+00:07:29,822 --> 00:07:33,077
 right end, x equals three, where it
 reaches eighteen.
 
 107
-00:07:34,033 --> 00:07:39,965
+00:07:34,200 --> 00:07:40,132
 A ball's height is h of t equals negative
 sixteen t squared plus thirty two t plus
 
 108
-00:07:39,965 --> 00:07:40,326
+00:07:40,132 --> 00:07:40,493
 five.
 
 109
-00:07:40,776 --> 00:07:46,004
+00:07:40,943 --> 00:07:46,171
 It increases until t equals one second,
 reaches a maximum height of twenty one
 
 110
-00:07:46,004 --> 00:07:47,411
+00:07:46,171 --> 00:07:47,578
 feet, then decreases.
 
 111
-00:07:48,533 --> 00:07:53,098
+00:07:48,700 --> 00:07:53,265
 Your turn. Where is f of x equals x
 squared minus four x increasing?
 
 112
-00:07:53,548 --> 00:07:54,999
+00:07:53,715 --> 00:07:55,166
 Pause the video and try it.
 
 113
-00:07:55,449 --> 00:08:00,164
+00:07:55,616 --> 00:08:00,331
 The vertex is at x equals two, so f
 increases on two to infinity.
 
 114
-00:08:01,300 --> 00:08:05,801
+00:08:01,466 --> 00:08:05,967
 Let's describe where a function rises and
 falls, and find its turning points.
 
 115
-00:08:07,233 --> 00:08:13,339
+00:08:07,399 --> 00:08:13,505
 Use a table and graph to find where f of x
 equals x cubed minus three x is increasing
 
 116
-00:08:13,339 --> 00:08:16,428
+00:08:13,505 --> 00:08:16,594
 and decreasing, and find its local
 extrema.
 
 117
-00:08:17,567 --> 00:08:22,960
+00:08:17,733 --> 00:08:23,126
 Make a table. At negative two, negative
 one, zero, one and two, the outputs are
 
 118
-00:08:22,960 --> 00:08:26,100
+00:08:23,126 --> 00:08:26,266
 negative two, two, zero, negative two and
 two.
 
 119
-00:08:27,233 --> 00:08:32,460
+00:08:27,399 --> 00:08:32,626
 The outputs rise from negative two up to
 two, then start to fall. So there's a peak
 
 120
-00:08:32,460 --> 00:08:33,783
+00:08:32,626 --> 00:08:33,949
 at negative one, two.
 
 121
-00:08:34,900 --> 00:08:40,305
+00:08:35,066 --> 00:08:40,471
 They fall to negative two at x equals one,
 then rise again. So there's a valley at
 
 122
-00:08:40,305 --> 00:08:41,492
+00:08:40,471 --> 00:08:41,658
 one, negative two.
 
 123
-00:08:42,633 --> 00:08:47,875
+00:08:42,799 --> 00:08:48,041
 The function is increasing to the left of
 negative one and to the right of one.
 
 124
-00:08:47,875 --> 00:08:49,865
+00:08:48,041 --> 00:08:50,031
 Intervals always use x values.
 
 125
-00:08:51,000 --> 00:08:53,496
+00:08:51,166 --> 00:08:53,662
 It's decreasing between negative one and
 one.
 
 126
-00:08:54,633 --> 00:09:00,065
+00:08:54,799 --> 00:09:00,231
 The local maximum value is two, at x
 equals negative one. The local minimum
 
 127
-00:09:00,065 --> 00:09:02,889
+00:09:00,231 --> 00:09:03,055
 value is negative two, at x equals one.
 
 128
-00:09:04,033 --> 00:09:09,615
+00:09:04,199 --> 00:09:09,781
 f increases up to negative one, decreases
 from negative one to one, then increases
 
 129
-00:09:09,615 --> 00:09:14,380
+00:09:09,781 --> 00:09:14,546
 again. The local maximum is two and the
 local minimum is negative two.
 
 130
-00:09:15,500 --> 00:09:20,436
+00:09:15,666 --> 00:09:20,602
 Watch out. Increasing and decreasing
 intervals are written with x values. The
 
 131
-00:09:20,436 --> 00:09:25,821
+00:09:20,602 --> 00:09:25,987
 maximum or minimum is the y value, and it
 occurs at the x value. And a local maximum
 
 132
-00:09:25,821 --> 00:09:28,641
+00:09:25,987 --> 00:09:28,807
 isn't necessarily the highest point
 overall.
 
 133
-00:09:29,767 --> 00:09:34,926
+00:09:29,933 --> 00:09:35,092
 Your turn. Where is f of x equals negative
 x minus two squared, plus five,
 
 134
-00:09:34,926 --> 00:09:39,388
+00:09:35,092 --> 00:09:39,554
 increasing? And what is its maximum? Pause
 the video and try it.
 
 135
-00:09:43,933 --> 00:09:49,445
+00:09:44,099 --> 00:09:49,611
 It's a parabola opening down with vertex
 two, five. It increases for x less than
 
 136
-00:09:49,445 --> 00:09:51,443
+00:09:49,611 --> 00:09:51,609
 two, and its maximum is five.
 
 137
-00:09:52,566 --> 00:09:56,811
+00:09:52,733 --> 00:09:56,978
 In this lesson, we'll measure how fast a
 function changes over an interval.
 
 138
-00:09:57,933 --> 00:10:04,785
+00:09:58,100 --> 00:10:04,952
 The average rate of change from x equals a
 to x equals b is f of b minus f of a, over
 
 139
-00:10:04,785 --> 00:10:05,591
+00:10:04,952 --> 00:10:05,758
 b minus a.
 
 140
-00:10:06,041 --> 00:10:09,412
+00:10:06,208 --> 00:10:09,579
 It's the change in output divided by the
 change in input.
 
 141
-00:10:10,533 --> 00:10:14,681
+00:10:10,700 --> 00:10:14,848
 Geometrically, it's the slope of the
 secant line, the line through the two
 
 142
-00:10:14,681 --> 00:10:15,802
+00:10:14,848 --> 00:10:15,969
 points on the graph.
 
 143
-00:10:16,252 --> 00:10:18,343
+00:10:16,419 --> 00:10:18,510
 That idea leads straight into calculus.
 
 144
-00:10:19,466 --> 00:10:24,833
+00:10:19,633 --> 00:10:25,000
 A car's distance after two hours is ninety
 miles, and after five hours, two hundred
 
 145
-00:10:24,833 --> 00:10:25,738
+00:10:25,000 --> 00:10:25,905
 seventy miles.
 
 146
-00:10:26,188 --> 00:10:30,220
+00:10:26,355 --> 00:10:30,387
 The average rate is one eighty over three,
 sixty miles per hour.
 
 147
-00:10:31,366 --> 00:10:35,825
+00:10:31,533 --> 00:10:35,992
 For f of x equals x squared, find the
 average rate from one to three.
 
 148
-00:10:36,275 --> 00:10:41,162
+00:10:36,442 --> 00:10:41,329
 Nine minus one, over three minus one,
 equals four. From three to five, it's
 
 149
-00:10:41,162 --> 00:10:45,853
+00:10:41,329 --> 00:10:46,020
 twenty five minus nine over two, which is
 eight. The curve gets steeper.
 
 150
-00:10:46,999 --> 00:10:50,370
+00:10:47,166 --> 00:10:50,537
 Always attach units: output units per
 input unit.
 
 151
-00:10:50,820 --> 00:10:54,233
+00:10:50,987 --> 00:10:54,400
 If dollars depend on months, the rate is
 in dollars per month.
 
 152
-00:10:55,366 --> 00:11:01,062
+00:10:55,533 --> 00:11:01,229
 Your turn. Find the average rate of change
 of f of x equals x cubed from zero to two.
 
 153
-00:11:01,512 --> 00:11:02,963
+00:11:01,679 --> 00:11:03,130
 Pause the video and try it.
 
 154
-00:11:03,413 --> 00:11:06,719
+00:11:03,580 --> 00:11:06,886
 Eight minus zero, over two minus zero,
 which is four.
 
 155
-00:11:07,866 --> 00:11:12,988
+00:11:08,033 --> 00:11:13,155
 Here's a worked example of average rate of
 change, first for a formula and then for a
 
 156
-00:11:12,988 --> 00:11:13,711
+00:11:13,155 --> 00:11:13,878
 thrown ball.
 
 157
-00:11:15,133 --> 00:11:20,194
+00:11:15,300 --> 00:11:20,361
 Find the average rate of change of f of x
 equals x squared plus two x on the
 
 158
-00:11:20,194 --> 00:11:25,722
+00:11:20,361 --> 00:11:25,889
 interval from one to four. Then, a ball's
 height is negative sixteen t squared plus
 
 159
-00:11:25,722 --> 00:11:30,717
+00:11:25,889 --> 00:11:30,884
 sixty four t feet. Find its average
 velocity from t equals zero to t equals
 
 160
-00:11:30,717 --> 00:11:30,983
+00:11:30,884 --> 00:11:31,150
 two.
 
 161
-00:11:32,133 --> 00:11:37,274
+00:11:32,300 --> 00:11:37,441
 Average rate of change is just slope: the
 change in output over the change in input.
 
 162
-00:11:38,399 --> 00:11:41,258
+00:11:38,566 --> 00:11:41,425
 f of four is twenty four, and f of one is
 three.
 
 163
-00:11:42,399 --> 00:11:44,234
+00:11:42,566 --> 00:11:44,401
 Twenty one over three is seven.
 
 164
-00:11:45,366 --> 00:11:50,892
+00:11:45,533 --> 00:11:51,059
 For the ball, s of two is negative sixty
 four plus one twenty eight, which is sixty
 
 165
-00:11:50,892 --> 00:11:53,089
+00:11:51,059 --> 00:11:53,256
 four feet. And s of zero is zero.
 
 166
-00:11:54,233 --> 00:11:57,390
+00:11:54,400 --> 00:11:57,557
 Sixty four over two is thirty two feet per
 second.
 
 167
-00:11:58,533 --> 00:12:02,373
+00:11:58,700 --> 00:12:02,540
 The units are output units over input
 units: feet per second.
 
 168
-00:12:03,499 --> 00:12:08,551
+00:12:03,666 --> 00:12:08,718
 The average rate of change is seven, and
 the ball's average velocity is thirty two
 
 169
-00:12:08,551 --> 00:12:09,537
+00:12:08,718 --> 00:12:09,704
 feet per second.
 
 170
-00:12:10,666 --> 00:12:15,794
+00:12:10,833 --> 00:12:15,961
 Watch out. Keep the same order on top and
 bottom. This is the slope of the secant
 
 171
-00:12:15,794 --> 00:12:20,351
+00:12:15,961 --> 00:12:20,518
 line through the two points. And in a word
 problem, always attach units.
 
 172
-00:12:21,499 --> 00:12:26,732
+00:12:21,666 --> 00:12:26,899
 Your turn. Find the average rate of change
 of x cubed on the interval from zero to
 
 173
-00:12:26,732 --> 00:12:28,774
+00:12:26,899 --> 00:12:28,941
 two. Pause the video and try it.
 
 174
-00:12:33,299 --> 00:12:37,651
+00:12:33,466 --> 00:12:37,818
 f of two is eight and f of zero is zero.
 Eight over two is four.
 
 175
-00:12:38,800 --> 00:12:43,416
+00:12:38,966 --> 00:12:43,582
 In this lesson, we'll apply several
 transformations to one graph, in the right
 
 176
-00:12:43,416 --> 00:12:43,771
+00:12:43,582 --> 00:12:43,937
 order.
 
 177
-00:12:44,900 --> 00:12:49,551
+00:12:45,066 --> 00:12:49,717
 Start from y equals a times f of b times x
 minus h, plus k.
 
 178
-00:12:50,001 --> 00:12:54,959
+00:12:50,167 --> 00:12:55,125
 a stretches and reflects vertically, b
 stretches and reflects horizontally, h
 
 179
-00:12:54,959 --> 00:12:56,891
+00:12:55,125 --> 00:12:57,057
 shifts right, and k shifts up.
 
 180
-00:12:58,033 --> 00:13:02,755
+00:12:58,199 --> 00:13:02,921
 For a reliable order: horizontal shift,
 then stretches and reflections, then
 
 181
-00:13:02,755 --> 00:13:03,687
+00:13:02,921 --> 00:13:03,853
 vertical shift.
 
 182
-00:13:04,137 --> 00:13:07,849
+00:13:04,303 --> 00:13:08,015
 Think of following x through the formula,
 then following the output.
 
 183
-00:13:08,967 --> 00:13:14,236
+00:13:09,133 --> 00:13:14,402
 Graph y equals negative two times the
 square root of x minus one, plus three.
 
 184
-00:13:14,686 --> 00:13:19,964
+00:13:14,852 --> 00:13:20,130
 Start at the square root curve. Move right
 one, stretch by two, flip it upside down,
 
 185
-00:13:19,964 --> 00:13:23,859
+00:13:20,130 --> 00:13:24,025
 then lift it up three. It starts at one,
 three and heads down.
 
 186
-00:13:25,000 --> 00:13:30,367
+00:13:25,166 --> 00:13:30,533
 Replacing x with negative x reflects
 across the y axis. Negating the whole
 
 187
-00:13:30,367 --> 00:13:32,979
+00:13:30,533 --> 00:13:33,145
 function reflects across the x axis.
 
 188
-00:13:33,429 --> 00:13:36,223
+00:13:33,595 --> 00:13:36,389
 The square root of negative x opens to the
 left.
 
 189
-00:13:37,367 --> 00:13:43,224
+00:13:37,533 --> 00:13:43,390
 A parabola has vertex at negative two,
 five, opens down, and is twice as narrow
 
 190
-00:13:43,224 --> 00:13:44,855
+00:13:43,390 --> 00:13:45,021
 as y equals x squared.
 
 191
-00:13:45,305 --> 00:13:50,574
+00:13:45,471 --> 00:13:50,740
 Its equation is y equals negative two
 times x plus two squared, plus five.
 
 192
-00:13:51,700 --> 00:13:57,278
+00:13:51,866 --> 00:13:57,444
 Your turn. Describe y equals one half
 times the absolute value of x plus four,
 
 193
-00:13:57,278 --> 00:13:57,993
+00:13:57,444 --> 00:13:58,159
 minus one.
 
 194
-00:13:58,443 --> 00:13:59,894
+00:13:58,609 --> 00:14:00,060
 Pause the video and try it.
 
 195
-00:14:00,344 --> 00:14:05,603
+00:14:00,510 --> 00:14:05,769
 Shift left four, compress vertically by
 one half, then shift down one. The vertex
 
 196
-00:14:05,603 --> 00:14:07,811
+00:14:05,769 --> 00:14:07,977
 is at negative four, negative one.
 
 197
-00:14:08,933 --> 00:14:13,155
+00:14:09,100 --> 00:14:13,322
 Let's unpack a function with four
 transformations and track points through
 
 198
-00:14:13,155 --> 00:14:13,669
+00:14:13,322 --> 00:14:13,836
 each one.
 
 199
-00:14:15,100 --> 00:14:20,442
+00:14:15,267 --> 00:14:20,609
 Describe how y equals root x is
 transformed to get g of x equals negative
 
 200
-00:14:20,442 --> 00:14:26,662
+00:14:20,609 --> 00:14:26,829
 two times the square root of x plus three,
 plus four. Then find the domain and range.
 
 201
-00:14:27,800 --> 00:14:31,128
+00:14:27,967 --> 00:14:31,295
 Start inside. x plus three shifts the
 graph left three.
 
 202
-00:14:32,266 --> 00:14:35,658
+00:14:32,433 --> 00:14:35,825
 The two outside stretches it vertically by
 a factor of two.
 
 203
-00:14:36,800 --> 00:14:40,021
+00:14:36,967 --> 00:14:40,188
 The negative sign outside flips it over
 the x axis.
 
 204
-00:14:41,166 --> 00:14:42,894
+00:14:41,333 --> 00:14:43,061
 And plus four shifts it up four.
 
 205
-00:14:44,033 --> 00:14:49,488
+00:14:44,200 --> 00:14:49,655
 Track some points. For x, subtract three.
 For y, multiply by negative two, then add
 
 206
-00:14:49,488 --> 00:14:54,549
+00:14:49,655 --> 00:14:54,716
 four. The start point goes to negative
 three, four. One, one goes to negative
 
 207
-00:14:54,549 --> 00:14:57,046
+00:14:54,716 --> 00:14:57,213
 two, two. Four, two goes to one, zero.
 
 208
-00:14:58,166 --> 00:15:03,491
+00:14:58,333 --> 00:15:03,658
 The graph starts at negative three, four
 and heads down to the right. So the domain
 
 209
-00:15:03,491 --> 00:15:07,468
+00:15:03,658 --> 00:15:07,635
 is x at least negative three, and the
 range is y at most four.
 
 210
-00:15:08,600 --> 00:15:13,947
+00:15:08,767 --> 00:15:14,114
 The graph shifts left three, stretches by
 two, flips over the x axis and moves up
 
 211
-00:15:13,947 --> 00:15:19,096
+00:15:14,114 --> 00:15:19,263
 four. The domain is x at least negative
 three and the range is y at most four.
 
 212
-00:15:20,233 --> 00:15:24,862
+00:15:20,400 --> 00:15:25,029
 Watch out. Changes inside affect x and
 work the opposite way. For y, do the
 
 213
-00:15:24,862 --> 00:15:29,552
+00:15:25,029 --> 00:15:29,719
 stretch and flip before the vertical
 shift. And track two or three points to
 
 214
-00:15:29,552 --> 00:15:30,601
+00:15:29,719 --> 00:15:30,768
 check your graph.
 
 215
-00:15:31,733 --> 00:15:37,546
+00:15:31,900 --> 00:15:37,713
 Your turn. Describe the shifts of y equals
 x minus one squared, minus five, and give
 
 216
-00:15:37,546 --> 00:15:40,245
+00:15:37,713 --> 00:15:40,412
 the vertex. Pause the video and try it.
 
 217
-00:15:44,766 --> 00:15:50,037
+00:15:44,933 --> 00:15:50,204
 It's the parabola x squared moved right
 one and down five. The vertex is one,
 
 218
-00:15:50,037 --> 00:15:50,996
+00:15:50,204 --> 00:15:51,163
 negative five.
 
 219
-00:15:52,133 --> 00:15:55,248
+00:15:52,300 --> 00:15:55,415
 In this lesson, we'll build new functions
 from old ones.
 
 220
-00:15:56,533 --> 00:16:00,821
+00:15:56,700 --> 00:16:00,988
 Let f of x equal x squared and g of x
 equal x plus three.
 
 221
-00:16:01,271 --> 00:16:08,076
+00:16:01,438 --> 00:16:08,243
 f plus g is x squared plus x plus three. f
 times g is x cubed plus three x squared.
 
 222
-00:16:09,200 --> 00:16:15,322
+00:16:09,367 --> 00:16:15,489
 f over g is x squared over x plus three,
 and its domain excludes x equals negative
 
 223
-00:16:15,322 --> 00:16:15,770
+00:16:15,489 --> 00:16:15,937
 three.
 
 224
-00:16:16,220 --> 00:16:21,788
+00:16:16,387 --> 00:16:21,955
 The domain of a combination is where both
 work, minus any zeros of the denominator.
 
 225
-00:16:22,933 --> 00:16:28,865
+00:16:23,100 --> 00:16:29,032
 Composition feeds one function into
 another. f of g of x means: apply g first,
 
 226
-00:16:28,865 --> 00:16:29,397
+00:16:29,032 --> 00:16:29,564
 then f.
 
 227
-00:16:29,847 --> 00:16:36,370
+00:16:30,014 --> 00:16:36,537
 f of g of x equals x plus three, squared.
 And f of g of two equals f of five, which
 
 228
-00:16:36,370 --> 00:16:37,548
+00:16:36,537 --> 00:16:37,715
 is twenty five.
 
 229
-00:16:38,666 --> 00:16:42,592
+00:16:38,833 --> 00:16:42,759
 Reverse the order: g of f of x equals x
 squared plus three.
 
 230
-00:16:43,042 --> 00:16:46,583
+00:16:43,209 --> 00:16:46,750
 That's different, so composition usually
 isn't commutative.
 
 231
-00:16:47,733 --> 00:16:53,600
+00:16:47,900 --> 00:16:53,767
 We can also break a function apart. h of x
 equals the square root of two x minus one.
 
 232
-00:16:54,050 --> 00:17:01,019
+00:16:54,217 --> 00:17:01,186
 Take g of x equals two x minus one as the
 inside, and f of x equals the square root
 
 233
-00:17:01,019 --> 00:17:04,546
+00:17:01,186 --> 00:17:04,713
 of x as the outside. Then h equals f of g.
 
 234
-00:17:05,666 --> 00:17:12,061
+00:17:05,833 --> 00:17:12,228
 Your turn. With f of x equals two x minus
 one and g of x equals x squared, find g of
 
 235
-00:17:12,061 --> 00:17:12,898
+00:17:12,228 --> 00:17:13,065
 f of three.
 
 236
-00:17:13,348 --> 00:17:14,799
+00:17:13,515 --> 00:17:14,966
 Pause the video and try it.
 
 237
-00:17:15,249 --> 00:17:18,278
+00:17:15,416 --> 00:17:18,445
 f of three is five, and g of five is
 twenty five.
 
 238
-00:17:19,400 --> 00:17:23,027
+00:17:19,566 --> 00:17:23,193
 Here's a worked example of adding and
 composing two functions.
 
 239
-00:17:24,500 --> 00:17:31,914
+00:17:24,666 --> 00:17:32,080
 Let f of x equal x squared plus one, and g
 of x equal two x minus three. Find f plus
 
 240
-00:17:31,914 --> 00:17:36,063
+00:17:32,080 --> 00:17:36,229
 g, f of g of x, g of f of x, and f of g of
 two.
 
 241
-00:17:37,200 --> 00:17:41,893
+00:17:37,366 --> 00:17:42,059
 f plus g just adds the formulas: x squared
 plus two x minus two.
 
 242
-00:17:43,033 --> 00:17:48,985
+00:17:43,199 --> 00:17:49,151
 f of g means g goes inside f. Replace
 every x in f with two x minus three.
 
 243
-00:17:50,133 --> 00:17:55,956
+00:17:50,299 --> 00:17:56,122
 That's two x minus three squared, plus
 one. Expanded: four x squared minus twelve
 
 244
-00:17:55,956 --> 00:17:56,747
+00:17:56,122 --> 00:17:56,913
 x plus ten.
 
 245
-00:17:57,867 --> 00:18:03,499
+00:17:58,033 --> 00:18:03,665
 g of f means f goes inside g: two times x
 squared plus one, minus three.
 
 246
-00:18:04,633 --> 00:18:08,793
+00:18:04,799 --> 00:18:08,959
 That's two x squared minus one. Notice
 it's different from f of g.
 
 247
-00:18:09,933 --> 00:18:15,587
+00:18:10,099 --> 00:18:15,753
 For f of g of two, work from the inside
 out. g of two is one, and f of one is two.
 
 248
-00:18:16,733 --> 00:18:23,374
+00:18:16,899 --> 00:18:23,540
 f plus g is x squared plus two x minus
 two. f of g is four x squared minus twelve
 
 249
-00:18:23,374 --> 00:18:29,277
+00:18:23,540 --> 00:18:29,443
 x plus ten. g of f is two x squared minus
 one. And f of g of two is two.
 
 250
-00:18:29,400 --> 00:18:35,213
+00:18:29,566 --> 00:18:35,379
 Watch out. f of g means g goes in first.
 The two orders usually give different
 
 251
-00:18:35,213 --> 00:18:39,595
+00:18:35,379 --> 00:18:39,761
 answers. And when you're given a number,
 just work from the inside out.
 
 252
-00:18:40,733 --> 00:18:47,239
+00:18:40,899 --> 00:18:47,405
 Your turn. f of x is root x and g of x is
 x plus five. Find f of g of four. Pause
 
 253
-00:18:47,239 --> 00:18:48,925
+00:18:47,405 --> 00:18:49,091
 the video and try it.
 
 254
-00:18:53,467 --> 00:18:56,603
+00:18:53,633 --> 00:18:56,769
 g of four is nine, and the square root of
 nine is three.
 
 255
-00:18:57,733 --> 00:19:01,488
+00:18:57,900 --> 00:19:01,655
 In this lesson, we'll find functions that
 undo other functions.
 
 256
-00:19:02,633 --> 00:19:06,900
+00:19:02,800 --> 00:19:07,067
 A function is one-to-one if different
 inputs always give different outputs.
 
 257
-00:19:07,350 --> 00:19:11,275
+00:19:07,517 --> 00:19:11,442
 Only one-to-one functions have inverses
 that are also functions.
 
 258
-00:19:12,400 --> 00:19:17,429
+00:19:12,567 --> 00:19:17,596
 Use the horizontal line test: if any
 horizontal line crosses the graph twice,
 
 259
-00:19:17,429 --> 00:19:18,736
+00:19:17,596 --> 00:19:18,903
 it's not one-to-one.
 
 260
-00:19:19,186 --> 00:19:23,196
+00:19:19,353 --> 00:19:23,363
 y equals x cubed passes, but y equals x
 squared fails.
 
 261
-00:19:24,333 --> 00:19:30,746
+00:19:24,500 --> 00:19:30,913
 To find an inverse, swap x and y, then
 solve for y. Take f of x equals two x plus
 
 262
-00:19:30,746 --> 00:19:32,013
+00:19:30,913 --> 00:19:32,180
 three over five.
 
 263
-00:19:32,463 --> 00:19:39,025
+00:19:32,630 --> 00:19:39,192
 Swap: x equals two y plus three over five.
 Then five x equals two y plus three, so f
 
 264
-00:19:39,025 --> 00:19:42,852
+00:19:39,192 --> 00:19:43,019
 inverse of x equals five x minus three,
 over two.
 
 265
-00:19:44,000 --> 00:19:47,754
+00:19:44,167 --> 00:19:47,921
 Check by composing: f of f inverse of x
 should equal x.
 
 266
-00:19:48,204 --> 00:19:53,114
+00:19:48,371 --> 00:19:53,281
 And the graph of an inverse is the
 reflection of the original across the line
 
 267
-00:19:53,114 --> 00:19:53,815
+00:19:53,281 --> 00:19:53,982
 y equals x.
 
 268
-00:19:54,933 --> 00:19:59,841
+00:19:55,100 --> 00:20:00,008
 x squared isn't one-to-one, but if we
 restrict it to x greater than or equal to
 
 269
-00:19:59,841 --> 00:20:00,586
+00:20:00,008 --> 00:20:00,753
 zero, it is.
 
 270
-00:20:01,036 --> 00:20:03,234
+00:20:01,203 --> 00:20:03,401
 Then its inverse is the square root of x.
 
 271
-00:20:04,366 --> 00:20:08,740
+00:20:04,533 --> 00:20:08,907
 Your turn. Find the inverse of f of x
 equals x cubed minus one.
 
 272
-00:20:09,190 --> 00:20:10,640
+00:20:09,357 --> 00:20:10,807
 Pause the video and try it.
 
 273
-00:20:11,090 --> 00:20:17,466
+00:20:11,257 --> 00:20:17,633
 Swap and solve: y cubed equals x plus one,
 so f inverse of x equals the cube root of
 
 274
-00:20:17,466 --> 00:20:18,301
+00:20:17,633 --> 00:20:18,468
 x plus one.
 
 275
-00:20:19,433 --> 00:20:22,569
+00:20:19,600 --> 00:20:22,736
 Let's find the inverse of a rational
 function and check it.
 
 276
-00:20:24,533 --> 00:20:30,402
+00:20:24,700 --> 00:20:30,569
 Find the inverse of f of x equals two x
 plus one, over x minus three, and verify
 
 277
-00:20:30,402 --> 00:20:31,722
+00:20:30,569 --> 00:20:31,889
 it with one value.
 
 278
-00:20:32,866 --> 00:20:35,618
+00:20:33,033 --> 00:20:35,785
 Write y for f of x, then swap x and y.
 
 279
-00:20:36,766 --> 00:20:40,372
+00:20:36,933 --> 00:20:40,539
 Multiply both sides by y minus three and
 distribute.
 
 280
-00:20:41,500 --> 00:20:45,425
+00:20:41,667 --> 00:20:45,592
 Get every term with y on one side, and
 everything else on the other.
 
 281
-00:20:46,566 --> 00:20:47,612
+00:20:46,733 --> 00:20:47,779
 Factor out y.
 
 282
-00:20:48,733 --> 00:20:51,528
+00:20:48,900 --> 00:20:51,695
 Divide by x minus two. That's the inverse.
 
 283
-00:20:52,666 --> 00:20:58,213
+00:20:52,833 --> 00:20:58,380
 Verify. f of four is nine. And the inverse
 of nine is twenty eight over seven, which
 
 284
-00:20:58,213 --> 00:20:59,600
+00:20:58,380 --> 00:20:59,767
 is four. It undoes f.
 
 285
-00:21:00,733 --> 00:21:04,082
+00:21:00,900 --> 00:21:04,249
 The inverse is three x plus one, over x
 minus two.
 
 286
-00:21:05,200 --> 00:21:11,213
+00:21:05,367 --> 00:21:11,380
 Watch out. Swap x and y, then solve for y.
 When y appears twice, collect those terms
 
 287
-00:21:11,213 --> 00:21:14,864
+00:21:11,380 --> 00:21:15,031
 and factor. And f inverse does not mean
 one over f.
 
 288
-00:21:16,000 --> 00:21:21,384
+00:21:16,167 --> 00:21:21,551
 Your turn. Find the inverse of f of x
 equals x cubed plus two. Pause the video
 
 289
-00:21:21,384 --> 00:21:22,144
+00:21:21,551 --> 00:21:22,311
 and try it.
 
 290
-00:21:26,666 --> 00:21:32,899
+00:21:26,833 --> 00:21:33,066
 Swap: x equals y cubed plus two. Subtract
 two and take the cube root. The inverse is
 
 291
-00:21:32,899 --> 00:21:35,050
+00:21:33,066 --> 00:21:35,217
 the cube root of x minus two.
 
 292
-00:21:36,200 --> 00:21:40,787
+00:21:36,366 --> 00:21:41,081
 Let's finish Unit One by using the whole
 function toolkit on one drone flight.
 
 293
-00:21:42,233 --> 00:21:45,839
-A drone takes off from a rooftop. Its
-height in meters after t seconds is
+00:21:42,499 --> 00:21:44,526
+A drone takes off from a rooftop.
 
 294
-00:21:45,839 --> 00:21:49,741
+00:21:44,976 --> 00:21:50,211
+Its height in meters after t seconds is
 negative t squared plus eight t plus
-twenty. Find the domain and range for this
 
 295
-00:21:49,741 --> 00:21:53,100
-flight. Find where the height is
-increasing and decreasing. Find the
+00:21:50,211 --> 00:21:50,693
+twenty.
 
 296
-00:21:53,100 --> 00:21:57,100
-average rate of change from four to ten
-seconds. And if air temperature is twenty
+00:21:51,143 --> 00:21:53,447
+Find the domain and range for this flight.
 
 297
-00:21:57,100 --> 00:22:01,052
-five minus zero point one h degrees, find
-the temperature at the drone's highest
+00:21:53,897 --> 00:21:56,649
+Find where the height is increasing and
+decreasing.
 
 298
-00:22:01,052 --> 00:22:01,348
-point.
+00:21:57,099 --> 00:22:00,491
+Find the average rate of change from four
+to ten seconds.
 
 299
-00:22:02,467 --> 00:22:07,949
-The flight ends when the height is zero.
-Multiply by negative one and factor: t
+00:22:00,941 --> 00:22:06,129
+And if air temperature is twenty five
+minus zero point one h degrees, find the
 
 300
-00:22:07,949 --> 00:22:13,432
-minus ten times t plus two. Time can't be
-negative, so it lands at ten seconds.
+00:22:06,129 --> 00:22:08,856
+temperature at the drone's highest point.
 
 301
-00:22:14,567 --> 00:22:17,105
-So the domain is from zero to ten seconds.
+00:22:09,999 --> 00:22:12,069
+The flight ends when the height is zero.
 
 302
-00:22:18,233 --> 00:22:22,351
+00:22:12,519 --> 00:22:17,297
+Multiply by negative one and factor: t
+minus ten times t plus two.
+
+303
+00:22:17,747 --> 00:22:20,734
+Time can't be negative, so it lands at ten
+seconds.
+
+304
+00:22:21,866 --> 00:22:24,426
+So the domain is from zero to ten seconds.
+
+305
+00:22:25,566 --> 00:22:29,811
 The vertex is at t equals four, where the
 height is thirty six meters.
 
-303
-00:22:23,500 --> 00:22:26,359
+306
+00:22:30,933 --> 00:22:33,791
 So the range is from zero to thirty six
 meters.
 
-304
-00:22:27,500 --> 00:22:31,852
+307
+00:22:34,933 --> 00:22:39,306
 The drone rises for the first four seconds
 and descends from four to ten.
 
-305
-00:22:33,000 --> 00:22:38,057
+308
+00:22:40,433 --> 00:22:45,395
 From four to ten seconds, the height
 changes by negative thirty six over six
 
-306
-00:22:38,057 --> 00:22:42,515
-seconds: negative six meters per second.
-Negative means descending.
-
-307
-00:22:43,633 --> 00:22:49,351
-Part d is a composition. The highest point
-is thirty six meters, and T of thirty six
-
-308
-00:22:49,351 --> 00:22:53,980
-is twenty five minus three point six:
-twenty one point four degrees.
-
 309
-00:22:55,100 --> 00:23:00,037
-The flight lasts ten seconds and reaches
-thirty six meters. It rises for four
+00:22:45,395 --> 00:22:48,006
+seconds: negative six meters per second.
 
 310
-00:23:00,037 --> 00:23:05,102
-seconds, then falls at an average of six
-meters per second, and it's twenty one
+00:22:48,456 --> 00:22:50,013
+Negative means descending.
 
 311
-00:23:05,102 --> 00:23:07,025
-point four degrees at the top.
+00:22:51,133 --> 00:22:52,690
+Part d is a composition.
 
 312
-00:23:08,167 --> 00:23:13,576
-Watch out. A real situation limits the
-domain. The vertex gives the maximum, and
+00:22:53,140 --> 00:22:58,448
+The highest point is thirty six meters,
+and T of thirty six is twenty five minus
 
 313
-00:23:13,576 --> 00:23:18,445
-it's where increasing switches to
-decreasing. And T of h of t chains two
+00:22:58,448 --> 00:23:01,567
+three point six: twenty one point four
+degrees.
 
 314
-00:23:18,445 --> 00:23:19,729
-functions together.
+00:23:02,699 --> 00:23:06,241
+The flight lasts ten seconds and reaches
+thirty six meters.
 
 315
-00:23:20,867 --> 00:23:25,957
+00:23:06,691 --> 00:23:11,820
+It rises for four seconds, then falls at
+an average of six meters per second, and
+
+316
+00:23:11,820 --> 00:23:14,733
+it's twenty one point four degrees at the
+top.
+
+317
+00:23:15,866 --> 00:23:16,698
+Watch out.
+
+318
+00:23:17,148 --> 00:23:19,303
+A real situation limits the domain.
+
+319
+00:23:19,753 --> 00:23:24,467
+The vertex gives the maximum, and it's
+where increasing switches to decreasing.
+
+320
+00:23:24,917 --> 00:23:27,904
+And T of h of t chains two functions
+together.
+
+321
+00:23:29,033 --> 00:23:34,123
 Your turn. For the same drone, find the
 average rate of change from zero to four
 
-316
-00:23:25,957 --> 00:23:28,248
+322
+00:23:34,123 --> 00:23:36,414
 seconds. Pause the video and try it.
 
-317
-00:23:32,767 --> 00:23:38,095
+323
+00:23:40,933 --> 00:23:46,261
 The height goes from twenty to thirty six
 meters in four seconds. Sixteen over four
 
-318
-00:23:38,095 --> 00:23:39,764
+324
+00:23:46,261 --> 00:23:47,930
 is four meters per second.
 
-319
-00:23:40,900 --> 00:23:45,436
-That completes this unit. Next up:
-Pre-calculus, Unit 2: Polynomial and
+325
+00:23:49,066 --> 00:23:50,517
+That completes this unit.
 
-320
-00:23:45,436 --> 00:23:50,291
-Rational Functions. If this helped,
-subscribe to School STEM, Explained, and
+326
+00:23:50,967 --> 00:23:55,404
+Next up: Pre-calculus, Unit 2: Polynomial
+and Rational Functions.
 
-321
-00:23:50,291 --> 00:23:53,039
-turn on notifications so you don't miss
-it.
+327
+00:23:55,854 --> 00:24:00,724
+If this helped, subscribe to School STEM,
+Explained, and turn on notifications so
+
+328
+00:24:00,724 --> 00:24:01,806
+you don't miss it.
 

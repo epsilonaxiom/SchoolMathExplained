@@ -8,1005 +8,1005 @@ How many petals does r equals two sine
 four theta have?
 
 3
-00:00:06,100 --> 00:00:09,236
+00:00:06,100 --> 00:00:09,300
 Four is even, so there are twice as many
 petals: eight.
 
 4
-00:00:09,686 --> 00:00:13,505
+00:00:09,750 --> 00:00:13,761
 By the end of this video, you'll solve
 problems like this on your own.
 
 5
-00:00:14,633 --> 00:00:15,593
+00:00:14,900 --> 00:00:15,860
 Here's the plan.
 
 6
-00:00:16,043 --> 00:00:21,384
+00:00:16,310 --> 00:00:21,650
 We'll cover Polar Coordinates, Graphs of
 Polar Equations, Parametric Equations, and
 
 7
-00:00:21,384 --> 00:00:24,086
+00:00:21,650 --> 00:00:24,353
 Modeling Motion with Parametric Equations.
 
 8
-00:00:24,536 --> 00:00:29,727
+00:00:24,803 --> 00:00:29,994
 Every topic gets a step-by-step worked
 example, and we finish with a real-world
 
 9
-00:00:29,727 --> 00:00:31,896
+00:00:29,994 --> 00:00:32,163
 problem: tracking ships on radar.
 
 10
-00:00:32,346 --> 00:00:33,434
+00:00:32,613 --> 00:00:33,722
 Let's get started.
 
 11
-00:00:34,966 --> 00:00:39,830
+00:00:35,266 --> 00:00:40,130
 In this lesson, we'll locate points by
 distance and angle instead of x and y.
 
 12
-00:00:40,966 --> 00:00:45,531
+00:00:41,266 --> 00:00:45,831
 A polar point r, theta means: turn by
 theta, then go out r units.
 
 13
-00:00:45,981 --> 00:00:50,504
+00:00:46,281 --> 00:00:50,804
 The point two, pi over three is two units
 out along the sixty degree ray.
 
 14
-00:00:51,633 --> 00:00:56,646
+00:00:51,933 --> 00:00:56,946
 Each point has infinitely many polar
 names. Adding two pi to theta gives the
 
 15
-00:00:56,646 --> 00:00:57,371
+00:00:56,946 --> 00:00:57,671
 same point.
 
 16
-00:00:57,821 --> 00:01:03,630
+00:00:58,121 --> 00:01:03,930
 A negative r means go the opposite way:
 negative two, pi over three is the same as
 
 17
-00:01:03,630 --> 00:01:05,331
+00:01:03,930 --> 00:01:05,631
 two, four pi over three.
 
 18
-00:01:06,466 --> 00:01:12,525
+00:01:06,766 --> 00:01:12,825
 To convert to rectangular, x equals r
 cosine theta and y equals r sine theta.
 
 19
-00:01:12,975 --> 00:01:16,815
+00:01:13,275 --> 00:01:17,115
 Four, five pi over six becomes negative
 two root three, two.
 
 20
-00:01:17,933 --> 00:01:23,498
+00:01:18,233 --> 00:01:23,798
 To go back, r equals the square root of x
 squared plus y squared, and tangent theta
 
 21
-00:01:23,498 --> 00:01:26,381
+00:01:23,798 --> 00:01:26,681
 equals y over x, with the quadrant
 checked.
 
 22
-00:01:26,831 --> 00:01:32,524
+00:01:27,131 --> 00:01:32,824
 Negative one, negative one has r equals
 root two and theta equals five pi over
 
 23
-00:01:32,524 --> 00:01:32,889
+00:01:32,824 --> 00:01:33,189
 four.
 
 24
-00:01:34,033 --> 00:01:40,255
+00:01:34,333 --> 00:01:40,555
 Equations convert too. r equals four sine
 theta: multiply by r to get r squared
 
 25
-00:01:40,255 --> 00:01:42,225
+00:01:40,555 --> 00:01:42,525
 equals four r sine theta.
 
 26
-00:01:42,675 --> 00:01:48,862
+00:01:42,975 --> 00:01:49,162
 So x squared plus y squared equals four y,
 a circle of radius two centered at zero,
 
 27
-00:01:48,862 --> 00:01:49,160
+00:01:49,162 --> 00:01:49,460
 two.
 
 28
-00:01:50,299 --> 00:01:55,057
+00:01:50,599 --> 00:01:55,357
 Your turn. Convert zero, negative three to
 polar form with r positive.
 
 29
-00:01:55,507 --> 00:01:56,957
+00:01:55,807 --> 00:01:57,257
 Pause the video and try it.
 
 30
-00:01:57,407 --> 00:02:00,010
+00:01:57,707 --> 00:02:00,310
 r is three and theta is three pi over two.
 
 31
-00:02:01,133 --> 00:02:05,698
+00:02:01,433 --> 00:02:05,998
 Let's convert points and an equation
 between polar and rectangular form.
 
 32
-00:02:06,133 --> 00:02:12,253
+00:02:06,433 --> 00:02:12,553
 Convert the polar point four, two pi over
 three to rectangular. Convert the
 
 33
-00:02:12,253 --> 00:02:18,056
+00:02:12,553 --> 00:02:18,356
 rectangular point negative three, negative
 three to polar. And convert the equation r
 
 34
-00:02:18,056 --> 00:02:21,128
+00:02:18,356 --> 00:02:21,428
 equals four cosine theta to rectangular
 form.
 
 35
-00:02:22,266 --> 00:02:28,577
+00:02:22,566 --> 00:02:28,877
 For part a, x is r cosine theta and y is r
 sine theta. Four times negative one half
 
 36
-00:02:28,577 --> 00:02:33,594
+00:02:28,877 --> 00:02:33,894
 is negative two. Four times root three
 over two is two root three.
 
 37
-00:02:34,733 --> 00:02:39,064
+00:02:35,033 --> 00:02:39,364
 For part b, r is the square root of nine
 plus nine: three root two.
 
 38
-00:02:40,200 --> 00:02:46,231
+00:02:40,500 --> 00:02:46,531
 Tangent theta is one. But the point is in
 quadrant three, so theta is five pi over
 
 39
-00:02:46,231 --> 00:02:47,922
+00:02:46,531 --> 00:02:48,222
 four, not pi over four.
 
 40
-00:02:49,066 --> 00:02:54,913
+00:02:49,366 --> 00:02:55,213
 For part c, multiply both sides by r. That
 creates r squared and r cosine theta,
 
 41
-00:02:54,913 --> 00:02:56,448
+00:02:55,213 --> 00:02:56,748
 which we can replace.
 
 42
-00:02:57,566 --> 00:03:02,324
+00:02:57,866 --> 00:03:02,624
 r squared is x squared plus y squared, and
 r cosine theta is x.
 
 43
-00:03:03,466 --> 00:03:08,763
+00:03:03,766 --> 00:03:09,063
 Move four x over and complete the square.
 It's a circle with centre two, zero and
 
 44
-00:03:08,763 --> 00:03:09,482
+00:03:09,063 --> 00:03:09,782
 radius two.
 
 45
-00:03:10,600 --> 00:03:16,087
+00:03:10,900 --> 00:03:16,387
 The answers are negative two, two root
 three; three root two, five pi over four;
 
 46
-00:03:16,087 --> 00:03:19,517
+00:03:16,387 --> 00:03:19,817
 and a circle centred at two, zero with
 radius two.
 
 47
-00:03:20,666 --> 00:03:25,886
+00:03:20,966 --> 00:03:26,186
 Watch out. Remember x is r cosine theta, y
 is r sine theta, and r squared is x
 
 48
-00:03:25,886 --> 00:03:31,039
+00:03:26,186 --> 00:03:31,339
 squared plus y squared. Tangent alone
 can't tell opposite quadrants apart, so
 
 49
-00:03:31,039 --> 00:03:36,325
+00:03:31,339 --> 00:03:36,625
 plot the point. And multiplying by r is a
 handy trick for converting equations.
 
 50
-00:03:37,466 --> 00:03:42,628
+00:03:37,766 --> 00:03:42,928
 Your turn. Convert the polar point two, pi
 over two to rectangular. Pause the video
 
 51
-00:03:42,628 --> 00:03:43,312
+00:03:42,928 --> 00:03:43,612
 and try it.
 
 52
-00:03:47,833 --> 00:03:52,782
+00:03:48,133 --> 00:03:53,082
 Cosine of pi over two is zero and sine is
 one. The point is zero, two.
 
 53
-00:03:53,900 --> 00:03:57,953
+00:03:54,200 --> 00:03:58,253
 In this lesson, we'll draw the beautiful
 curves that polar equations make.
 
 54
-00:03:59,100 --> 00:04:04,844
+00:03:59,400 --> 00:04:05,144
 r equals three is a circle of radius
 three. Theta equals pi over four is a line
 
 55
-00:04:04,844 --> 00:04:06,225
+00:04:05,144 --> 00:04:06,525
 through the origin.
 
 56
-00:04:06,675 --> 00:04:12,020
+00:04:06,975 --> 00:04:12,320
 r equals four cosine theta is a circle
 through the origin, centered on the x
 
 57
-00:04:12,020 --> 00:04:12,371
+00:04:12,320 --> 00:04:12,671
 axis.
 
 58
-00:04:13,500 --> 00:04:17,447
+00:04:13,800 --> 00:04:17,747
 To graph, make a table: choose theta
 values, compute r, and plot.
 
 59
-00:04:17,897 --> 00:04:24,691
+00:04:18,197 --> 00:04:24,991
 For r equals two plus two cosine theta: at
 zero, r is four. At pi over two, two. At
 
 60
-00:04:24,691 --> 00:04:25,427
+00:04:24,991 --> 00:04:25,727
 pi, zero.
 
 61
-00:04:26,567 --> 00:04:32,709
+00:04:26,867 --> 00:04:33,009
 That curve is a cardioid, a heart shape.
 In general, r equals a plus b cosine theta
 
 62
-00:04:32,709 --> 00:04:33,671
+00:04:33,009 --> 00:04:33,971
 is a limacon.
 
 63
-00:04:34,121 --> 00:04:38,835
+00:04:34,421 --> 00:04:39,135
 When a equals b, it's a cardioid. When a
 is less than b, it has an inner loop.
 
 64
-00:04:39,967 --> 00:04:42,676
+00:04:40,267 --> 00:04:42,976
 r equals a cosine of n theta is a rose.
 
 65
-00:04:43,126 --> 00:04:49,040
+00:04:43,426 --> 00:04:49,340
 If n is odd, it has n petals. If n is
 even, it has two n petals. r equals three
 
 66
-00:04:49,040 --> 00:04:51,361
+00:04:49,340 --> 00:04:51,661
 sine two theta has four petals.
 
 67
-00:04:52,500 --> 00:04:57,590
+00:04:52,800 --> 00:04:57,890
 Check symmetry to save work. Replacing
 theta with negative theta tests symmetry
 
 68
-00:04:57,590 --> 00:04:58,943
+00:04:57,890 --> 00:04:59,243
 about the polar axis.
 
 69
-00:04:59,393 --> 00:05:04,470
+00:04:59,693 --> 00:05:04,770
 Cosine graphs are always symmetric about
 the x axis, since cosine is even.
 
 70
-00:05:05,600 --> 00:05:10,315
+00:05:05,900 --> 00:05:10,615
 Your turn. How many petals does r equals
 five cosine three theta have?
 
 71
-00:05:10,765 --> 00:05:12,215
+00:05:11,065 --> 00:05:12,515
 Pause the video and try it.
 
 72
-00:05:12,665 --> 00:05:15,055
+00:05:12,965 --> 00:05:15,355
 n equals three is odd, so three petals.
 
 73
-00:05:16,200 --> 00:05:21,036
+00:05:16,500 --> 00:05:21,336
 Here's a worked example of plotting a
 polar curve from a table, then recognizing
 
 74
-00:05:21,036 --> 00:05:22,728
+00:05:21,336 --> 00:05:23,028
 curves from their equations.
 
 75
-00:05:24,167 --> 00:05:30,080
+00:05:24,467 --> 00:05:30,380
 Make a table and describe the graph of r
 equals two plus two cosine theta. Then
 
 76
-00:05:30,080 --> 00:05:35,994
+00:05:30,380 --> 00:05:36,294
 identify the curves r equals four cosine
 three theta, and r equals one plus two
 
 77
-00:05:35,994 --> 00:05:36,817
+00:05:36,294 --> 00:05:37,117
 sine theta.
 
 78
-00:05:37,967 --> 00:05:44,092
+00:05:38,267 --> 00:05:44,392
 Build a table. At zero, r is four. At pi
 over three, cosine is one half, so r is
 
 79
-00:05:44,092 --> 00:05:46,543
+00:05:44,392 --> 00:05:46,843
 three. At pi over two, r is two.
 
 80
-00:05:47,667 --> 00:05:53,908
+00:05:47,967 --> 00:05:54,208
 At two pi over three, r is one. At pi,
 cosine is negative one, so r is zero. The
 
 81
-00:05:53,908 --> 00:05:55,859
+00:05:54,208 --> 00:05:56,159
 curve reaches the origin.
 
 82
-00:05:57,000 --> 00:06:02,426
+00:05:57,300 --> 00:06:02,726
 Cosine is even, so the graph is symmetric
 about the polar axis. Reflect the top half
 
 83
-00:06:02,426 --> 00:06:03,912
+00:06:02,726 --> 00:06:04,212
 to get the bottom half.
 
 84
-00:06:05,033 --> 00:06:09,891
+00:06:05,333 --> 00:06:10,191
 The shape is a cardioid: a heart shaped
 curve that touches the origin and reaches
 
 85
-00:06:09,891 --> 00:06:11,391
+00:06:10,191 --> 00:06:11,691
 out to four on the right.
 
 86
-00:06:12,533 --> 00:06:18,598
+00:06:12,833 --> 00:06:18,898
 For part b, r equals a cosine n theta is a
 rose. When n is odd, there are n petals.
 
 87
-00:06:18,598 --> 00:06:21,301
+00:06:18,898 --> 00:06:21,601
 So three petals, each of length four.
 
 88
-00:06:22,433 --> 00:06:27,641
+00:06:22,733 --> 00:06:27,941
 r equals a plus b sine theta is a limaçon.
 Since one is less than two, r goes
 
 89
-00:06:27,641 --> 00:06:31,159
+00:06:27,941 --> 00:06:31,459
 negative for some angles, which makes an
 inner loop.
 
 90
-00:06:32,300 --> 00:06:37,413
+00:06:32,600 --> 00:06:37,713
 The first graph is a cardioid, the second
 is a rose with three petals, and the third
 
 91
-00:06:37,413 --> 00:06:39,361
+00:06:37,713 --> 00:06:39,661
 is a limaçon with an inner loop.
 
 92
-00:06:40,500 --> 00:06:45,320
+00:06:40,800 --> 00:06:45,620
 Watch out. Cosine curves are symmetric
 about the polar axis, and sine curves
 
 93
-00:06:45,320 --> 00:06:50,394
+00:06:45,620 --> 00:06:50,694
 about the vertical line. For a rose, odd n
 gives n petals and even n gives two n
 
 94
-00:06:50,394 --> 00:06:54,516
+00:06:50,694 --> 00:06:54,816
 petals. And a limaçon has an inner loop
 when a is smaller than b.
 
 95
-00:06:55,633 --> 00:07:00,957
+00:06:55,933 --> 00:07:01,257
 Your turn. How many petals does r equals
 two sine four theta have? Pause the video
 
 96
-00:07:00,957 --> 00:07:01,671
+00:07:01,257 --> 00:07:01,971
 and try it.
 
 97
-00:07:05,200 --> 00:07:09,336
+00:07:05,500 --> 00:07:09,636
 Four is even, so there are twice as many
 petals: eight.
 
 98
-00:07:10,466 --> 00:07:15,522
+00:07:10,766 --> 00:07:15,822
 In this lesson, we'll describe curves by
 giving x and y each as a function of a
 
 99
-00:07:15,522 --> 00:07:16,482
+00:07:15,822 --> 00:07:16,782
 third variable.
 
 100
-00:07:17,599 --> 00:07:22,741
+00:07:17,899 --> 00:07:23,041
 In parametric equations, x and y both
 depend on a parameter, usually t.
 
 101
-00:07:23,191 --> 00:07:28,161
+00:07:23,491 --> 00:07:28,461
 As t changes, the point x of t, y of t
 traces a path with a direction.
 
 102
-00:07:29,299 --> 00:07:35,102
+00:07:29,599 --> 00:07:35,402
 Take x equals t plus one and y equals t
 squared, for t from negative two to two.
 
 103
-00:07:35,552 --> 00:07:41,674
+00:07:35,852 --> 00:07:41,974
 t equals negative two gives negative one,
 four. t equals zero gives one, zero. t
 
 104
-00:07:41,674 --> 00:07:43,893
+00:07:41,974 --> 00:07:44,193
 equals two gives three, four.
 
 105
-00:07:45,033 --> 00:07:51,442
+00:07:45,333 --> 00:07:51,742
 To find the ordinary equation, eliminate
 t. From x equals t plus one, t equals x
 
 106
-00:07:51,442 --> 00:07:52,243
+00:07:51,742 --> 00:07:52,543
 minus one.
 
 107
-00:07:52,693 --> 00:07:55,765
+00:07:52,993 --> 00:07:56,065
 So y equals x minus one squared, a
 parabola.
 
 108
-00:07:56,899 --> 00:08:02,979
+00:07:57,199 --> 00:08:03,279
 x equals three cosine t, y equals three
 sine t, for t from zero to two pi.
 
 109
-00:08:03,429 --> 00:08:09,124
+00:08:03,729 --> 00:08:09,424
 Since cosine squared plus sine squared is
 one, x squared plus y squared equals nine:
 
 110
-00:08:09,124 --> 00:08:11,429
+00:08:09,424 --> 00:08:11,729
 a circle, traced counterclockwise.
 
 111
-00:08:12,566 --> 00:08:16,470
+00:08:12,866 --> 00:08:16,770
 Different parametrizations can trace the
 same path in different ways.
 
 112
-00:08:16,920 --> 00:08:22,670
+00:08:17,220 --> 00:08:22,970
 x equals three cosine two t, y equals
 three sine two t goes around the same
 
 113
-00:08:22,670 --> 00:08:24,280
+00:08:22,970 --> 00:08:24,580
 circle twice as fast.
 
 114
-00:08:25,399 --> 00:08:30,605
+00:08:25,699 --> 00:08:30,905
 Your turn. Eliminate the parameter: x
 equals two t, y equals t plus three.
 
 115
-00:08:31,055 --> 00:08:32,505
+00:08:31,355 --> 00:08:32,805
 Pause the video and try it.
 
 116
-00:08:32,955 --> 00:08:37,158
+00:08:33,255 --> 00:08:37,458
 t equals x over two, so y equals x over
 two plus three.
 
 117
-00:08:38,300 --> 00:08:42,586
+00:08:38,600 --> 00:08:42,886
 Let's graph a parametric curve and
 eliminate the parameter, first with
 
 118
-00:08:42,586 --> 00:08:44,913
+00:08:42,886 --> 00:08:45,213
 algebra and then with a trig identity.
 
 119
-00:08:46,333 --> 00:08:52,487
+00:08:46,633 --> 00:08:52,787
 For x equals two t minus one and y equals
 t squared plus one, and for x equals four
 
 120
-00:08:52,487 --> 00:08:58,048
+00:08:52,787 --> 00:08:58,348
 cosine t and y equals two sine t,
 eliminate the parameter and describe each
 
 121
-00:08:58,048 --> 00:08:58,493
+00:08:58,348 --> 00:08:58,793
 curve.
 
 122
-00:08:59,633 --> 00:09:05,221
+00:08:59,933 --> 00:09:05,521
 For part a, plug in some t values. We get
 negative three, two; negative one, one;
 
 123
-00:09:05,221 --> 00:09:10,257
+00:09:05,521 --> 00:09:10,557
 one, two; and three, five. As t increases,
 the point moves left to right.
 
 124
-00:09:11,400 --> 00:09:16,328
+00:09:11,700 --> 00:09:16,628
 To eliminate t, solve the x equation for
 t: x plus one, over two.
 
 125
-00:09:17,467 --> 00:09:23,035
+00:09:17,767 --> 00:09:23,335
 Substitute into y. It's a parabola with
 vertex negative one, one, opening upward.
 
 126
-00:09:24,167 --> 00:09:27,239
+00:09:24,467 --> 00:09:27,539
 For part b, isolate cosine t and sine t.
 
 127
-00:09:28,367 --> 00:09:33,822
+00:09:28,667 --> 00:09:34,122
 Square and add, using the Pythagorean
 identity. x squared over sixteen plus y
 
 128
-00:09:33,822 --> 00:09:35,876
+00:09:34,122 --> 00:09:36,176
 squared over four equals one.
 
 129
-00:09:37,000 --> 00:09:42,095
+00:09:37,300 --> 00:09:42,395
 That's an ellipse, four wide and two tall
 from the centre. At t equals zero the
 
 130
-00:09:42,095 --> 00:09:45,384
+00:09:42,395 --> 00:09:45,684
 point is four, zero, and it moves
 counterclockwise.
 
 131
-00:09:46,533 --> 00:09:51,641
+00:09:46,833 --> 00:09:51,941
 The first curve is a parabola with vertex
 negative one, one. The second is an
 
 132
-00:09:51,641 --> 00:09:53,829
+00:09:51,941 --> 00:09:54,129
 ellipse, traced counterclockwise.
 
 133
-00:09:54,967 --> 00:10:00,108
+00:09:55,267 --> 00:10:00,408
 Watch out. For algebraic equations, solve
 for t and substitute. For sines and
 
 134
-00:10:00,108 --> 00:10:05,583
+00:10:00,408 --> 00:10:05,883
 cosines, use the Pythagorean identity. And
 remember the rectangular equation loses
 
 135
-00:10:05,583 --> 00:10:08,855
+00:10:05,883 --> 00:10:09,155
 the direction of motion, so note the
 orientation.
 
 136
-00:10:10,000 --> 00:10:15,990
+00:10:10,300 --> 00:10:16,290
 Your turn. Eliminate the parameter from x
 equals t plus two, y equals three t. Pause
 
 137
-00:10:15,990 --> 00:10:17,488
+00:10:16,290 --> 00:10:17,788
 the video and try it.
 
 138
-00:10:22,033 --> 00:10:28,455
+00:10:22,333 --> 00:10:28,755
 t is x minus two. So y equals three times
 x minus two, which is three x minus six.
 
 139
-00:10:29,600 --> 00:10:34,016
+00:10:29,900 --> 00:10:34,316
 In this lesson, we'll use parametric
 equations to track moving objects.
 
 140
-00:10:35,133 --> 00:10:39,485
+00:10:35,433 --> 00:10:39,785
 A boat starts at two, one and moves with
 velocity three, four per hour.
 
 141
-00:10:39,935 --> 00:10:45,205
+00:10:40,235 --> 00:10:45,505
 Its position is x equals two plus three t,
 y equals one plus four t.
 
 142
-00:10:46,333 --> 00:10:52,673
+00:10:46,633 --> 00:10:52,973
 A ball launched at speed v at angle theta
 from height h follows x equals v cosine
 
 143
-00:10:52,673 --> 00:10:59,169
+00:10:52,973 --> 00:10:59,469
 theta times t, and y equals h plus v sine
 theta times t minus sixteen t squared, in
 
 144
-00:10:59,169 --> 00:10:59,560
+00:10:59,469 --> 00:10:59,860
 feet.
 
 145
-00:11:00,010 --> 00:11:04,789
+00:11:00,310 --> 00:11:05,089
 Horizontal motion is steady; vertical
 motion is pulled down by gravity.
 
 146
-00:11:05,933 --> 00:11:11,593
+00:11:06,233 --> 00:11:11,893
 Launch at eighty feet per second at thirty
 degrees from the ground: x equals about
 
 147
-00:11:11,593 --> 00:11:16,493
+00:11:11,893 --> 00:11:16,793
 sixty nine point three t, and y equals
 forty t minus sixteen t squared.
 
 148
-00:11:16,943 --> 00:11:22,100
+00:11:17,243 --> 00:11:22,400
 The top of the arc is at t equals forty
 over thirty two, one point two five
 
 149
-00:11:22,100 --> 00:11:24,645
+00:11:22,400 --> 00:11:24,945
 seconds, where y is twenty five feet.
 
 150
-00:11:25,767 --> 00:11:30,055
+00:11:26,067 --> 00:11:30,355
 It lands when y equals zero: t equals two
 point five seconds.
 
 151
-00:11:30,505 --> 00:11:35,554
+00:11:30,805 --> 00:11:35,854
 The horizontal distance is sixty nine
 point three times two point five, about
 
 152
-00:11:35,554 --> 00:11:37,587
+00:11:35,854 --> 00:11:37,887
 one hundred seventy three feet.
 
 153
-00:11:38,733 --> 00:11:44,912
+00:11:39,033 --> 00:11:45,212
 A fence ten feet tall is one hundred fifty
 feet away. When x is one fifty, t is about
 
 154
-00:11:44,912 --> 00:11:46,947
+00:11:45,212 --> 00:11:47,247
 two point one seven seconds.
 
 155
-00:11:47,397 --> 00:11:51,087
+00:11:47,697 --> 00:11:51,387
 Then y is about eleven point six feet. It
 clears the fence.
 
 156
-00:11:52,233 --> 00:11:57,640
+00:11:52,533 --> 00:11:57,940
 Your turn. A ball is launched straight up:
 y equals sixty four t minus sixteen t
 
 157
-00:11:57,640 --> 00:11:59,465
+00:11:57,940 --> 00:11:59,765
 squared. When does it land?
 
 158
-00:11:59,915 --> 00:12:01,366
+00:12:00,215 --> 00:12:01,666
 Pause the video and try it.
 
 159
-00:12:01,816 --> 00:12:07,021
+00:12:02,116 --> 00:12:07,321
 sixteen t times four minus t equals zero,
 so t equals four seconds.
 
 160
-00:12:08,166 --> 00:12:12,731
+00:12:08,466 --> 00:12:13,031
 Here's a worked example of modeling a
 projectile with parametric equations.
 
 161
-00:12:13,166 --> 00:12:18,867
+00:12:13,466 --> 00:12:19,167
 A ball is launched from the ground at
 thirty meters per second, at an angle
 
 162
-00:12:18,867 --> 00:12:23,693
+00:12:19,167 --> 00:12:23,993
 whose cosine is zero point six and sine is
 zero point eight. Write parametric
 
 163
-00:12:23,693 --> 00:12:28,331
+00:12:23,993 --> 00:12:28,631
 equations. Find when it lands, how far it
 travels, and its maximum height.
 
 164
-00:12:29,466 --> 00:12:34,971
+00:12:29,766 --> 00:12:35,271
 Horizontally the ball moves at constant
 speed: thirty times zero point six is
 
 165
-00:12:34,971 --> 00:12:38,618
+00:12:35,271 --> 00:12:38,918
 eighteen meters per second. So x equals
 eighteen t.
 
 166
-00:12:39,766 --> 00:12:44,674
+00:12:40,066 --> 00:12:44,974
 Vertically, the launch speed is thirty
 times zero point eight, twenty four.
 
 167
-00:12:44,674 --> 00:12:47,553
+00:12:44,974 --> 00:12:47,853
 Gravity subtracts four point nine t
 squared.
 
 168
-00:12:48,699 --> 00:12:51,409
+00:12:48,999 --> 00:12:51,709
 It lands when y is zero. Factor out t.
 
 169
-00:12:52,533 --> 00:12:58,056
+00:12:52,833 --> 00:12:58,356
 t equals zero is the launch. The landing
 is at twenty four over four point nine,
 
 170
-00:12:58,056 --> 00:13:00,127
+00:12:58,356 --> 00:13:00,427
 about four point nine seconds.
 
 171
-00:13:01,266 --> 00:13:04,743
+00:13:01,566 --> 00:13:05,043
 Plug that time into x: about eighty eight
 point two meters.
 
 172
-00:13:05,866 --> 00:13:10,868
+00:13:06,166 --> 00:13:11,168
 The peak is halfway through the flight, at
 about two point four five seconds. The
 
 173
-00:13:10,868 --> 00:13:14,079
+00:13:11,168 --> 00:13:14,379
 height there is about twenty nine point
 four meters.
 
 174
-00:13:15,199 --> 00:13:20,269
+00:13:15,499 --> 00:13:20,569
 The ball is in the air about four point
 nine seconds, travels about eighty eight
 
 175
-00:13:20,269 --> 00:13:23,818
+00:13:20,569 --> 00:13:24,118
 meters, and reaches about twenty nine
 point four meters.
 
 176
-00:13:24,966 --> 00:13:30,223
+00:13:25,266 --> 00:13:30,523
 Watch out. The horizontal equation uses
 cosine and the vertical one uses sine.
 
 177
-00:13:30,223 --> 00:13:35,749
+00:13:30,523 --> 00:13:36,049
 Time links the two, so find t first. And
 on level ground, the peak happens at half
 
 178
-00:13:35,749 --> 00:13:36,827
+00:13:36,049 --> 00:13:37,127
 the flight time.
 
 179
-00:13:37,966 --> 00:13:43,909
+00:13:38,266 --> 00:13:44,209
 Your turn. For x equals ten t and y equals
 twenty t minus five t squared, where does
 
 180
-00:13:43,909 --> 00:13:46,457
+00:13:44,209 --> 00:13:46,757
 it land? Pause the video and try it.
 
 181
-00:13:50,999 --> 00:13:53,901
+00:13:51,299 --> 00:13:54,201
 y is zero when t is four. Then x is forty.
 
 182
-00:13:55,033 --> 00:13:59,654
+00:13:55,333 --> 00:13:59,954
 Let's finish Unit Seven with a radar
 station that tracks one ship in polar
 
 183
-00:13:59,654 --> 00:14:02,777
+00:13:59,954 --> 00:14:03,077
 coordinates and another with parametric
 equations.
 
 184
-00:14:04,200 --> 00:14:08,060
+00:14:04,500 --> 00:14:08,360
 A radar station is at the origin, with
 distances in kilometers. Ship A is
 
 185
-00:14:08,060 --> 00:14:12,238
+00:14:08,360 --> 00:14:12,538
 anchored at the polar point ten, sixty
 degrees. Ship B moves along x equals two
 
 186
-00:14:12,238 --> 00:14:16,257
+00:14:12,538 --> 00:14:16,557
 plus three t, y equals twelve minus t,
 with t in hours. Find A's rectangular
 
 187
-00:14:16,257 --> 00:14:20,752
+00:14:16,557 --> 00:14:21,052
 coordinates. Find B's polar coordinates at
 time zero. Find a rectangular equation for
 
 188
-00:14:20,752 --> 00:14:24,296
+00:14:21,052 --> 00:14:24,596
 B's path. And find when B is closest to
 the station, and how close.
 
 189
-00:14:25,433 --> 00:14:31,246
+00:14:25,733 --> 00:14:31,546
 For A, x is ten cosine sixty, which is
 five. y is ten sine sixty, about eight
 
 190
-00:14:31,246 --> 00:14:32,302
+00:14:31,546 --> 00:14:32,602
 point six six.
 
 191
-00:14:33,433 --> 00:14:38,658
+00:14:33,733 --> 00:14:38,958
 At time zero, B is at two, twelve. Its
 distance is the square root of one forty
 
 192
-00:14:38,658 --> 00:14:41,369
+00:14:38,958 --> 00:14:41,669
 eight, about twelve point two kilometers.
 
 193
-00:14:42,500 --> 00:14:48,022
+00:14:42,800 --> 00:14:48,322
 The angle is the inverse tangent of six:
 about eighty point five degrees. So B
 
 194
-00:14:48,022 --> 00:14:52,270
+00:14:48,322 --> 00:14:52,570
 starts at polar twelve point two, eighty
 point five degrees.
 
 195
-00:14:53,400 --> 00:14:58,651
+00:14:53,700 --> 00:14:58,951
 For the path, solve x for t and
 substitute. y equals negative one third x
 
 196
-00:14:58,651 --> 00:15:02,680
+00:14:58,951 --> 00:15:02,980
 plus thirty eight thirds. B moves along a
 straight line.
 
 197
-00:15:03,800 --> 00:15:08,248
+00:15:04,100 --> 00:15:08,548
 For the closest approach, write the
 distance squared from the origin.
 
 198
-00:15:08,248 --> 00:15:12,504
+00:15:08,548 --> 00:15:12,804
 Expanding gives ten t squared minus twelve
 t plus one forty eight.
 
 199
-00:15:13,633 --> 00:15:18,849
+00:15:13,933 --> 00:15:19,149
 That's a parabola opening up, so its
 minimum is at the vertex: t equals zero
 
 200
-00:15:18,849 --> 00:15:21,526
+00:15:19,149 --> 00:15:21,826
 point six hours, or thirty six minutes.
 
 201
-00:15:22,666 --> 00:15:27,733
+00:15:22,966 --> 00:15:28,033
 Plug in: one forty four point four. The
 square root is about twelve point zero
 
 202
-00:15:27,733 --> 00:15:28,448
+00:15:28,033 --> 00:15:28,748
 kilometers.
 
 203
-00:15:29,566 --> 00:15:34,800
+00:15:29,866 --> 00:15:35,100
 Ship A is at five, eight point six six.
 Ship B starts at polar twelve point two,
 
 204
-00:15:34,800 --> 00:15:40,034
+00:15:35,100 --> 00:15:40,334
 eighty point five degrees, moves along a
 line, and comes closest to the station,
 
 205
-00:15:40,034 --> 00:15:43,305
+00:15:40,334 --> 00:15:43,605
 about twelve kilometers, after thirty six
 minutes.
 
 206
-00:15:44,433 --> 00:15:49,440
+00:15:44,733 --> 00:15:49,740
 Watch out. Polar coordinates are natural
 for radar, because it measures distance
 
 207
-00:15:49,440 --> 00:15:54,510
+00:15:49,740 --> 00:15:54,810
 and direction. Parametric equations tell
 you when, not just where. And minimizing
 
 208
-00:15:54,510 --> 00:15:58,641
+00:15:54,810 --> 00:15:58,941
 the distance squared gives the same time
 with much easier algebra.
 
 209
-00:15:59,766 --> 00:16:04,785
+00:16:00,066 --> 00:16:05,085
 Your turn. Where is ship B at t equals
 one, and how far is it from ship A? Pause
 
 210
-00:16:04,785 --> 00:16:06,102
+00:16:05,085 --> 00:16:06,402
 the video and try it.
 
 211
-00:16:10,633 --> 00:16:15,696
+00:16:10,933 --> 00:16:15,996
 B is at five, eleven. That's directly
 north of A, so the distance is eleven
 
 212
-00:16:15,696 --> 00:16:20,084
+00:16:15,996 --> 00:16:20,384
 minus eight point six six: about two point
 three four kilometers.
 
 213
-00:16:21,233 --> 00:16:25,634
+00:16:21,533 --> 00:16:25,934
 That completes this unit. Next up:
 Pre-calculus, Unit 8: Systems and
 
 214
-00:16:25,634 --> 00:16:30,424
+00:16:25,934 --> 00:16:30,724
 Matrices. If this helped, subscribe to
 School STEM, Explained, and turn on
 
 215
-00:16:30,424 --> 00:16:32,689
+00:16:30,724 --> 00:16:32,989
 notifications so you don't miss it.
 

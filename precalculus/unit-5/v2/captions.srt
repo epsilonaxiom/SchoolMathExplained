@@ -17,1386 +17,1386 @@ cosine minus cosine sine gives root six
 minus root two, over four.
 
 5
-00:00:13,589 --> 00:00:17,407
+00:00:13,589 --> 00:00:17,599
 By the end of this video, you'll solve
 problems like this on your own.
 
 6
-00:00:18,533 --> 00:00:19,493
+00:00:18,733 --> 00:00:19,693
 Here's the plan.
 
 7
-00:00:19,943 --> 00:00:25,115
+00:00:20,143 --> 00:00:25,315
 We'll cover Fundamental Trig Identities,
 Verifying Trig Identities, Solving Trig
 
 8
-00:00:25,115 --> 00:00:26,407
+00:00:25,315 --> 00:00:26,607
 Equations, and more.
 
 9
-00:00:26,857 --> 00:00:31,960
+00:00:27,057 --> 00:00:32,160
 Every topic gets a step-by-step worked
 example, and we finish with a real-world
 
 10
-00:00:31,960 --> 00:00:33,897
+00:00:32,160 --> 00:00:34,097
 problem: aiming a soccer kick.
 
 11
-00:00:34,347 --> 00:00:35,435
+00:00:34,547 --> 00:00:35,657
 Let's get started.
 
 12
-00:00:36,966 --> 00:00:41,903
+00:00:37,200 --> 00:00:42,137
 In this lesson, we'll meet the fundamental
 identities, equations true for every
 
 13
-00:00:41,903 --> 00:00:42,278
+00:00:42,137 --> 00:00:42,512
 angle.
 
 14
-00:00:43,399 --> 00:00:49,153
+00:00:43,633 --> 00:00:49,387
 Cosecant is one over sine, secant is one
 over cosine, and cotangent is one over
 
 15
-00:00:49,153 --> 00:00:49,735
+00:00:49,387 --> 00:00:49,969
 tangent.
 
 16
-00:00:50,185 --> 00:00:55,348
+00:00:50,419 --> 00:00:55,582
 And tangent equals sine over cosine, while
 cotangent equals cosine over sine.
 
 17
-00:00:56,466 --> 00:01:02,008
+00:00:56,700 --> 00:01:02,242
 On the unit circle, x squared plus y
 squared equals one. So sine squared theta
 
 18
-00:01:02,008 --> 00:01:04,637
+00:01:02,242 --> 00:01:04,871
 plus cosine squared theta equals one.
 
 19
-00:01:05,087 --> 00:01:07,967
+00:01:05,321 --> 00:01:08,201
 It's the Pythagorean theorem, wearing trig
 clothes.
 
 20
-00:01:09,099 --> 00:01:14,219
+00:01:09,333 --> 00:01:14,453
 Divide that by cosine squared: tangent
 squared plus one equals secant squared.
 
 21
-00:01:14,669 --> 00:01:20,152
+00:01:14,903 --> 00:01:20,386
 Divide by sine squared instead: one plus
 cotangent squared equals cosecant squared.
 
 22
-00:01:21,299 --> 00:01:24,286
+00:01:21,533 --> 00:01:24,520
 Simplify sine theta times cotangent theta.
 
 23
-00:01:24,736 --> 00:01:29,963
+00:01:24,970 --> 00:01:30,197
 Cotangent is cosine over sine, so the
 sines cancel and you get cosine theta.
 
 24
-00:01:31,099 --> 00:01:36,354
+00:01:31,333 --> 00:01:36,588
 If sine theta is five thirteenths and
 theta is in quadrant two, find cosine
 
 25
-00:01:36,354 --> 00:01:36,774
+00:01:36,588 --> 00:01:37,008
 theta.
 
 26
-00:01:37,224 --> 00:01:42,551
+00:01:37,458 --> 00:01:42,785
 Cosine squared equals one minus twenty
 five over one sixty nine, which is one
 
 27
-00:01:42,551 --> 00:01:47,878
+00:01:42,785 --> 00:01:48,112
 forty four over one sixty nine. In
 quadrant two, cosine is negative: negative
 
 28
-00:01:47,878 --> 00:01:49,192
+00:01:48,112 --> 00:01:49,426
 twelve thirteenths.
 
 29
-00:01:50,333 --> 00:01:54,855
+00:01:50,567 --> 00:01:55,089
 Your turn. Simplify one minus cosine
 squared x, all over sine x.
 
 30
-00:01:55,305 --> 00:01:56,756
+00:01:55,539 --> 00:01:56,990
 Pause the video and try it.
 
 31
-00:01:57,206 --> 00:02:00,619
+00:01:57,440 --> 00:02:00,853
 The top is sine squared x, so it
 simplifies to sine x.
 
 32
-00:02:01,766 --> 00:02:06,585
+00:02:02,000 --> 00:02:06,819
 Let's use the fundamental identities to
 find trig values and to simplify an
 
 33
-00:02:06,585 --> 00:02:07,291
+00:02:06,819 --> 00:02:07,525
 expression.
 
 34
-00:02:08,733 --> 00:02:14,515
+00:02:08,967 --> 00:02:14,749
 Sine of theta is negative three fifths,
 and theta is in quadrant three. Find
 
 35
-00:02:14,515 --> 00:02:20,146
+00:02:14,749 --> 00:02:20,380
 cosine, tangent and secant. Then simplify
 secant x minus sine x tangent x.
 
 36
-00:02:21,266 --> 00:02:26,808
+00:02:21,500 --> 00:02:27,042
 Use the Pythagorean identity. Cosine
 squared is one minus nine twenty fifths:
 
 37
-00:02:26,808 --> 00:02:28,391
+00:02:27,042 --> 00:02:28,625
 sixteen twenty fifths.
 
 38
-00:02:29,533 --> 00:02:35,096
+00:02:29,767 --> 00:02:35,330
 So cosine is plus or minus four fifths. In
 quadrant three, cosine is negative:
 
 39
-00:02:35,096 --> 00:02:36,594
+00:02:35,330 --> 00:02:36,828
 negative four fifths.
 
 40
-00:02:37,733 --> 00:02:43,506
+00:02:37,967 --> 00:02:43,740
 Tangent is sine over cosine, positive
 three fourths. Secant is one over cosine,
 
 41
-00:02:43,506 --> 00:02:45,114
+00:02:43,740 --> 00:02:45,348
 negative five fourths.
 
 42
-00:02:46,233 --> 00:02:49,561
+00:02:46,467 --> 00:02:49,795
 For part b, rewrite everything in sines
 and cosines.
 
 43
-00:02:50,699 --> 00:02:55,606
+00:02:50,933 --> 00:02:55,840
 They share a denominator, so combine: one
 minus sine squared, over cosine.
 
 44
-00:02:56,733 --> 00:03:02,919
+00:02:56,967 --> 00:03:03,153
 One minus sine squared is cosine squared.
 Cancel one cosine. The answer is cosine x.
 
 45
-00:03:04,066 --> 00:03:09,669
+00:03:04,300 --> 00:03:09,903
 Cosine is negative four fifths, tangent is
 three fourths, secant is negative five
 
 46
-00:03:09,669 --> 00:03:13,197
+00:03:09,903 --> 00:03:13,431
 fourths. And the expression simplifies to
 cosine x.
 
 47
-00:03:14,333 --> 00:03:19,374
+00:03:14,567 --> 00:03:19,608
 Watch out. When you take a square root,
 the quadrant decides the sign. When you're
 
 48
-00:03:19,374 --> 00:03:23,800
+00:03:19,608 --> 00:03:24,034
 stuck simplifying, convert everything to
 sines and cosines. And know the
 
 49
-00:03:23,800 --> 00:03:26,813
+00:03:24,034 --> 00:03:27,047
 Pythagorean identity in all its rearranged
 forms.
 
 50
-00:03:27,933 --> 00:03:33,095
+00:03:28,167 --> 00:03:33,329
 Your turn. Simplify tangent x times cosine
 x. Pause the video and try it.
 
 51
-00:03:37,633 --> 00:03:42,177
+00:03:37,867 --> 00:03:42,411
 Tangent is sine over cosine. The cosines
 cancel, leaving sine x.
 
 52
-00:03:43,300 --> 00:03:47,375
+00:03:43,533 --> 00:03:47,608
 In this lesson, we'll prove that two trig
 expressions are always equal.
 
 53
-00:03:48,500 --> 00:03:53,890
+00:03:48,733 --> 00:03:54,123
 To verify an identity, work on one side
 only, usually the more complicated one,
 
 54
-00:03:53,890 --> 00:03:55,732
+00:03:54,123 --> 00:03:55,965
 until it matches the other.
 
 55
-00:03:56,182 --> 00:04:00,240
+00:03:56,415 --> 00:04:00,473
 You can't move terms across the equals
 sign, because that assumes what you're
 
 56
-00:04:00,240 --> 00:04:00,662
+00:04:00,473 --> 00:04:00,895
 proving.
 
 57
-00:04:01,800 --> 00:04:07,679
+00:04:02,033 --> 00:04:07,912
 Strategy one: rewrite everything in sines
 and cosines. Verify tangent x plus
 
 58
-00:04:07,679 --> 00:04:10,696
+00:04:07,912 --> 00:04:10,929
 cotangent x equals secant x cosecant x.
 
 59
-00:04:11,146 --> 00:04:17,123
+00:04:11,379 --> 00:04:17,356
 Sine over cosine plus cosine over sine is
 sine squared plus cosine squared over sine
 
 60
-00:04:17,123 --> 00:04:21,962
+00:04:17,356 --> 00:04:22,195
 cosine, which is one over sine cosine.
 That's secant times cosecant.
 
 61
-00:04:23,100 --> 00:04:28,705
+00:04:23,333 --> 00:04:28,938
 Strategy two: factor. Verify sine to the
 fourth minus cosine to the fourth equals
 
 62
-00:04:28,705 --> 00:04:31,057
+00:04:28,938 --> 00:04:31,290
 sine squared minus cosine squared.
 
 63
-00:04:31,507 --> 00:04:36,861
+00:04:31,740 --> 00:04:37,094
 It's a difference of squares: sine squared
 minus cosine squared, times sine squared
 
 64
-00:04:36,861 --> 00:04:39,827
+00:04:37,094 --> 00:04:40,060
 plus cosine squared. The second factor is
 one.
 
 65
-00:04:40,967 --> 00:04:46,310
+00:04:41,200 --> 00:04:46,543
 Strategy three: combine fractions. One
 over one minus sine, plus one over one
 
 66
-00:04:46,310 --> 00:04:47,004
+00:04:46,543 --> 00:04:47,237
 plus sine.
 
 67
-00:04:47,454 --> 00:04:53,043
+00:04:47,687 --> 00:04:53,276
 The common denominator is one minus sine
 squared, which is cosine squared. The top
 
 68
-00:04:53,043 --> 00:04:55,838
+00:04:53,276 --> 00:04:56,071
 is two, so the sum is two secant squared.
 
 69
-00:04:56,967 --> 00:05:03,294
+00:04:57,200 --> 00:05:03,527
 Strategy four: multiply by a conjugate.
 Verify cosine over one minus sine equals
 
 70
-00:05:03,294 --> 00:05:05,351
+00:05:03,527 --> 00:05:05,584
 one plus sine over cosine.
 
 71
-00:05:05,801 --> 00:05:11,792
+00:05:06,034 --> 00:05:12,025
 Multiply top and bottom by one plus sine.
 The bottom becomes cosine squared, and one
 
 72
-00:05:11,792 --> 00:05:12,862
+00:05:12,025 --> 00:05:13,095
 cosine cancels.
 
 73
-00:05:14,000 --> 00:05:19,312
+00:05:14,233 --> 00:05:19,545
 Your turn. Verify secant x minus cosine x
 equals sine x tangent x.
 
 74
-00:05:19,762 --> 00:05:21,213
+00:05:19,995 --> 00:05:21,446
 Pause the video and try it.
 
 75
-00:05:21,663 --> 00:05:27,712
+00:05:21,896 --> 00:05:27,945
 One over cosine minus cosine is one minus
 cosine squared over cosine, which is sine
 
 76
-00:05:27,712 --> 00:05:31,284
+00:05:27,945 --> 00:05:31,517
 squared over cosine, which is sine times
 tangent.
 
 77
-00:05:32,433 --> 00:05:37,084
+00:05:32,666 --> 00:05:37,317
 Here's a worked example of verifying an
 identity by combining fractions.
 
 78
-00:05:38,533 --> 00:05:45,065
+00:05:38,766 --> 00:05:45,298
 Verify that one plus sine x over cosine x,
 plus cosine x over one plus sine x, equals
 
 79
-00:05:45,065 --> 00:05:46,064
+00:05:45,298 --> 00:05:46,297
 two secant x.
 
 80
-00:05:47,200 --> 00:05:52,136
+00:05:47,433 --> 00:05:52,369
 Start with the more complicated side, the
 left, and transform it into the right.
 
 81
-00:05:52,136 --> 00:05:54,666
+00:05:52,369 --> 00:05:54,899
 Never move things across the equals sign.
 
 82
-00:05:55,800 --> 00:06:01,355
+00:05:56,033 --> 00:06:01,588
 Combine the fractions over the common
 denominator, cosine x times one plus sine
 
 83
-00:06:01,355 --> 00:06:01,496
+00:06:01,588 --> 00:06:01,729
 x.
 
 84
-00:06:02,633 --> 00:06:08,175
+00:06:02,866 --> 00:06:08,408
 Expand the square on top: one plus two
 sine x plus sine squared x, and then plus
 
 85
-00:06:08,175 --> 00:06:09,353
+00:06:08,408 --> 00:06:09,586
 cosine squared x.
 
 86
-00:06:10,500 --> 00:06:15,961
+00:06:10,733 --> 00:06:16,194
 Sine squared plus cosine squared is one.
 So the top becomes two plus two sine x.
 
 87
-00:06:17,100 --> 00:06:19,830
+00:06:17,333 --> 00:06:20,063
 Factor out two, and cancel one plus sine
 x.
 
 88
-00:06:20,966 --> 00:06:24,785
+00:06:21,199 --> 00:06:25,018
 Two over cosine x is two secant x. That's
 the right side.
 
 89
-00:06:25,933 --> 00:06:30,520
+00:06:26,166 --> 00:06:30,753
 The left side simplifies to two secant x,
 so the identity is verified.
 
 90
-00:06:31,666 --> 00:06:36,783
+00:06:31,899 --> 00:06:37,016
 Watch out. Work on one side only. With
 fractions, get a common denominator. And
 
 91
-00:06:36,783 --> 00:06:40,605
+00:06:37,016 --> 00:06:40,838
 after expanding, look for sine squared
 plus cosine squared.
 
 92
-00:06:41,733 --> 00:06:47,546
+00:06:41,966 --> 00:06:47,779
 Your turn. Verify that tangent x plus
 cotangent x equals secant x cosecant x.
 
 93
-00:06:47,546 --> 00:06:49,584
+00:06:47,779 --> 00:06:49,817
 Pause the video and try it.
 
 94
-00:06:54,133 --> 00:06:59,724
+00:06:54,366 --> 00:06:59,957
 Write both in sines and cosines and add.
 The top is sine squared plus cosine
 
 95
-00:06:59,724 --> 00:07:04,800
+00:06:59,957 --> 00:07:05,033
 squared, which is one. One over sine
 cosine is secant times cosecant.
 
 96
-00:07:05,933 --> 00:07:09,218
+00:07:06,166 --> 00:07:09,451
 In this lesson, we'll solve equations with
 trig functions.
 
 97
-00:07:10,366 --> 00:07:14,932
+00:07:10,599 --> 00:07:15,165
 Solve two sine x minus one equals zero on
 zero to two pi.
 
 98
-00:07:15,382 --> 00:07:20,630
+00:07:15,615 --> 00:07:20,863
 Sine x equals one half, so x equals pi
 over six or five pi over six.
 
 99
-00:07:21,766 --> 00:07:26,673
+00:07:21,999 --> 00:07:26,906
 Since sine repeats every two pi, the full
 solution adds multiples of two pi.
 
 100
-00:07:27,123 --> 00:07:33,684
+00:07:27,356 --> 00:07:33,917
 x equals pi over six plus two k pi, or
 five pi over six plus two k pi, for any
 
 101
-00:07:33,684 --> 00:07:34,526
+00:07:33,917 --> 00:07:34,759
 integer k.
 
 102
-00:07:35,666 --> 00:07:42,303
+00:07:35,899 --> 00:07:42,536
 Solve two cosine squared x minus cosine x
 minus one equals zero. It's a quadratic in
 
 103
-00:07:42,303 --> 00:07:42,856
+00:07:42,536 --> 00:07:43,089
 cosine.
 
 104
-00:07:43,306 --> 00:07:49,676
+00:07:43,539 --> 00:07:49,909
 Factor: two cosine plus one, times cosine
 minus one. Cosine x equals negative one
 
 105
-00:07:49,676 --> 00:07:55,338
+00:07:49,909 --> 00:07:55,571
 half or one, so x equals two pi over
 three, four pi over three, or zero.
 
 106
-00:07:56,466 --> 00:08:02,266
+00:07:56,699 --> 00:08:02,499
 Solve two sine squared x equals three
 cosine x. Replace sine squared with one
 
 107
-00:08:02,266 --> 00:08:03,848
+00:08:02,499 --> 00:08:04,081
 minus cosine squared.
 
 108
-00:08:04,298 --> 00:08:10,033
+00:08:04,531 --> 00:08:10,266
 Two minus two cosine squared equals three
 cosine, so two cosine squared plus three
 
 109
-00:08:10,033 --> 00:08:15,629
+00:08:10,266 --> 00:08:15,862
 cosine minus two equals zero. Cosine x
 equals one half, giving pi over three and
 
 110
-00:08:15,629 --> 00:08:20,106
+00:08:15,862 --> 00:08:20,339
 five pi over three. The other root,
 negative two, is impossible.
 
 111
-00:08:21,233 --> 00:08:27,303
+00:08:21,466 --> 00:08:27,536
 For multiple angles, solve for the inside
 first. Solve tangent of two x equals one
 
 112
-00:08:27,303 --> 00:08:28,636
+00:08:27,536 --> 00:08:28,869
 on zero to two pi.
 
 113
-00:08:29,086 --> 00:08:35,048
+00:08:29,319 --> 00:08:35,281
 Two x equals pi over four plus k pi, so x
 equals pi over eight plus k pi over two:
 
 114
-00:08:35,048 --> 00:08:41,011
+00:08:35,281 --> 00:08:41,244
 pi over eight, five pi over eight, nine pi
 over eight, and thirteen pi over eight.
 
 115
-00:08:42,133 --> 00:08:47,936
+00:08:42,366 --> 00:08:48,169
 Your turn. Solve cosine x equals negative
 root two over two on zero to two pi.
 
 116
-00:08:48,386 --> 00:08:49,836
+00:08:48,619 --> 00:08:50,069
 Pause the video and try it.
 
 117
-00:08:50,286 --> 00:08:53,742
+00:08:50,519 --> 00:08:53,975
 x equals three pi over four or five pi
 over four.
 
 118
-00:08:54,866 --> 00:08:58,109
+00:08:55,100 --> 00:08:58,343
 Let's solve a trig equation that factors
 like a quadratic.
 
 119
-00:08:59,966 --> 00:09:05,843
+00:09:00,200 --> 00:09:06,077
 Solve two sine squared x minus sine x
 minus one equals zero, on the interval
 
 120
-00:09:05,843 --> 00:09:07,390
+00:09:06,077 --> 00:09:07,624
 from zero to two pi.
 
 121
-00:09:08,533 --> 00:09:13,439
+00:09:08,767 --> 00:09:13,673
 Think of sine x as u. It's a quadratic:
 two u squared minus u minus one.
 
 122
-00:09:14,566 --> 00:09:17,425
+00:09:14,800 --> 00:09:17,659
 Factor: two u plus one, times u minus one.
 
 123
-00:09:18,566 --> 00:09:22,065
+00:09:18,800 --> 00:09:22,299
 So sine x is negative one half, or sine x
 is one.
 
 124
-00:09:23,199 --> 00:09:27,039
+00:09:23,433 --> 00:09:27,273
 Sine is one only at the top of the unit
 circle: pi over two.
 
 125
-00:09:28,166 --> 00:09:33,234
+00:09:28,400 --> 00:09:33,468
 For negative one half, the reference angle
 is pi over six, and sine is negative in
 
 126
-00:09:33,234 --> 00:09:34,779
+00:09:33,468 --> 00:09:35,013
 quadrants three and four.
 
 127
-00:09:35,899 --> 00:09:42,277
+00:09:36,133 --> 00:09:42,511
 In quadrant three, that's pi plus pi over
 six: seven pi over six. In quadrant four,
 
 128
-00:09:42,277 --> 00:09:45,734
+00:09:42,511 --> 00:09:45,968
 two pi minus pi over six: eleven pi over
 six.
 
 129
-00:09:46,866 --> 00:09:52,007
+00:09:47,100 --> 00:09:52,241
 The solutions are pi over two, seven pi
 over six and eleven pi over six.
 
 130
-00:09:53,133 --> 00:09:58,176
+00:09:53,367 --> 00:09:58,410
 Watch out. Treat sine x as a single
 variable and factor. Most values give two
 
 131
-00:09:58,176 --> 00:10:03,351
+00:09:58,410 --> 00:10:03,585
 angles in each cycle, so don't stop at
 one. And stay inside the given interval.
 
 132
-00:10:04,499 --> 00:10:10,327
+00:10:04,733 --> 00:10:10,561
 Your turn. Solve two cosine x minus root
 three equals zero, between zero and two
 
 133
-00:10:10,327 --> 00:10:12,585
+00:10:10,561 --> 00:10:12,819
 pi. Pause the video and try it.
 
 134
-00:10:17,133 --> 00:10:22,691
+00:10:17,367 --> 00:10:22,925
 Cosine x is root three over two. That
 happens at pi over six and at eleven pi
 
 135
-00:10:22,691 --> 00:10:23,341
+00:10:22,925 --> 00:10:23,575
 over six.
 
 136
-00:10:24,466 --> 00:10:28,690
+00:10:24,700 --> 00:10:28,924
 In this lesson, we'll find trig values of
 sums and differences of angles.
 
 137
-00:10:29,833 --> 00:10:34,377
+00:10:30,067 --> 00:10:34,611
 Sine of a plus b equals sine a cosine b
 plus cosine a sine b.
 
 138
-00:10:34,827 --> 00:10:37,216
+00:10:35,061 --> 00:10:37,450
 For a minus b, the plus becomes minus.
 
 139
-00:10:38,366 --> 00:10:43,337
+00:10:38,600 --> 00:10:43,571
 Cosine of a plus b equals cosine a cosine
 b minus sine a sine b.
 
 140
-00:10:43,787 --> 00:10:47,925
+00:10:44,021 --> 00:10:48,159
 Notice the sign flips: plus in the angle
 gives minus in the formula.
 
 141
-00:10:49,066 --> 00:10:54,430
+00:10:49,300 --> 00:10:54,664
 Find the exact value of sine seventy five
 degrees. Write it as forty five plus
 
 142
-00:10:54,430 --> 00:10:54,911
+00:10:54,664 --> 00:10:55,145
 thirty.
 
 143
-00:10:55,361 --> 00:11:00,766
+00:10:55,595 --> 00:11:01,000
 Root two over two times root three over
 two, plus root two over two times one
 
 144
-00:11:00,766 --> 00:11:04,065
+00:11:01,000 --> 00:11:04,299
 half. That's root six plus root two, over
 four.
 
 145
-00:11:05,199 --> 00:11:10,958
+00:11:05,433 --> 00:11:11,192
 Tangent of a plus b equals tangent a plus
 tangent b, over one minus tangent a
 
 146
-00:11:10,958 --> 00:11:11,706
+00:11:11,192 --> 00:11:11,940
 tangent b.
 
 147
-00:11:12,156 --> 00:11:17,627
+00:11:12,390 --> 00:11:17,861
 Tangent of fifteen degrees, as forty five
 minus thirty, works out to two minus root
 
 148
-00:11:17,627 --> 00:11:18,023
+00:11:17,861 --> 00:11:18,257
 three.
 
 149
-00:11:19,166 --> 00:11:21,833
+00:11:19,400 --> 00:11:22,067
 Simplify cosine of x plus pi over two.
 
 150
-00:11:22,283 --> 00:11:27,680
+00:11:22,517 --> 00:11:27,914
 Cosine x times zero minus sine x times
 one, which is negative sine x.
 
 151
-00:11:28,799 --> 00:11:32,341
+00:11:29,033 --> 00:11:32,575
 Your turn. Find cosine of seventy five
 degrees exactly.
 
 152
-00:11:32,791 --> 00:11:34,241
+00:11:33,025 --> 00:11:34,475
 Pause the video and try it.
 
 153
-00:11:34,691 --> 00:11:40,748
+00:11:34,925 --> 00:11:40,982
 Cosine forty five cosine thirty minus sine
 forty five sine thirty: root six minus
 
 154
-00:11:40,748 --> 00:11:42,243
+00:11:40,982 --> 00:11:42,477
 root two, over four.
 
 155
-00:11:43,366 --> 00:11:48,171
+00:11:43,600 --> 00:11:48,405
 Here's a worked example of the sum
 formulas: one exact value, and one from
 
 156
-00:11:48,171 --> 00:11:49,339
+00:11:48,405 --> 00:11:49,573
 given information.
 
 157
-00:11:50,766 --> 00:11:56,285
+00:11:51,000 --> 00:11:56,519
 Find the exact value of cosine seventy
 five degrees. Then, given sine A is three
 
 158
-00:11:56,285 --> 00:12:01,942
+00:11:56,519 --> 00:12:02,176
 fifths in quadrant one, and cosine B is
 negative five thirteenths in quadrant two,
 
 159
-00:12:01,942 --> 00:12:03,459
+00:12:02,176 --> 00:12:03,693
 find sine of A plus B.
 
 160
-00:12:04,599 --> 00:12:08,418
+00:12:04,833 --> 00:12:08,652
 Seventy five is forty five plus thirty,
 two angles we know.
 
 161
-00:12:09,566 --> 00:12:14,046
+00:12:09,800 --> 00:12:14,280
 Use the cosine sum formula: cosine cosine
 minus sine sine.
 
 162
-00:12:15,166 --> 00:12:20,665
+00:12:15,400 --> 00:12:20,899
 Plug in the exact values. That's root six
 minus root two, over four. About zero
 
 163
-00:12:20,665 --> 00:12:22,057
+00:12:20,899 --> 00:12:22,291
 point two five nine.
 
 164
-00:12:23,199 --> 00:12:28,343
+00:12:23,433 --> 00:12:28,577
 For part b, find the missing pieces. A is
 in quadrant one, a three four five
 
 165
-00:12:28,343 --> 00:12:33,892
+00:12:28,577 --> 00:12:34,126
 triangle, so cosine A is four fifths. B is
 in quadrant two, a five twelve thirteen
 
 166
-00:12:33,892 --> 00:12:37,343
+00:12:34,126 --> 00:12:37,577
 triangle, so sine B is positive twelve
 thirteenths.
 
 167
-00:12:38,466 --> 00:12:42,647
+00:12:38,700 --> 00:12:42,881
 Use the sine sum formula: sine cosine plus
 cosine sine.
 
 168
-00:12:43,766 --> 00:12:49,202
+00:12:44,000 --> 00:12:49,436
 Negative fifteen over sixty five, plus
 forty eight over sixty five. That's thirty
 
 169
-00:12:49,202 --> 00:12:50,678
+00:12:49,436 --> 00:12:50,912
 three over sixty five.
 
 170
-00:12:51,799 --> 00:12:57,455
+00:12:52,033 --> 00:12:57,689
 Cosine seventy five degrees is root six
 minus root two over four, and sine of A
 
 171
-00:12:57,455 --> 00:13:00,247
+00:12:57,689 --> 00:13:00,481
 plus B is thirty three over sixty five.
 
 172
-00:13:00,366 --> 00:13:07,022
+00:13:00,600 --> 00:13:07,256
 Watch out. The cosine formula flips the
 sign: cosine of a sum has a minus. Sine of
 
 173
-00:13:07,022 --> 00:13:12,539
+00:13:07,256 --> 00:13:12,773
 A plus B is not sine A plus sine B. And
 use the quadrant to get the sign of each
 
 174
-00:13:12,539 --> 00:13:13,505
+00:13:12,773 --> 00:13:13,739
 missing value.
 
 175
-00:13:14,633 --> 00:13:19,773
+00:13:14,867 --> 00:13:20,007
 Your turn. Find the exact value of sine
 fifteen degrees. Pause the video and try
 
 176
-00:13:19,773 --> 00:13:19,966
+00:13:20,007 --> 00:13:20,200
 it.
 
 177
-00:13:24,499 --> 00:13:30,440
+00:13:24,733 --> 00:13:30,674
 Fifteen is forty five minus thirty. Sine
 cosine minus cosine sine gives root six
 
 178
-00:13:30,440 --> 00:13:32,371
+00:13:30,674 --> 00:13:32,605
 minus root two, over four.
 
 179
-00:13:33,500 --> 00:13:37,020
+00:13:33,733 --> 00:13:37,253
 In this lesson, we'll build formulas for
 double and half angles.
 
 180
-00:13:38,167 --> 00:13:43,500
+00:13:38,400 --> 00:13:43,733
 Set b equal to a in the sum formula: sine
 two a equals two sine a cosine a.
 
 181
-00:13:43,950 --> 00:13:48,948
+00:13:44,183 --> 00:13:49,181
 If sine a is three fifths with a in
 quadrant one, cosine a is four fifths, so
 
 182
-00:13:48,948 --> 00:13:51,545
+00:13:49,181 --> 00:13:51,778
 sine two a is twenty four twenty fifths.
 
 183
-00:13:52,667 --> 00:13:56,293
+00:13:52,900 --> 00:13:56,526
 Cosine two a equals cosine squared minus
 sine squared.
 
 184
-00:13:56,743 --> 00:14:02,547
+00:13:56,976 --> 00:14:02,780
 Using the Pythagorean identity, it also
 equals two cosine squared minus one, or
 
 185
-00:14:02,547 --> 00:14:04,530
+00:14:02,780 --> 00:14:04,763
 one minus two sine squared.
 
 186
-00:14:05,667 --> 00:14:09,656
+00:14:05,900 --> 00:14:09,889
 Solve sine two x equals cosine x on zero
 to two pi.
 
 187
-00:14:10,106 --> 00:14:17,063
+00:14:10,339 --> 00:14:17,296
 Two sine x cosine x minus cosine x equals
 zero, so cosine x times two sine x minus
 
 188
-00:14:17,063 --> 00:14:23,934
+00:14:17,296 --> 00:14:24,167
 one equals zero. x equals pi over two,
 three pi over two, pi over six, or five pi
 
 189
-00:14:23,934 --> 00:14:24,698
+00:14:24,167 --> 00:14:24,931
 over six.
 
 190
-00:14:25,833 --> 00:14:29,951
+00:14:26,066 --> 00:14:30,184
 Solving the cosine forms for squares gives
 the half angle formulas.
 
 191
-00:14:30,401 --> 00:14:36,565
+00:14:30,634 --> 00:14:36,798
 Sine of a over two equals plus or minus
 the square root of one minus cosine a,
 
 192
-00:14:36,565 --> 00:14:40,833
+00:14:36,798 --> 00:14:41,066
 over two. Cosine of a over two uses one
 plus cosine a.
 
 193
-00:14:41,967 --> 00:14:47,521
+00:14:42,200 --> 00:14:47,754
 The sign depends on where a over two lies.
 Find sine fifteen degrees with a equals
 
 194
-00:14:47,521 --> 00:14:48,537
+00:14:47,754 --> 00:14:48,770
 thirty degrees.
 
 195
-00:14:48,987 --> 00:14:54,123
+00:14:49,220 --> 00:14:54,356
 The square root of one minus root three
 over two, over two, which is the square
 
 196
-00:14:54,123 --> 00:14:59,129
+00:14:54,356 --> 00:14:59,362
 root of two minus root three, over two.
 Positive, since fifteen degrees is in
 
 197
-00:14:59,129 --> 00:14:59,974
+00:14:59,362 --> 00:15:00,207
 quadrant one.
 
 198
-00:15:01,100 --> 00:15:04,812
+00:15:01,333 --> 00:15:05,045
 Your turn. If cosine a is one third, find
 cosine two a.
 
 199
-00:15:05,262 --> 00:15:06,713
+00:15:05,495 --> 00:15:06,946
 Pause the video and try it.
 
 200
-00:15:07,163 --> 00:15:11,131
+00:15:07,396 --> 00:15:11,364
 Two times one ninth minus one, which is
 negative seven ninths.
 
 201
-00:15:12,266 --> 00:15:17,173
+00:15:12,500 --> 00:15:17,407
 Let's find double angle and half angle
 values starting from a single trig value.
 
 202
-00:15:18,599 --> 00:15:24,561
+00:15:18,833 --> 00:15:24,795
 Cosine theta is three fifths, with theta
 in quadrant four. Find sine of two theta,
 
 203
-00:15:24,561 --> 00:15:28,050
+00:15:24,795 --> 00:15:28,284
 cosine of two theta, and sine of theta
 over two.
 
 204
-00:15:29,199 --> 00:15:34,441
+00:15:29,433 --> 00:15:34,675
 It's a three four five triangle, and in
 quadrant four sine is negative. So sine
 
 205
-00:15:34,441 --> 00:15:36,431
+00:15:34,675 --> 00:15:36,665
 theta is negative four fifths.
 
 206
-00:15:37,566 --> 00:15:42,878
+00:15:37,800 --> 00:15:43,112
 Sine of two theta is two sine cosine:
 negative twenty four over twenty five.
 
 207
-00:15:43,999 --> 00:15:49,499
+00:15:44,233 --> 00:15:49,733
 Cosine of two theta is cosine squared
 minus sine squared: negative seven over
 
 208
-00:15:49,499 --> 00:15:50,357
+00:15:49,733 --> 00:15:50,591
 twenty five.
 
 209
-00:15:51,499 --> 00:15:56,674
+00:15:51,733 --> 00:15:56,908
 For the half angle we need its quadrant.
 Theta is between two seventy and three
 
 210
-00:15:56,674 --> 00:16:01,718
+00:15:56,908 --> 00:16:01,952
 sixty, so half of it is between one thirty
 five and one eighty: quadrant two.
 
 211
-00:16:02,866 --> 00:16:07,852
+00:16:03,100 --> 00:16:08,086
 In quadrant two sine is positive, so take
 the positive root in the half angle
 
 212
-00:16:07,852 --> 00:16:08,370
+00:16:08,086 --> 00:16:08,604
 formula.
 
 213
-00:16:09,499 --> 00:16:15,069
+00:16:09,733 --> 00:16:15,303
 One minus three fifths is two fifths.
 Divided by two is one fifth. The root is
 
 214
-00:16:15,069 --> 00:16:16,497
+00:16:15,303 --> 00:16:16,731
 root five over five.
 
 215
-00:16:17,633 --> 00:16:23,283
+00:16:17,867 --> 00:16:23,517
 Sine of two theta is negative twenty four
 over twenty five, cosine of two theta is
 
 216
-00:16:23,283 --> 00:16:28,726
+00:16:23,517 --> 00:16:28,960
 negative seven over twenty five, and sine
 of half theta is root five over five.
 
 217
-00:16:29,866 --> 00:16:34,615
+00:16:30,100 --> 00:16:34,849
 Watch out. Sine of two theta is not two
 sine theta. The sign in a half angle
 
 218
-00:16:34,615 --> 00:16:39,490
+00:16:34,849 --> 00:16:39,724
 formula comes from the quadrant of the
 half angle, not the original angle. And
 
 219
-00:16:39,490 --> 00:16:43,114
+00:16:39,724 --> 00:16:43,348
 cosine of two theta has three forms, so
 pick the handiest.
 
 220
-00:16:44,233 --> 00:16:49,765
+00:16:44,467 --> 00:16:49,999
 Your turn. If sine theta is one third,
 find cosine of two theta. Pause the video
 
 221
-00:16:49,765 --> 00:16:50,526
+00:16:49,999 --> 00:16:50,760
 and try it.
 
 222
-00:16:55,066 --> 00:16:59,695
+00:16:55,300 --> 00:16:59,929
 Use one minus two sine squared. One minus
 two ninths is seven ninths.
 
 223
-00:17:00,833 --> 00:17:04,929
+00:17:01,066 --> 00:17:05,162
 In this lesson, we'll turn products of
 trig functions into sums, and back.
 
 224
-00:17:06,066 --> 00:17:11,832
+00:17:06,299 --> 00:17:12,065
 Adding the sum and difference formulas for
 sine gives sine a cosine b equals one half
 
 225
-00:17:11,832 --> 00:17:14,749
+00:17:12,065 --> 00:17:14,982
 of sine of a plus b plus sine of a minus
 b.
 
 226
-00:17:15,199 --> 00:17:19,615
+00:17:15,432 --> 00:17:19,848
 Similar formulas cover cosine times cosine
 and sine times sine.
 
 227
-00:17:20,733 --> 00:17:23,656
+00:17:20,966 --> 00:17:23,889
 Write sine five x cosine three x as a sum.
 
 228
-00:17:24,106 --> 00:17:26,708
+00:17:24,339 --> 00:17:26,941
 One half of sine eight x plus sine two x.
 
 229
-00:17:27,833 --> 00:17:33,631
+00:17:28,066 --> 00:17:33,864
 Running the formula backward: sine a plus
 sine b equals two sine of a plus b over
 
 230
-00:17:33,631 --> 00:17:36,494
+00:17:33,864 --> 00:17:36,727
 two, times cosine of a minus b over two.
 
 231
-00:17:36,944 --> 00:17:42,418
+00:17:37,177 --> 00:17:42,651
 Cosine a plus cosine b equals two cosine
 of the half sum, times cosine of the half
 
 232
-00:17:42,418 --> 00:17:43,152
+00:17:42,651 --> 00:17:43,385
 difference.
 
 233
-00:17:44,300 --> 00:17:47,350
+00:17:44,533 --> 00:17:47,583
 Find cosine seventy five plus cosine
 fifteen.
 
 234
-00:17:47,800 --> 00:17:53,438
+00:17:48,033 --> 00:17:53,671
 Two cosine forty five cosine thirty: two
 times root two over two times root three
 
 235
-00:17:53,438 --> 00:17:56,014
+00:17:53,671 --> 00:17:56,247
 over two, which is root six over two.
 
 236
-00:17:57,133 --> 00:18:01,485
+00:17:57,366 --> 00:18:01,718
 Solve sine three x plus sine x equals zero
 on zero to pi.
 
 237
-00:18:01,935 --> 00:18:09,112
+00:18:02,168 --> 00:18:09,345
 It becomes two sine two x cosine x equals
 zero. So sine two x equals zero or cosine
 
 238
-00:18:09,112 --> 00:18:13,348
+00:18:09,345 --> 00:18:13,581
 x equals zero: x equals zero, pi over two,
 or pi.
 
 239
-00:18:14,466 --> 00:18:18,178
+00:18:14,699 --> 00:18:18,411
 Your turn. Write cosine four x cosine two
 x as a sum.
 
 240
-00:18:18,628 --> 00:18:20,079
+00:18:18,861 --> 00:18:20,312
 Pause the video and try it.
 
 241
-00:18:20,529 --> 00:18:23,665
+00:18:20,762 --> 00:18:23,898
 One half of cosine six x plus cosine two
 x.
 
 242
-00:18:24,800 --> 00:18:29,536
+00:18:25,033 --> 00:18:29,769
 Here's a worked example that converts
 products to sums, and a sum to a product.
 
 243
-00:18:30,967 --> 00:18:37,592
+00:18:31,200 --> 00:18:37,825
 Write sine five x cosine three x as a sum.
 Evaluate cosine seventy five degrees times
 
 244
-00:18:37,592 --> 00:18:43,127
+00:18:37,825 --> 00:18:43,360
 cosine fifteen degrees. And write sine
 five x plus sine x as a product.
 
 245
-00:18:44,267 --> 00:18:49,477
+00:18:44,500 --> 00:18:49,710
 For sine times cosine, the formula is one
 half of sine of the sum plus sine of the
 
 246
-00:18:49,477 --> 00:18:50,176
+00:18:49,710 --> 00:18:50,409
 difference.
 
 247
-00:18:51,300 --> 00:18:55,716
+00:18:51,533 --> 00:18:55,949
 With five x and three x, the sum is eight
 x and the difference is two x.
 
 248
-00:18:56,833 --> 00:19:01,863
+00:18:57,066 --> 00:19:02,096
 For cosine times cosine, it's one half of
 cosine of the sum plus cosine of the
 
 249
-00:19:01,863 --> 00:19:02,572
+00:19:02,096 --> 00:19:02,805
 difference.
 
 250
-00:19:03,700 --> 00:19:09,284
+00:19:03,933 --> 00:19:09,517
 The sum is ninety and the difference is
 sixty. Cosine ninety is zero and cosine
 
 251
-00:19:09,284 --> 00:19:13,172
+00:19:09,517 --> 00:19:13,405
 sixty is one half. So the answer is
 exactly one fourth.
 
 252
-00:19:14,300 --> 00:19:19,511
+00:19:14,533 --> 00:19:19,744
 For part c, go the other way. Sine plus
 sine is two times sine of the average,
 
 253
-00:19:19,511 --> 00:19:21,916
+00:19:19,744 --> 00:19:22,149
 times cosine of half the difference.
 
 254
-00:19:23,033 --> 00:19:28,993
+00:19:23,266 --> 00:19:29,226
 The average of five x and x is three x.
 Half the difference is two x. So it's two
 
 255
-00:19:28,993 --> 00:19:30,905
+00:19:29,226 --> 00:19:31,138
 sine three x cosine two x.
 
 256
-00:19:32,033 --> 00:19:37,824
+00:19:32,266 --> 00:19:38,057
 The answers are one half of sine eight x
 plus sine two x, exactly one fourth, and
 
 257
-00:19:37,824 --> 00:19:39,969
+00:19:38,057 --> 00:19:40,202
 two sine three x cosine two x.
 
 258
-00:19:41,100 --> 00:19:46,089
+00:19:41,333 --> 00:19:46,322
 Watch out. Product to sum formulas use the
 sum and difference of the angles. Sum to
 
 259
-00:19:46,089 --> 00:19:51,139
+00:19:46,322 --> 00:19:51,372
 product formulas use the average and half
 the difference. And these can turn awkward
 
 260
-00:19:51,139 --> 00:19:52,641
+00:19:51,372 --> 00:19:52,874
 angles into exact values.
 
 261
-00:19:53,767 --> 00:19:59,059
+00:19:54,000 --> 00:19:59,292
 Your turn. Evaluate sine seventy five
 degrees times sine fifteen degrees. Pause
 
 262
-00:19:59,059 --> 00:20:00,465
+00:19:59,292 --> 00:20:00,698
 the video and try it.
 
 263
-00:20:05,000 --> 00:20:10,446
+00:20:05,233 --> 00:20:10,679
 Sine times sine is one half of cosine of
 the difference minus cosine of the sum.
 
 264
-00:20:10,446 --> 00:20:13,917
+00:20:10,679 --> 00:20:14,150
 That's one half of one half minus zero:
 one fourth.
 
 265
-00:20:15,066 --> 00:20:20,250
+00:20:15,300 --> 00:20:20,484
 Let's finish Unit Five by using identities
 and trig equations to aim a soccer kick.
 
 266
-00:20:21,699 --> 00:20:26,285
+00:20:21,933 --> 00:20:26,519
 A ball kicked at twenty eight meters per
 second at angle theta lands at a distance
 
 267
-00:20:26,285 --> 00:20:30,368
+00:20:26,519 --> 00:20:30,602
 of one sixty sine theta cosine theta
 meters. Rewrite the distance using a
 
 268
-00:20:30,368 --> 00:20:34,898
+00:20:30,602 --> 00:20:35,132
 double angle. What angle gives the longest
 kick? Which angles land the ball forty
 
 269
-00:20:34,898 --> 00:20:39,204
+00:20:35,132 --> 00:20:39,438
 meters away? Explain why there are two
 angles. And which angles land it sixty
 
 270
-00:20:39,204 --> 00:20:39,875
+00:20:39,438 --> 00:20:40,109
 meters away?
 
 271
-00:20:40,999 --> 00:20:47,760
+00:20:41,233 --> 00:20:47,994
 Two sine theta cosine theta is sine of two
 theta. One sixty is eighty times two. So R
 
 272
-00:20:47,760 --> 00:20:50,066
+00:20:47,994 --> 00:20:50,300
 equals eighty sine two theta.
 
 273
-00:20:51,199 --> 00:20:56,871
+00:20:51,433 --> 00:20:57,105
 Sine is at most one. That happens when two
 theta is ninety degrees, so theta is forty
 
 274
-00:20:56,871 --> 00:21:00,074
+00:20:57,105 --> 00:21:00,308
 five degrees. The longest kick is eighty
 meters.
 
 275
-00:21:01,199 --> 00:21:04,463
+00:21:01,433 --> 00:21:04,697
 For forty meters, sine of two theta equals
 one half.
 
 276
-00:21:05,599 --> 00:21:11,018
+00:21:05,833 --> 00:21:11,252
 Two theta runs from zero to one eighty,
 and sine is one half at thirty and at one
 
 277
-00:21:11,018 --> 00:21:14,965
+00:21:11,252 --> 00:21:15,199
 fifty. Halve them: fifteen degrees or
 seventy five degrees.
 
 278
-00:21:16,099 --> 00:21:21,477
+00:21:16,333 --> 00:21:21,711
 Why two? Replace theta with ninety minus
 theta. You get sine of one eighty minus
 
 279
-00:21:21,477 --> 00:21:27,124
+00:21:21,711 --> 00:21:27,358
 two theta, which equals sine two theta. So
 complementary angles always give the same
 
 280
-00:21:27,124 --> 00:21:29,881
+00:21:27,358 --> 00:21:30,115
 distance: a low hard kick, or a high lob.
 
 281
-00:21:30,999 --> 00:21:36,832
+00:21:31,233 --> 00:21:37,066
 For sixty meters, sine two theta is zero
 point seven five. Inverse sine gives about
 
 282
-00:21:36,832 --> 00:21:42,664
+00:21:37,066 --> 00:21:42,898
 forty eight point six degrees. The other
 solution is its supplement, one thirty one
 
 283
-00:21:42,664 --> 00:21:43,437
+00:21:42,898 --> 00:21:43,671
 point four.
 
 284
-00:21:44,566 --> 00:21:49,430
+00:21:44,800 --> 00:21:49,664
 Halve both: about twenty four point three
 degrees, or sixty five point seven
 
 285
-00:21:49,430 --> 00:21:51,926
+00:21:49,664 --> 00:21:52,160
 degrees. And notice they add to ninety.
 
 286
-00:21:52,066 --> 00:21:58,192
+00:21:52,300 --> 00:21:58,426
 The distance is eighty sine two theta. The
 longest kick is eighty meters at forty
 
 287
-00:21:58,192 --> 00:22:03,381
+00:21:58,426 --> 00:22:03,615
 five degrees. Forty meters needs fifteen
 or seventy five degrees, and sixty meters
 
 288
-00:22:03,381 --> 00:22:06,229
+00:22:03,615 --> 00:22:06,463
 needs about twenty four or sixty six
 degrees.
 
 289
-00:22:07,366 --> 00:22:12,430
+00:22:07,600 --> 00:22:12,664
 Watch out. Spot two sine theta cosine
 theta and replace it with sine two theta.
 
 290
-00:22:12,430 --> 00:22:17,623
+00:22:12,664 --> 00:22:17,857
 Solve for two theta first, and only then
 halve. And inverse sine gives one angle,
 
 291
-00:22:17,623 --> 00:22:20,187
+00:22:17,857 --> 00:22:20,421
 so use the supplement to find the other.
 
 292
-00:22:21,333 --> 00:22:26,324
+00:22:21,567 --> 00:22:26,558
 Your turn. Which angles land the ball
 forty root three meters away, about sixty
 
 293
-00:22:26,324 --> 00:22:29,610
+00:22:26,558 --> 00:22:29,844
 nine point three meters? Pause the video
 and try it.
 
 294
-00:22:34,133 --> 00:22:40,035
+00:22:34,367 --> 00:22:40,269
 Sine two theta is root three over two. So
 two theta is sixty or one twenty degrees,
 
 295
-00:22:40,035 --> 00:22:42,666
+00:22:40,269 --> 00:22:42,900
 and theta is thirty or sixty degrees.
 
 296
-00:22:43,799 --> 00:22:48,407
+00:22:44,033 --> 00:22:48,641
 That completes this unit. Next up:
 Pre-calculus, Unit 6: Applications of
 
 297
-00:22:48,407 --> 00:22:53,399
+00:22:48,641 --> 00:22:53,633
 Trigonometry. If this helped, subscribe to
 School STEM, Explained, and turn on
 
 298
-00:22:53,399 --> 00:22:55,639
+00:22:53,633 --> 00:22:55,873
 notifications so you don't miss it.
 

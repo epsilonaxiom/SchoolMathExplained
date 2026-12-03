@@ -8,1268 +8,1271 @@ Find all asymptotes of three x squared
 plus one, over x squared minus four.
 
 3
-00:00:07,667 --> 00:00:13,094
+00:00:07,667 --> 00:00:12,637
 The bottom is zero at two and negative
-two, so those are vertical asymptotes. The
+two, so those are vertical asymptotes.
 
 4
-00:00:13,094 --> 00:00:17,181
-degrees match, so the horizontal asymptote
-is y equals three.
+00:00:13,087 --> 00:00:17,333
+The degrees match, so the horizontal
+asymptote is y equals three.
 
 5
-00:00:17,631 --> 00:00:21,450
+00:00:17,783 --> 00:00:21,793
 By the end of this video, you'll solve
 problems like this on your own.
 
 6
-00:00:22,567 --> 00:00:23,527
+00:00:22,933 --> 00:00:23,893
 Here's the plan.
 
 7
-00:00:23,977 --> 00:00:29,005
+00:00:24,343 --> 00:00:29,372
 We'll cover Quadratic Functions and
 Optimization, Polynomial Behavior and
 
 8
-00:00:29,005 --> 00:00:32,105
+00:00:29,372 --> 00:00:32,471
 Zeros, Complex Zeros and Factoring, and
 more.
 
 9
-00:00:32,555 --> 00:00:37,582
+00:00:32,921 --> 00:00:37,948
 Every topic gets a step-by-step worked
 example, and we finish with a real-world
 
 10
-00:00:37,582 --> 00:00:39,936
+00:00:37,948 --> 00:00:40,303
 problem: how long the medicine works.
 
 11
-00:00:40,386 --> 00:00:41,474
+00:00:40,753 --> 00:00:41,862
 Let's get started.
 
 12
-00:00:43,000 --> 00:00:47,508
+00:00:43,400 --> 00:00:47,908
 In this lesson, we'll use quadratic
 functions to find the best possible value
 
 13
-00:00:47,508 --> 00:00:48,269
+00:00:47,908 --> 00:00:48,669
 of something.
 
 14
-00:00:49,400 --> 00:00:56,021
+00:00:49,800 --> 00:00:56,421
 In vertex form, f of x equals a times x
 minus h squared, plus k, the vertex is h,
 
 15
-00:00:56,021 --> 00:00:56,184
+00:00:56,421 --> 00:00:56,584
 k.
 
 16
-00:00:56,634 --> 00:01:01,605
+00:00:57,034 --> 00:01:02,005
 If a is positive, the vertex is a minimum.
 If a is negative, it's a maximum.
 
 17
-00:01:02,733 --> 00:01:08,301
+00:01:03,133 --> 00:01:08,701
 To reach vertex form, complete the square.
 Take x squared minus six x plus eleven.
 
 18
-00:01:08,751 --> 00:01:13,951
+00:01:09,151 --> 00:01:14,351
 Half of negative six is negative three,
 and its square is nine. So it's x minus
 
 19
-00:01:13,951 --> 00:01:17,242
+00:01:14,351 --> 00:01:17,642
 three squared, plus two. The vertex is
 three, two.
 
 20
-00:01:18,367 --> 00:01:25,021
+00:01:18,767 --> 00:01:25,421
 For f of x equals a x squared plus b x
 plus c, the vertex is at x equals negative
 
 21
-00:01:25,021 --> 00:01:26,089
+00:01:25,421 --> 00:01:26,489
 b over two a.
 
 22
-00:01:26,539 --> 00:01:32,032
+00:01:26,939 --> 00:01:32,432
 For negative two x squared plus eight x
 minus one, x equals negative eight over
 
 23
-00:01:32,032 --> 00:01:36,203
+00:01:32,432 --> 00:01:36,603
 negative four, which is two. f of two is
 seven, the maximum.
 
 24
-00:01:37,333 --> 00:01:41,742
+00:01:37,733 --> 00:01:42,142
 You have one hundred twenty meters of
 fence for a rectangular pen. What
 
 25
-00:01:41,742 --> 00:01:43,605
+00:01:42,142 --> 00:01:44,005
 dimensions give the most area?
 
 26
-00:01:44,055 --> 00:01:49,880
+00:01:44,455 --> 00:01:50,280
 With width x, the length is sixty minus x,
 so area is x times sixty minus x. The
 
 27
-00:01:49,880 --> 00:01:55,706
+00:01:50,280 --> 00:01:56,106
 vertex is at x equals thirty, a thirty by
 thirty square with nine hundred square
 
 28
-00:01:55,706 --> 00:01:56,215
+00:01:56,106 --> 00:01:56,615
 meters.
 
 29
-00:01:57,333 --> 00:02:02,347
+00:01:57,733 --> 00:02:02,747
 A store sells forty mugs a day at ten
 dollars. Each dollar off sells five more.
 
 30
-00:02:02,797 --> 00:02:08,780
+00:02:03,197 --> 00:02:09,180
 Revenue is ten minus x, times forty plus
 five x. Expand to negative five x squared
 
 31
-00:02:08,780 --> 00:02:14,691
+00:02:09,180 --> 00:02:15,091
 plus ten x plus four hundred. The vertex
 is x equals one: charge nine dollars for
 
 32
-00:02:14,691 --> 00:02:17,026
+00:02:15,091 --> 00:02:17,426
 four hundred five dollars a day.
 
 33
-00:02:18,167 --> 00:02:23,948
+00:02:18,567 --> 00:02:24,348
 Your turn. Find the minimum value of f of
 x equals x squared plus ten x plus thirty.
 
 34
-00:02:24,398 --> 00:02:25,849
+00:02:24,798 --> 00:02:26,249
 Pause the video and try it.
 
 35
-00:02:26,299 --> 00:02:31,740
+00:02:26,699 --> 00:02:32,140
 x equals negative five, and f of negative
 five is twenty five minus fifty plus
 
 36
-00:02:31,740 --> 00:02:33,275
+00:02:32,140 --> 00:02:33,675
 thirty, which is five.
 
 37
-00:02:34,400 --> 00:02:39,136
+00:02:34,800 --> 00:02:39,536
 Let's use a quadratic function to find the
 largest possible area of a pen.
 
 38
-00:02:40,567 --> 00:02:46,186
+00:02:40,967 --> 00:02:46,586
 A farmer has one hundred twenty meters of
 fencing for a rectangular pen. One side is
 
 39
-00:02:46,186 --> 00:02:51,738
+00:02:46,586 --> 00:02:52,138
 a barn wall and needs no fence. Find the
 dimensions that give the largest area, and
 
 40
-00:02:51,738 --> 00:02:52,407
+00:02:52,138 --> 00:02:52,807
 that area.
 
 41
-00:02:53,533 --> 00:02:58,857
+00:02:53,933 --> 00:02:59,257
 Call the two sides that touch the barn x.
 The side opposite the barn gets what's
 
 42
-00:02:58,857 --> 00:03:00,787
+00:02:59,257 --> 00:03:01,187
 left: one twenty minus two x.
 
 43
-00:03:01,933 --> 00:03:08,118
+00:03:02,333 --> 00:03:08,518
 The area is x times one twenty minus two
 x: negative two x squared plus one twenty
 
 44
-00:03:08,118 --> 00:03:08,269
+00:03:08,518 --> 00:03:08,669
 x.
 
 45
-00:03:09,400 --> 00:03:12,877
+00:03:09,800 --> 00:03:13,277
 The parabola opens downward, so the vertex
 is a maximum.
 
 46
-00:03:14,000 --> 00:03:17,861
+00:03:14,400 --> 00:03:18,261
 The vertex is at x equals negative b over
 two a: thirty.
 
 47
-00:03:19,000 --> 00:03:22,712
+00:03:19,400 --> 00:03:23,112
 The third side is one twenty minus sixty:
 sixty meters.
 
 48
-00:03:23,833 --> 00:03:28,804
+00:03:24,233 --> 00:03:29,204
 The maximum area is thirty times sixty:
 one thousand eight hundred square meters.
 
 49
-00:03:29,933 --> 00:03:34,677
+00:03:30,333 --> 00:03:35,077
 The pen should be thirty meters by sixty
 meters, for an area of one thousand eight
 
 50
-00:03:34,677 --> 00:03:35,949
+00:03:35,077 --> 00:03:36,349
 hundred square meters.
 
 51
-00:03:37,067 --> 00:03:41,938
+00:03:37,467 --> 00:03:42,338
 Watch out. Write the quantity you're
 maximizing as a function of one variable.
 
 52
-00:03:41,938 --> 00:03:47,183
+00:03:42,338 --> 00:03:47,583
 The vertex's x value tells you where, and
 its y value tells you how much. And check:
 
 53
-00:03:47,183 --> 00:03:49,931
+00:03:47,583 --> 00:03:50,331
 thirty plus thirty plus sixty is one
 twenty.
 
 54
-00:03:51,067 --> 00:03:56,358
+00:03:51,467 --> 00:03:56,758
 Your turn. Find the vertex of f of x
 equals two x squared minus eight x plus
 
 55
-00:03:56,358 --> 00:03:58,725
+00:03:56,758 --> 00:03:59,125
 three. Pause the video and try it.
 
 56
-00:04:03,267 --> 00:04:08,920
+00:04:03,667 --> 00:04:09,320
 x is eight over four, which is two. f of
 two is eight minus sixteen plus three,
 
 57
-00:04:08,920 --> 00:04:12,355
+00:04:09,320 --> 00:04:12,755
 negative five. The vertex is two, negative
 five.
 
 58
-00:04:13,500 --> 00:04:17,041
+00:04:13,900 --> 00:04:17,441
 In this lesson, we'll read a polynomial's
 shape from its formula.
 
 59
-00:04:18,167 --> 00:04:23,658
+00:04:18,567 --> 00:04:24,058
 End behavior depends on the leading term.
 Even degree: both ends go the same way.
 
 60
-00:04:23,658 --> 00:04:25,420
+00:04:24,058 --> 00:04:25,820
 Odd degree: opposite ways.
 
 61
-00:04:25,870 --> 00:04:31,180
+00:04:26,270 --> 00:04:31,580
 A positive leading coefficient makes the
 right end rise. So x cubed falls on the
 
 62
-00:04:31,180 --> 00:04:33,038
+00:04:31,580 --> 00:04:33,438
 left and rises on the right.
 
 63
-00:04:34,167 --> 00:04:40,177
+00:04:34,567 --> 00:04:40,577
 If x minus r is a factor, then r is a
 zero, and the graph crosses or touches the
 
 64
-00:04:40,177 --> 00:04:41,079
+00:04:40,577 --> 00:04:41,479
 x axis at r.
 
 65
-00:04:41,529 --> 00:04:47,693
+00:04:41,929 --> 00:04:48,093
 f of x equals x times x minus two times x
 plus three has zeros zero, two and
 
 66
-00:04:47,693 --> 00:04:48,910
+00:04:48,093 --> 00:04:49,310
 negative three.
 
 67
-00:04:50,033 --> 00:04:53,873
+00:04:50,433 --> 00:04:54,273
 A zero's multiplicity is how many times
 its factor appears.
 
 68
-00:04:54,323 --> 00:05:00,252
+00:04:54,723 --> 00:05:00,652
 Odd multiplicity: the graph crosses. Even
 multiplicity: it touches and turns back,
 
 69
-00:05:00,252 --> 00:05:03,433
+00:05:00,652 --> 00:05:03,833
 like at x equals one in x minus one
 squared.
 
 70
-00:05:04,567 --> 00:05:09,729
+00:05:04,967 --> 00:05:10,129
 Sketch f of x equals negative x minus one
 squared times x plus two.
 
 71
-00:05:10,179 --> 00:05:15,083
+00:05:10,579 --> 00:05:15,483
 Degree three with a negative leading
 coefficient: rises on the left, falls on
 
 72
-00:05:15,083 --> 00:05:18,713
+00:05:15,483 --> 00:05:19,113
 the right. It crosses at negative two and
 bounces at one.
 
 73
-00:05:19,833 --> 00:05:24,228
+00:05:20,233 --> 00:05:24,628
 A polynomial of degree n has at most n
 minus one turning points.
 
 74
-00:05:24,678 --> 00:05:26,918
+00:05:25,078 --> 00:05:27,318
 So a quartic can turn at most three times.
 
 75
-00:05:28,067 --> 00:05:33,767
+00:05:28,467 --> 00:05:34,167
 Your turn. Describe the end behavior of f
 of x equals negative two x to the fourth
 
 76
-00:05:33,767 --> 00:05:34,253
+00:05:34,167 --> 00:05:34,653
 plus x.
 
 77
-00:05:34,703 --> 00:05:36,154
+00:05:35,103 --> 00:05:36,554
 Pause the video and try it.
 
 78
-00:05:36,604 --> 00:05:41,255
+00:05:37,004 --> 00:05:41,655
 Even degree with a negative leading
 coefficient, so both ends point down.
 
 79
-00:05:42,400 --> 00:05:46,642
+00:05:42,800 --> 00:05:47,042
 Here's a worked example of reading a
 polynomial's graph straight from its
 
 80
-00:05:46,642 --> 00:05:47,456
+00:05:47,042 --> 00:05:47,856
 factored form.
 
 81
-00:05:48,900 --> 00:05:55,158
+00:05:49,300 --> 00:05:55,558
 Describe the end behavior and the behavior
 at each zero of f of x equals negative x,
 
 82
-00:05:55,158 --> 00:05:58,585
+00:05:55,558 --> 00:05:58,985
 times x minus three squared, times x plus
 two.
 
 83
-00:05:59,733 --> 00:06:04,469
+00:06:00,133 --> 00:06:04,869
 Add the exponents on the factors: one plus
 two plus one. The degree is four.
 
 84
-00:06:05,600 --> 00:06:10,411
+00:06:06,000 --> 00:06:10,811
 The leading term is negative x to the
 fourth. Even degree with a negative
 
 85
-00:06:10,411 --> 00:06:12,981
+00:06:10,811 --> 00:06:13,381
 coefficient means both ends point down.
 
 86
-00:06:14,100 --> 00:06:18,964
+00:06:14,500 --> 00:06:19,364
 At x equals zero the multiplicity is one,
 which is odd. The graph crosses.
 
 87
-00:06:20,100 --> 00:06:25,671
+00:06:20,500 --> 00:06:26,071
 At x equals three the multiplicity is two,
 which is even. The graph touches the axis
 
 88
-00:06:25,671 --> 00:06:26,799
+00:06:26,071 --> 00:06:27,199
 and turns around.
 
 89
-00:06:27,933 --> 00:06:30,579
+00:06:28,333 --> 00:06:30,979
 At x equals negative two it crosses again.
 
 90
-00:06:31,700 --> 00:06:37,208
+00:06:32,100 --> 00:06:37,608
 Test points confirm it. f of negative one
 is sixteen, so the graph is above the axis
 
 91
-00:06:37,208 --> 00:06:42,584
+00:06:37,608 --> 00:06:42,984
 between negative two and zero. f of one is
 negative twelve, so it's below the axis
 
 92
-00:06:42,584 --> 00:06:45,076
+00:06:42,984 --> 00:06:45,476
 after zero, touching back up at three.
 
 93
-00:06:46,200 --> 00:06:50,970
+00:06:46,600 --> 00:06:51,370
 Both ends go down. The graph crosses at
 negative two and zero, and touches at
 
 94
-00:06:50,970 --> 00:06:51,341
+00:06:51,370 --> 00:06:51,741
 three.
 
 95
-00:06:52,467 --> 00:06:57,653
+00:06:52,867 --> 00:06:58,053
 Watch out. The degree is the sum of the
 multiplicities. Odd multiplicity crosses
 
 96
-00:06:57,653 --> 00:07:02,710
+00:06:58,053 --> 00:07:03,110
 and even multiplicity bounces. And don't
 forget a negative sign out front when
 
 97
-00:07:02,710 --> 00:07:04,072
+00:07:03,110 --> 00:07:04,472
 finding end behavior.
 
 98
-00:07:05,200 --> 00:07:10,501
+00:07:05,600 --> 00:07:10,901
 Your turn. For f of x equals x plus one
 squared, times x minus four, give the
 
 99
-00:07:10,501 --> 00:07:16,215
+00:07:10,901 --> 00:07:16,615
 zeros and say whether the graph crosses or
 touches at each. Pause the video and try
 
 100
-00:07:16,215 --> 00:07:16,421
+00:07:16,615 --> 00:07:16,821
 it.
 
 101
-00:07:20,967 --> 00:07:26,227
+00:07:21,367 --> 00:07:26,627
 At negative one the multiplicity is two,
 so it touches. At four the multiplicity is
 
 102
-00:07:26,227 --> 00:07:27,431
+00:07:26,627 --> 00:07:27,831
 one, so it crosses.
 
 103
-00:07:28,566 --> 00:07:33,494
+00:07:28,966 --> 00:07:33,894
 In this lesson, we'll find all the zeros
 of a polynomial, real and complex.
 
 104
-00:07:34,633 --> 00:07:40,609
+00:07:35,033 --> 00:07:41,009
 The fundamental theorem of algebra says a
 degree n polynomial has exactly n complex
 
 105
-00:07:40,609 --> 00:07:42,697
+00:07:41,009 --> 00:07:43,097
 zeros, counting multiplicity.
 
 106
-00:07:43,147 --> 00:07:46,347
+00:07:43,547 --> 00:07:46,747
 So a cubic always has three, though some
 may be complex.
 
 107
-00:07:47,466 --> 00:07:52,136
+00:07:47,866 --> 00:07:52,536
 To find rational candidates, use the
 rational zero test: factors of the
 
 108
-00:07:52,136 --> 00:07:55,359
+00:07:52,536 --> 00:07:55,759
 constant over factors of the leading
 coefficient.
 
 109
-00:07:55,809 --> 00:08:02,219
+00:07:56,209 --> 00:08:02,619
 For x cubed minus two x squared minus five
 x plus six, try plus or minus one, two,
 
 110
-00:08:02,219 --> 00:08:05,815
+00:08:02,619 --> 00:08:06,215
 three and six. f of one is zero, so one
 works.
 
 111
-00:08:06,933 --> 00:08:12,607
+00:08:07,333 --> 00:08:13,007
 Divide by x minus one with synthetic
 division to get x squared minus x minus
 
 112
-00:08:12,607 --> 00:08:12,906
+00:08:13,007 --> 00:08:13,306
 six.
 
 113
-00:08:13,356 --> 00:08:19,173
+00:08:13,756 --> 00:08:19,573
 That factors as x minus three times x plus
 two. All the zeros are one, three and
 
 114
-00:08:19,173 --> 00:08:20,119
+00:08:19,573 --> 00:08:20,519
 negative two.
 
 115
-00:08:21,266 --> 00:08:27,929
+00:08:21,666 --> 00:08:28,329
 Now x cubed minus x squared plus four x
 minus four. Group: x squared times x minus
 
 116
-00:08:27,929 --> 00:08:30,610
+00:08:28,329 --> 00:08:31,010
 one, plus four times x minus one.
 
 117
-00:08:31,060 --> 00:08:36,749
+00:08:31,460 --> 00:08:37,149
 That's x minus one times x squared plus
 four. The zeros are one, two i and
 
 118
-00:08:36,749 --> 00:08:42,439
+00:08:37,149 --> 00:08:42,839
 negative two i. Complex zeros of real
 polynomials always come in conjugate
 
 119
-00:08:42,439 --> 00:08:42,900
+00:08:42,839 --> 00:08:43,300
 pairs.
 
 120
-00:08:44,033 --> 00:08:46,934
+00:08:44,433 --> 00:08:47,334
 Build a polynomial with zeros two and
 three i.
 
 121
-00:08:47,384 --> 00:08:53,304
+00:08:47,784 --> 00:08:53,704
 Three i means negative three i too.
 Multiply x minus two times x squared plus
 
 122
-00:08:53,304 --> 00:08:58,456
+00:08:53,704 --> 00:08:58,856
 nine to get x cubed minus two x squared
 plus nine x minus eighteen.
 
 123
-00:08:59,599 --> 00:09:03,439
+00:08:59,999 --> 00:09:03,839
 Your turn. Find all zeros of x to the
 fourth minus sixteen.
 
 124
-00:09:03,889 --> 00:09:05,340
+00:09:04,289 --> 00:09:05,740
 Pause the video and try it.
 
 125
-00:09:05,790 --> 00:09:11,807
+00:09:06,190 --> 00:09:12,207
 It's x squared minus four times x squared
 plus four, so the zeros are two, negative
 
 126
-00:09:11,807 --> 00:09:13,982
+00:09:12,207 --> 00:09:14,382
 two, two i and negative two i.
 
 127
-00:09:15,100 --> 00:09:18,407
+00:09:15,500 --> 00:09:18,807
 Let's find every zero of a cubic, real and
 complex.
 
 128
-00:09:20,200 --> 00:09:26,306
+00:09:20,600 --> 00:09:26,706
 Find all zeros of f of x equals x cubed
 minus five x squared plus nine x minus
 
 129
-00:09:26,306 --> 00:09:28,733
+00:09:26,706 --> 00:09:29,133
 five, and factor it completely.
 
 130
-00:09:29,867 --> 00:09:35,508
+00:09:30,267 --> 00:09:35,908
 By the rational root theorem, the possible
 rational zeros are plus or minus one and
 
 131
-00:09:35,508 --> 00:09:36,800
+00:09:35,908 --> 00:09:37,200
 plus or minus five.
 
 132
-00:09:37,933 --> 00:09:43,245
+00:09:38,333 --> 00:09:43,645
 Test one: one minus five plus nine minus
 five is zero. So one is a zero.
 
 133
-00:09:44,367 --> 00:09:50,197
+00:09:44,767 --> 00:09:50,597
 Divide by x minus one using synthetic
 division. The bottom row is one, negative
 
 134
-00:09:50,197 --> 00:09:52,559
+00:09:50,597 --> 00:09:52,959
 four, five, with remainder zero.
 
 135
-00:09:53,700 --> 00:09:58,735
+00:09:54,100 --> 00:09:59,135
 So f of x is x minus one times x squared
 minus four x plus five.
 
 136
-00:09:59,867 --> 00:10:04,569
+00:10:00,267 --> 00:10:04,969
 Use the quadratic formula on the
 quadratic. The discriminant is negative
 
 137
-00:10:04,569 --> 00:10:06,267
+00:10:04,969 --> 00:10:06,667
 four, whose root is two i.
 
 138
-00:10:07,400 --> 00:10:10,664
+00:10:07,800 --> 00:10:11,064
 So the other zeros are two plus i and two
 minus i.
 
 139
-00:10:11,800 --> 00:10:17,625
+00:10:12,200 --> 00:10:18,025
 The zeros are one, two plus i and two
 minus i. A cubic has exactly three zeros,
 
 140
-00:10:17,625 --> 00:10:21,016
+00:10:18,025 --> 00:10:21,416
 and the complex ones come as a conjugate
 pair.
 
 141
-00:10:22,133 --> 00:10:27,343
+00:10:22,533 --> 00:10:27,743
 Watch out. A polynomial of degree n has
 exactly n zeros when you count complex
 
 142
-00:10:27,343 --> 00:10:32,819
+00:10:27,743 --> 00:10:33,219
 ones. Find one real zero, divide it out,
 then solve what's left. And complex zeros
 
 143
-00:10:32,819 --> 00:10:36,960
+00:10:33,219 --> 00:10:37,360
 always come in conjugate pairs when the
 coefficients are real.
 
 144
-00:10:37,100 --> 00:10:43,689
+00:10:37,500 --> 00:10:44,089
 Your turn. Find all zeros of x cubed plus
 four x. Pause the video and try it.
 
 145
-00:10:48,233 --> 00:10:54,861
+00:10:48,633 --> 00:10:55,261
 Factor out x: x times x squared plus four.
 The zeros are zero, two i and negative two
 
 146
-00:10:54,861 --> 00:10:55,017
+00:10:55,261 --> 00:10:55,417
 i.
 
 147
-00:10:56,166 --> 00:11:00,815
+00:10:56,566 --> 00:11:01,215
 In this lesson, we'll study rational
 functions, ratios of polynomials, and
 
 148
-00:11:00,815 --> 00:11:01,883
+00:11:01,215 --> 00:11:02,283
 their asymptotes.
 
 149
-00:11:03,033 --> 00:11:07,150
+00:11:03,433 --> 00:11:07,550
 Vertical asymptotes sit where the
 simplified denominator is zero.
 
 150
-00:11:07,600 --> 00:11:13,469
+00:11:08,000 --> 00:11:13,869
 For f of x equals one over x minus three,
 the graph shoots up or down near x equals
 
 151
-00:11:13,469 --> 00:11:13,893
+00:11:13,869 --> 00:11:14,293
 three.
 
 152
-00:11:15,033 --> 00:11:17,465
+00:11:15,433 --> 00:11:17,865
 If a factor cancels, you get a hole
 instead.
 
 153
-00:11:17,915 --> 00:11:23,717
+00:11:18,315 --> 00:11:24,117
 x squared minus four over x minus two
 simplifies to x plus two, with a hole at x
 
 154
-00:11:23,717 --> 00:11:26,256
+00:11:24,117 --> 00:11:26,656
 equals two, at the point two, four.
 
 155
-00:11:27,399 --> 00:11:33,573
+00:11:27,799 --> 00:11:33,973
 Horizontal asymptotes compare degrees. Top
 smaller: y equals zero. Same degree: the
 
 156
-00:11:33,573 --> 00:11:35,805
+00:11:33,973 --> 00:11:36,205
 ratio of leading coefficients.
 
 157
-00:11:36,255 --> 00:11:41,850
+00:11:36,655 --> 00:11:42,250
 Three x squared over two x squared plus
 one has a horizontal asymptote at y equals
 
 158
-00:11:41,850 --> 00:11:45,193
+00:11:42,250 --> 00:11:45,593
 three halves. If the top is bigger,
 there's none.
 
 159
-00:11:46,333 --> 00:11:50,173
+00:11:46,733 --> 00:11:50,573
 If the top degree is exactly one more,
 there's a slant asymptote.
 
 160
-00:11:50,623 --> 00:11:57,328
+00:11:51,023 --> 00:11:57,728
 Divide: x squared plus one over x equals x
 plus one over x, so the slant asymptote is
 
 161
-00:11:57,328 --> 00:11:58,196
+00:11:57,728 --> 00:11:58,596
 y equals x.
 
 162
-00:11:59,333 --> 00:12:02,703
+00:11:59,733 --> 00:12:03,103
 Analyze f of x equals two x over x plus
 one.
 
 163
-00:12:03,153 --> 00:12:09,180
+00:12:03,553 --> 00:12:09,580
 Vertical asymptote x equals negative one,
 horizontal asymptote y equals two, and it
 
 164
-00:12:09,180 --> 00:12:11,068
+00:12:09,580 --> 00:12:11,468
 passes through the origin.
 
 165
-00:12:12,199 --> 00:12:18,147
+00:12:12,599 --> 00:12:18,547
 Your turn. Find the asymptotes of g of x
 equals x minus five over x squared minus
 
 166
-00:12:18,147 --> 00:12:18,514
+00:12:18,547 --> 00:12:18,914
 nine.
 
 167
-00:12:18,964 --> 00:12:20,415
+00:12:19,364 --> 00:12:20,815
 Pause the video and try it.
 
 168
-00:12:20,865 --> 00:12:26,598
+00:12:21,265 --> 00:12:26,998
 Vertical at x equals three and negative
 three. The top has lower degree, so the
 
 169
-00:12:26,598 --> 00:12:29,355
+00:12:26,998 --> 00:12:29,755
 horizontal asymptote is y equals zero.
 
 170
-00:12:30,500 --> 00:12:35,044
+00:12:30,900 --> 00:12:35,444
 Here's a worked example that finds every
 key feature of a rational function.
 
 171
-00:12:36,467 --> 00:12:42,575
+00:12:36,867 --> 00:12:42,975
 Find the asymptotes and intercepts of f of
 x equals x squared minus x minus six, over
 
 172
-00:12:42,575 --> 00:12:47,389
+00:12:42,975 --> 00:12:47,789
 x squared minus one. Does the graph cross
 its horizontal asymptote?
 
 173
-00:12:48,533 --> 00:12:54,505
+00:12:48,933 --> 00:12:54,905
 Factor. The top is x minus three times x
 plus two. The bottom is x minus one times
 
 174
-00:12:54,505 --> 00:12:58,219
+00:12:54,905 --> 00:12:58,619
 x plus one. Nothing cancels, so there are
 no holes.
 
 175
-00:12:59,367 --> 00:13:04,743
+00:12:59,767 --> 00:13:05,143
 The vertical asymptotes are the zeros of
 the bottom: x equals one and x equals
 
 176
-00:13:04,743 --> 00:13:05,639
+00:13:05,143 --> 00:13:06,039
 negative one.
 
 177
-00:13:06,767 --> 00:13:11,555
+00:13:07,167 --> 00:13:11,955
 The degrees match, so the horizontal
 asymptote is the ratio of leading
 
 178
-00:13:11,555 --> 00:13:13,401
+00:13:11,955 --> 00:13:13,801
 coefficients: y equals one.
 
 179
-00:13:14,533 --> 00:13:18,608
+00:13:14,933 --> 00:13:19,008
 The x intercepts are the zeros of the top:
 three and negative two.
 
 180
-00:13:19,733 --> 00:13:22,016
+00:13:20,133 --> 00:13:22,416
 The y intercept is f of zero: six.
 
 181
-00:13:23,133 --> 00:13:28,570
+00:13:23,533 --> 00:13:28,970
 To see if it crosses the horizontal
 asymptote, set f of x equal to one. The x
 
 182
-00:13:28,570 --> 00:13:33,866
+00:13:28,970 --> 00:13:34,266
 squared terms cancel, leaving x equals
 negative five. So yes, it crosses at
 
 183
-00:13:33,866 --> 00:13:35,208
+00:13:34,266 --> 00:13:35,608
 negative five, one.
 
 184
-00:13:36,333 --> 00:13:42,155
+00:13:36,733 --> 00:13:42,555
 The vertical asymptotes are x equals plus
 and minus one, the horizontal asymptote is
 
 185
-00:13:42,155 --> 00:13:47,491
+00:13:42,555 --> 00:13:47,891
 y equals one, and the graph crosses that
 asymptote at x equals negative five.
 
 186
-00:13:48,633 --> 00:13:53,858
+00:13:49,033 --> 00:13:54,258
 Watch out. Always factor first and look
 for holes. A graph can cross a horizontal
 
 187
-00:13:53,858 --> 00:13:58,631
+00:13:54,258 --> 00:13:59,031
 asymptote, but never a vertical one. And
 remember: zeros of the top give x
 
 188
-00:13:58,631 --> 00:14:02,308
+00:13:59,031 --> 00:14:02,708
 intercepts, zeros of the bottom give
 vertical asymptotes.
 
 189
-00:14:03,433 --> 00:14:08,886
+00:14:03,833 --> 00:14:09,286
 Your turn. Find all asymptotes of three x
 squared plus one, over x squared minus
 
 190
-00:14:08,886 --> 00:14:11,135
+00:14:09,286 --> 00:14:11,535
 four. Pause the video and try it.
 
 191
-00:14:15,667 --> 00:14:21,094
+00:14:16,067 --> 00:14:21,494
 The bottom is zero at two and negative
 two, so those are vertical asymptotes. The
 
 192
-00:14:21,094 --> 00:14:25,181
+00:14:21,494 --> 00:14:25,581
 degrees match, so the horizontal asymptote
 is y equals three.
 
 193
-00:14:26,300 --> 00:14:30,609
+00:14:26,700 --> 00:14:31,009
 In this lesson, we'll solve inequalities
 with polynomials and fractions.
 
 194
-00:14:31,733 --> 00:14:37,203
+00:14:32,133 --> 00:14:37,603
 First, get zero on one side. Then find the
 critical points, where the expression is
 
 195
-00:14:37,203 --> 00:14:38,389
+00:14:37,603 --> 00:14:38,789
 zero or undefined.
 
 196
-00:14:38,839 --> 00:14:42,573
+00:14:39,239 --> 00:14:43,229
 These split the number line into intervals
 where the sign can't change.
 
 197
-00:14:43,700 --> 00:14:46,729
+00:14:44,367 --> 00:14:47,439
 Make a sign chart. Test one value in each
 interval.
 
 198
-00:14:47,179 --> 00:14:50,166
+00:14:47,889 --> 00:14:51,110
 The sign of each factor tells you the sign
 of the product.
 
 199
-00:14:51,300 --> 00:14:57,509
+00:14:52,233 --> 00:14:58,443
 Solve x squared minus x minus six greater
 than zero. Factor: x minus three times x
 
 200
-00:14:57,509 --> 00:14:58,191
+00:14:58,443 --> 00:14:59,124
 plus two.
 
 201
-00:14:58,641 --> 00:15:03,599
+00:14:59,574 --> 00:15:04,532
 Critical points negative two and three.
 Testing gives positive, negative,
 
 202
-00:15:03,599 --> 00:15:07,878
+00:15:04,532 --> 00:15:08,811
 positive. So x is less than negative two
 or greater than three.
 
 203
-00:15:09,000 --> 00:15:13,715
+00:15:09,933 --> 00:15:14,648
 Solve x plus one over x minus four, less
 than or equal to zero.
 
 204
-00:15:14,165 --> 00:15:19,018
-Critical points negative one and four. The
-expression is negative between them.
+00:15:15,098 --> 00:15:17,381
+Critical points negative one and four.
 
 205
-00:15:19,018 --> 00:15:23,995
-Include negative one, where it's zero, but
-exclude four, where it's undefined. So
+00:15:17,831 --> 00:15:20,113
+The expression is negative between them.
 
 206
-00:15:23,995 --> 00:15:27,989
-negative one is less than or equal to x,
-which is less than four.
+00:15:20,563 --> 00:15:25,171
+Include negative one, where it's zero, but
+exclude four, where it's undefined.
 
 207
-00:15:29,133 --> 00:15:33,972
+00:15:25,621 --> 00:15:29,931
+So negative one is less than or equal to
+x, which is less than four.
+
+208
+00:15:31,067 --> 00:15:35,905
 Don't multiply both sides by the
 denominator. Its sign is unknown, so the
 
-208
-00:15:33,972 --> 00:15:35,960
+209
+00:15:35,905 --> 00:15:37,893
 inequality might need to flip.
 
-209
-00:15:36,410 --> 00:15:41,381
+210
+00:15:38,343 --> 00:15:43,314
 Instead, subtract to get zero on one side
 and combine into a single fraction.
 
-210
-00:15:42,500 --> 00:15:46,169
+211
+00:15:44,433 --> 00:15:48,103
 Your turn. Solve x times x minus five less
 than zero.
 
-211
-00:15:46,619 --> 00:15:48,070
+212
+00:15:48,553 --> 00:15:50,089
 Pause the video and try it.
 
-212
-00:15:48,520 --> 00:15:54,147
+213
+00:15:50,539 --> 00:15:56,166
 Critical points zero and five; the product
 is negative between them. So zero is less
 
-213
-00:15:54,147 --> 00:15:55,688
+214
+00:15:56,166 --> 00:15:57,707
 than x, less than five.
 
-214
-00:15:56,833 --> 00:16:02,124
+215
+00:15:58,833 --> 00:16:04,124
 Let's solve a polynomial inequality and a
 rational inequality using sign charts.
 
-215
-00:16:03,566 --> 00:16:09,684
+216
+00:16:05,566 --> 00:16:11,684
 Solve x plus three, times x minus one,
 times x minus four, less than zero. Then
 
-216
-00:16:09,684 --> 00:16:14,873
+217
+00:16:11,684 --> 00:16:16,873
 solve x plus two over x minus three,
 greater than or equal to zero.
 
-217
-00:16:16,000 --> 00:16:21,223
+218
+00:16:18,000 --> 00:16:23,223
 For part a, the critical numbers are where
 each factor is zero: negative three, one
 
-218
-00:16:21,223 --> 00:16:24,810
+219
+00:16:23,223 --> 00:16:26,810
 and four. They split the number line into
 four intervals.
 
-219
-00:16:25,933 --> 00:16:31,274
+220
+00:16:27,933 --> 00:16:33,274
 Test a point in each interval. At negative
 four, all three factors are negative,
 
-220
-00:16:31,274 --> 00:16:36,148
+221
+00:16:33,274 --> 00:16:38,148
 giving a negative product. At zero, one
 positive and two negatives give a
 
-221
-00:16:36,148 --> 00:16:36,749
+222
+00:16:38,148 --> 00:16:38,749
 positive.
 
-222
-00:16:37,866 --> 00:16:41,258
+223
+00:16:39,866 --> 00:16:43,258
 At two, the product is negative. At five,
 it's positive.
 
-223
-00:16:42,400 --> 00:16:47,652
+224
+00:16:44,400 --> 00:16:49,652
 We want negative, so the solution is x
 less than negative three, or x between one
 
-224
-00:16:47,652 --> 00:16:52,192
+225
+00:16:49,652 --> 00:16:54,192
 and four. The inequality is strict, so the
 endpoints are not included.
 
-225
-00:16:53,333 --> 00:16:58,385
+226
+00:16:55,333 --> 00:17:00,385
 For part b, the critical numbers come from
 both the top and the bottom: negative two
 
-226
-00:16:58,385 --> 00:16:58,986
+227
+00:17:00,385 --> 00:17:00,986
 and three.
 
-227
-00:17:00,133 --> 00:17:05,048
+228
+00:17:02,133 --> 00:17:07,048
 At negative three the quotient is
 positive. At zero it's negative. At four
 
-228
-00:17:05,048 --> 00:17:05,978
+229
+00:17:07,048 --> 00:17:07,978
 it's positive.
 
-229
-00:17:07,100 --> 00:17:12,674
+230
+00:17:09,100 --> 00:17:14,674
 We want positive or zero. Include negative
 two, where the fraction equals zero. But
 
-230
-00:17:12,674 --> 00:17:16,636
+231
+00:17:14,674 --> 00:17:18,636
 never include three, because the
 denominator would be zero.
 
-231
-00:17:17,766 --> 00:17:23,054
+232
+00:17:19,766 --> 00:17:25,054
 The solutions are x less than negative
 three or between one and four, and x at
 
-232
-00:17:23,054 --> 00:17:25,766
+233
+00:17:25,054 --> 00:17:27,766
 most negative two or greater than three.
 
-233
-00:17:26,900 --> 00:17:32,351
+234
+00:17:28,900 --> 00:17:34,351
 Watch out. Get zero on one side before you
 start. Critical numbers come from both the
 
-234
-00:17:32,351 --> 00:17:37,353
+235
+00:17:34,351 --> 00:17:39,353
 top and the bottom. And never include a
 value that makes the denominator zero.
 
-235
-00:17:38,500 --> 00:17:43,556
+236
+00:17:40,500 --> 00:17:45,556
 Your turn. Solve x squared minus nine less
 than zero. Pause the video and try it.
 
-236
-00:17:48,100 --> 00:17:53,762
+237
+00:17:50,100 --> 00:17:55,762
 Factor: x minus three times x plus three.
 The product is negative between the zeros,
 
-237
-00:17:53,762 --> 00:17:56,526
+238
+00:17:55,762 --> 00:17:58,526
 so x is between negative three and three.
 
-238
-00:17:57,666 --> 00:18:01,998
+239
+00:17:59,666 --> 00:18:03,998
 Let's finish Unit Two with a rational
 function that models medicine in the
 
-239
-00:18:01,998 --> 00:18:02,701
+240
+00:18:03,998 --> 00:18:04,701
 bloodstream.
 
-240
-00:18:04,133 --> 00:18:08,581
+241
+00:18:06,133 --> 00:18:10,581
 The concentration of a medicine t hours
 after a dose, in milligrams per liter, is
 
-241
-00:18:08,581 --> 00:18:12,865
+242
+00:18:10,581 --> 00:18:14,865
 twenty t over t squared plus four. Find
 the concentration at one, two and four
 
-242
-00:18:12,865 --> 00:18:17,314
+243
+00:18:14,865 --> 00:18:19,314
 hours. What happens in the long run? The
 medicine works when the concentration is
 
-243
-00:18:17,314 --> 00:18:21,927
+244
+00:18:19,314 --> 00:18:23,927
 at least four. For how long does it work?
 And show that the maximum concentration is
 
-244
-00:18:21,927 --> 00:18:22,202
+245
+00:18:23,927 --> 00:18:24,202
 five.
 
-245
-00:18:23,333 --> 00:18:28,785
+246
+00:18:25,333 --> 00:18:30,785
 Plug in. At one hour, twenty over five is
 four. At two hours, forty over eight is
 
-246
-00:18:28,785 --> 00:18:32,015
+247
+00:18:30,785 --> 00:18:34,015
 five. At four hours, eighty over twenty is
 four.
 
-247
-00:18:33,133 --> 00:18:38,689
+248
+00:18:35,133 --> 00:18:40,689
 The bottom has the higher degree, so the
 horizontal asymptote is y equals zero. In
 
-248
-00:18:38,689 --> 00:18:41,602
+249
+00:18:40,689 --> 00:18:43,602
 the long run, the medicine leaves the
 body.
 
-249
-00:18:42,733 --> 00:18:48,055
+250
+00:18:44,733 --> 00:18:50,055
 For part c, set C at least four. The
 denominator is always positive, so we can
 
-250
-00:18:48,055 --> 00:18:52,013
+251
+00:18:50,055 --> 00:18:54,013
 multiply both sides by it without flipping
 the inequality.
 
-251
-00:18:53,133 --> 00:18:59,441
+252
+00:18:55,133 --> 00:19:01,441
 Divide by four and move everything to one
 side: t squared minus five t plus four is
 
-252
-00:18:59,441 --> 00:19:04,077
+253
+00:19:01,441 --> 00:19:06,077
 at most zero. That factors as t minus one
 times t minus four.
 
-253
-00:19:05,199 --> 00:19:10,414
+254
+00:19:07,199 --> 00:19:12,414
 The product is negative between the zeros.
 So the medicine works from one hour to
 
-254
-00:19:10,414 --> 00:19:12,538
+255
+00:19:12,414 --> 00:19:14,538
 four hours: three hours in total.
 
-255
-00:19:12,666 --> 00:19:19,211
+256
+00:19:14,666 --> 00:19:21,211
 For part d, set C equal to five. That
 gives t squared minus four t plus four
 
-256
-00:19:19,211 --> 00:19:22,349
+257
+00:19:21,211 --> 00:19:24,349
 equals zero, which is t minus two,
 squared.
 
-257
-00:19:23,466 --> 00:19:28,760
+258
+00:19:25,466 --> 00:19:30,760
 A double root means the graph only touches
 five, at t equals two, without going
 
-258
-00:19:28,760 --> 00:19:33,919
+259
+00:19:30,760 --> 00:19:35,919
 above. So the maximum is five milligrams
 per liter, two hours after the dose.
 
-259
-00:19:35,066 --> 00:19:40,340
+260
+00:19:37,066 --> 00:19:42,340
 The concentration peaks at five, two hours
 after the dose. The medicine works from
 
-260
-00:19:40,340 --> 00:19:43,621
+261
+00:19:42,340 --> 00:19:45,621
 hour one to hour four, and then fades
 towards zero.
 
-261
-00:19:44,766 --> 00:19:49,832
+262
+00:19:46,766 --> 00:19:51,832
 Watch out. Only multiply an inequality by
 something you know is positive. The
 
-262
-00:19:49,832 --> 00:19:54,963
+263
+00:19:51,832 --> 00:19:56,963
 horizontal asymptote describes the long
 run. And a double root means the graph
 
-263
-00:19:54,963 --> 00:19:57,331
+264
+00:19:56,963 --> 00:19:59,331
 touches a level without crossing it.
 
-264
-00:19:58,466 --> 00:20:03,672
+265
+00:20:00,466 --> 00:20:05,672
 Your turn. For the same medicine, find the
 concentration after six hours. Pause the
 
-265
-00:20:03,672 --> 00:20:04,738
+266
+00:20:05,672 --> 00:20:06,738
 video and try it.
 
-266
-00:20:09,266 --> 00:20:14,115
+267
+00:20:11,266 --> 00:20:16,115
 One twenty over forty is three milligrams
 per liter. It's below four, so the
 
-267
-00:20:14,115 --> 00:20:16,157
+268
+00:20:16,115 --> 00:20:18,157
 medicine is no longer effective.
 
-268
-00:20:17,299 --> 00:20:21,876
+269
+00:20:19,299 --> 00:20:23,876
 That completes this unit. Next up:
 Pre-calculus, Unit 3: Exponential and
 
-269
-00:20:21,876 --> 00:20:26,897
+270
+00:20:23,876 --> 00:20:28,897
 Logarithmic Functions. If this helped,
 subscribe to School STEM, Explained, and
 
-270
-00:20:26,897 --> 00:20:29,630
+271
+00:20:28,897 --> 00:20:31,630
 turn on notifications so you don't miss
 it.
 
