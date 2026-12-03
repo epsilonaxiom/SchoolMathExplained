@@ -1004,156 +1004,151 @@ The ratio is one half. Ten over one half
 is twenty.
 
 215
-00:15:12,266 --> 00:15:13,266
-Next up: Putting it together. If this
-helped, subscribe to School STEM,
-
-216
 00:15:13,266 --> 00:15:18,322
 Let's finish Unit Nine by using sequences
 and series to compare two job offers.
 
-217
+216
 00:15:19,766 --> 00:15:24,058
 Offer A pays forty thousand dollars the
 first year, with a two thousand dollar
 
-218
+217
 00:15:24,058 --> 00:15:28,295
 raise every year. Offer B pays thirty six
 thousand the first year, with a six
 
-219
+218
 00:15:28,295 --> 00:15:32,698
 percent raise every year. Find the salary
 in year ten for each, the total earned
 
-220
+219
 00:15:32,698 --> 00:15:36,385
 over ten years for each, and decide which
 is better over ten years.
 
-221
+220
 00:15:37,533 --> 00:15:40,818
 Offer A adds the same amount each year, so
 it's arithmetic.
 
-222
+221
 00:15:41,966 --> 00:15:46,894
 Offer B multiplies by one point zero six
 each year, so it's geometric.
 
-223
+222
 00:15:48,033 --> 00:15:53,169
 In year ten, offer A pays forty thousand
 plus nine raises of two thousand: fifty
 
-224
+223
 00:15:53,169 --> 00:15:54,646
 eight thousand dollars.
 
-225
+224
 00:15:55,766 --> 00:16:01,395
 Offer B pays thirty six thousand times one
 point zero six to the ninth, about sixty
 
-226
+225
 00:16:01,395 --> 00:16:05,601
 thousand eight hundred twenty one dollars.
 B has pulled ahead.
 
-227
+226
 00:16:06,733 --> 00:16:11,705
 Now the totals. For A, ten times the first
 plus the last, over two: four hundred
 
-228
+227
 00:16:11,705 --> 00:16:13,197
 ninety thousand dollars.
 
-229
+228
 00:16:14,333 --> 00:16:19,774
 For B, use the geometric series formula.
 One point zero six to the tenth is about
 
-230
+229
 00:16:19,774 --> 00:16:25,082
 one point seven nine one. The total is
 about four hundred seventy four thousand
 
-231
+230
 00:16:25,082 --> 00:16:26,493
 five hundred dollars.
 
-232
+231
 00:16:27,633 --> 00:16:33,001
 Over ten years, offer A pays about fifteen
 thousand five hundred dollars more, even
 
-233
+232
 00:16:33,001 --> 00:16:35,782
 though B has the higher salary by year
 ten.
 
-234
+233
 00:16:36,899 --> 00:16:41,968
 Offer A earns more over ten years: four
 hundred ninety thousand against about four
 
-235
+234
 00:16:41,968 --> 00:16:46,666
 hundred seventy four thousand five
 hundred. But B's salary is already higher
 
-236
+235
 00:16:46,666 --> 00:16:49,571
 in year ten, so over a longer time B would
 win.
 
-237
+236
 00:16:50,699 --> 00:16:55,954
 Watch out. Adding the same amount each
 year is arithmetic. Multiplying by the
 
-238
+237
 00:16:55,954 --> 00:17:01,141
 same factor is geometric. Year ten has
 only nine raises. And a higher salary
 
-239
+238
 00:17:01,141 --> 00:17:03,734
 later doesn't mean a higher total yet.
 
-240
+239
 00:17:04,866 --> 00:17:09,989
 Your turn. Offer C pays thirty thousand
 dollars with a three thousand dollar raise
 
-241
+240
 00:17:09,989 --> 00:17:14,487
 each year. What's the total over five
 years? Pause the video and try it.
 
-242
+241
 00:17:19,033 --> 00:17:24,285
 Year five pays forty two thousand. Five
 times seventy two thousand, over two, is
 
-243
+242
 00:17:24,285 --> 00:17:26,649
 one hundred eighty thousand dollars.
 
-244
+243
 00:17:27,766 --> 00:17:33,345
 That completes this unit. Next up: Algebra
 II, Unit 10: Trigonometric Functions. If
 
-245
+244
 00:17:33,345 --> 00:17:38,588
 this helped, subscribe to School STEM,
 Explained, and turn on notifications so
 
-246
+245
 00:17:38,588 --> 00:17:39,798
 you don't miss it.
 

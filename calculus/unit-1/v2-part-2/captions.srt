@@ -260,820 +260,815 @@ three x over three x. The limit is three
 halves.
 
 58
-00:03:48,500 --> 00:03:49,500
-Next up: Continuity. If this helped,
-subscribe to School STEM, Explained.
-
-59
 00:03:49,500 --> 00:03:54,428
 In this lesson, we'll define exactly what
 it means for a function to be continuous.
 
-60
+59
 00:03:55,567 --> 00:04:01,209
 f is continuous at c if three things hold:
 f of c is defined, the limit as x
 
-61
+60
 00:04:01,209 --> 00:04:04,847
 approaches c exists, and the limit equals
 f of c.
 
-62
+61
 00:04:05,297 --> 00:04:09,158
 Informally, you can draw the graph there
 without lifting your pencil.
 
-63
+62
 00:04:10,300 --> 00:04:15,773
 A removable discontinuity is a hole: the
 limit exists, but f of c is missing or
 
-64
+63
 00:04:15,773 --> 00:04:16,465
 different.
 
-65
+64
 00:04:16,915 --> 00:04:22,808
 x squared minus four over x minus two has
 a hole at two; defining f of two as four
 
-66
+65
 00:04:22,808 --> 00:04:23,742
 would fix it.
 
-67
+66
 00:04:24,867 --> 00:04:29,539
 A jump discontinuity happens when the left
 and right limits exist but differ.
 
-68
+67
 00:04:29,989 --> 00:04:33,253
 Step functions and many piecewise
 functions have jumps.
 
-69
+68
 00:04:34,400 --> 00:04:37,728
 An infinite discontinuity is a vertical
 asymptote.
 
-70
+69
 00:04:38,178 --> 00:04:41,485
 One over x minus three has one at x equals
 three.
 
-71
+70
 00:04:42,633 --> 00:04:48,881
 Find k so that f is continuous: f equals k
 x plus one for x less than two, and x
 
-72
+71
 00:04:48,881 --> 00:04:51,615
 squared minus k for x at least two.
 
-73
+72
 00:04:52,065 --> 00:04:58,002
 Set the two pieces equal at two: two k
 plus one equals four minus k, so three k
 
-74
+73
 00:04:58,002 --> 00:05:00,257
 equals three and k equals one.
 
-75
+74
 00:05:01,400 --> 00:05:07,354
 Your turn. Classify the discontinuity of x
 plus one over x squared minus one at x
 
-76
+75
 00:05:07,354 --> 00:05:08,824
 equals negative one.
 
-77
+76
 00:05:09,274 --> 00:05:10,810
 Pause the video and try it.
 
-78
+77
 00:05:11,260 --> 00:05:17,017
 It simplifies to one over x minus one, so
 x equals negative one is a removable
 
-79
+78
 00:05:17,017 --> 00:05:18,641
 discontinuity, a hole.
 
-80
+79
 00:05:19,766 --> 00:05:24,650
 Here's a worked example of choosing a
 constant to make a function continuous,
 
-81
+80
 00:05:24,650 --> 00:05:26,870
 and of classifying discontinuities.
 
-82
+81
 00:05:28,299 --> 00:05:34,010
 Find k so that the piecewise function, x
 squared plus one for x less than two and k
 
-83
+82
 00:05:34,010 --> 00:05:36,555
 x minus one otherwise, is continuous.
 
-84
+83
 00:05:37,005 --> 00:05:43,056
 Then classify the discontinuities of g of
 x equals x squared minus nine, over x
 
-85
+84
 00:05:43,056 --> 00:05:45,048
 squared minus x minus six.
 
-86
+85
 00:05:46,166 --> 00:05:51,325
 For continuity at two, the two pieces must
 meet. From the left, x squared plus one
 
-87
+86
 00:05:51,325 --> 00:05:52,331
 approaches five.
 
-88
+87
 00:05:53,466 --> 00:05:57,455
 From the right, and at two itself, the
 function is two k minus one.
 
-89
+88
 00:05:58,599 --> 00:06:02,781
 Set them equal: two k minus one equals
 five, so k is three.
 
-90
+89
 00:06:03,899 --> 00:06:09,010
 For g, factor the top and bottom. The
 bottom is zero at three and at negative
 
-91
+90
 00:06:09,010 --> 00:06:09,275
 two.
 
-92
+91
 00:06:10,399 --> 00:06:15,653
 At three, the factor cancels. The limit
 exists and equals six fifths, so it's a
 
-93
+92
 00:06:15,653 --> 00:06:17,781
 removable discontinuity: a hole.
 
-94
+93
 00:06:18,899 --> 00:06:24,051
 At negative two, the factor stays in the
 bottom. The function blows up, so it's an
 
-95
+94
 00:06:24,051 --> 00:06:26,878
 infinite discontinuity: a vertical
 asymptote.
 
-96
+95
 00:06:27,999 --> 00:06:33,261
 k equals three. And g has a removable
 discontinuity at three and an infinite
 
-97
+96
 00:06:33,261 --> 00:06:35,338
 discontinuity at negative two.
 
-98
+97
 00:06:36,466 --> 00:06:37,298
 Watch out.
 
-99
+98
 00:06:37,748 --> 00:06:42,714
 Continuity at a point needs three things:
 the limit exists, the value exists, and
 
-100
+99
 00:06:42,714 --> 00:06:43,572
 they're equal.
 
-101
+100
 00:06:44,022 --> 00:06:49,202
 A cancelled factor gives a removable
 discontinuity, a leftover factor gives an
 
-102
+101
 00:06:49,202 --> 00:06:52,854
 infinite one, and unequal one sided limits
 give a jump.
 
-103
+102
 00:06:53,999 --> 00:06:59,026
 Your turn. Where is one over x squared
 minus four discontinuous? Pause the video
 
-104
+103
 00:06:59,026 --> 00:06:59,717
 and try it.
 
-105
+104
 00:07:04,266 --> 00:07:09,514
 The bottom is zero at two and negative
 two. Both are infinite discontinuities.
 
-106
+105
 00:07:10,633 --> 00:07:15,618
 In this lesson, we'll use continuity to
 guarantee that a function hits every value
 
-107
+106
 00:07:15,618 --> 00:07:16,286
 in between.
 
-108
+107
 00:07:17,433 --> 00:07:23,350
 If f is continuous on a closed interval
 from a to b, and N is any number between f
 
-109
+108
 00:07:23,350 --> 00:07:28,185
 of a and f of b, then some c in the
 interval has f of c equal to N.
 
-110
+109
 00:07:28,635 --> 00:07:31,024
 A continuous function can't skip values.
 
-111
+110
 00:07:32,166 --> 00:07:36,966
 Continuity is essential. A function with a
 jump can leap right over a value.
 
-112
+111
 00:07:37,416 --> 00:07:39,422
 So always check continuity first.
 
-113
+112
 00:07:40,566 --> 00:07:46,561
 Show that x cubed plus x minus one equals
 zero has a solution between zero and one.
 
-114
+113
 00:07:47,011 --> 00:07:52,700
 f of zero is negative one and f of one is
 one. The polynomial is continuous, and
 
-115
+114
 00:07:52,700 --> 00:07:57,464
 zero is between negative one and one, so
 there's a root in between.
 
-116
+115
 00:07:58,600 --> 00:08:03,618
 Check the midpoint to narrow it. f of one
 half is one eighth plus one half minus
 
-117
+116
 00:08:03,618 --> 00:08:05,938
 one, which is negative three eighths.
 
-118
+117
 00:08:06,388 --> 00:08:11,317
 So the root lies between one half and one.
 Repeating this is called the bisection
 
-119
+118
 00:08:11,317 --> 00:08:11,743
 method.
 
-120
+119
 00:08:12,866 --> 00:08:17,304
 At six in the morning it was forty
 degrees, and at noon it was sixty degrees.
 
-121
+120
 00:08:17,754 --> 00:08:22,836
 Temperature changes continuously, so at
 some moment in between, it was exactly
 
-122
+121
 00:08:22,836 --> 00:08:23,748
 fifty degrees.
 
-123
+122
 00:08:24,866 --> 00:08:29,730
 Your turn. Does cosine x equal x somewhere
 between zero and pi over two?
 
-124
+123
 00:08:30,180 --> 00:08:31,631
 Pause the video and try it.
 
-125
+124
 00:08:32,081 --> 00:08:39,676
 Let g equal cosine x minus x. g of zero is
 one, g of pi over two is negative pi over
 
-126
+125
 00:08:39,676 --> 00:08:41,574
 two. By the IVT, yes.
 
-127
+126
 00:08:42,700 --> 00:08:47,840
 Let's use the intermediate value theorem
 to prove an equation has a solution, then
 
-128
+127
 00:08:47,840 --> 00:08:48,780
 narrow it down.
 
-129
+128
 00:08:50,200 --> 00:08:56,256
 Show that x cubed plus x minus one equals
 zero has a solution between zero and one,
 
-130
+129
 00:08:56,256 --> 00:08:58,883
 then locate it to one decimal place.
 
-131
+130
 00:09:00,000 --> 00:09:05,523
 Let f of x be x cubed plus x minus one.
 It's a polynomial, so it's continuous
 
-132
+131
 00:09:05,523 --> 00:09:08,320
 everywhere. That's the key requirement.
 
-133
+132
 00:09:09,467 --> 00:09:15,248
 f of zero is negative one, and f of one is
 positive one. The signs are opposite.
 
-134
+133
 00:09:16,367 --> 00:09:22,383
 Zero lies between negative one and one. So
 by the intermediate value theorem, f must
 
-135
+134
 00:09:22,383 --> 00:09:25,391
 equal zero somewhere between zero and one.
 
-136
+135
 00:09:26,533 --> 00:09:32,201
 Now narrow it down. f of zero point five
 is negative, so the root is between zero
 
-137
+136
 00:09:32,201 --> 00:09:33,531
 point five and one.
 
-138
+137
 00:09:34,667 --> 00:09:40,806
 f of zero point seven five is positive, so
 the root is between zero point five and
 
-139
+138
 00:09:40,806 --> 00:09:42,453
 zero point seven five.
 
-140
+139
 00:09:43,600 --> 00:09:49,473
 f of zero point six is negative and f of
 zero point seven is positive. So the root
 
-141
+140
 00:09:49,473 --> 00:09:54,916
 is between them, close to zero point
 seven. More precisely, about zero point
 
-142
+141
 00:09:54,916 --> 00:09:55,632
 six eight.
 
-143
+142
 00:09:56,767 --> 00:10:02,079
 The equation has a solution between zero
 and one, at about zero point six eight.
 
-144
+143
 00:10:03,200 --> 00:10:07,376
 Watch out. You must state that the
 function is continuous, because the
 
-145
+144
 00:10:07,376 --> 00:10:12,148
 theorem needs it. Look for a sign change
 between the endpoints. And remember the
 
-146
+145
 00:10:12,148 --> 00:10:15,787
 theorem tells you a solution exists, not
 exactly where it is.
 
-147
+146
 00:10:16,933 --> 00:10:22,435
 Your turn. Does cosine x equals x have a
 solution between zero and pi over two?
 
-148
+147
 00:10:22,435 --> 00:10:24,315
 Pause the video and try it.
 
-149
+148
 00:10:28,833 --> 00:10:34,655
 Let g be cosine x minus x. It's
 continuous. g of zero is one and g of pi
 
-150
+149
 00:10:34,655 --> 00:10:38,455
 over two is negative. The sign changes, so
 yes.
 
-151
+150
 00:10:39,600 --> 00:10:44,187
 In this lesson, we'll study limits that
 involve infinity, in two different ways.
 
-152
+151
 00:10:45,333 --> 00:10:50,005
 An infinite limit means f of x grows
 without bound as x approaches c.
 
-153
+152
 00:10:50,455 --> 00:10:54,893
 The limit as x approaches zero of one over
 x squared is infinity.
 
-154
+153
 00:10:56,033 --> 00:11:01,303
 If either one-sided limit is infinite, x
 equals c is a vertical asymptote.
 
-155
+154
 00:11:01,753 --> 00:11:06,992
 For one over x minus three, the right
 limit is infinity and the left limit is
 
-156
+155
 00:11:06,992 --> 00:11:08,217
 negative infinity.
 
-157
+156
 00:11:09,333 --> 00:11:13,003
 A limit at infinity asks what f does as x
 grows forever.
 
-158
+157
 00:11:13,453 --> 00:11:19,104
 The limit as x approaches infinity of two
 x squared minus x, over five x squared
 
-159
+158
 00:11:19,104 --> 00:11:20,941
 plus three, is two fifths.
 
-160
+159
 00:11:22,067 --> 00:11:24,563
 For large x, only the highest power
 matters.
 
-161
+160
 00:11:25,013 --> 00:11:30,749
 The square root of nine x squared plus x,
 over two x plus one, behaves like three x
 
-162
+161
 00:11:30,749 --> 00:11:33,375
 over two x: the limit is three halves.
 
-163
+162
 00:11:34,500 --> 00:11:39,910
 A finite limit at infinity gives a
 horizontal asymptote. Growth rates also
 
-164
+163
 00:11:39,910 --> 00:11:40,495
 compare.
 
-165
+164
 00:11:40,945 --> 00:11:46,935
 Logarithms grow slower than powers, and
 powers slower than exponentials. So ln x
 
-166
+165
 00:11:46,935 --> 00:11:48,433
 over x goes to zero.
 
-167
+166
 00:11:49,567 --> 00:11:54,893
 Your turn. Find the limit as x approaches
 negative infinity of three x plus one,
 
-168
+167
 00:11:54,893 --> 00:11:57,823
 over the square root of x squared plus
 four.
 
-169
+168
 00:11:58,273 --> 00:11:59,723
 Pause the video and try it.
 
-170
+169
 00:12:00,173 --> 00:12:05,123
 For negative x, the square root of x
 squared is negative x. So it's three x
 
-171
+170
 00:12:05,123 --> 00:12:07,235
 over negative x: negative three.
 
-172
+171
 00:12:08,366 --> 00:12:13,218
 Here's a worked example of limits that
 involve infinity, including one with a
 
-173
+172
 00:12:13,218 --> 00:12:13,849
 sign trap.
 
-174
+173
 00:12:15,266 --> 00:12:19,908
 For f of x equals two x plus one over x
 minus three, find the limits as x
 
-175
+174
 00:12:19,908 --> 00:12:24,995
 approaches three from the right and from
 the left, and as x approaches infinity.
 
-176
+175
 00:12:24,995 --> 00:12:29,764
 Then find the limit as x approaches
 negative infinity of the square root of
 
-177
+176
 00:12:29,764 --> 00:12:31,799
 four x squared plus one, over x.
 
-178
+177
 00:12:32,933 --> 00:12:38,398
 As x approaches three from the right, the
 top is near seven and the bottom is a tiny
 
-179
+178
 00:12:38,398 --> 00:12:42,042
 positive number. The quotient goes to
 positive infinity.
 
-180
+179
 00:12:43,166 --> 00:12:47,984
 From the left, the bottom is a tiny
 negative number, so the quotient goes to
 
-181
+180
 00:12:47,984 --> 00:12:52,169
 negative infinity. There's a vertical
 asymptote at x equals three.
 
-182
+181
 00:12:53,299 --> 00:12:59,251
 At infinity, divide top and bottom by x.
 The limit is two: a horizontal asymptote.
 
-183
+182
 00:13:00,399 --> 00:13:05,635
 For part b, factor x squared out of the
 root. The square root of x squared is the
 
-184
+183
 00:13:05,635 --> 00:13:06,927
 absolute value of x.
 
-185
+184
 00:13:08,066 --> 00:13:13,257
 As x goes to negative infinity, x is
 negative, so its absolute value is
 
-186
+185
 00:13:13,257 --> 00:13:14,061
 negative x.
 
-187
+186
 00:13:15,199 --> 00:13:19,530
 Cancel x. What's left approaches negative
 root four: negative two.
 
-188
+187
 00:13:20,666 --> 00:13:26,126
 The limits are positive infinity, negative
 infinity, and two. And the last limit is
 
-189
+188
 00:13:26,126 --> 00:13:26,981
 negative two.
 
-190
+189
 00:13:28,099 --> 00:13:33,322
 Watch out. When you get a nonzero number
 over zero, check the sign on each side.
 
-191
+190
 00:13:33,322 --> 00:13:38,348
 The square root of x squared is the
 absolute value of x, not x. And as x goes
 
-192
+191
 00:13:38,348 --> 00:13:42,265
 to negative infinity, that absolute value
 equals negative x.
 
-193
+192
 00:13:43,399 --> 00:13:48,461
 Your turn. Evaluate the limit as x
 approaches zero of one over x squared.
 
-194
+193
 00:13:48,461 --> 00:13:50,333
 Pause the video and try it.
 
-195
+194
 00:13:54,866 --> 00:14:00,150
 x squared is a small positive number on
 both sides, so the limit is positive
 
-196
+195
 00:14:00,150 --> 00:14:00,775
 infinity.
 
-197
+196
 00:14:01,900 --> 00:14:06,767
 Let's finish Unit One by analyzing a
 shipping company's price list with limits
 
-198
+197
 00:14:06,767 --> 00:14:07,703
 and continuity.
 
-199
+198
 00:14:09,133 --> 00:14:14,805
 A package of weight w kilograms costs C of
 w dollars to ship. It's five dollars up to
 
-200
+199
 00:14:14,805 --> 00:14:20,276
 two kilograms. From two to ten kilograms
 it's five plus two times w minus two. And
 
-201
+200
 00:14:20,276 --> 00:14:25,681
 over ten kilograms it's a flat twenty five
 dollars. Is the cost continuous at two
 
-202
+201
 00:14:25,681 --> 00:14:31,153
 kilograms? At ten kilograms? Is there a
 weight that costs exactly fifteen dollars,
 
-203
+202
 00:14:31,153 --> 00:14:36,557
 or exactly twenty three dollars? And for
 heavy packages, what happens to the cost
 
-204
+203
 00:14:36,557 --> 00:14:38,759
 per kilogram as the weight grows?
 
-205
+204
 00:14:39,900 --> 00:14:45,483
 At two kilograms, the left hand limit is
 five. The right hand limit is five plus
 
-206
+205
 00:14:45,483 --> 00:14:48,135
 zero, also five. And C of two is five.
 
-207
+206
 00:14:49,267 --> 00:14:52,275
 All three agree, so the cost is continuous
 at two.
 
-208
+207
 00:14:53,400 --> 00:14:58,519
 At ten kilograms, the left hand limit is
 five plus sixteen, twenty one. The right
 
-209
+208
 00:14:58,519 --> 00:15:00,163
 hand limit is twenty five.
 
-210
+209
 00:15:01,300 --> 00:15:05,825
 They're different, so the limit doesn't
 exist and there's a jump. The price leaps
 
-211
+210
 00:15:05,825 --> 00:15:06,719
 by four dollars.
 
-212
+211
 00:15:07,867 --> 00:15:12,958
 On the interval from two to ten, C is
 continuous and runs from five to twenty
 
-213
+212
 00:15:12,958 --> 00:15:17,982
 one. Fifteen is in between, so by the
 intermediate value theorem some weight
 
-214
+213
 00:15:17,982 --> 00:15:23,470
 costs fifteen dollars. Solving five plus
 two times w minus two equals fifteen gives
 
-215
+214
 00:15:23,470 --> 00:15:24,528
 seven kilograms.
 
-216
+215
 00:15:25,667 --> 00:15:30,669
 But twenty three falls inside the jump,
 between twenty one and twenty five. No
 
-217
+216
 00:15:30,669 --> 00:15:35,094
 weight costs twenty three dollars. The
 theorem doesn't apply across a
 
-218
+217
 00:15:35,094 --> 00:15:35,992
 discontinuity.
 
-219
+218
 00:15:37,133 --> 00:15:43,137
 For heavy packages, the cost per kilogram
 is twenty five over w. As w grows, that
 
-220
+219
 00:15:43,137 --> 00:15:44,323
 approaches zero.
 
-221
+220
 00:15:45,467 --> 00:15:50,923
 The cost is continuous at two kilograms
 but jumps at ten. A seven kilogram package
 
-222
+221
 00:15:50,923 --> 00:15:56,180
 costs fifteen dollars, nothing costs
 twenty three, and the cost per kilogram of
 
-223
+222
 00:15:56,180 --> 00:15:58,309
 a heavy package approaches zero.
 
-224
+223
 00:15:59,433 --> 00:16:04,382
 Watch out. For continuity, check the left
 limit, the right limit and the value. The
 
-225
+224
 00:16:04,382 --> 00:16:08,795
 intermediate value theorem only works on
 an interval where the function is
 
-226
+225
 00:16:08,795 --> 00:16:11,359
 continuous. And a jump skips output
 values.
 
-227
+226
 00:16:12,500 --> 00:16:17,470
 Your turn. What flat fee for packages over
 ten kilograms would make the cost
 
-228
+227
 00:16:17,470 --> 00:16:20,479
 continuous at ten? Pause the video and try
 it.
 
-229
+228
 00:16:25,000 --> 00:16:28,179
 It has to match the left hand limit:
 twenty one dollars.
 
-230
+229
 00:16:29,300 --> 00:16:34,229
 That completes this unit. Next up:
 Calculus, Unit 2: Differentiation Basics.
 
-231
+230
 00:16:34,229 --> 00:16:39,482
 If this helped, subscribe to School STEM,
 Explained, and turn on notifications so
 
-232
+231
 00:16:39,482 --> 00:16:40,649
 you don't miss it.
 

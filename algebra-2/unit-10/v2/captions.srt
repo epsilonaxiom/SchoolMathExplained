@@ -419,515 +419,510 @@ two, and cosine is negative root two over
 two.
 
 90
-00:06:34,666 --> 00:06:35,666
-Next up: Graphs of Sine and Cosine. If
-this helped, subscribe to School STEM,
-
-91
 00:06:35,666 --> 00:06:38,802
 In this lesson, we'll turn the unit circle
 into waves.
 
-92
+91
 00:06:40,066 --> 00:06:44,610
 As the angle goes around the circle, the
 height of the point rises and falls.
 
-93
+92
 00:06:45,060 --> 00:06:48,089
 Plot that height against the angle, and
 you get a wave.
 
-94
+93
 00:06:49,233 --> 00:06:55,305
 y equals sine x starts at zero, peaks at
 one at pi over two, returns to zero at pi,
 
-95
+94
 00:06:55,305 --> 00:07:01,158
 bottoms out at negative one at three pi
 over two, and is back to zero at two pi.
 
-96
+95
 00:07:01,608 --> 00:07:02,589
 Then it repeats.
 
-97
+96
 00:07:03,733 --> 00:07:08,191
 y equals cosine x has the same shape, but
 starts at its peak, one.
 
-98
+97
 00:07:08,641 --> 00:07:11,777
 It's just the sine wave shifted left by pi
 over two.
 
-99
+98
 00:07:12,899 --> 00:07:16,633
 Both waves have period two pi, the length
 of one full cycle.
 
-100
+99
 00:07:17,083 --> 00:07:22,362
 Their amplitude is one: half the distance
 from the lowest to the highest point. The
 
-101
+100
 00:07:22,362 --> 00:07:23,952
 midline is y equals zero.
 
-102
+101
 00:07:25,099 --> 00:07:30,592
 Use the pattern to read values. Where is
 sine x equal to one between zero and two
 
-103
+102
 00:07:30,592 --> 00:07:30,795
 pi?
 
-104
+103
 00:07:31,245 --> 00:07:36,131
 Only at pi over two. And cosine x equals
 negative one only at pi.
 
-105
+104
 00:07:37,266 --> 00:07:41,789
 Your turn. Between zero and two pi, where
 does cosine x equal zero?
 
-106
+105
 00:07:42,239 --> 00:07:43,775
 Pause the video and try it.
 
-107
+106
 00:07:44,225 --> 00:07:46,507
 At pi over two and three pi over two.
 
-108
+107
 00:07:47,633 --> 00:07:51,729
 Let's graph a stretched and flipped cosine
 curve using five key points.
 
-109
+108
 00:07:53,166 --> 00:07:58,878
 Find the five key points for one period of
 y equals negative two cosine x, and give
 
-110
+109
 00:07:58,878 --> 00:07:59,566
 the range.
 
-111
+110
 00:08:00,700 --> 00:08:06,281
 One period is two pi. Split it into
 quarters: zero, pi over two, pi, three pi
 
-112
+111
 00:08:06,281 --> 00:08:07,804
 over two, and two pi.
 
-113
+112
 00:08:08,933 --> 00:08:13,520
 Plain cosine at those points is one, zero,
 negative one, zero, one.
 
-114
+113
 00:08:14,666 --> 00:08:20,483
 Multiply each value by negative two:
 negative two, zero, two, zero, negative
 
-115
+114
 00:08:20,483 --> 00:08:20,789
 two.
 
-116
+115
 00:08:21,933 --> 00:08:27,566
 Those are the five key points. The curve
 starts at its minimum, rises to a maximum
 
-117
+116
 00:08:27,566 --> 00:08:29,421
 at pi, and comes back down.
 
-118
+117
 00:08:30,566 --> 00:08:36,159
 The amplitude is the absolute value, two.
 The negative sign flips the graph over the
 
-119
+118
 00:08:36,159 --> 00:08:36,625
 x axis.
 
-120
+119
 00:08:37,766 --> 00:08:40,177
 So the range is from negative two to two.
 
-121
+120
 00:08:41,300 --> 00:08:45,555
 The graph has amplitude two, range
 negative two to two, and starts at a
 
-122
+121
 00:08:45,555 --> 00:08:47,593
 minimum because of the reflection.
 
-123
+122
 00:08:48,733 --> 00:08:53,904
 Watch out. Plot five key points, one every
 quarter period. The amplitude is the
 
-124
+123
 00:08:53,904 --> 00:08:59,272
 absolute value of a, never negative. And a
 negative a flips the graph upside down.
 
-125
+124
 00:09:00,400 --> 00:09:05,868
 Your turn. What is the maximum of y equals
 four sine x, and where does it first occur
 
-126
+125
 00:09:05,868 --> 00:09:08,634
 for positive x? Pause the video and try
 it.
 
-127
+126
 00:09:13,166 --> 00:09:16,174
 The maximum is four, at x equals pi over
 two.
 
-128
+127
 00:09:17,300 --> 00:09:21,852
 In this lesson, we'll transform sine and
 cosine graphs, just like any other
 
-129
+128
 00:09:21,852 --> 00:09:22,399
 function.
 
-130
+129
 00:09:23,533 --> 00:09:27,437
 In y equals a sine x, the number a
 stretches the wave vertically.
 
-131
+130
 00:09:27,887 --> 00:09:33,468
 y equals three sine x swings from negative
 three to three. Its amplitude is the
 
-132
+131
 00:09:33,468 --> 00:09:35,375
 absolute value of a, three.
 
-133
+132
 00:09:36,500 --> 00:09:40,617
 In y equals sine of b x, the period
 becomes two pi over b.
 
-134
+133
 00:09:41,067 --> 00:09:45,419
 y equals sine two x completes a cycle in
 pi, twice as fast.
 
-135
+134
 00:09:46,567 --> 00:09:52,817
 Adding d moves the midline. y equals sine
 x plus two oscillates around y equals two.
 
-136
+135
 00:09:53,267 --> 00:09:54,803
 It goes from one up to three.
 
-137
+136
 00:09:55,933 --> 00:09:59,731
 Replacing x with x minus c shifts the wave
 right by c.
 
-138
+137
 00:10:00,181 --> 00:10:06,026
 y equals sine of x minus pi over two is
 the cosine wave flipped, it starts at its
 
-139
+138
 00:10:06,026 --> 00:10:06,965
 lowest point.
 
-140
+139
 00:10:08,100 --> 00:10:14,329
 The tide height is h equals four cosine of
 pi over six t, plus ten, with t in hours.
 
-141
+140
 00:10:14,779 --> 00:10:20,710
 Amplitude four, midline ten feet, period
 two pi over pi over six, which is twelve
 
-142
+141
 00:10:20,710 --> 00:10:24,443
 hours. High tide is fourteen feet, low
 tide is six.
 
-143
+142
 00:10:25,567 --> 00:10:31,472
 Your turn. Find the amplitude, period and
 midline of y equals two sine three x minus
 
-144
+143
 00:10:31,472 --> 00:10:31,753
 one.
 
-145
+144
 00:10:32,203 --> 00:10:33,654
 Pause the video and try it.
 
-146
+145
 00:10:34,104 --> 00:10:39,309
 Amplitude two, period two pi over three,
 midline y equals negative one.
 
-147
+146
 00:10:40,433 --> 00:10:44,081
 Here's a worked example of reading
 everything off a sine equation.
 
-148
+147
 00:10:45,533 --> 00:10:51,147
 Find the amplitude, period, midline,
 maximum, minimum and five key points of y
 
-149
+148
 00:10:51,147 --> 00:10:53,810
 equals three sine of two x, plus one.
 
-150
+149
 00:10:54,933 --> 00:11:00,053
 Match the form a sine b x plus d. Here a
 is three, b is two, and d is one.
 
-151
+150
 00:11:01,200 --> 00:11:02,544
 The amplitude is three.
 
-152
+151
 00:11:03,666 --> 00:11:09,049
 The period is two pi over b, which is pi.
 The graph is squeezed to half its usual
 
-153
+152
 00:11:09,049 --> 00:11:09,448
 width.
 
-154
+153
 00:11:10,566 --> 00:11:14,556
 The plus one shifts the graph up, so the
 midline is y equals one.
 
-155
+154
 00:11:15,700 --> 00:11:20,539
 The maximum is the midline plus the
 amplitude, four. The minimum is the
 
-156
+155
 00:11:20,539 --> 00:11:23,401
 midline minus the amplitude, negative two.
 
-157
+156
 00:11:24,533 --> 00:11:30,074
 Split the period into quarters of pi over
 four. The y values go midline, max,
 
-158
+157
 00:11:30,074 --> 00:11:34,176
 midline, min, midline: one, four, one,
 negative two, one.
 
-159
+158
 00:11:35,300 --> 00:11:40,920
 The amplitude is three, the period is pi,
 the midline is y equals one, the maximum
 
-160
+159
 00:11:40,920 --> 00:11:43,662
 is four and the minimum is negative two.
 
-161
+160
 00:11:44,800 --> 00:11:50,712
 Watch out. The period is two pi divided by
 b, not times b. A bigger b means a shorter
 
-162
+161
 00:11:50,712 --> 00:11:56,277
 period. And the maximum and minimum are
 the midline plus or minus the amplitude.
 
-163
+162
 00:11:57,400 --> 00:12:03,075
 Your turn. Find the period of y equals
 cosine of four x. Pause the video and try
 
-164
+163
 00:12:03,075 --> 00:12:03,288
 it.
 
-165
+164
 00:12:07,833 --> 00:12:09,902
 Two pi over four is pi over two.
 
-166
+165
 00:12:11,033 --> 00:12:14,958
 Let's finish Unit Ten by modeling a
 rider's height on a Ferris wheel.
 
-167
+166
 00:12:16,400 --> 00:12:20,647
 A Ferris wheel has a diameter of forty
 meters. Its lowest point is two meters
 
-168
+167
 00:12:20,647 --> 00:12:24,674
 above the ground. It turns once every
 sixty seconds, and you board at the
 
-169
+168
 00:12:24,674 --> 00:12:28,922
 bottom. Write a model for your height.
 Find your height after ten seconds and
 
-170
+169
 00:12:28,922 --> 00:12:32,784
 after thirty seconds. And find when you
 first reach thirty two meters.
 
-171
+170
 00:12:33,933 --> 00:12:37,645
 The amplitude is the radius: half of
 forty, twenty meters.
 
-172
+171
 00:12:38,766 --> 00:12:43,404
 The centre is the lowest point plus the
 radius: twenty two meters. That's the
 
-173
+172
 00:12:43,404 --> 00:12:43,886
 midline.
 
-174
+173
 00:12:45,033 --> 00:12:50,537
 The period is sixty seconds, so b is two
 pi over sixty, which is pi over thirty.
 
-175
+174
 00:12:51,666 --> 00:12:57,447
 You start at the bottom, the minimum. A
 negative cosine starts at its minimum, so
 
-176
+175
 00:12:57,447 --> 00:13:01,800
 h of t is twenty two minus twenty cosine
 of pi over thirty t.
 
-177
+176
 00:13:02,933 --> 00:13:08,073
 After ten seconds the angle is pi over
 three. Cosine of pi over three is one
 
-178
+177
 00:13:08,073 --> 00:13:12,064
 half, so the height is twenty two minus
 ten: twelve meters.
 
-179
+178
 00:13:13,200 --> 00:13:18,002
 After thirty seconds the angle is pi.
 Cosine of pi is negative one, so the
 
-180
+179
 00:13:18,002 --> 00:13:22,480
 height is forty two meters. That's the
 top, halfway through the ride.
 
-181
+180
 00:13:23,600 --> 00:13:28,784
 For part c, set the height to thirty two.
 That gives cosine equal to negative one
 
-182
+181
 00:13:28,784 --> 00:13:29,104
 half.
 
-183
+182
 00:13:30,233 --> 00:13:36,080
 The first angle with cosine negative one
 half is two pi over three. Multiply by
 
-184
+183
 00:13:36,080 --> 00:13:38,745
 thirty over pi: t is twenty seconds.
 
-185
+184
 00:13:39,866 --> 00:13:44,833
 The model is twenty two minus twenty
 cosine of pi over thirty t. You're twelve
 
-186
+185
 00:13:44,833 --> 00:13:49,735
 meters up after ten seconds, forty two
 meters at the top, and you first reach
 
-187
+186
 00:13:49,735 --> 00:13:52,218
 thirty two meters after twenty seconds.
 
-188
+187
 00:13:53,366 --> 00:13:58,020
 Watch out. The amplitude is the radius,
 and the midline is the height of the
 
-189
+188
 00:13:58,020 --> 00:14:03,163
 centre. b is two pi divided by the period.
 And starting at the bottom means negative
 
-190
+189
 00:14:03,163 --> 00:14:06,102
 cosine, while starting at the middle means
 sine.
 
-191
+190
 00:14:07,233 --> 00:14:12,792
 Your turn. A wheel has radius ten meters,
 its centre is twelve meters high, and its
 
-192
+191
 00:14:12,792 --> 00:14:18,083
 period is forty seconds. Find b and the
 maximum height. Pause the video and try
 
-193
+192
 00:14:18,083 --> 00:14:18,284
 it.
 
-194
+193
 00:14:22,833 --> 00:14:28,547
 b is two pi over forty, which is pi over
 twenty. The maximum height is twelve plus
 
-195
+194
 00:14:28,547 --> 00:14:30,150
 ten, twenty two meters.
 
-196
+195
 00:14:31,300 --> 00:14:36,913
 That completes this unit. Next up: Algebra
 II, Unit 11: Probability and Statistics.
 
-197
+196
 00:14:36,913 --> 00:14:42,392
 If this helped, subscribe to School STEM,
 Explained, and turn on notifications so
 
-198
+197
 00:14:42,392 --> 00:14:43,609
 you don't miss it.
 

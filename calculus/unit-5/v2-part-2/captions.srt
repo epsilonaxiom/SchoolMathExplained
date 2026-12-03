@@ -615,305 +615,300 @@ denominator is zero when y is zero: at
 five, zero and negative five, zero.
 
 133
-00:09:32,533 --> 00:09:33,533
-Next time, we start Unit 6, integration
-and accumulation.
-
-134
 00:09:33,533 --> 00:09:38,693
 Let's find where an implicitly defined
 curve has horizontal and vertical tangent
 
-135
+134
 00:09:38,693 --> 00:09:39,080
 lines.
 
-136
+135
 00:09:40,500 --> 00:09:46,056
 Find the points where the curve x squared
 plus x y plus y squared equals twelve has
 
-137
+136
 00:09:46,056 --> 00:09:48,265
 horizontal and vertical tangents.
 
-138
+137
 00:09:49,400 --> 00:09:55,869
 Differentiate implicitly. The x y term
 needs the product rule: y, plus x times d
 
-139
+138
 00:09:55,869 --> 00:09:56,354
 y d x.
 
-140
+139
 00:09:57,500 --> 00:10:03,964
 Collect the d y d x terms and solve:
 negative two x plus y, over x plus two y.
 
-141
+140
 00:10:05,100 --> 00:10:10,988
 A horizontal tangent needs the numerator
 to be zero: y equals negative two x.
 
-142
+141
 00:10:12,133 --> 00:10:17,149
 Substitute that into the original
 equation: three x squared equals twelve,
 
-143
+142
 00:10:17,149 --> 00:10:22,842
 so x is plus or minus two. The points are
 two, negative four and negative two, four.
 
-144
+143
 00:10:23,966 --> 00:10:29,748
 A vertical tangent needs the denominator
 to be zero: x equals negative two y.
 
-145
+144
 00:10:30,866 --> 00:10:36,697
 Substitute: three y squared equals twelve,
 so y is plus or minus two. The points are
 
-146
+145
 00:10:36,697 --> 00:10:39,613
 negative four, two and four, negative two.
 
-147
+146
 00:10:40,733 --> 00:10:46,466
 The tangent is horizontal at two, negative
 four and negative two, four. It's vertical
 
-148
+147
 00:10:46,466 --> 00:10:49,501
 at negative four, two and four, negative
 two.
 
-149
+148
 00:10:50,633 --> 00:10:56,318
 Watch out. A horizontal tangent means the
 numerator of d y d x is zero. A vertical
 
-150
+149
 00:10:56,318 --> 00:11:02,073
 tangent means the denominator is zero. And
 always substitute back into the original
 
-151
+150
 00:11:02,073 --> 00:11:04,500
 equation to find the actual points.
 
-152
+151
 00:11:05,633 --> 00:11:10,842
 Your turn. Where does the circle x squared
 plus y squared equals nine have vertical
 
-153
+152
 00:11:10,842 --> 00:11:13,164
 tangents? Pause the video and try it.
 
-154
+153
 00:11:17,700 --> 00:11:23,861
 d y d x is negative x over y. The
 denominator is zero when y is zero, at the
 
-155
+154
 00:11:23,861 --> 00:11:26,617
 points plus and minus three, zero.
 
-156
+155
 00:11:27,766 --> 00:11:32,604
 Let's finish Unit Five by analyzing a food
 truck's weekly profit with the full
 
-157
+156
 00:11:32,604 --> 00:11:33,782
 derivative toolkit.
 
-158
+157
 00:11:35,199 --> 00:11:40,801
 A food truck's weekly profit, in dollars,
 from selling x hundred meals is negative x
 
-159
+158
 00:11:40,801 --> 00:11:46,269
 cubed plus twelve x squared plus sixty x
 minus one hundred, for x between zero and
 
-160
+159
 00:11:46,269 --> 00:11:46,869
 fourteen.
 
-161
+160
 00:11:47,319 --> 00:11:49,644
 Where is profit increasing and decreasing?
 
-162
+161
 00:11:50,094 --> 00:11:52,163
 Find the absolute maximum profit.
 
-163
+162
 00:11:52,613 --> 00:11:56,688
 Find the point of diminishing returns,
 which is the inflection point.
 
-164
+163
 00:11:57,138 --> 00:12:00,423
 And confirm the maximum with the second
 derivative test.
 
-165
+164
 00:12:01,566 --> 00:12:07,429
 Differentiate: negative three x squared
 plus twenty four x plus sixty. Factor:
 
-166
+165
 00:12:07,429 --> 00:12:11,187
 negative three times x minus ten times x
 plus two.
 
-167
+166
 00:12:12,333 --> 00:12:15,127
 On our domain, the only critical point is
 ten.
 
-168
+167
 00:12:15,577 --> 00:12:19,268
 The derivative is positive before ten and
 negative after.
 
-169
+168
 00:12:19,718 --> 00:12:23,537
 So profit increases up to one thousand
 meals, then decreases.
 
-170
+169
 00:12:24,666 --> 00:12:28,869
 For the absolute maximum, compare the
 critical point with the endpoints.
 
-171
+170
 00:12:29,319 --> 00:12:31,580
 P of zero is negative one hundred.
 
-172
+171
 00:12:32,030 --> 00:12:33,694
 P of ten is seven hundred.
 
-173
+172
 00:12:34,144 --> 00:12:36,192
 P of fourteen is three forty eight.
 
-174
+173
 00:12:37,333 --> 00:12:42,047
 The maximum profit is seven hundred
 dollars, when the truck sells one thousand
 
-175
+174
 00:12:42,047 --> 00:12:42,410
 meals.
 
-176
+175
 00:12:43,533 --> 00:12:48,759
 The second derivative is negative six x
 plus twenty four, which is zero at four.
 
-177
+176
 00:12:49,899 --> 00:12:52,459
 It changes from positive to negative
 there.
 
-178
+177
 00:12:52,909 --> 00:12:55,747
 So four, two sixty eight is an inflection
 point.
 
-179
+178
 00:12:56,197 --> 00:13:00,826
 Up to four hundred meals, each extra meal
 adds profit faster and faster.
 
-180
+179
 00:13:01,276 --> 00:13:05,521
 After that, profit still grows but more
 slowly: diminishing returns.
 
-181
+180
 00:13:06,666 --> 00:13:12,667
 Finally, P double prime of ten is negative
 thirty six. Negative means concave down,
 
-182
+181
 00:13:12,667 --> 00:13:14,474
 which confirms a maximum.
 
-183
+182
 00:13:15,599 --> 00:13:20,717
 Profit rises until one thousand meals,
 where it peaks at seven hundred dollars.
 
-184
+183
 00:13:20,717 --> 00:13:24,474
 The point of diminishing returns is at
 four hundred meals.
 
-185
+184
 00:13:25,599 --> 00:13:26,431
 Watch out.
 
-186
+185
 00:13:26,881 --> 00:13:30,871
 Ignore critical points outside the domain,
 like negative two here.
 
-187
+186
 00:13:31,321 --> 00:13:33,987
 On a closed interval, check the endpoints
 too.
 
-188
+187
 00:13:34,437 --> 00:13:37,872
 And the inflection point is where growth
 starts slowing down.
 
-189
+188
 00:13:38,999 --> 00:13:43,915
 Your turn. For the same truck, find P
 prime of five and interpret it. Pause the
 
-190
+189
 00:13:43,915 --> 00:13:44,973
 video and try it.
 
-191
+190
 00:13:49,499 --> 00:13:54,150
 Negative seventy five plus one twenty plus
 sixty is one hundred five.
 
-192
+191
 00:13:54,600 --> 00:13:59,625
 At five hundred meals, another hundred
 meals adds about one hundred five dollars
 
-193
+192
 00:13:59,625 --> 00:14:00,253
 of profit.
 
-194
+193
 00:14:01,399 --> 00:14:02,850
 That completes this unit.
 
-195
+194
 00:14:03,300 --> 00:14:05,967
 Next up: Calculus, Unit 6: Integration.
 
-196
+195
 00:14:06,417 --> 00:14:11,286
 If this helped, subscribe to School STEM,
 Explained, and turn on notifications so
 
-197
+196
 00:14:11,286 --> 00:14:12,369
 you don't miss it.
 

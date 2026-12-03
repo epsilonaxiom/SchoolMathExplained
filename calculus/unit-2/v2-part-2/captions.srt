@@ -637,265 +637,260 @@ By the product rule: secant x plus x
 secant x tangent x.
 
 138
-00:10:03,000 --> 00:10:04,000
-Next time, we start Unit 3, the chain rule
-and implicit differentiation. If this
-
-139
 00:10:04,000 --> 00:10:08,337
 Let's derive the derivative of tangent
 with the quotient rule, then use it
 
-140
+139
 00:10:08,337 --> 00:10:09,568
 together with secant.
 
-141
+140
 00:10:10,000 --> 00:10:17,221
 Show that the derivative of tangent x is
 secant squared x. Differentiate y equals x
 
-142
+141
 00:10:17,221 --> 00:10:22,243
 tangent x. And find the slope of y equals
 secant x at pi over four.
 
-143
+142
 00:10:23,367 --> 00:10:26,716
 Tangent is sine over cosine, so use the
 quotient rule.
 
-144
+143
 00:10:27,833 --> 00:10:32,814
 The derivative of the top, cosine, times
 the bottom, minus the top times the
 
-145
+144
 00:10:32,814 --> 00:10:37,794
 derivative of the bottom, negative sine.
 That gives cosine squared plus sine
 
-146
+145
 00:10:37,794 --> 00:10:39,695
 squared, over cosine squared.
 
-147
+146
 00:10:40,833 --> 00:10:44,567
 The top is one. One over cosine squared is
 secant squared.
 
-148
+147
 00:10:45,700 --> 00:10:50,372
 For part b, use the product rule: tangent
 x plus x secant squared x.
 
-149
+148
 00:10:51,500 --> 00:10:55,489
 For part c, the derivative of secant is
 secant x tangent x.
 
-150
+149
 00:10:56,633 --> 00:11:01,817
 At pi over four, secant is root two and
 tangent is one. The slope is root two.
 
-151
+150
 00:11:02,967 --> 00:11:08,388
 The derivative of tangent is secant
 squared. The derivative of x tangent x is
 
-152
+151
 00:11:08,388 --> 00:11:14,162
 tangent x plus x secant squared x. And the
 slope of secant at pi over four is root
 
-153
+152
 00:11:14,162 --> 00:11:14,444
 two.
 
-154
+153
 00:11:15,567 --> 00:11:20,888
 Watch out. Tangent goes to secant squared,
 and secant goes to secant tangent. The co
 
-155
+154
 00:11:20,888 --> 00:11:25,956
 functions pick up a minus sign: cotangent
 goes to negative cosecant squared, and
 
-156
+155
 00:11:25,956 --> 00:11:30,518
 cosecant goes to negative cosecant
 cotangent. And you can always rebuild
 
-157
+156
 00:11:30,518 --> 00:11:32,228
 these from sine and cosine.
 
-158
+157
 00:11:33,367 --> 00:11:37,377
 Your turn. Differentiate cotangent x.
 Pause the video and try it.
 
-159
+158
 00:11:41,900 --> 00:11:43,649
 Negative cosecant squared x.
 
-160
+159
 00:11:44,766 --> 00:11:49,742
 Let's finish Unit Two by using derivative
 rules to track how fast a medicine's
 
-161
+160
 00:11:49,742 --> 00:11:51,401
 concentration is changing.
 
-162
+161
 00:11:52,833 --> 00:11:57,458
 The concentration of a medicine in the
 blood, in milligrams per liter, t hours
 
-163
+162
 00:11:57,458 --> 00:12:02,142
 after a dose is five t over e to the t.
 Find C prime of t. Find and interpret C
 
-164
+163
 00:12:02,142 --> 00:12:06,708
 prime of zero. Find when the concentration
 peaks, and at what level. Find and
 
-165
+164
 00:12:06,708 --> 00:12:10,859
 interpret C prime of two. And write the
 tangent line at t equals zero.
 
-166
+165
 00:12:11,999 --> 00:12:17,311
 It's a quotient. The top is five t with
 derivative five. The bottom is e to the t,
 
-167
+166
 00:12:17,311 --> 00:12:19,125
 which is its own derivative.
 
-168
+167
 00:12:20,266 --> 00:12:26,317
 By the quotient rule: five e to the t
 minus five t e to the t, over e to the two
 
-169
+168
 00:12:26,317 --> 00:12:29,418
 t. Factor five e to the t out of the top.
 
-170
+169
 00:12:30,566 --> 00:12:36,603
 Cancel one e to the t. The derivative is
 five times one minus t, over e to the t.
 
-171
+170
 00:12:37,733 --> 00:12:43,400
 At t equals zero, the derivative is five.
 Right after the dose, the concentration is
 
-172
+171
 00:12:43,400 --> 00:12:46,437
 rising at five milligrams per liter per
 hour.
 
-173
+172
 00:12:47,566 --> 00:12:53,223
 The peak is where the derivative is zero.
 e to the t is never zero, so one minus t
 
-174
+173
 00:12:53,223 --> 00:12:58,741
 is zero, and t is one hour. The peak level
 is five over e, about one point eight
 
-175
+174
 00:12:58,741 --> 00:12:59,086
 four.
 
-176
+175
 00:13:00,233 --> 00:13:05,668
 At two hours the derivative is negative
 five over e squared, about negative zero
 
-177
+176
 00:13:05,668 --> 00:13:09,065
 point six eight. The concentration is now
 falling.
 
-178
+177
 00:13:10,199 --> 00:13:16,306
 The tangent line at zero passes through
 the origin with slope five: y equals five
 
-179
+178
 00:13:16,306 --> 00:13:20,226
 t. For small t, the concentration is
 roughly five t.
 
-180
+179
 00:13:21,366 --> 00:13:26,698
 The derivative is five times one minus t
 over e to the t. The level rises at five
 
-181
+180
 00:13:26,698 --> 00:13:31,965
 units per hour at first, peaks at about
 one point eight four after one hour, and
 
-182
+181
 00:13:31,965 --> 00:13:36,705
 is falling at about zero point six eight
 units per hour after two hours.
 
-183
+182
 00:13:37,833 --> 00:13:42,761
 Watch out. A derivative is a rate, so
 attach units, like per hour. A positive
 
-184
+183
 00:13:42,761 --> 00:13:48,009
 derivative means rising and a negative one
 means falling. And a peak happens where
 
-185
+184
 00:13:48,009 --> 00:13:49,481
 the derivative is zero.
 
-186
+185
 00:13:50,599 --> 00:13:55,555
 Your turn. For the same medicine, find C
 prime of three. Pause the video and try
 
-187
+186
 00:13:55,555 --> 00:13:55,741
 it.
 
-188
+187
 00:14:00,266 --> 00:14:05,852
 Five times negative two is negative ten,
 over e cubed. That's about negative zero
 
-189
+188
 00:14:05,852 --> 00:14:09,162
 point five. It's still falling, but more
 slowly.
 
-190
+189
 00:14:10,299 --> 00:14:15,230
 That completes this unit. Next up:
 Calculus, Unit 3: Composite, Implicit and
 
-191
+190
 00:14:15,230 --> 00:14:20,096
 Inverse Functions. If this helped,
 subscribe to School STEM, Explained, and
 
-192
+191
 00:14:20,096 --> 00:14:22,886
 turn on notifications so you don't miss
 it.

@@ -572,378 +572,373 @@ is x equals negative three, and the domain
 is x greater than negative three.
 
 124
-00:09:05,866 --> 00:09:06,866
-Next up: Compound Interest and Half-Life.
-If this helped, subscribe to School STEM,
-
-125
 00:09:06,866 --> 00:09:11,866
 In this last lesson of Unit Eight, we'll
 use exponentials and logs to answer real
 
-126
+125
 00:09:11,866 --> 00:09:13,842
 questions about money and decay.
 
-127
+126
 00:09:14,966 --> 00:09:21,416
 A equals P times one plus r over n, to the
 n t. P is the principal, r the rate, n the
 
-128
+127
 00:09:21,416 --> 00:09:24,907
 compounding periods per year, and t the
 years.
 
-129
+128
 00:09:25,357 --> 00:09:30,188
 Two thousand dollars at six percent
 compounded monthly for five years is about
 
-130
+129
 00:09:30,188 --> 00:09:33,037
 two thousand six hundred ninety-eight
 dollars.
 
-131
+130
 00:09:34,166 --> 00:09:38,846
 How long until two thousand dollars grows
 to three thousand at five percent
 
-132
+131
 00:09:38,846 --> 00:09:39,969
 compounded yearly?
 
-133
+132
 00:09:40,419 --> 00:09:46,625
 One point zero five to the t equals one
 point five. t equals ln one point five
 
-134
+133
 00:09:46,625 --> 00:09:51,320
 over ln one point zero five, about eight
 point three years.
 
-135
+134
 00:09:52,466 --> 00:09:58,233
 A substance with half-life h follows A
 equals A zero times one half to the t over
 
-136
+135
 00:09:58,233 --> 00:09:58,375
 h.
 
-137
+136
 00:09:58,825 --> 00:10:04,352
 Iodine one thirty-one has a half-life of
 eight days. After twenty-four days, three
 
-138
+137
 00:10:04,352 --> 00:10:06,441
 half-lives, one eighth remains.
 
-139
+138
 00:10:07,566 --> 00:10:12,067
 If eighty grams decays to fifty grams in
 ten hours, find the half-life.
 
-140
+139
 00:10:12,517 --> 00:10:18,191
 Fifty over eighty equals one half to the
 ten over h. Taking logs gives h about
 
-141
+140
 00:10:18,191 --> 00:10:20,155
 fourteen point seven hours.
 
-142
+141
 00:10:21,299 --> 00:10:26,099
 Carbon fourteen has a half-life of about
 five thousand seven hundred thirty years.
 
-143
+142
 00:10:26,549 --> 00:10:31,588
 A bone with thirty percent of its carbon
 fourteen left is about five thousand seven
 
-144
+143
 00:10:31,588 --> 00:10:36,506
 hundred thirty times log base one half of
 point three, roughly nine thousand nine
 
-145
+144
 00:10:36,506 --> 00:10:37,963
 hundred fifty years old.
 
-146
+145
 00:10:39,099 --> 00:10:43,563
 Your turn. How long does it take money to
 triple at eight percent compounded
 
-147
+146
 00:10:43,563 --> 00:10:44,326
 continuously?
 
-148
+147
 00:10:44,776 --> 00:10:46,227
 Pause the video and try it.
 
-149
+148
 00:10:46,677 --> 00:10:52,315
 e to the point oh eight t equals three, so
 t equals ln three over point oh eight,
 
-150
+149
 00:10:52,315 --> 00:10:54,613
 about thirteen point seven years.
 
-151
+150
 00:10:55,733 --> 00:10:59,402
 Here's a worked example with compound
 interest and with half-life.
 
-152
+151
 00:11:00,833 --> 00:11:05,766
 Part a: five thousand dollars earns six
 percent compounded monthly. Find the
 
-153
+152
 00:11:05,766 --> 00:11:10,959
 balance after ten years. Part b: eighty
 milligrams of a medicine has a half life
 
-154
+153
 00:11:10,959 --> 00:11:14,529
 of six hours. How much is left after
 twenty four hours?
 
-155
+154
 00:11:15,666 --> 00:11:20,786
 For compound interest, A equals P times
 one plus r over n, to the n t.
 
-156
+155
 00:11:21,933 --> 00:11:27,092
 Monthly means n is twelve. The rate per
 month is zero point zero zero five, and
 
-157
+156
 00:11:27,092 --> 00:11:29,442
 there are one hundred twenty months.
 
-158
+157
 00:11:30,566 --> 00:11:36,153
 One point zero zero five to the one twenty
 is about one point eight one nine. The
 
-159
+158
 00:11:36,153 --> 00:11:39,740
 balance is about nine thousand ninety
 seven dollars.
 
-160
+159
 00:11:40,866 --> 00:11:45,154
 For half life, the amount is the start
 times one half to the t over h.
 
-161
+160
 00:11:46,300 --> 00:11:48,454
 Twenty four hours is four half lives.
 
-162
+161
 00:11:49,600 --> 00:11:54,293
 Halve eighty four times: forty, twenty,
 ten, five. Five milligrams are left.
 
-163
+162
 00:11:55,433 --> 00:12:00,495
 The balance is about nine thousand ninety
 seven dollars, and five milligrams of the
 
-164
+163
 00:12:00,495 --> 00:12:01,470
 medicine remain.
 
-165
+164
 00:12:02,600 --> 00:12:07,368
 Watch out. Divide the rate by n, and
 multiply the time by n. For half life,
 
-166
+165
 00:12:07,368 --> 00:12:12,328
 count how many half lives fit in the time.
 And don't round until the very end.
 
-167
+166
 00:12:13,466 --> 00:12:18,622
 Your turn. Two hundred grams with a half
 life of ten days. How much is left after
 
-168
+167
 00:12:18,622 --> 00:12:21,168
 thirty days? Pause the video and try it.
 
-169
+168
 00:12:25,700 --> 00:12:30,504
 Thirty days is three half lives. Two
 hundred times one eighth is twenty five
 
-170
+169
 00:12:30,504 --> 00:12:30,884
 grams.
 
-171
+170
 00:12:32,033 --> 00:12:36,446
 Let's finish Unit Eight with a savings
 account that grows while a car's price
 
-172
+171
 00:12:36,446 --> 00:12:36,790
 falls.
 
-173
+172
 00:12:38,233 --> 00:12:43,244
 Maya invests four thousand dollars at five
 percent compounded continuously. A car she
 
-174
+173
 00:12:43,244 --> 00:12:47,842
 likes costs twenty thousand dollars and
 loses twelve percent of its value each
 
-175
+174
 00:12:47,842 --> 00:12:52,558
 year. What is her balance after six years?
 How long until her money doubles? And
 
-176
+175
 00:12:52,558 --> 00:12:54,916
 after ten years, can she afford the car?
 
-177
+176
 00:12:56,033 --> 00:13:01,174
 First write both models. The account grows
 continuously. The car keeps eighty eight
 
-178
+177
 00:13:01,174 --> 00:13:03,094
 percent of its value each year.
 
-179
+178
 00:13:04,233 --> 00:13:09,391
 After six years, the exponent is zero
 point three. e to the zero point three is
 
-180
+179
 00:13:09,391 --> 00:13:14,484
 about one point three five, so the balance
 is about five thousand four hundred
 
-181
+180
 00:13:14,484 --> 00:13:15,006
 dollars.
 
-182
+181
 00:13:16,133 --> 00:13:21,651
 For doubling, set the balance to eight
 thousand and divide by four thousand. e to
 
-183
+182
 00:13:21,651 --> 00:13:24,240
 the zero point zero five t equals two.
 
-184
+183
 00:13:25,366 --> 00:13:27,350
 Take the natural log of both sides.
 
-185
+184
 00:13:28,500 --> 00:13:34,125
 l n two is about zero point six nine
 three. Divided by zero point zero five,
 
-186
+185
 00:13:34,125 --> 00:13:37,012
 that's about thirteen point nine years.
 
-187
+186
 00:13:38,133 --> 00:13:43,401
 For part c, after ten years the account
 holds four thousand times e to the zero
 
-188
+187
 00:13:43,401 --> 00:13:47,669
 point five, about six thousand five
 hundred ninety five dollars.
 
-189
+188
 00:13:48,800 --> 00:13:53,803
 The car is worth twenty thousand times
 zero point eight eight to the tenth, about
 
-190
+189
 00:13:53,803 --> 00:13:56,458
 five thousand five hundred seventy
 dollars.
 
-191
+190
 00:13:57,600 --> 00:14:01,717
 Her balance is larger than the car's
 value, so yes, she can afford it.
 
-192
+191
 00:14:02,866 --> 00:14:07,530
 After six years Maya has about five
 thousand four hundred dollars. Her money
 
-193
+192
 00:14:07,530 --> 00:14:12,316
 doubles in about thirteen point nine
 years. And after ten years she can afford
 
-194
+193
 00:14:12,316 --> 00:14:15,261
 the car, with about a thousand dollars to
 spare.
 
-195
+194
 00:14:16,400 --> 00:14:21,578
 Watch out. Growth has a factor above one,
 and decay has a factor below one. To solve
 
-196
+195
 00:14:21,578 --> 00:14:26,447
 for an exponent, take a logarithm. And
 notice that doubling time doesn't depend
 
-197
+196
 00:14:26,447 --> 00:14:28,112
 on how much you start with.
 
-198
+197
 00:14:29,233 --> 00:14:33,673
 Your turn. How long does money take to
 double at eight percent compounded
 
-199
+198
 00:14:33,673 --> 00:14:36,166
 continuously? Pause the video and try it.
 
-200
+199
 00:14:40,700 --> 00:14:45,969
 l n two divided by zero point zero eight
 is about eight point seven years.
 
-201
+200
 00:14:47,100 --> 00:14:52,793
 That completes this unit. Next up: Algebra
 II, Unit 9: Sequences and Series. If this
 
-202
+201
 00:14:52,793 --> 00:14:57,741
 helped, subscribe to School STEM,
 Explained, and turn on notifications so
 
-203
+202
 00:14:57,741 --> 00:14:58,961
 you don't miss it.
 
