@@ -16,1231 +16,1231 @@ two. That's six times two x plus one
 squared.
 
 5
-00:00:11,257 --> 00:00:15,075
+00:00:11,257 --> 00:00:15,267
 By the end of this video, you'll solve
 problems like this on your own.
 
 6
-00:00:16,200 --> 00:00:17,160
+00:00:16,400 --> 00:00:17,360
 Here's the plan.
 
 7
-00:00:17,610 --> 00:00:22,102
+00:00:17,810 --> 00:00:22,454
 We'll cover The Chain Rule, Implicit
 Differentiation, Derivatives of Inverse
 
 8
-00:00:22,102 --> 00:00:23,285
+00:00:22,454 --> 00:00:23,677
 Functions, and more.
 
 9
-00:00:23,735 --> 00:00:28,774
+00:00:24,127 --> 00:00:29,166
 Every topic gets a step-by-step worked
 example, and we finish with a real-world
 
 10
-00:00:28,774 --> 00:00:30,369
+00:00:29,166 --> 00:00:30,761
 problem: a damped spring.
 
 11
-00:00:30,819 --> 00:00:31,907
+00:00:31,211 --> 00:00:32,321
 Let's get started.
 
 12
-00:00:33,433 --> 00:00:38,136
+00:00:33,866 --> 00:00:38,569
 In this lesson, we'll learn the chain
 rule, for differentiating functions inside
 
 13
-00:00:38,136 --> 00:00:38,724
+00:00:38,569 --> 00:00:39,157
 functions.
 
 14
-00:00:39,866 --> 00:00:45,642
+00:00:40,299 --> 00:00:46,075
 A composite function has an outside and an
 inside. In sine of x squared, sine is
 
 15
-00:00:45,642 --> 00:00:47,952
+00:00:46,075 --> 00:00:48,385
 outside and x squared is inside.
 
 16
-00:00:48,402 --> 00:00:50,151
+00:00:48,835 --> 00:00:50,584
 Rates multiply through the chain.
 
 17
-00:00:51,300 --> 00:00:57,468
+00:00:51,733 --> 00:00:57,901
 The chain rule: the derivative of f of g
 of x is f prime of g of x, times g prime
 
 18
-00:00:57,468 --> 00:00:57,849
+00:00:57,901 --> 00:00:58,282
 of x.
 
 19
-00:00:58,299 --> 00:01:03,441
+00:00:58,732 --> 00:01:03,874
 Differentiate the outside, keep the
 inside, then multiply by the derivative of
 
 20
-00:01:03,441 --> 00:01:04,166
+00:01:03,874 --> 00:01:04,599
 the inside.
 
 21
-00:01:05,300 --> 00:01:08,265
+00:01:05,733 --> 00:01:08,698
 Differentiate three x squared plus one, to
 the fifth.
 
 22
-00:01:08,715 --> 00:01:14,474
+00:01:09,148 --> 00:01:14,907
 Five times three x squared plus one to the
 fourth, times six x: thirty x times three
 
 23
-00:01:14,474 --> 00:01:16,736
+00:01:14,907 --> 00:01:17,169
 x squared plus one to the fourth.
 
 24
-00:01:17,866 --> 00:01:22,688
+00:01:18,299 --> 00:01:23,121
 The derivative of sine of x squared is
 cosine of x squared times two x.
 
 25
-00:01:23,138 --> 00:01:29,030
+00:01:23,571 --> 00:01:29,463
 The derivative of e to the three x is
 three e to the three x. The derivative of
 
 26
-00:01:29,030 --> 00:01:33,356
+00:01:29,463 --> 00:01:33,789
 ln of x squared plus one is two x over x
 squared plus one.
 
 27
-00:01:34,500 --> 00:01:37,828
+00:01:34,933 --> 00:01:38,261
 For several layers, multiply a derivative
 for each layer.
 
 28
-00:01:38,278 --> 00:01:44,419
+00:01:38,711 --> 00:01:44,852
 The derivative of sine cubed of four x is
 three sine squared of four x, times cosine
 
 29
-00:01:44,419 --> 00:01:45,808
+00:01:44,852 --> 00:01:46,241
 four x, times four.
 
 30
-00:01:46,933 --> 00:01:50,581
+00:01:47,366 --> 00:01:51,014
 Your turn. Differentiate the square root
 of one plus x squared.
 
 31
-00:01:51,031 --> 00:01:52,482
+00:01:51,464 --> 00:01:52,915
 Pause the video and try it.
 
 32
-00:01:52,932 --> 00:01:58,713
+00:01:53,365 --> 00:01:59,146
 One half times one plus x squared to the
 negative one half, times two x: x over the
 
 33
-00:01:58,713 --> 00:02:01,081
+00:01:59,146 --> 00:02:01,514
 square root of one plus x squared.
 
 34
-00:02:02,200 --> 00:02:06,989
+00:02:02,633 --> 00:02:07,422
 Let's practise the chain rule on four
 functions, ending with a chain inside a
 
 35
-00:02:06,989 --> 00:02:07,363
+00:02:07,422 --> 00:02:07,796
 chain.
 
 36
-00:02:08,800 --> 00:02:14,739
+00:02:09,233 --> 00:02:15,172
 Differentiate three x squared plus one to
 the fifth, sine of x cubed, l n of cosine
 
 37
-00:02:14,739 --> 00:02:16,885
+00:02:15,172 --> 00:02:17,318
 x, and e to the sine of two x.
 
 38
-00:02:18,033 --> 00:02:23,184
+00:02:18,466 --> 00:02:23,617
 The chain rule: differentiate the outside,
 keeping the inside unchanged, then
 
 39
-00:02:23,184 --> 00:02:25,927
+00:02:23,617 --> 00:02:26,360
 multiply by the derivative of the inside.
 
 40
-00:02:27,067 --> 00:02:32,496
+00:02:27,500 --> 00:02:32,929
 For part a, the outside is a fifth power
 and the inside is three x squared plus
 
 41
-00:02:32,496 --> 00:02:38,269
+00:02:32,929 --> 00:02:38,702
 one. Five times the inside to the fourth,
 times six x. That's thirty x times three x
 
 42
-00:02:38,269 --> 00:02:40,400
+00:02:38,702 --> 00:02:40,833
 squared plus one to the fourth.
 
 43
-00:02:41,533 --> 00:02:47,241
+00:02:41,966 --> 00:02:47,674
 For part b, the outside is sine and the
 inside is x cubed. Cosine of x cubed,
 
 44
-00:02:47,241 --> 00:02:48,872
+00:02:47,674 --> 00:02:49,305
 times three x squared.
 
 45
-00:02:50,000 --> 00:02:55,404
+00:02:50,433 --> 00:02:55,837
 For part c, the outside is l n, whose
 derivative is one over the inside.
 
 46
-00:02:55,404 --> 00:03:00,432
+00:02:55,837 --> 00:03:00,865
 Multiply by negative sine x. That
 simplifies to negative tangent x.
 
 47
-00:03:01,567 --> 00:03:07,501
+00:03:02,000 --> 00:03:07,934
 For part d, the outside is e to the u. Its
 derivative is itself, times the derivative
 
 48
-00:03:07,501 --> 00:03:08,479
+00:03:07,934 --> 00:03:08,912
 of sine two x.
 
 49
-00:03:09,600 --> 00:03:15,807
+00:03:10,033 --> 00:03:16,240
 Sine two x needs the chain rule again:
 cosine two x, times two. So the answer is
 
 50
-00:03:15,807 --> 00:03:19,221
+00:03:16,240 --> 00:03:19,654
 two cosine two x, times e to the sine two
 x.
 
 51
-00:03:20,367 --> 00:03:26,201
+00:03:20,800 --> 00:03:26,634
 The derivatives are thirty x times three x
 squared plus one to the fourth; three x
 
 52
-00:03:26,201 --> 00:03:32,107
+00:03:26,634 --> 00:03:32,540
 squared cosine x cubed; negative tangent
 x; and two cosine two x, e to the sine two
 
 53
-00:03:32,107 --> 00:03:32,249
+00:03:32,540 --> 00:03:32,682
 x.
 
 54
-00:03:33,367 --> 00:03:38,194
+00:03:33,800 --> 00:03:38,627
 Watch out. Leave the inside alone while
 you differentiate the outside. Never
 
 55
-00:03:38,194 --> 00:03:43,339
+00:03:38,627 --> 00:03:43,772
 forget to multiply by the derivative of
 the inside. And with several layers, peel
 
 56
-00:03:43,339 --> 00:03:44,545
+00:03:43,772 --> 00:03:44,978
 them one at a time.
 
 57
-00:03:45,667 --> 00:03:50,317
+00:03:46,100 --> 00:03:50,750
 Your turn. Differentiate two x plus one,
 cubed. Pause the video and try it.
 
 58
-00:03:54,867 --> 00:04:00,284
+00:03:55,300 --> 00:04:00,717
 Three times two x plus one squared, times
 two. That's six times two x plus one
 
 59
-00:04:00,284 --> 00:04:00,840
+00:04:00,717 --> 00:04:01,273
 squared.
 
 60
-00:04:01,966 --> 00:04:06,761
+00:04:02,400 --> 00:04:07,195
 In this lesson, we'll find slopes on
 curves where y isn't written as a function
 
 61
-00:04:06,761 --> 00:04:07,065
+00:04:07,195 --> 00:04:07,499
 of x.
 
 62
-00:04:08,199 --> 00:04:13,042
+00:04:08,633 --> 00:04:13,476
 Some curves, like a circle, can't be
 written as a single y equals f of x.
 
 63
-00:04:13,492 --> 00:04:15,220
+00:04:13,926 --> 00:04:15,889
 But they still have tangent lines.
 
 64
-00:04:16,366 --> 00:04:21,209
+00:04:17,033 --> 00:04:21,876
 Differentiate both sides with respect to
 x, treating y as a function of x.
 
 65
-00:04:21,659 --> 00:04:27,866
+00:04:22,326 --> 00:04:28,533
 Whenever you differentiate a y term,
 multiply by d y d x, by the chain rule.
 
 66
-00:04:27,866 --> 00:04:29,744
+00:04:28,533 --> 00:04:30,411
 Then solve for d y d x.
 
 67
-00:04:30,866 --> 00:04:37,331
+00:04:31,533 --> 00:04:37,999
 For x squared plus y squared equals twenty
 five: two x plus two y d y d x equals
 
 68
-00:04:37,331 --> 00:04:37,735
+00:04:37,999 --> 00:04:38,403
 zero.
 
 69
-00:04:38,185 --> 00:04:44,294
+00:04:38,853 --> 00:04:44,962
 So d y d x equals negative x over y. At
 three, four, the slope is negative three
 
 70
-00:04:44,294 --> 00:04:44,905
+00:04:44,962 --> 00:04:45,573
 fourths.
 
 71
-00:04:46,033 --> 00:04:52,443
+00:04:46,700 --> 00:04:53,110
 For x cubed plus y cubed equals six x y:
 three x squared plus three y squared y
 
 72
-00:04:52,443 --> 00:04:55,526
+00:04:53,110 --> 00:04:56,193
 prime equals six y plus six x y prime.
 
 73
-00:04:55,976 --> 00:05:02,252
+00:04:56,643 --> 00:05:02,920
 Collect y prime terms: y prime equals two
 y minus x squared, over y squared minus
 
 74
-00:05:02,252 --> 00:05:02,717
+00:05:02,920 --> 00:05:03,385
 two x.
 
 75
-00:05:03,866 --> 00:05:06,554
+00:05:04,533 --> 00:05:07,435
 Find the tangent line to that curve at
 three, three.
 
 76
-00:05:07,004 --> 00:05:12,896
+00:05:07,885 --> 00:05:13,777
 y prime equals six minus nine, over nine
 minus six, which is negative one. So y
 
 77
-00:05:12,896 --> 00:05:16,775
+00:05:13,777 --> 00:05:17,655
 minus three equals negative one times x
 minus three.
 
 78
-00:05:17,899 --> 00:05:21,526
+00:05:18,800 --> 00:05:22,427
 Your turn. Find d y d x for x y equals
 eight.
 
 79
-00:05:21,976 --> 00:05:23,427
+00:05:22,877 --> 00:05:24,413
 Pause the video and try it.
 
 80
-00:05:23,877 --> 00:05:29,445
+00:05:24,863 --> 00:05:30,431
 y plus x y prime equals zero, so y prime
 equals negative y over x.
 
 81
-00:05:30,566 --> 00:05:35,116
+00:05:31,566 --> 00:05:36,116
 Here's a worked example of implicit
 differentiation on two curves that aren't
 
 82
-00:05:35,116 --> 00:05:35,707
+00:05:36,116 --> 00:05:36,707
 functions.
 
 83
-00:05:37,133 --> 00:05:42,669
+00:05:38,133 --> 00:05:43,669
 Find the tangent line to the circle x
 squared plus y squared equals twenty five
 
 84
-00:05:42,669 --> 00:05:48,556
+00:05:43,669 --> 00:05:49,556
 at the point three, four. Then find d y d
 x for x cubed plus y cubed equals six x y,
 
 85
-00:05:48,556 --> 00:05:50,658
+00:05:49,556 --> 00:05:51,658
 and its value at three, three.
 
 86
-00:05:51,799 --> 00:05:58,082
+00:05:52,799 --> 00:05:59,082
 Differentiate both sides with respect to
 x. Since y depends on x, the derivative of
 
 87
-00:05:58,082 --> 00:06:02,018
+00:05:59,082 --> 00:06:03,018
 y squared is two y times d y d x, by the
 chain rule.
 
 88
-00:06:03,166 --> 00:06:08,788
+00:06:04,166 --> 00:06:09,788
 Solve: d y d x is negative x over y. At
 three, four, that's negative three
 
 89
-00:06:08,788 --> 00:06:09,395
+00:06:09,788 --> 00:06:10,395
 fourths.
 
 90
-00:06:10,533 --> 00:06:15,792
+00:06:11,533 --> 00:06:16,792
 The tangent line is y minus four equals
 negative three fourths times x minus
 
 91
-00:06:15,792 --> 00:06:16,207
+00:06:16,792 --> 00:06:17,207
 three.
 
 92
-00:06:17,333 --> 00:06:23,668
+00:06:18,333 --> 00:06:24,668
 For part b, differentiate both sides. The
 right side, six x y, needs the product
 
 93
-00:06:23,668 --> 00:06:26,677
+00:06:24,668 --> 00:06:27,677
 rule: six y, plus six x times d y d x.
 
 94
-00:06:27,799 --> 00:06:32,941
+00:06:28,799 --> 00:06:33,941
 Move every d y d x term to the left and
 everything else to the right, then factor.
 
 95
-00:06:34,066 --> 00:06:39,725
+00:06:35,066 --> 00:06:40,725
 Divide, and cancel a three: two y minus x
 squared, over y squared minus two x. At
 
 96
-00:06:39,725 --> 00:06:43,986
+00:06:40,725 --> 00:06:44,986
 three, three, that's negative three over
 three: negative one.
 
 97
-00:06:45,133 --> 00:06:49,715
+00:06:46,133 --> 00:06:50,715
 The tangent to the circle has slope
 negative three fourths. For the second
 
 98
-00:06:49,715 --> 00:06:52,749
+00:06:50,715 --> 00:06:53,749
 curve, the slope at three, three is
 negative one.
 
 99
-00:06:53,866 --> 00:07:00,189
+00:06:54,866 --> 00:07:01,189
 Watch out. Every time you differentiate a
 y term, attach d y d x. A product like x y
 
 100
-00:07:00,189 --> 00:07:05,834
+00:07:01,189 --> 00:07:06,834
 needs the product rule. Then collect the d
 y d x terms, factor, and divide.
 
 101
-00:07:06,966 --> 00:07:12,619
+00:07:07,966 --> 00:07:13,619
 Your turn. Find d y d x for x y equals
 six. Pause the video and try it.
 
 102
-00:07:17,166 --> 00:07:24,957
+00:07:18,166 --> 00:07:25,957
 The product rule gives y plus x times d y
 d x equals zero. So d y d x is negative y
 
 103
-00:07:24,957 --> 00:07:25,614
+00:07:25,957 --> 00:07:26,614
 over x.
 
 104
-00:07:26,733 --> 00:07:31,515
+00:07:27,733 --> 00:07:32,515
 In this lesson, we'll find the derivative
 of an inverse function, even without its
 
 105
-00:07:31,515 --> 00:07:31,981
+00:07:32,515 --> 00:07:32,981
 formula.
 
 106
-00:07:33,100 --> 00:07:38,840
+00:07:34,100 --> 00:07:39,840
 The graph of an inverse is a reflection
 across y equals x. Reflection swaps rise
 
 107
-00:07:38,840 --> 00:07:39,414
+00:07:39,840 --> 00:07:40,414
 and run.
 
 108
-00:07:39,864 --> 00:07:42,446
+00:07:40,864 --> 00:07:43,446
 So slopes at matching points are
 reciprocals.
 
 109
-00:07:43,566 --> 00:07:49,838
+00:07:44,566 --> 00:07:50,838
 If g is the inverse of f, then g prime of
 x equals one over f prime of g of x.
 
 110
-00:07:50,288 --> 00:07:54,235
+00:07:51,288 --> 00:07:55,235
 Find the matching input, then take the
 reciprocal of f's slope there.
 
 111
-00:07:55,366 --> 00:08:01,126
+00:07:56,366 --> 00:08:02,126
 Let f of x equal x cubed plus x, and g its
 inverse. Find g prime of two.
 
 112
-00:08:01,576 --> 00:08:07,540
+00:08:02,576 --> 00:08:08,540
 f of one equals two, so g of two is one. f
 prime of one is three plus one, which is
 
 113
-00:08:07,540 --> 00:08:10,558
+00:08:08,540 --> 00:08:11,558
 four. So g prime of two equals one fourth.
 
 114
-00:08:11,700 --> 00:08:18,045
+00:08:12,700 --> 00:08:19,045
 This explains the derivative of ln x.
 Since ln is the inverse of e to the x, its
 
 115
-00:08:18,045 --> 00:08:20,980
+00:08:19,045 --> 00:08:21,980
 derivative is one over e to the ln x.
 
 116
-00:08:21,430 --> 00:08:22,539
+00:08:22,430 --> 00:08:23,539
 That's one over x.
 
 117
-00:08:23,666 --> 00:08:28,338
+00:08:24,666 --> 00:08:29,338
 For other bases: the derivative of a to
 the x is a to the x times ln a.
 
 118
-00:08:28,788 --> 00:08:32,906
+00:08:29,788 --> 00:08:33,906
 And the derivative of log base a of x is
 one over x ln a.
 
 119
-00:08:34,033 --> 00:08:39,678
+00:08:35,033 --> 00:08:40,678
 Your turn. If f of two is five and f prime
 of two is three, find the derivative of f
 
 120
-00:08:39,678 --> 00:08:40,753
+00:08:40,678 --> 00:08:41,753
 inverse at five.
 
 121
-00:08:41,203 --> 00:08:42,654
+00:08:42,203 --> 00:08:43,654
 Pause the video and try it.
 
 122
-00:08:43,104 --> 00:08:45,664
+00:08:44,104 --> 00:08:46,664
 One over f prime of two, which is one
 third.
 
 123
-00:08:46,800 --> 00:08:51,709
+00:08:47,800 --> 00:08:52,709
 Let's find the derivative of an inverse
 function without ever finding the inverse
 
 124
-00:08:51,709 --> 00:08:52,133
+00:08:52,709 --> 00:08:53,133
 itself.
 
 125
-00:08:53,567 --> 00:08:59,891
+00:08:54,567 --> 00:09:00,891
 For f of x equals x cubed plus x plus one,
 find the derivative of f inverse at three.
 
 126
-00:08:59,891 --> 00:09:05,620
+00:09:00,891 --> 00:09:06,620
 For g of x equals e to the x plus x, find
 the derivative of g inverse at one.
 
 127
-00:09:06,767 --> 00:09:12,295
+00:09:07,767 --> 00:09:13,295
 The slope of the inverse at b is one over
 the slope of f at a, where f of a equals
 
 128
-00:09:12,295 --> 00:09:15,599
+00:09:13,295 --> 00:09:16,599
 b. The slopes are reciprocals at matching
 points.
 
 129
-00:09:16,733 --> 00:09:22,444
+00:09:17,733 --> 00:09:23,444
 First find the x where f equals three. Try
 one: one plus one plus one is three. So a
 
 130
-00:09:22,444 --> 00:09:22,920
+00:09:23,444 --> 00:09:23,920
 is one.
 
 131
-00:09:24,067 --> 00:09:28,312
+00:09:25,067 --> 00:09:29,312
 The derivative of f is three x squared
 plus one. At one, that's four.
 
 132
-00:09:29,433 --> 00:09:32,697
+00:09:30,433 --> 00:09:33,697
 So the derivative of f inverse at three is
 one fourth.
 
 133
-00:09:33,833 --> 00:09:39,273
+00:09:34,833 --> 00:09:40,273
 For g, find where g equals one. At zero, e
 to the zero plus zero is one.
 
 134
-00:09:40,400 --> 00:09:45,409
+00:09:41,400 --> 00:09:46,409
 The derivative of g is e to the x plus
 one, which is two at zero. So the
 
 135
-00:09:45,409 --> 00:09:48,400
+00:09:46,409 --> 00:09:49,400
 derivative of g inverse at one is one
 half.
 
 136
-00:09:49,533 --> 00:09:54,333
+00:09:50,533 --> 00:09:55,333
 The derivative of f inverse at three is
 one fourth, and the derivative of g
 
 137
-00:09:54,333 --> 00:09:56,061
+00:09:55,333 --> 00:09:57,061
 inverse at one is one half.
 
 138
-00:09:57,200 --> 00:10:03,094
+00:09:58,200 --> 00:10:04,094
 Watch out. Step one is always to solve f
 of a equals b. Evaluate f prime at a, not
 
 139
-00:10:03,094 --> 00:10:06,544
+00:10:04,094 --> 00:10:07,544
 at b. And the inverse's slope is the
 reciprocal.
 
 140
-00:10:07,667 --> 00:10:13,472
+00:10:08,667 --> 00:10:14,472
 Your turn. For f of x equals two x plus
 five, find the derivative of f inverse at
 
 141
-00:10:13,472 --> 00:10:15,837
+00:10:14,472 --> 00:10:16,837
 nine. Pause the video and try it.
 
 142
-00:10:20,367 --> 00:10:24,742
+00:10:21,367 --> 00:10:25,742
 The slope of f is two everywhere, so the
 slope of its inverse is one half
 
 143
-00:10:24,742 --> 00:10:25,401
+00:10:25,742 --> 00:10:26,401
 everywhere.
 
 144
-00:10:26,533 --> 00:10:31,032
+00:10:27,533 --> 00:10:32,032
 In this lesson, we'll find the derivatives
 of arcsine, arctangent and their
 
 145
-00:10:31,032 --> 00:10:31,632
+00:10:32,032 --> 00:10:32,632
 relatives.
 
 146
-00:10:32,766 --> 00:10:39,631
+00:10:33,766 --> 00:10:40,631
 Let y equal arcsine x, so sine y equals x.
 Differentiate: cosine y times y prime
 
 147
-00:10:39,631 --> 00:10:40,574
+00:10:40,631 --> 00:10:41,574
 equals one.
 
 148
-00:10:41,024 --> 00:10:47,051
+00:10:42,024 --> 00:10:48,051
 Cosine y is the square root of one minus x
 squared, so the derivative of arcsine x is
 
 149
-00:10:47,051 --> 00:10:50,454
+00:10:48,051 --> 00:10:51,454
 one over the square root of one minus x
 squared.
 
 150
-00:10:51,600 --> 00:10:55,632
+00:10:52,600 --> 00:10:56,632
 The derivative of arctangent x is one over
 one plus x squared.
 
 151
-00:10:56,082 --> 00:11:01,829
+00:10:57,082 --> 00:11:02,829
 From tangent y equals x: secant squared y
 times y prime equals one, and secant
 
 152
-00:11:01,829 --> 00:11:04,039
+00:11:02,829 --> 00:11:05,039
 squared is one plus x squared.
 
 153
-00:11:05,166 --> 00:11:10,544
+00:11:06,166 --> 00:11:11,544
 The derivative of arccosine x is negative
 one over the square root of one minus x
 
 154
-00:11:10,544 --> 00:11:11,076
+00:11:11,544 --> 00:11:12,076
 squared.
 
 155
-00:11:11,526 --> 00:11:16,532
+00:11:12,526 --> 00:11:17,532
 And arcsecant has derivative one over
 absolute x times the square root of x
 
 156
-00:11:16,532 --> 00:11:17,734
+00:11:17,532 --> 00:11:18,734
 squared minus one.
 
 157
-00:11:18,866 --> 00:11:23,653
+00:11:19,866 --> 00:11:24,653
 Combine with the chain rule. The
 derivative of arctangent of three x is
 
 158
-00:11:23,653 --> 00:11:26,013
+00:11:24,653 --> 00:11:27,013
 three over one plus nine x squared.
 
 159
-00:11:26,463 --> 00:11:31,738
+00:11:27,463 --> 00:11:32,738
 The derivative of arcsine of x squared is
 two x over the square root of one minus x
 
 160
-00:11:31,738 --> 00:11:32,628
+00:11:32,738 --> 00:11:33,628
 to the fourth.
 
 161
-00:11:33,766 --> 00:11:39,177
+00:11:34,766 --> 00:11:40,177
 A camera tracks a rocket. The angle is
 theta equals arctangent of h over five
 
 162
-00:11:39,177 --> 00:11:39,740
+00:11:40,177 --> 00:11:40,740
 hundred.
 
 163
-00:11:40,190 --> 00:11:45,754
+00:11:41,190 --> 00:11:46,754
 Its rate of change is one over five
 hundred, times one over one plus h over
 
 164
-00:11:45,754 --> 00:11:48,424
+00:11:46,754 --> 00:11:49,424
 five hundred squared, times d h d t.
 
 165
-00:11:49,566 --> 00:11:52,468
+00:11:50,566 --> 00:11:53,468
 Your turn. Differentiate arcsine of x over
 two.
 
 166
-00:11:52,918 --> 00:11:54,368
+00:11:53,918 --> 00:11:55,368
 Pause the video and try it.
 
 167
-00:11:54,818 --> 00:12:00,213
+00:11:55,818 --> 00:12:01,213
 One half times one over the square root of
 one minus x squared over four, which is
 
 168
-00:12:00,213 --> 00:12:03,437
+00:12:01,213 --> 00:12:04,437
 one over the square root of four minus x
 squared.
 
 169
-00:12:04,566 --> 00:12:09,423
+00:12:05,566 --> 00:12:10,423
 Here's a worked example of inverse trig
 derivatives combined with the chain and
 
 170
-00:12:09,423 --> 00:12:10,283
+00:12:10,423 --> 00:12:11,283
 product rules.
 
 171
-00:12:11,733 --> 00:12:17,200
+00:12:12,733 --> 00:12:18,200
 Differentiate arc sine of three x, arc
 tangent of x squared, and x times arc
 
 172
-00:12:17,200 --> 00:12:17,919
+00:12:18,200 --> 00:12:18,919
 tangent x.
 
 173
-00:12:19,066 --> 00:12:24,702
+00:12:20,066 --> 00:12:25,702
 Two formulas to know. The derivative of
 arc sine u is one over root one minus u
 
 174
-00:12:24,702 --> 00:12:29,839
+00:12:25,702 --> 00:12:30,839
 squared. The derivative of arc tangent u
 is one over one plus u squared.
 
 175
-00:12:30,966 --> 00:12:36,412
+00:12:31,966 --> 00:12:37,412
 For part a, u is three x. Apply the
 formula and multiply by three. Remember
 
 176
-00:12:36,412 --> 00:12:38,881
+00:12:37,412 --> 00:12:39,881
 three x squared is nine x squared.
 
 177
-00:12:39,999 --> 00:12:45,546
+00:12:40,999 --> 00:12:46,546
 For part b, u is x squared. The formula
 gives one over one plus x to the fourth,
 
 178
-00:12:45,546 --> 00:12:46,378
+00:12:46,546 --> 00:12:47,378
 times two x.
 
 179
-00:12:47,499 --> 00:12:50,209
+00:12:48,499 --> 00:12:51,209
 Part c is a product, so use the product
 rule.
 
 180
-00:12:51,333 --> 00:12:54,831
+00:12:52,333 --> 00:12:55,831
 That's arc tangent x, plus x over one plus
 x squared.
 
 181
-00:12:55,966 --> 00:12:59,785
+00:12:56,966 --> 00:13:00,785
 At x equals one, the value is pi over four
 plus one half.
 
 182
-00:13:00,933 --> 00:13:06,552
+00:13:01,933 --> 00:13:07,552
 The derivatives are three over root one
 minus nine x squared; two x over one plus
 
 183
-00:13:06,552 --> 00:13:11,130
+00:13:07,552 --> 00:13:12,130
 x to the fourth; and arc tangent x plus x
 over one plus x squared.
 
 184
-00:13:12,266 --> 00:13:17,560
+00:13:13,266 --> 00:13:18,560
 Watch out. Square the whole inside: three
 x squared is nine x squared. The arc sine
 
 185
-00:13:17,560 --> 00:13:22,472
+00:13:18,560 --> 00:13:23,472
 formula has a square root, and the arc
 tangent formula doesn't. And you still
 
 186
-00:13:22,472 --> 00:13:25,087
+00:13:23,472 --> 00:13:26,087
 multiply by the derivative of the inside.
 
 187
-00:13:26,233 --> 00:13:32,289
+00:13:27,233 --> 00:13:33,289
 Your turn. Find the slope of y equals arc
 sine x at x equals zero. Pause the video
 
 188
-00:13:32,289 --> 00:13:33,102
+00:13:33,289 --> 00:13:34,102
 and try it.
 
 189
-00:13:37,633 --> 00:13:39,979
+00:13:38,633 --> 00:13:40,979
 One over root one minus zero is one.
 
 190
-00:13:41,100 --> 00:13:44,108
+00:13:42,100 --> 00:13:45,108
 In this lesson, we'll take derivatives of
 derivatives.
 
 191
-00:13:45,500 --> 00:13:49,191
+00:13:46,500 --> 00:13:50,191
 The second derivative is the derivative of
 the first derivative.
 
 192
-00:13:49,641 --> 00:13:55,371
+00:13:50,641 --> 00:13:56,371
 For f of x equals x to the fourth, f prime
 is four x cubed, and f double prime is
 
 193
-00:13:55,371 --> 00:13:56,574
+00:13:56,371 --> 00:13:57,574
 twelve x squared.
 
 194
-00:13:57,700 --> 00:14:03,230
+00:13:58,700 --> 00:14:04,230
 We write f double prime, or d squared y
 over d x squared. Then come the third and
 
 195
-00:14:03,230 --> 00:14:04,527
+00:14:04,230 --> 00:14:05,527
 higher derivatives.
 
 196
-00:14:04,977 --> 00:14:09,772
+00:14:05,977 --> 00:14:10,772
 The fourth derivative of x to the fourth
 is twenty four, and every one after that
 
 197
-00:14:09,772 --> 00:14:10,246
+00:14:10,772 --> 00:14:11,246
 is zero.
 
 198
-00:14:11,367 --> 00:14:16,679
+00:14:12,367 --> 00:14:17,679
 If s is position, the first derivative is
 velocity, and the second is acceleration.
 
 199
-00:14:17,129 --> 00:14:23,328
+00:14:18,129 --> 00:14:24,328
 For s equals t cubed minus six t squared,
 v equals three t squared minus twelve t,
 
 200
-00:14:23,328 --> 00:14:25,747
+00:14:24,328 --> 00:14:26,747
 and a equals six t minus twelve.
 
 201
-00:14:26,867 --> 00:14:32,441
+00:14:27,867 --> 00:14:33,441
 Some functions repeat. The derivatives of
 sine x cycle: cosine, negative sine,
 
 202
-00:14:32,441 --> 00:14:34,013
+00:14:33,441 --> 00:14:35,013
 negative cosine, sine.
 
 203
-00:14:34,463 --> 00:14:39,960
+00:14:35,463 --> 00:14:40,960
 So the forty second derivative of sine x
 is the same as the second: negative sine
 
 204
-00:14:39,960 --> 00:14:40,095
+00:14:40,960 --> 00:14:41,095
 x.
 
 205
-00:14:41,233 --> 00:14:46,545
+00:14:42,233 --> 00:14:47,545
 For x squared plus y squared equals one, y
 prime is negative x over y.
 
 206
-00:14:46,995 --> 00:14:52,470
+00:14:47,995 --> 00:14:53,470
 Differentiate again with the quotient rule
 and substitute: y double prime equals
 
 207
-00:14:52,470 --> 00:14:54,249
+00:14:53,470 --> 00:14:55,249
 negative one over y cubed.
 
 208
-00:14:55,367 --> 00:14:58,759
+00:14:56,367 --> 00:14:59,759
 Your turn. Find the second derivative of e
 to the two x.
 
 209
-00:14:59,209 --> 00:15:00,659
+00:15:00,209 --> 00:15:01,659
 Pause the video and try it.
 
 210
-00:15:01,109 --> 00:15:02,347
+00:15:02,109 --> 00:15:03,347
 Four e to the two x.
 
 211
-00:15:03,466 --> 00:15:05,514
+00:15:04,466 --> 00:15:06,514
 Let's take derivatives of derivatives.
 
 212
-00:15:08,566 --> 00:15:14,607
+00:15:09,566 --> 00:15:15,607
 Find the first four derivatives of f of x
 equals x to the fourth minus two x cubed
 
 213
-00:15:14,607 --> 00:15:19,985
+00:15:15,607 --> 00:15:20,985
 plus five x. Then find the second
 derivative of sine two x, and of x e to
 
 214
-00:15:19,985 --> 00:15:20,427
+00:15:20,985 --> 00:15:21,427
 the x.
 
 215
-00:15:21,566 --> 00:15:27,544
+00:15:22,566 --> 00:15:28,544
 Differentiate once: four x cubed minus six
 x squared plus five. Differentiate again:
 
 216
-00:15:27,544 --> 00:15:29,822
+00:15:28,544 --> 00:15:30,822
 twelve x squared minus twelve x.
 
 217
-00:15:30,966 --> 00:15:35,626
+00:15:31,966 --> 00:15:36,626
 The third derivative is twenty four x
 minus twelve, and the fourth is the
 
 218
-00:15:35,626 --> 00:15:39,329
+00:15:36,626 --> 00:15:40,329
 constant twenty four. Every derivative
 after that is zero.
 
 219
-00:15:40,466 --> 00:15:44,370
+00:15:41,466 --> 00:15:45,370
 For sine two x, the first derivative is
 two cosine two x.
 
 220
-00:15:45,499 --> 00:15:50,969
+00:15:46,499 --> 00:15:51,969
 Differentiate again: two times negative
 sine two x, times two. That's negative
 
 221
-00:15:50,969 --> 00:15:52,091
+00:15:51,969 --> 00:15:53,091
 four sine two x.
 
 222
-00:15:53,233 --> 00:15:59,265
+00:15:54,233 --> 00:16:00,265
 For x e to the x, the product rule gives e
 to the x plus x e to the x, or x plus one
 
 223
-00:15:59,265 --> 00:16:00,486
+00:16:00,265 --> 00:16:01,486
 times e to the x.
 
 224
-00:16:01,633 --> 00:16:07,545
+00:16:02,633 --> 00:16:08,545
 Use the product rule again: e to the x,
 plus x plus one times e to the x. That's x
 
 225
-00:16:07,545 --> 00:16:09,419
+00:16:08,545 --> 00:16:10,419
 plus two times e to the x.
 
 226
-00:16:10,566 --> 00:16:16,354
+00:16:11,566 --> 00:16:17,354
 The fourth derivative of the polynomial is
 twenty four. The second derivative of sine
 
 227
-00:16:16,354 --> 00:16:21,869
+00:16:17,354 --> 00:16:22,869
 two x is negative four sine two x. And the
 second derivative of x e to the x is x
 
 228
-00:16:21,869 --> 00:16:23,707
+00:16:22,869 --> 00:16:24,707
 plus two, times e to the x.
 
 229
-00:16:24,833 --> 00:16:29,919
+00:16:25,833 --> 00:16:30,919
 Watch out. The second derivative is just
 the derivative of the first derivative.
 
 230
-00:16:29,919 --> 00:16:34,497
+00:16:30,919 --> 00:16:35,497
 For a polynomial of degree n, the
 derivative after the n-th is zero. And
 
 231
-00:16:34,497 --> 00:16:37,803
+00:16:35,497 --> 00:16:38,803
 simplify each derivative before taking the
 next one.
 
 232
-00:16:38,933 --> 00:16:43,818
+00:16:39,933 --> 00:16:44,818
 Your turn. Find the second derivative of l
 n x. Pause the video and try it.
 
 233
-00:16:48,366 --> 00:16:53,742
+00:16:49,366 --> 00:16:54,742
 The first derivative is one over x. The
 second is negative one over x squared.
 
 234
-00:16:54,866 --> 00:16:59,431
+00:16:55,866 --> 00:17:00,431
 Let's finish Unit Three with a mass on a
 spring whose bounces slowly die away.
 
 235
-00:16:59,866 --> 00:17:06,238
+00:17:00,866 --> 00:17:07,238
 A mass on a spring is x centimeters from
 rest after t seconds, where x of t equals
 
 236
-00:17:06,238 --> 00:17:11,479
+00:17:07,238 --> 00:17:12,479
 four e to the negative zero point five t,
 times cosine two t. Find the velocity.
 
 237
-00:17:11,479 --> 00:17:16,130
+00:17:12,479 --> 00:17:17,130
 Find the initial velocity. Find when the
 mass first stops. And find the
 
 238
-00:17:16,130 --> 00:17:18,423
+00:17:17,130 --> 00:17:19,423
 acceleration and its initial value.
 
 239
-00:17:19,566 --> 00:17:25,186
+00:17:20,566 --> 00:17:26,186
 It's a product, and each factor needs the
 chain rule. The derivative of four e to
 
 240
-00:17:25,186 --> 00:17:30,945
+00:17:26,186 --> 00:17:31,945
 the negative zero point five t is negative
 two e to the negative zero point five t.
 
 241
-00:17:30,945 --> 00:17:34,969
+00:17:31,945 --> 00:17:35,969
 The derivative of cosine two t is negative
 two sine two t.
 
 242
-00:17:36,099 --> 00:17:42,298
+00:17:37,099 --> 00:17:43,298
 Assemble: negative two e to the negative
 zero point five t cosine two t, minus
 
 243
-00:17:42,298 --> 00:17:46,510
+00:17:43,298 --> 00:17:47,510
 eight e to the negative zero point five t
 sine two t.
 
 244
-00:17:47,633 --> 00:17:51,750
+00:17:48,633 --> 00:17:52,750
 Factor out negative two e to the negative
 zero point five t.
 
 245
-00:17:52,899 --> 00:17:58,311
+00:17:53,899 --> 00:17:59,311
 At time zero, the velocity is negative two
 centimeters per second. The mass starts
 
 246
-00:17:58,311 --> 00:17:59,961
+00:17:59,311 --> 00:18:00,961
 moving back towards rest.
 
 247
-00:18:01,099 --> 00:18:06,401
+00:18:02,099 --> 00:18:07,401
 The mass stops when the velocity is zero.
 The exponential is never zero, so the
 
 248
-00:18:06,401 --> 00:18:11,233
+00:18:07,401 --> 00:18:12,233
 bracket must be. That gives tangent of two
 t equals negative one fourth.
 
 249
-00:18:12,366 --> 00:18:18,557
+00:18:13,366 --> 00:18:19,557
 The first positive solution for two t is
 pi minus zero point two four five, about
 
 250
-00:18:18,557 --> 00:18:22,990
+00:18:19,557 --> 00:18:23,990
 two point nine. So t is about one point
 four five seconds.
 
 251
-00:18:24,133 --> 00:18:29,056
+00:18:25,133 --> 00:18:30,056
 Differentiate the velocity with the
 product rule again and simplify. The
 
 252
-00:18:29,056 --> 00:18:34,594
+00:18:30,056 --> 00:18:35,594
 acceleration is e to the negative zero
 point five t, times eight sine two t minus
 
 253
-00:18:34,594 --> 00:18:39,927
+00:18:35,594 --> 00:18:40,927
 fifteen cosine two t. Initially that's
 negative fifteen centimeters per second
 
 254
-00:18:39,927 --> 00:18:40,474
+00:18:40,927 --> 00:18:41,474
 squared.
 
 255
-00:18:41,599 --> 00:18:46,399
+00:18:42,599 --> 00:18:47,399
 The initial velocity is negative two
 centimeters per second, the mass first
 
 256
-00:18:46,399 --> 00:18:51,391
+00:18:47,399 --> 00:18:52,391
 stops after about one point four five
 seconds, and the initial acceleration is
 
 257
-00:18:51,391 --> 00:18:54,463
+00:18:52,391 --> 00:18:55,463
 negative fifteen centimeters per second
 squared.
 
 258
-00:18:55,599 --> 00:19:00,857
+00:18:56,599 --> 00:19:01,857
 Watch out. For a product of two chain rule
 functions, find each derivative separately
 
 259
-00:19:00,857 --> 00:19:05,929
+00:19:01,857 --> 00:19:06,929
 first. Factor out the exponential, since
 it's never zero. And remember velocity is
 
 260
-00:19:05,929 --> 00:19:09,146
+00:19:06,929 --> 00:19:10,146
 the first derivative and acceleration is
 the second.
 
 261
-00:19:10,266 --> 00:19:15,720
+00:19:11,266 --> 00:19:16,720
 Your turn. Differentiate e to the negative
 t times sine t. Pause the video and try
 
 262
-00:19:15,720 --> 00:19:15,919
+00:19:16,720 --> 00:19:16,919
 it.
 
 263
-00:19:20,466 --> 00:19:27,385
+00:19:21,466 --> 00:19:28,385
 Negative e to the negative t sine t, plus
 e to the negative t cosine t. Factored: e
 
 264
-00:19:27,385 --> 00:19:31,303
+00:19:28,385 --> 00:19:32,303
 to the negative t, times cosine t minus
 sine t.
 
 265
-00:19:32,433 --> 00:19:36,793
+00:19:33,433 --> 00:19:37,793
 That completes this unit. Next up:
 Calculus, Unit 4: Applications of
 
 266
-00:19:36,793 --> 00:19:41,986
+00:19:37,793 --> 00:19:42,986
 Differentiation. If this helped, subscribe
 to School STEM, Explained, and turn on
 
 267
-00:19:41,986 --> 00:19:44,230
+00:19:42,986 --> 00:19:45,230
 notifications so you don't miss it.
 

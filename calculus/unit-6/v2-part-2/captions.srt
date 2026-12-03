@@ -12,968 +12,1004 @@ Let u be x and d v be sine x d x. You get
 negative x cosine x, plus sine x, plus C.
 
 4
-00:00:11,807 --> 00:00:15,626
+00:00:11,807 --> 00:00:15,818
 By the end of this video, you'll solve
 problems like this on your own.
 
 5
-00:00:16,767 --> 00:00:17,727
+00:00:16,967 --> 00:00:17,927
 Here's the plan.
 
 6
-00:00:18,177 --> 00:00:23,205
+00:00:18,377 --> 00:00:23,405
 We'll cover Integration by Substitution,
 Integration by Parts, Integration with
 
 7
-00:00:23,205 --> 00:00:25,878
+00:00:23,405 --> 00:00:26,078
 Partial Fractions, and Improper Integrals.
 
 8
-00:00:26,328 --> 00:00:31,446
+00:00:26,528 --> 00:00:31,646
 Every topic gets a step-by-step worked
 example, and we finish with a real-world
 
 9
-00:00:31,446 --> 00:00:33,325
+00:00:31,646 --> 00:00:33,525
 problem: filling a reservoir.
 
 10
-00:00:33,775 --> 00:00:34,863
+00:00:33,975 --> 00:00:35,085
 Let's get started.
 
 11
-00:00:36,400 --> 00:00:40,496
+00:00:36,633 --> 00:00:40,729
 In this lesson, we'll learn substitution,
 the reverse of the chain rule.
 
 12
-00:00:41,633 --> 00:00:47,885
+00:00:41,866 --> 00:00:48,118
 If an integrand looks like f of g of x
 times g prime of x, its antiderivative is
 
 13
-00:00:47,885 --> 00:00:48,823
+00:00:48,118 --> 00:00:49,056
 F of g of x.
 
 14
-00:00:49,273 --> 00:00:53,881
+00:00:49,506 --> 00:00:54,114
 We let u equal g of x, so d u equals g
 prime of x d x.
 
 15
-00:00:55,000 --> 00:00:59,993
+00:00:55,233 --> 00:01:00,226
 Choose u as the inside of a composite,
 especially one whose derivative also
 
 16
-00:00:59,993 --> 00:01:00,525
+00:01:00,226 --> 00:01:00,758
 appears.
 
 17
-00:01:00,975 --> 00:01:06,373
+00:01:01,208 --> 00:01:06,606
 In two x times x squared plus one to the
 fifth, let u equal x squared plus one.
 
 18
-00:01:07,500 --> 00:01:12,684
+00:01:07,733 --> 00:01:12,917
 Then d u equals two x d x, and the
 integral becomes u to the fifth d u.
 
 19
-00:01:13,134 --> 00:01:18,115
+00:01:13,367 --> 00:01:18,348
 That's u to the sixth over six, or x
 squared plus one to the sixth over six,
 
 20
-00:01:18,115 --> 00:01:18,574
+00:01:18,348 --> 00:01:18,807
 plus C.
 
 21
-00:01:19,700 --> 00:01:24,994
+00:01:19,933 --> 00:01:25,227
 For definite integrals, change the limits
 too. The integral from zero to one of x e
 
 22
-00:01:24,994 --> 00:01:26,079
+00:01:25,227 --> 00:01:26,312
 to the x squared.
 
 23
-00:01:26,529 --> 00:01:33,146
+00:01:26,762 --> 00:01:33,379
 u equals x squared, so u runs from zero to
 one, and x d x is half of d u. The answer
 
 24
-00:01:33,146 --> 00:01:35,510
+00:01:33,379 --> 00:01:35,743
 is one half times e minus one.
 
 25
-00:01:36,633 --> 00:01:42,436
+00:01:36,866 --> 00:01:42,669
 If a constant is missing, adjust. The
 integral of cosine of three x: u equals
 
 26
-00:01:42,436 --> 00:01:44,697
+00:01:42,669 --> 00:01:44,930
 three x, d u equals three d x.
 
 27
-00:01:45,147 --> 00:01:47,686
+00:01:45,380 --> 00:01:47,919
 So it's one third of sine three x, plus C.
 
 28
-00:01:48,833 --> 00:01:51,863
+00:01:49,066 --> 00:01:52,096
 Your turn. Integrate x over x squared plus
 four.
 
 29
-00:01:52,313 --> 00:01:53,763
+00:01:52,546 --> 00:01:53,996
 Pause the video and try it.
 
 30
-00:01:54,213 --> 00:01:59,547
+00:01:54,446 --> 00:01:59,780
 u equals x squared plus four: one half ln
 of x squared plus four, plus C.
 
 31
-00:02:00,666 --> 00:02:05,695
+00:02:00,900 --> 00:02:05,929
 Here's a worked example of u substitution,
 including a definite integral where the
 
 32
-00:02:05,695 --> 00:02:06,554
+00:02:05,929 --> 00:02:06,788
 limits change.
 
 33
-00:02:07,999 --> 00:02:13,012
+00:02:08,233 --> 00:02:13,246
 Evaluate the integral of two x times x
 squared plus one to the fifth; the
 
 34
-00:02:13,012 --> 00:02:18,437
+00:02:13,246 --> 00:02:18,671
 integral of x e to the x squared; and the
 integral from zero to one of x over x
 
 35
-00:02:18,437 --> 00:02:19,605
+00:02:18,671 --> 00:02:19,839
 squared plus one.
 
 36
-00:02:20,733 --> 00:02:26,520
+00:02:20,967 --> 00:02:26,754
 Let u be the inside function, x squared
 plus one. Then d u is two x d x, which is
 
 37
-00:02:26,520 --> 00:02:28,306
+00:02:26,754 --> 00:02:28,540
 exactly what's left over.
 
 38
-00:02:29,433 --> 00:02:34,537
+00:02:29,667 --> 00:02:34,771
 The integral becomes u to the fifth d u,
 which is u to the sixth over six.
 
 39
-00:02:34,537 --> 00:02:35,641
+00:02:34,771 --> 00:02:35,875
 Substitute back.
 
 40
-00:02:36,766 --> 00:02:43,834
+00:02:37,000 --> 00:02:44,068
 For part b, let u be x squared. d u is two
 x d x, but we only have x d x. So x d x is
 
 41
-00:02:43,834 --> 00:02:44,915
+00:02:44,068 --> 00:02:45,149
 one half d u.
 
 42
-00:02:46,033 --> 00:02:51,238
+00:02:46,267 --> 00:02:51,472
 The integral is one half e to the u, which
 is one half e to the x squared, plus C.
 
 43
-00:02:52,366 --> 00:02:57,506
+00:02:52,600 --> 00:02:57,740
 For the definite integral, let u be x
 squared plus one, and change the limits
 
 44
-00:02:57,506 --> 00:03:01,177
+00:02:57,740 --> 00:03:01,411
 too. When x is zero, u is one. When x is
 one, u is two.
 
 45
-00:03:02,299 --> 00:03:07,783
+00:03:02,533 --> 00:03:08,017
 The integral becomes one half times the
 integral of one over u from one to two.
 
 46
-00:03:07,783 --> 00:03:11,878
+00:03:08,017 --> 00:03:12,112
 That's one half l n two, about zero point
 three four seven.
 
 47
-00:03:12,999 --> 00:03:19,012
+00:03:13,233 --> 00:03:19,246
 The answers are x squared plus one to the
 sixth over six plus C; one half e to the x
 
 48
-00:03:19,012 --> 00:03:21,661
+00:03:19,246 --> 00:03:21,895
 squared plus C; and one half l n two.
 
 49
-00:03:22,799 --> 00:03:28,092
+00:03:23,033 --> 00:03:28,326
 Watch out. Choose u so that its derivative
 also appears in the integrand. A missing
 
 50
-00:03:28,092 --> 00:03:32,812
+00:03:28,326 --> 00:03:33,046
 constant is fine, just adjust with a
 fraction. And for definite integrals,
 
 51
-00:03:32,812 --> 00:03:34,725
+00:03:33,046 --> 00:03:34,959
 change the limits to u values.
 
 52
-00:03:35,866 --> 00:03:39,983
+00:03:36,100 --> 00:03:40,217
 Your turn. Integrate cosine of three x.
 Pause the video and try it.
 
 53
-00:03:44,533 --> 00:03:48,863
+00:03:44,767 --> 00:03:49,097
 Let u be three x. The answer is one third
 sine three x, plus C.
 
 54
-00:03:50,000 --> 00:03:55,212
+00:03:50,233 --> 00:03:55,445
 In this lesson, a BC topic, we'll learn
 integration by parts, the reverse of the
 
 55
-00:03:55,212 --> 00:03:56,059
+00:03:55,445 --> 00:03:56,292
 product rule.
 
 56
-00:03:57,200 --> 00:04:02,192
+00:03:57,433 --> 00:04:02,425
 The integral of u d v equals u v minus the
 integral of v d u.
 
 57
-00:04:02,642 --> 00:04:05,927
+00:04:02,875 --> 00:04:06,160
 It trades one integral for another,
 hopefully easier one.
 
 58
-00:04:07,067 --> 00:04:12,891
+00:04:07,300 --> 00:04:13,124
 Choose u as something that simplifies when
 differentiated. A guide: logs, inverse
 
 59
-00:04:12,891 --> 00:04:15,408
+00:04:13,124 --> 00:04:15,641
 trig, algebraic, trig, exponential.
 
 60
-00:04:15,858 --> 00:04:17,735
+00:04:16,091 --> 00:04:17,968
 Pick u from whichever comes first.
 
 61
-00:04:18,867 --> 00:04:25,969
+00:04:19,100 --> 00:04:26,202
 For x e to the x: u equals x, d v equals e
 to the x d x. Then d u equals d x and v
 
 62
-00:04:25,969 --> 00:04:27,528
+00:04:26,202 --> 00:04:27,761
 equals e to the x.
 
 63
-00:04:27,978 --> 00:04:32,095
+00:04:28,211 --> 00:04:32,328
 The integral equals x e to the x minus e
 to the x, plus C.
 
 64
-00:04:33,233 --> 00:04:36,988
+00:04:33,466 --> 00:04:37,221
 For ln x: u equals ln x, d v equals d x.
 
 65
-00:04:37,438 --> 00:04:42,643
+00:04:37,671 --> 00:04:42,876
 x ln x minus the integral of one, so x ln
 x minus x, plus C.
 
 66
-00:04:43,767 --> 00:04:46,476
+00:04:44,000 --> 00:04:46,709
 For x squared sine x, apply parts twice.
 
 67
-00:04:46,926 --> 00:04:53,363
+00:04:47,159 --> 00:04:53,596
 The result is negative x squared cosine x
 plus two x sine x plus two cosine x, plus
 
 68
-00:04:53,363 --> 00:04:53,518
+00:04:53,596 --> 00:04:53,751
 C.
 
 69
-00:04:54,667 --> 00:04:56,907
+00:04:54,900 --> 00:04:57,140
 Your turn. Integrate x cosine x.
 
 70
-00:04:57,357 --> 00:04:58,807
+00:04:57,590 --> 00:04:59,040
 Pause the video and try it.
 
 71
-00:04:59,257 --> 00:05:05,636
+00:04:59,490 --> 00:05:05,869
 u equals x, d v equals cosine x d x: x
 sine x plus cosine x, plus C.
 
 72
-00:05:06,766 --> 00:05:11,078
+00:05:07,000 --> 00:05:11,312
 Let's use integration by parts on a
 product, and on a function that doesn't
 
 73
-00:05:11,078 --> 00:05:12,227
+00:05:11,312 --> 00:05:12,461
 look like a product.
 
 74
-00:05:13,666 --> 00:05:19,775
+00:05:13,900 --> 00:05:20,009
 Evaluate the integral of x e to the x.
 Then evaluate the integral from one to e
 
 75
-00:05:19,775 --> 00:05:20,471
+00:05:20,009 --> 00:05:20,705
 of l n x.
 
 76
-00:05:21,599 --> 00:05:28,277
+00:05:21,833 --> 00:05:28,511
 Integration by parts: the integral of u d
 v equals u v minus the integral of v d u.
 
 77
-00:05:29,399 --> 00:05:35,260
+00:05:29,633 --> 00:05:35,494
 For part a, choose u equals x, because it
 gets simpler when differentiated. Then d v
 
 78
-00:05:35,260 --> 00:05:37,911
+00:05:35,494 --> 00:05:38,145
 is e to the x d x, so v is e to the x.
 
 79
-00:05:39,033 --> 00:05:45,297
+00:05:39,267 --> 00:05:45,531
 Apply the formula: x e to the x, minus the
 integral of e to the x. That's x e to the
 
 80
-00:05:45,297 --> 00:05:47,310
+00:05:45,531 --> 00:05:47,544
 x minus e to the x, plus C.
 
 81
-00:05:48,433 --> 00:05:56,120
+00:05:48,667 --> 00:05:56,354
 For l n x, treat it as l n x times one.
 Let u be l n x and d v be d x. Then d u is
 
 82
-00:05:56,120 --> 00:05:58,651
+00:05:56,354 --> 00:05:58,885
 one over x d x, and v is x.
 
 83
-00:05:59,799 --> 00:06:06,306
+00:06:00,033 --> 00:06:06,540
 The formula gives x l n x minus the
 integral of one, which is x l n x minus x.
 
 84
-00:06:07,433 --> 00:06:14,149
+00:06:07,667 --> 00:06:14,383
 Evaluate from one to e. At e: e times one,
 minus e, is zero. At one: zero minus one.
 
 85
-00:06:14,149 --> 00:06:16,627
+00:06:14,383 --> 00:06:16,861
 Zero minus negative one is one.
 
 86
-00:06:16,766 --> 00:06:23,519
+00:06:17,000 --> 00:06:23,753
 The first integral is x e to the x minus e
 to the x plus C, and the second equals
 
 87
-00:06:23,519 --> 00:06:23,803
+00:06:23,753 --> 00:06:24,037
 one.
 
 88
-00:06:24,933 --> 00:06:29,645
+00:06:25,167 --> 00:06:29,879
 Watch out. Pick u to be the part that gets
 simpler when you differentiate it.
 
 89
-00:06:29,645 --> 00:06:34,603
+00:06:29,879 --> 00:06:34,837
 Logarithms and inverse trig functions make
 good choices for u. And you can always
 
 90
-00:06:34,603 --> 00:06:36,133
+00:06:34,837 --> 00:06:36,367
 check by differentiating.
 
 91
-00:06:37,266 --> 00:06:40,957
+00:06:37,500 --> 00:06:41,191
 Your turn. Integrate x sine x. Pause the
 video and try it.
 
 92
-00:06:45,499 --> 00:06:52,923
+00:06:45,733 --> 00:06:53,157
 Let u be x and d v be sine x d x. You get
 negative x cosine x, plus sine x, plus C.
 
 93
-00:06:54,066 --> 00:06:58,866
+00:06:54,300 --> 00:06:59,100
 In this lesson, a BC topic, we'll
 integrate rational functions by splitting
 
 94
-00:06:58,866 --> 00:07:00,658
+00:06:59,100 --> 00:07:00,892
 them into simpler fractions.
 
 95
-00:07:01,799 --> 00:07:07,160
+00:07:02,033 --> 00:07:07,394
 When the denominator factors into distinct
 linear factors, partial fractions turns
 
 96
-00:07:07,160 --> 00:07:09,906
+00:07:07,394 --> 00:07:10,140
 one hard integral into easy log integrals.
 
 97
-00:07:10,356 --> 00:07:14,004
+00:07:10,590 --> 00:07:14,238
 If the top degree is at least the bottom
 degree, divide first.
 
 98
-00:07:15,133 --> 00:07:21,554
+00:07:15,367 --> 00:07:21,788
 Decompose one over x squared minus one: A
 over x minus one plus B over x plus one.
 
 99
-00:07:22,004 --> 00:07:25,204
+00:07:22,238 --> 00:07:25,438
 A equals one half and B equals negative
 one half.
 
 100
-00:07:26,333 --> 00:07:33,057
+00:07:26,567 --> 00:07:33,291
 Integrate each piece: one half ln absolute
 x minus one, minus one half ln absolute x
 
 101
-00:07:33,057 --> 00:07:34,418
+00:07:33,291 --> 00:07:34,652
 plus one, plus C.
 
 102
-00:07:34,868 --> 00:07:40,351
+00:07:35,102 --> 00:07:40,585
 Combine: one half ln of the absolute value
 of x minus one over x plus one.
 
 103
-00:07:41,499 --> 00:07:45,403
+00:07:41,733 --> 00:07:45,637
 The integral from two to three of one over
 x squared minus one.
 
 104
-00:07:45,853 --> 00:07:51,708
+00:07:46,087 --> 00:07:51,942
 One half times ln of one half minus ln of
 one third, which is one half ln three
 
 105
-00:07:51,708 --> 00:07:54,301
+00:07:51,942 --> 00:07:54,535
 halves, about point two zero three.
 
 106
-00:07:55,433 --> 00:08:01,208
+00:07:55,667 --> 00:08:01,442
 Partial fractions also solves the logistic
 differential equation, which we'll meet in
 
 107
-00:08:01,208 --> 00:08:01,683
+00:08:01,442 --> 00:08:01,917
 Unit 7.
 
 108
-00:08:02,133 --> 00:08:08,640
+00:08:02,367 --> 00:08:08,874
 There, one over P times one minus P splits
 into one over P plus one over one minus P.
 
 109
-00:08:09,766 --> 00:08:13,051
+00:08:10,000 --> 00:08:13,285
 Your turn. Integrate one over x times x
 plus one.
 
 110
-00:08:13,501 --> 00:08:14,952
+00:08:13,735 --> 00:08:15,186
 Pause the video and try it.
 
 111
-00:08:15,402 --> 00:08:22,687
+00:08:15,636 --> 00:08:22,921
 One over x minus one over x plus one: ln
 absolute x minus ln absolute x plus one,
 
 112
-00:08:22,687 --> 00:08:23,317
+00:08:22,921 --> 00:08:23,551
 plus C.
 
 113
-00:08:24,466 --> 00:08:29,452
+00:08:24,700 --> 00:08:29,686
 Here's a worked example of splitting a
 rational function so each piece integrates
 
 114
-00:08:29,452 --> 00:08:30,375
+00:08:29,686 --> 00:08:30,609
 to a logarithm.
 
 115
-00:08:31,799 --> 00:08:36,791
+00:08:32,033 --> 00:08:37,025
 Evaluate the integral of x plus five, over
 x squared plus x minus two.
 
 116
-00:08:37,933 --> 00:08:42,071
+00:08:38,167 --> 00:08:42,305
 First factor the denominator: x plus two
 times x minus one.
 
 117
-00:08:43,199 --> 00:08:47,658
+00:08:43,433 --> 00:08:47,892
 Write the fraction as A over x plus two,
 plus B over x minus one.
 
 118
-00:08:48,799 --> 00:08:50,826
+00:08:49,033 --> 00:08:51,060
 Multiply through by the denominator.
 
 119
-00:08:51,966 --> 00:08:57,952
+00:08:52,200 --> 00:08:58,186
 Plug in x equals one: six equals three B,
 so B is two. Plug in negative two: three
 
 120
-00:08:57,952 --> 00:09:01,310
+00:08:58,186 --> 00:09:01,544
 equals negative three A, so A is negative
 one.
 
 121
-00:09:02,433 --> 00:09:07,766
+00:09:02,667 --> 00:09:08,000
 Now the integral is negative one over x
 plus two, plus two over x minus one.
 
 122
-00:09:08,899 --> 00:09:15,115
+00:09:09,133 --> 00:09:15,349
 Each piece integrates to a logarithm:
 negative l n absolute value x plus two,
 
 123
-00:09:15,115 --> 00:09:18,990
+00:09:15,349 --> 00:09:19,224
 plus two l n absolute value x minus one,
 plus C.
 
 124
-00:09:20,133 --> 00:09:26,464
+00:09:20,367 --> 00:09:26,698
 The integral is negative l n absolute
 value x plus two, plus two l n absolute
 
 125
-00:09:26,464 --> 00:09:28,602
+00:09:26,698 --> 00:09:28,836
 value x minus one, plus C.
 
 126
-00:09:29,733 --> 00:09:35,369
+00:09:29,967 --> 00:09:35,603
 Watch out. Factor the denominator first.
 The integral of one over x minus a is l n
 
 127
-00:09:35,369 --> 00:09:40,731
+00:09:35,603 --> 00:09:40,965
 absolute value x minus a. And if the
 numerator's degree isn't smaller than the
 
 128
-00:09:40,731 --> 00:09:43,343
+00:09:40,965 --> 00:09:43,577
 denominator's, do long division first.
 
 129
-00:09:43,466 --> 00:09:49,629
+00:09:43,700 --> 00:09:49,863
 Your turn. Integrate one over x times x
 plus one. Pause the video and try it.
 
 130
-00:09:54,166 --> 00:10:01,000
+00:09:54,400 --> 00:10:01,234
 It splits into one over x minus one over x
 plus one. The integral is l n absolute
 
 131
-00:10:01,000 --> 00:10:05,387
+00:10:01,234 --> 00:10:05,621
 value x minus l n absolute value x plus
 one, plus C.
 
 132
-00:10:06,533 --> 00:10:11,232
+00:10:06,766 --> 00:10:11,465
 In this lesson, a BC topic, we'll
 integrate over infinite intervals and
 
 133
-00:10:11,232 --> 00:10:13,018
+00:10:11,465 --> 00:10:13,251
 across vertical asymptotes.
 
 134
-00:10:14,166 --> 00:10:19,502
+00:10:14,399 --> 00:10:19,735
 The integral from one to infinity of f is
 the limit as b goes to infinity of the
 
 135
-00:10:19,502 --> 00:10:21,036
+00:10:19,735 --> 00:10:21,269
 integral from one to b.
 
 136
-00:10:21,486 --> 00:10:24,344
+00:10:21,719 --> 00:10:24,577
 If that limit is finite, the integral
 converges.
 
 137
-00:10:25,466 --> 00:10:31,620
+00:10:25,699 --> 00:10:31,853
 The integral from one to infinity of one
 over x squared: negative one over x from
 
 138
-00:10:31,620 --> 00:10:34,128
+00:10:31,853 --> 00:10:34,361
 one to b is one minus one over b.
 
 139
-00:10:34,578 --> 00:10:38,674
+00:10:34,811 --> 00:10:38,907
 As b goes to infinity, that goes to one.
 It converges to one.
 
 140
-00:10:39,800 --> 00:10:45,368
+00:10:40,033 --> 00:10:45,601
 The integral from one to infinity of one
 over x is ln b, which grows forever.
 
 141
-00:10:45,818 --> 00:10:48,975
+00:10:46,051 --> 00:10:49,208
 It diverges, even though one over x goes
 to zero.
 
 142
-00:10:50,100 --> 00:10:54,110
+00:10:50,333 --> 00:10:54,343
 If the integrand blows up inside the
 interval, use a limit there too.
 
 143
-00:10:54,560 --> 00:11:00,107
+00:10:54,793 --> 00:11:00,340
 The integral from zero to one of one over
 root x is the limit of two root x from a
 
 144
-00:11:00,107 --> 00:11:02,475
+00:11:00,340 --> 00:11:02,708
 to one, which is two. It converges.
 
 145
-00:11:03,600 --> 00:11:09,042
+00:11:03,833 --> 00:11:09,275
 The integral from one to infinity of one
 over x to the p converges when p is
 
 146
-00:11:09,042 --> 00:11:12,837
+00:11:09,275 --> 00:11:13,070
 greater than one, and diverges when p is
 at most one.
 
 147
-00:11:13,287 --> 00:11:15,548
+00:11:13,520 --> 00:11:15,781
 This p rule will matter again for series.
 
 148
-00:11:16,666 --> 00:11:21,936
+00:11:16,899 --> 00:11:22,169
 Your turn. Evaluate the integral from zero
 to infinity of e to the negative x.
 
 149
-00:11:22,386 --> 00:11:23,836
+00:11:22,619 --> 00:11:24,069
 Pause the video and try it.
 
 150
-00:11:24,286 --> 00:11:29,108
+00:11:24,519 --> 00:11:29,341
 The limit of one minus e to the negative b
 is one. It converges to one.
 
 151
-00:11:30,233 --> 00:11:35,749
+00:11:30,466 --> 00:11:35,982
 Let's evaluate three improper integrals:
 one that converges, one that diverges, and
 
 152
-00:11:35,749 --> 00:11:37,742
+00:11:35,982 --> 00:11:37,975
 one with a vertical asymptote.
 
 153
-00:11:39,166 --> 00:11:44,513
+00:11:39,399 --> 00:11:44,746
 Evaluate, or show it diverges: the
 integral from one to infinity of one over
 
 154
-00:11:44,513 --> 00:11:49,860
+00:11:44,746 --> 00:11:50,093
 x squared; the integral from one to
 infinity of one over x; and the integral
 
 155
-00:11:49,860 --> 00:11:52,393
+00:11:50,093 --> 00:11:52,626
 from zero to one of one over root x.
 
 156
-00:11:53,533 --> 00:11:57,394
+00:11:53,766 --> 00:11:57,627
 Infinity isn't a number, so replace it
 with b and take a limit.
 
 157
-00:11:58,533 --> 00:12:04,628
+00:11:58,766 --> 00:12:04,861
 The antiderivative is negative one over x.
 From one to b that's negative one over b,
 
 158
-00:12:04,628 --> 00:12:08,474
+00:12:04,861 --> 00:12:08,707
 plus one. As b grows, the limit is one. It
 converges.
 
 159
-00:12:09,600 --> 00:12:14,980
+00:12:09,833 --> 00:12:15,213
 For one over x, the antiderivative is l n
 x. l n b grows without bound, so this
 
 160
-00:12:14,980 --> 00:12:19,747
+00:12:15,213 --> 00:12:19,980
 integral diverges. The curve looks
 similar, but it doesn't shrink fast
 
 161
-00:12:19,747 --> 00:12:20,224
+00:12:19,980 --> 00:12:20,457
 enough.
 
 162
-00:12:21,366 --> 00:12:26,708
+00:12:21,599 --> 00:12:26,941
 In part c, the function blows up at zero.
 Replace zero with a and let a approach
 
 163
-00:12:26,708 --> 00:12:28,044
+00:12:26,941 --> 00:12:28,277
 zero from the right.
 
 164
-00:12:29,166 --> 00:12:33,945
+00:12:29,399 --> 00:12:34,178
 The antiderivative is two root x. From a
 to one, that's two minus two root a.
 
 165
-00:12:35,066 --> 00:12:40,363
+00:12:35,299 --> 00:12:40,596
 As a goes to zero, the limit is two. Even
 with a vertical asymptote, the area is
 
 166
-00:12:40,363 --> 00:12:40,826
+00:12:40,596 --> 00:12:41,059
 finite.
 
 167
-00:12:41,966 --> 00:12:47,150
+00:12:42,199 --> 00:12:47,383
 The first integral converges to one, the
 second diverges, and the third converges
 
 168
-00:12:47,150 --> 00:12:47,598
+00:12:47,383 --> 00:12:47,831
 to two.
 
 169
-00:12:48,733 --> 00:12:54,277
+00:12:48,966 --> 00:12:54,510
 Watch out. Replace the trouble spot with a
 letter and take a limit. The integral from
 
 170
-00:12:54,277 --> 00:12:59,560
+00:12:54,510 --> 00:12:59,793
 one to infinity of one over x to the p
 converges only when p is greater than one.
 
 171
-00:12:59,560 --> 00:13:03,538
+00:12:59,793 --> 00:13:03,771
 And a finite limit means it converges,
 otherwise it diverges.
 
 172
-00:13:04,666 --> 00:13:10,332
+00:13:04,899 --> 00:13:10,565
 Your turn. Evaluate the integral from zero
 to infinity of e to the negative x. Pause
 
 173
-00:13:10,332 --> 00:13:11,749
+00:13:10,565 --> 00:13:11,982
 the video and try it.
 
 174
-00:13:16,266 --> 00:13:21,914
+00:13:16,499 --> 00:13:22,147
 The antiderivative is negative e to the
 negative x. At infinity it's zero, and at
 
 175
-00:13:21,914 --> 00:13:24,842
+00:13:22,147 --> 00:13:25,075
 zero it's negative one. The answer is one.
 
 176
-00:13:25,966 --> 00:13:31,097
+00:13:26,200 --> 00:13:31,331
 Let's finish Unit Six by finding how much
 water flows into a reservoir after a
 
 177
-00:13:31,097 --> 00:13:31,491
+00:13:31,331 --> 00:13:31,725
 storm.
 
 178
-00:13:32,933 --> 00:13:37,132
+00:13:33,167 --> 00:13:38,757
 After a storm, water enters a reservoir at
 a rate of twelve t e to the negative t
 
 179
-00:13:37,132 --> 00:13:41,279
+00:13:38,757 --> 00:13:41,380
 over two, in thousand liters per hour.
-Estimate the inflow during the first four
 
 180
-00:13:41,279 --> 00:13:45,531
+00:13:41,830 --> 00:13:46,916
+Estimate the inflow during the first four
 hours with left and right sums using four
-rectangles. Find the exact inflow during
 
 181
-00:13:45,531 --> 00:13:49,886
-the first four hours. Find when the inflow
-rate is greatest. And find how much water
+00:13:46,916 --> 00:13:47,590
+rectangles.
 
 182
-00:13:49,886 --> 00:13:51,493
-enters in total, over all time.
+00:13:48,040 --> 00:13:51,048
+Find the exact inflow during the first
+four hours.
 
 183
-00:13:52,633 --> 00:13:57,906
+00:13:51,498 --> 00:13:53,653
+Find when the inflow rate is greatest.
+
+184
+00:13:54,103 --> 00:13:57,452
+And find how much water enters in total,
+over all time.
+
+185
+00:13:58,600 --> 00:14:03,873
 Make a table of rates at each hour: zero,
 about seven point two eight, eight point
 
-184
-00:13:57,906 --> 00:14:01,507
+186
+00:14:03,873 --> 00:14:07,475
 eight three, eight point zero three, and
 six point five.
 
-185
-00:14:02,633 --> 00:14:07,446
+187
+00:14:08,600 --> 00:14:13,538
 With width one, the left sum is about
 twenty four point one and the right sum is
 
-186
-00:14:07,446 --> 00:14:12,019
-about thirty point six. The true amount
-should be somewhere near the middle.
-
-187
-00:14:13,166 --> 00:14:19,285
-For the exact value, integrate by parts.
-Let u be twelve t and d v be e to the
-
 188
-00:14:19,285 --> 00:14:25,326
-negative t over two d t. Then v is
-negative two e to the negative t over two.
+00:14:13,538 --> 00:14:14,957
+about thirty point six.
 
 189
-00:14:26,466 --> 00:14:31,984
+00:14:15,407 --> 00:14:17,861
+The true amount should be somewhere near
+the middle.
+
+190
+00:14:19,000 --> 00:14:21,389
+For the exact value, integrate by parts.
+
+191
+00:14:21,839 --> 00:14:26,917
+Let u be twelve t and d v be e to the
+negative t over two d t.
+
+192
+00:14:27,367 --> 00:14:30,780
+Then v is negative two e to the negative t
+over two.
+
+193
+00:14:31,900 --> 00:14:37,418
 Applying the formula and simplifying, the
 antiderivative is negative twenty four
 
-190
-00:14:31,984 --> 00:14:35,639
+194
+00:14:37,418 --> 00:14:41,073
 times t plus two, times e to the negative
 t over two.
 
-191
-00:14:36,766 --> 00:14:41,793
+195
+00:14:41,200 --> 00:14:47,478
 Evaluate from zero to four: negative one
 forty four e to the negative two, plus
 
-192
-00:14:41,793 --> 00:14:46,885
-forty eight. That's about twenty eight
-point five thousand liters, right between
-
-193
-00:14:46,885 --> 00:14:48,030
-our two estimates.
-
-194
-00:14:49,166 --> 00:14:54,926
-The rate is greatest where its derivative
-is zero. By the product rule, r prime is
-
-195
-00:14:54,926 --> 00:15:00,755
-twelve e to the negative t over two, times
-one minus t over two. That's zero at two
-
 196
-00:15:00,755 --> 00:15:01,177
-hours.
+00:14:47,478 --> 00:14:48,280
+forty eight.
 
 197
-00:15:02,299 --> 00:15:07,341
-For the total over all time, let the upper
-limit go to infinity. The exponential
+00:14:48,730 --> 00:14:53,285
+That's about twenty eight point five
+thousand liters, right between our two
 
 198
-00:15:07,341 --> 00:15:11,942
-crushes the b plus two term to zero,
-leaving forty eight thousand liters.
+00:14:53,285 --> 00:14:53,893
+estimates.
 
 199
-00:15:13,066 --> 00:15:17,765
-About twenty eight and a half thousand
-liters enter in the first four hours. The
+00:14:55,033 --> 00:14:57,977
+The rate is greatest where its derivative
+is zero.
 
 200
-00:15:17,765 --> 00:15:22,111
-inflow peaks at two hours, and forty eight
-thousand liters enter in total.
+00:14:58,427 --> 00:15:04,102
+By the product rule, r prime is twelve e
+to the negative t over two, times one
 
 201
-00:15:23,233 --> 00:15:27,863
-Watch out. Integrating a rate gives the
-total amount. Your estimates should
+00:15:04,102 --> 00:15:05,339
+minus t over two.
 
 202
-00:15:27,863 --> 00:15:33,111
-bracket the exact answer, which is a great
-check. And an improper integral can give a
+00:15:05,789 --> 00:15:07,304
+That's zero at two hours.
 
 203
-00:15:33,111 --> 00:15:35,457
-finite total, even over infinite time.
+00:15:08,433 --> 00:15:12,252
+For the total over all time, let the upper
+limit go to infinity.
 
 204
-00:15:36,599 --> 00:15:41,338
+00:15:12,702 --> 00:15:17,984
+The exponential crushes the b plus two
+term to zero, leaving forty eight thousand
+
+205
+00:15:17,984 --> 00:15:18,441
+liters.
+
+206
+00:15:19,567 --> 00:15:23,961
+About twenty eight and a half thousand
+liters enter in the first four hours.
+
+207
+00:15:24,411 --> 00:15:29,105
+The inflow peaks at two hours, and forty
+eight thousand liters enter in total.
+
+208
+00:15:30,233 --> 00:15:31,065
+Watch out.
+
+209
+00:15:31,515 --> 00:15:33,969
+Integrating a rate gives the total amount.
+
+210
+00:15:34,419 --> 00:15:38,493
+Your estimates should bracket the exact
+answer, which is a great check.
+
+211
+00:15:38,943 --> 00:15:43,637
+And an improper integral can give a finite
+total, even over infinite time.
+
+212
+00:15:44,767 --> 00:15:49,505
 Your turn. What fraction of the total
 inflow arrives in the first four hours?
 
-205
-00:15:41,338 --> 00:15:42,999
+213
+00:15:49,505 --> 00:15:51,167
 Pause the video and try it.
 
-206
-00:15:47,533 --> 00:15:52,808
+214
+00:15:55,700 --> 00:16:00,975
 Twenty eight point five over forty eight
 is about zero point five nine. So about
 
-207
-00:15:52,808 --> 00:15:54,061
+215
+00:16:00,975 --> 00:16:02,228
 fifty nine percent.
 
-208
-00:15:55,199 --> 00:15:59,961
-That completes this unit. Next up:
-Calculus, Unit 7: Differential Equations.
+216
+00:16:03,367 --> 00:16:04,817
+That completes this unit.
 
-209
-00:15:59,961 --> 00:16:05,037
+217
+00:16:05,267 --> 00:16:08,659
+Next up: Calculus, Unit 7: Differential
+Equations.
+
+218
+00:16:09,109 --> 00:16:13,979
 If this helped, subscribe to School STEM,
 Explained, and turn on notifications so
 
-210
-00:16:05,037 --> 00:16:06,165
+219
+00:16:13,979 --> 00:16:15,061
 you don't miss it.
 

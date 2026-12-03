@@ -13,1037 +13,1049 @@ The antiderivative is x to the fourth.
 Sixteen minus zero is sixteen.
 
 4
-00:00:11,367 --> 00:00:15,186
+00:00:11,367 --> 00:00:15,378
 By the end of this video, you'll solve
 problems like this on your own.
 
 5
-00:00:16,333 --> 00:00:17,293
+00:00:16,500 --> 00:00:17,460
 Here's the plan.
 
 6
-00:00:17,743 --> 00:00:22,522
+00:00:17,910 --> 00:00:22,817
 We'll cover Accumulation and Area, Riemann
 Sums, The Definite Integral, and more.
 
 7
-00:00:22,972 --> 00:00:25,831
+00:00:23,267 --> 00:00:26,125
 Every topic gets a step-by-step worked
 example.
 
 8
-00:00:26,281 --> 00:00:27,369
+00:00:26,575 --> 00:00:27,685
 Let's get started.
 
 9
-00:00:28,900 --> 00:00:33,407
+00:00:29,233 --> 00:00:33,740
 In this lesson, we'll start integral
 calculus by asking: how much has
 
 10
-00:00:33,407 --> 00:00:34,191
+00:00:33,740 --> 00:00:34,524
 accumulated?
 
 11
-00:00:35,333 --> 00:00:40,028
+00:00:35,666 --> 00:00:40,361
 Drive at sixty miles per hour for two
 hours, and you travel one hundred twenty
 
 12
-00:00:40,028 --> 00:00:40,389
+00:00:40,361 --> 00:00:40,722
 miles.
 
 13
-00:00:40,839 --> 00:00:45,426
+00:00:41,172 --> 00:00:45,759
 On a velocity graph, that's the area of a
 rectangle: height sixty, width two.
 
 14
-00:00:46,567 --> 00:00:51,303
+00:00:46,900 --> 00:00:51,636
 When the rate changes, accumulated change
 is still the area under the rate curve.
 
 15
-00:00:51,753 --> 00:00:57,463
+00:00:52,086 --> 00:00:57,796
 If velocity rises steadily from zero to
 forty over four seconds, the distance is a
 
 16
-00:00:57,463 --> 00:00:59,134
+00:00:57,796 --> 00:00:59,467
 triangle's area: eighty.
 
 17
-00:01:00,267 --> 00:01:03,104
+00:01:00,600 --> 00:01:03,437
 Area below the axis counts as negative
 change.
 
 18
-00:01:03,554 --> 00:01:07,650
+00:01:03,887 --> 00:01:07,983
 If water flows out, the volume decreases,
 and that region subtracts.
 
 19
-00:01:08,800 --> 00:01:13,536
+00:01:09,133 --> 00:01:13,869
 An accumulation function tracks the total
 area from a starting point up to x.
 
 20
-00:01:13,986 --> 00:01:18,581
+00:01:14,319 --> 00:01:18,914
 As x moves right, the accumulated area
 grows when the rate is positive and
 
 21
-00:01:18,581 --> 00:01:20,258
+00:01:18,914 --> 00:01:20,591
 shrinks when it's negative.
 
 22
-00:01:21,400 --> 00:01:25,688
+00:01:21,733 --> 00:01:26,021
 The units of accumulated change are rate
 units times input units.
 
 23
-00:01:26,138 --> 00:01:28,677
+00:01:26,471 --> 00:01:29,010
 Gallons per minute times minutes gives
 gallons.
 
 24
-00:01:29,800 --> 00:01:34,534
+00:01:30,133 --> 00:01:34,867
 Your turn. A rate is three liters per
 minute for five minutes, then one liter
 
 25
-00:01:34,534 --> 00:01:37,608
+00:01:34,867 --> 00:01:37,941
 per minute for four minutes. How much
 accumulated?
 
 26
-00:01:38,058 --> 00:01:39,509
+00:01:38,391 --> 00:01:39,842
 Pause the video and try it.
 
 27
-00:01:39,959 --> 00:01:42,007
+00:01:40,292 --> 00:01:42,340
 Fifteen plus four, nineteen liters.
 
 28
-00:01:43,133 --> 00:01:47,101
+00:01:43,466 --> 00:01:47,434
 Let's find distance travelled as the area
 under a velocity graph.
 
 29
-00:01:48,533 --> 00:01:53,719
+00:01:48,866 --> 00:01:54,052
 A cyclist's velocity in meters per second
 is two t for the first three seconds, then
 
 30
-00:01:53,719 --> 00:01:58,658
+00:01:54,052 --> 00:01:58,991
 stays at six from three to five seconds.
 How far does the cyclist travel in five
 
 31
-00:01:58,658 --> 00:02:03,658
+00:01:58,991 --> 00:02:03,991
 seconds? And find the distance travelled
 by time x, for x between zero and three.
 
 32
-00:02:04,800 --> 00:02:10,220
+00:02:05,133 --> 00:02:10,553
 When velocity is constant, distance is
 velocity times time: a rectangle's area.
 
 33
-00:02:10,220 --> 00:02:14,954
+00:02:10,553 --> 00:02:15,287
 When it changes, distance is still the
 area under the velocity graph.
 
 34
-00:02:16,100 --> 00:02:21,040
+00:02:16,433 --> 00:02:21,373
 For the first three seconds the graph is a
 line from zero up to six. That's a
 
 35
-00:02:21,040 --> 00:02:24,441
+00:02:21,373 --> 00:02:24,774
 triangle with base three and height six:
 nine meters.
 
 36
-00:02:25,566 --> 00:02:30,088
+00:02:25,899 --> 00:02:30,421
 From three to five seconds it's a
 rectangle, two wide and six high: twelve
 
 37
-00:02:30,088 --> 00:02:30,516
+00:02:30,421 --> 00:02:30,849
 meters.
 
 38
-00:02:31,633 --> 00:02:33,937
+00:02:31,966 --> 00:02:34,270
 The total distance is twenty one meters.
 
 39
-00:02:35,066 --> 00:02:41,132
+00:02:35,399 --> 00:02:41,465
 For part b, up to time x the region is a
 triangle with base x and height two x. Its
 
 40
-00:02:41,132 --> 00:02:42,448
+00:02:41,465 --> 00:02:42,781
 area is x squared.
 
 41
-00:02:43,566 --> 00:02:48,429
+00:02:43,899 --> 00:02:48,762
 Notice something. The derivative of this
 area function, two x, is the velocity
 
 42
-00:02:48,429 --> 00:02:52,420
+00:02:48,762 --> 00:02:52,753
 itself. That's a preview of the
 fundamental theorem of calculus.
 
 43
-00:02:53,566 --> 00:02:58,580
+00:02:53,899 --> 00:02:58,913
 The cyclist travels twenty one meters, and
 the distance by time x is x squared.
 
 44
-00:02:59,700 --> 00:03:04,814
+00:03:00,033 --> 00:03:05,147
 Watch out. The area under a rate graph is
 the total amount accumulated. Check the
 
 45
-00:03:04,814 --> 00:03:09,738
+00:03:05,147 --> 00:03:10,071
 units: meters per second times seconds
 gives meters. And break the region into
 
 46
-00:03:09,738 --> 00:03:10,622
+00:03:10,071 --> 00:03:10,955
 simple shapes.
 
 47
-00:03:11,766 --> 00:03:16,824
+00:03:12,099 --> 00:03:17,157
 Your turn. Water flows at a constant five
 liters per minute for eight minutes. How
 
 48
-00:03:16,824 --> 00:03:19,724
+00:03:17,157 --> 00:03:20,057
 much water is that? Pause the video and
 try it.
 
 49
-00:03:24,266 --> 00:03:27,338
+00:03:24,599 --> 00:03:27,671
 It's a rectangle: five times eight is
 forty liters.
 
 50
-00:03:28,466 --> 00:03:32,647
+00:03:28,800 --> 00:03:32,981
 In this lesson, we'll estimate the area
 under a curve using rectangles.
 
 51
-00:03:33,766 --> 00:03:39,170
+00:03:34,100 --> 00:03:39,504
 Split the interval into n subintervals of
 width delta x. On each, build a rectangle
 
 52
-00:03:39,170 --> 00:03:42,491
+00:03:39,504 --> 00:03:42,825
 whose height is the function's value at
 some point.
 
 53
-00:03:42,941 --> 00:03:45,629
+00:03:43,275 --> 00:03:45,963
 Add up the rectangle areas: that's a
 Riemann sum.
 
 54
-00:03:46,766 --> 00:03:52,350
+00:03:47,100 --> 00:03:52,684
 Estimate the area under x squared from
 zero to two with four rectangles. Delta x
 
 55
-00:03:52,350 --> 00:03:53,187
+00:03:52,684 --> 00:03:53,521
 is one half.
 
 56
-00:03:53,637 --> 00:03:59,273
+00:03:53,971 --> 00:03:59,607
 Left endpoints: one half times zero plus
 one fourth plus one plus nine fourths,
 
 57
-00:03:59,273 --> 00:04:04,624
+00:03:59,607 --> 00:04:04,958
 which is one point seven five. Right
 endpoints give three point seven five.
 
 58
-00:04:05,766 --> 00:04:08,966
+00:04:06,100 --> 00:04:09,300
 The midpoint sum uses the center of each
 subinterval.
 
 59
-00:04:09,416 --> 00:04:14,885
+00:04:09,750 --> 00:04:15,219
 Heights at one fourth, three fourths, five
 fourths and seven fourths give two point
 
 60
-00:04:14,885 --> 00:04:19,827
+00:04:15,219 --> 00:04:20,161
 six two five. The true area is eight
 thirds, about two point six six seven.
 
 61
-00:04:20,966 --> 00:04:24,294
+00:04:21,300 --> 00:04:24,628
 The trapezoidal rule averages the left and
 right sums.
 
 62
-00:04:24,744 --> 00:04:26,557
+00:04:25,078 --> 00:04:26,891
 Here, that's two point seven five.
 
 63
-00:04:27,699 --> 00:04:32,585
+00:04:28,033 --> 00:04:32,919
 For an increasing function, left sums
 underestimate and right sums overestimate.
 
 64
-00:04:33,035 --> 00:04:37,385
+00:04:33,369 --> 00:04:37,719
 For a concave up function, the trapezoid
 overestimates and the midpoint
 
 65
-00:04:37,385 --> 00:04:38,304
+00:04:37,719 --> 00:04:38,638
 underestimates.
 
 66
-00:04:39,433 --> 00:04:44,238
+00:04:39,767 --> 00:04:44,572
 Your turn. Estimate the area under one
 over x from one to three with two right
 
 67
-00:04:44,238 --> 00:04:44,915
+00:04:44,572 --> 00:04:45,249
 rectangles.
 
 68
-00:04:45,365 --> 00:04:46,816
+00:04:45,699 --> 00:04:47,150
 Pause the video and try it.
 
 69
-00:04:47,266 --> 00:04:50,850
+00:04:47,600 --> 00:04:51,184
 Delta x is one: one half plus one third,
 five sixths.
 
 70
-00:04:52,000 --> 00:04:55,456
+00:04:52,333 --> 00:04:56,002
 Here's a worked example comparing three
 kinds of Riemann sums.
 
 71
-00:04:57,100 --> 00:05:02,439
+00:04:57,433 --> 00:05:02,772
 Estimate the area under f of x equals x
 squared on the interval from zero to two,
 
 72
-00:05:02,439 --> 00:05:07,383
+00:05:02,772 --> 00:05:07,716
 using four rectangles, with left
 endpoints, right endpoints, and midpoints.
 
 73
-00:05:08,500 --> 00:05:12,297
+00:05:08,833 --> 00:05:12,630
 Each rectangle has width two over four:
 zero point five.
 
 74
-00:05:13,433 --> 00:05:19,279
+00:05:13,766 --> 00:05:19,142
 For the left sum, use the heights at zero,
 zero point five, one and one point five.
 
 75
-00:05:19,279 --> 00:05:24,772
+00:05:19,592 --> 00:05:24,785
 The sum of heights is three point five,
 times zero point five: one point seven
 
 76
-00:05:24,772 --> 00:05:25,124
+00:05:24,785 --> 00:05:25,118
 five.
 
 77
-00:05:26,267 --> 00:05:31,827
+00:05:26,266 --> 00:05:30,640
 For the right sum, use zero point five,
-one, one point five and two. The heights
+one, one point five and two.
 
 78
-00:05:31,827 --> 00:05:36,763
-add to seven point five, times zero point
-five: three point seven five.
+00:05:31,090 --> 00:05:36,466
+The heights add to seven point five, times
+zero point five: three point seven five.
 
 79
-00:05:37,900 --> 00:05:40,652
+00:05:37,600 --> 00:05:40,565
 For the midpoint sum, use the middle of
 each interval.
 
 80
-00:05:41,800 --> 00:05:47,241
+00:05:41,700 --> 00:05:47,141
 The heights add to five point two five,
 times zero point five: two point six two
 
 81
-00:05:47,241 --> 00:05:47,581
+00:05:47,141 --> 00:05:47,481
 five.
 
 82
-00:05:48,700 --> 00:05:54,216
+00:05:48,600 --> 00:05:52,440
 The exact area is eight thirds, about two
-point six six seven. Since the function is
+point six six seven.
 
 83
-00:05:54,216 --> 00:05:59,732
-increasing, the left sum is too small and
-the right sum is too big. The midpoint sum
+00:05:52,890 --> 00:05:57,981
+Since the function is increasing, the left
+sum is too small and the right sum is too
 
 84
-00:05:59,732 --> 00:06:00,455
-is closest.
+00:05:57,981 --> 00:05:58,223
+big.
 
 85
-00:06:01,600 --> 00:06:07,156
+00:05:58,673 --> 00:06:00,380
+The midpoint sum is closest.
+
+86
+00:06:01,500 --> 00:06:07,056
 The left sum is one point seven five, the
 right sum is three point seven five, and
 
-86
-00:06:07,156 --> 00:06:10,069
+87
+00:06:07,056 --> 00:06:09,969
 the midpoint sum is two point six two
 five.
 
-87
-00:06:11,200 --> 00:06:16,701
-Watch out. The width is b minus a, divided
-by n. For an increasing function, the left
-
 88
-00:06:16,701 --> 00:06:21,749
-sum underestimates and the right sum
-overestimates. And more rectangles give a
+00:06:11,100 --> 00:06:11,932
+Watch out.
 
 89
-00:06:21,749 --> 00:06:22,784
-better estimate.
+00:06:12,382 --> 00:06:14,984
+The width is b minus a, divided by n.
 
 90
-00:06:23,933 --> 00:06:29,703
+00:06:15,434 --> 00:06:19,820
+For an increasing function, the left sum
+underestimates and the right sum
+
+91
+00:06:19,820 --> 00:06:20,661
+overestimates.
+
+92
+00:06:21,111 --> 00:06:23,522
+And more rectangles give a better
+estimate.
+
+93
+00:06:24,666 --> 00:06:30,436
 Your turn. Find the right Riemann sum for
 f of x equals x on zero to four, with four
 
-91
-00:06:29,703 --> 00:06:32,381
+94
+00:06:30,436 --> 00:06:33,114
 rectangles. Pause the video and try it.
 
-92
-00:06:36,900 --> 00:06:41,295
+95
+00:06:37,633 --> 00:06:42,284
 The width is one, and the heights are one,
 two, three and four. The sum is ten.
 
-93
-00:06:42,433 --> 00:06:47,404
+96
+00:06:43,433 --> 00:06:48,404
 In this lesson, we'll define the definite
 integral as the exact accumulated area.
 
-94
-00:06:48,533 --> 00:06:53,141
+97
+00:06:49,533 --> 00:06:54,141
 As the number of rectangles goes to
 infinity, Riemann sums approach a limit.
 
-95
-00:06:53,591 --> 00:06:56,748
+98
+00:06:54,591 --> 00:06:57,748
 That limit is the definite integral of f
 from a to b.
 
-96
-00:06:57,866 --> 00:07:02,858
+99
+00:06:58,866 --> 00:07:03,858
 We write the integral sign, then f of x d
 x, with a at the bottom and b at the top.
 
-97
-00:07:03,308 --> 00:07:06,359
+100
+00:07:04,308 --> 00:07:07,359
 The d x reminds us of the tiny widths
 delta x.
 
-98
-00:07:07,500 --> 00:07:12,947
+101
+00:07:08,500 --> 00:07:13,947
 Some integrals are just geometry. The
 integral from zero to three of two x is a
 
-99
-00:07:12,947 --> 00:07:16,118
+102
+00:07:13,947 --> 00:07:17,118
 triangle with base three and height six:
 nine.
 
-100
-00:07:16,568 --> 00:07:22,223
+103
+00:07:17,568 --> 00:07:23,223
 The integral from negative two to two of
 the square root of four minus x squared is
 
-101
-00:07:22,223 --> 00:07:24,675
+104
+00:07:23,223 --> 00:07:25,675
 half a circle of radius two: two pi.
 
-102
-00:07:25,800 --> 00:07:30,493
+105
+00:07:26,800 --> 00:07:31,493
 The integral gives signed area: area above
 the axis minus area below.
 
-103
-00:07:30,943 --> 00:07:36,148
+106
+00:07:31,943 --> 00:07:37,148
 The integral of sine x from zero to two pi
 is zero, since the two humps cancel.
 
-104
-00:07:37,266 --> 00:07:41,853
+107
+00:07:38,266 --> 00:07:42,853
 Integrals add over adjacent intervals, and
 reversing limits flips the sign.
 
-105
-00:07:42,303 --> 00:07:46,506
+108
+00:07:43,303 --> 00:07:47,506
 Constants factor out, and the integral of
 a sum is the sum of the integrals.
 
-106
-00:07:47,633 --> 00:07:53,030
+109
+00:07:48,633 --> 00:07:54,030
 Your turn. If the integral from zero to
 five of f is eight and from zero to two of
 
-107
-00:07:53,030 --> 00:07:56,124
+110
+00:07:54,030 --> 00:07:57,124
 f is three, find the integral from two to
 five.
 
-108
-00:07:56,574 --> 00:07:58,024
+111
+00:07:57,574 --> 00:07:59,024
 Pause the video and try it.
 
-109
-00:07:58,474 --> 00:08:00,245
+112
+00:07:59,474 --> 00:08:01,245
 Eight minus three, which is five.
 
-110
-00:08:01,366 --> 00:08:06,145
+113
+00:08:02,366 --> 00:08:07,145
 Let's evaluate definite integrals using
 their properties, and using geometry.
 
-111
-00:08:07,566 --> 00:08:12,678
+114
+00:08:08,566 --> 00:08:13,678
 Suppose the integral of f from zero to
 five is seven, the integral of f from zero
 
-112
-00:08:12,678 --> 00:08:17,601
+115
+00:08:13,678 --> 00:08:18,601
 to two is three, and the integral of g
 from zero to five is negative two. Find
 
-113
-00:08:17,601 --> 00:08:22,713
+116
+00:08:18,601 --> 00:08:23,713
 the integral of f from two to five, the
 integral of two f minus three g from zero
 
-114
-00:08:22,713 --> 00:08:27,952
+117
+00:08:23,713 --> 00:08:28,952
 to five, and the integral of f from five
 to zero. Then use geometry to evaluate the
 
-115
-00:08:27,952 --> 00:08:32,685
+118
+00:08:28,952 --> 00:08:33,685
 integral from negative three to three of
 root nine minus x squared, and the
 
-116
-00:08:32,685 --> 00:08:35,336
+119
+00:08:33,685 --> 00:08:36,336
 integral from zero to four of x minus two.
 
-117
-00:08:36,466 --> 00:08:42,328
+120
+00:08:37,466 --> 00:08:43,328
 The integral from zero to five splits into
 zero to two plus two to five. So two to
 
-118
-00:08:42,328 --> 00:08:44,615
+121
+00:08:43,328 --> 00:08:45,615
 five is seven minus three: four.
 
-119
-00:08:45,733 --> 00:08:50,978
+122
+00:08:46,733 --> 00:08:51,978
 Integrals are linear. Two times seven,
 minus three times negative two: fourteen
 
-120
-00:08:50,978 --> 00:08:52,239
+123
+00:08:51,978 --> 00:08:53,239
 plus six is twenty.
 
-121
-00:08:52,366 --> 00:08:56,587
+124
+00:08:53,366 --> 00:08:57,587
 Swapping the limits changes the sign:
 negative seven.
 
-122
-00:08:57,733 --> 00:09:03,283
+125
+00:08:58,733 --> 00:09:04,283
 For part d, y equals root nine minus x
 squared is the top half of a circle with
 
-123
-00:09:03,283 --> 00:09:04,197
+126
+00:09:04,283 --> 00:09:05,197
 radius three.
 
-124
-00:09:05,333 --> 00:09:10,455
+127
+00:09:06,333 --> 00:09:11,455
 So the integral is the area of a
 semicircle: one half pi times nine, which
 
-125
-00:09:10,455 --> 00:09:11,839
+128
+00:09:11,455 --> 00:09:12,839
 is nine pi over two.
 
-126
-00:09:12,966 --> 00:09:18,719
+129
+00:09:13,966 --> 00:09:19,719
 For part e, the line x minus two makes a
 triangle of area two below the axis, and
 
-127
-00:09:18,719 --> 00:09:24,046
+130
+00:09:19,719 --> 00:09:25,046
 one of area two above it. Area below
 counts as negative, so the integral is
 
-128
-00:09:24,046 --> 00:09:24,401
+131
+00:09:25,046 --> 00:09:25,401
 zero.
 
-129
-00:09:25,533 --> 00:09:30,333
+132
+00:09:26,533 --> 00:09:31,333
 The answers are four, twenty, negative
 seven, nine pi over two, and zero.
 
-130
-00:09:31,466 --> 00:09:36,576
+133
+00:09:32,466 --> 00:09:37,576
 Watch out. A definite integral is signed
 area: regions below the axis count as
 
-131
-00:09:36,576 --> 00:09:42,078
+134
+00:09:37,576 --> 00:09:43,078
 negative. Reversing the limits changes the
 sign. And look for familiar shapes before
 
-132
-00:09:42,078 --> 00:09:43,519
+135
+00:09:43,078 --> 00:09:44,519
 doing any harder work.
 
-133
-00:09:44,666 --> 00:09:49,799
+136
+00:09:45,666 --> 00:09:50,799
 Your turn. Use geometry to evaluate the
 integral from zero to three of two x.
 
-134
-00:09:49,799 --> 00:09:51,599
+137
+00:09:50,799 --> 00:09:52,599
 Pause the video and try it.
 
-135
-00:09:56,133 --> 00:10:00,101
+138
+00:09:57,133 --> 00:10:01,101
 It's a triangle with base three and height
 six. The area is nine.
 
-136
-00:10:01,233 --> 00:10:05,708
+139
+00:10:02,233 --> 00:10:06,708
 In this lesson, we'll meet the Fundamental
 Theorem of Calculus, which ties
 
-137
-00:10:05,708 --> 00:10:07,825
+140
+00:10:06,708 --> 00:10:08,825
 derivatives and integrals together.
 
-138
-00:10:08,966 --> 00:10:15,539
+141
+00:10:09,966 --> 00:10:16,539
 Part one: if g of x is the integral from a
 to x of f of t d t, then g prime of x
 
-139
-00:10:15,539 --> 00:10:16,689
+142
+00:10:16,539 --> 00:10:17,689
 equals f of x.
 
-140
-00:10:17,139 --> 00:10:21,064
+143
+00:10:18,139 --> 00:10:22,064
 The rate at which accumulated area grows
 is the height of the curve.
 
-141
-00:10:22,200 --> 00:10:27,381
+144
+00:10:23,200 --> 00:10:28,381
 The derivative of the integral from zero
 to x of the square root of one plus t
 
-142
-00:10:27,381 --> 00:10:30,370
+145
+00:10:28,381 --> 00:10:31,370
 cubed is the square root of one plus x
 cubed.
 
-143
-00:10:30,820 --> 00:10:35,556
+146
+00:10:31,820 --> 00:10:36,556
 With x squared as the upper limit, use the
 chain rule: multiply by two x.
 
-144
-00:10:36,700 --> 00:10:42,765
+147
+00:10:37,700 --> 00:10:43,765
 Part two: if F is any antiderivative of f,
 then the integral from a to b of f equals
 
-145
-00:10:42,765 --> 00:10:44,209
+148
+00:10:43,765 --> 00:10:45,209
 F of b minus F of a.
 
-146
-00:10:44,659 --> 00:10:48,051
+149
+00:10:45,659 --> 00:10:49,051
 To find an area, find a function whose
 derivative is f.
 
-147
-00:10:49,200 --> 00:10:54,385
+150
+00:10:50,200 --> 00:10:55,385
 The integral from zero to two of x
 squared: an antiderivative is x cubed over
 
-148
-00:10:54,385 --> 00:10:54,789
+151
+00:10:55,385 --> 00:10:55,789
 three.
 
-149
-00:10:55,239 --> 00:11:00,231
+152
+00:10:56,239 --> 00:11:01,231
 Eight thirds minus zero is eight thirds,
 exactly what our Riemann sums approached.
 
-150
-00:11:01,366 --> 00:11:05,899
+153
+00:11:02,366 --> 00:11:06,899
 Before this theorem, areas needed infinite
 sums. Now they need only an
 
-151
-00:11:05,899 --> 00:11:06,870
+154
+00:11:06,899 --> 00:11:07,870
 antiderivative.
 
-152
-00:11:07,320 --> 00:11:10,222
+155
+00:11:08,320 --> 00:11:11,222
 Differentiation and integration undo each
 other.
 
-153
-00:11:11,366 --> 00:11:15,292
+156
+00:11:12,366 --> 00:11:16,292
 Your turn. Evaluate the integral from one
 to e of one over x.
 
-154
-00:11:15,742 --> 00:11:17,192
+157
+00:11:16,742 --> 00:11:18,192
 Pause the video and try it.
 
-155
-00:11:17,642 --> 00:11:20,010
+158
+00:11:18,642 --> 00:11:21,010
 ln e minus ln one, which is one.
 
-156
-00:11:21,133 --> 00:11:25,805
+159
+00:11:22,133 --> 00:11:26,805
 Here's a worked example of both parts of
 the fundamental theorem of calculus.
 
-157
-00:11:27,233 --> 00:11:32,769
+160
+00:11:28,233 --> 00:11:33,769
 Evaluate the integral from one to three of
 three x squared minus two x. Then find the
 
-158
-00:11:32,769 --> 00:11:37,915
+161
+00:11:33,769 --> 00:11:38,915
 derivative of the integral from two to x
 of root one plus t cubed. And find the
 
-159
-00:11:37,915 --> 00:11:41,953
+162
+00:11:38,915 --> 00:11:42,953
 derivative of the integral from zero to x
 squared of cosine t.
 
-160
-00:11:43,100 --> 00:11:48,473
+163
+00:11:44,100 --> 00:11:49,473
 The evaluation part says: find an
 antiderivative F, then compute F of b
 
-161
-00:11:48,473 --> 00:11:49,457
+164
+00:11:49,473 --> 00:11:50,457
 minus F of a.
 
-162
-00:11:50,600 --> 00:11:55,848
+165
+00:11:51,600 --> 00:11:56,848
 An antiderivative of three x squared minus
 two x is x cubed minus x squared.
 
-163
-00:11:56,966 --> 00:12:01,643
+166
+00:11:57,966 --> 00:12:02,643
 At three, that's twenty seven minus nine,
 eighteen. At one, it's zero. So the
 
-164
-00:12:01,643 --> 00:12:02,918
+167
+00:12:02,643 --> 00:12:03,918
 integral is eighteen.
 
-165
-00:12:04,066 --> 00:12:09,315
+168
+00:12:05,066 --> 00:12:10,315
 The other part says the derivative of an
 integral with upper limit x is just the
 
-166
-00:12:09,315 --> 00:12:11,021
+169
+00:12:10,315 --> 00:12:12,021
 integrand, evaluated at x.
 
-167
-00:12:12,166 --> 00:12:17,649
+170
+00:12:13,166 --> 00:12:18,649
 So the answer is root one plus x cubed. No
 integration needed. The lower limit two
 
-168
-00:12:17,649 --> 00:12:18,652
+171
+00:12:18,649 --> 00:12:19,652
 doesn't matter.
 
-169
-00:12:19,800 --> 00:12:25,547
+172
+00:12:20,800 --> 00:12:26,547
 In part c the upper limit is x squared, so
 we need the chain rule. Plug in x squared,
 
-170
-00:12:25,547 --> 00:12:28,184
+173
+00:12:26,547 --> 00:12:29,184
 then multiply by its derivative, two x.
 
-171
-00:12:29,333 --> 00:12:34,517
+174
+00:12:30,333 --> 00:12:35,517
 The answers are eighteen, root one plus x
 cubed, and two x cosine x squared.
 
-172
-00:12:35,666 --> 00:12:41,032
+175
+00:12:36,666 --> 00:12:42,032
 Watch out. It's F of the top limit minus F
 of the bottom limit, in that order. The
 
-173
-00:12:41,032 --> 00:12:46,398
+176
+00:12:42,032 --> 00:12:47,398
 derivative of an integral up to x is the
 integrand at x. And if the upper limit is
 
-174
-00:12:46,398 --> 00:12:49,277
+177
+00:12:47,398 --> 00:12:50,277
 a function of x, multiply by its
 derivative.
 
-175
-00:12:50,400 --> 00:12:55,855
+178
+00:12:51,400 --> 00:12:56,855
 Your turn. Evaluate the integral from zero
 to two of four x cubed. Pause the video
 
-176
-00:12:55,855 --> 00:12:56,586
+179
+00:12:56,855 --> 00:12:57,586
 and try it.
 
-177
-00:13:00,133 --> 00:13:05,784
+180
+00:13:01,133 --> 00:13:06,784
 The antiderivative is x to the fourth.
 Sixteen minus zero is sixteen.
 
-178
-00:13:06,933 --> 00:13:10,346
+181
+00:13:07,933 --> 00:13:11,346
 In this lesson, we'll learn to run
 differentiation backward.
 
-179
-00:13:11,466 --> 00:13:14,837
+182
+00:13:12,466 --> 00:13:15,837
 F is an antiderivative of f if F prime
 equals f.
 
-180
-00:13:15,287 --> 00:13:17,804
+183
+00:13:16,287 --> 00:13:18,804
 x squared is an antiderivative of two x.
 
-181
-00:13:17,933 --> 00:13:24,265
+184
+00:13:18,933 --> 00:13:25,265
 So is x squared plus five, or x squared
 minus seven. Antiderivatives differ by
 
-182
-00:13:24,265 --> 00:13:24,949
+185
+00:13:25,265 --> 00:13:25,949
 constants.
 
-183
-00:13:25,399 --> 00:13:29,324
+186
+00:13:26,399 --> 00:13:30,324
 The indefinite integral of two x d x is x
 squared plus C.
 
-184
-00:13:30,466 --> 00:13:36,484
+187
+00:13:31,466 --> 00:13:37,484
 The power rule in reverse: the integral of
 x to the n is x to the n plus one, over n
 
-185
-00:13:36,484 --> 00:13:40,066
+188
+00:13:37,484 --> 00:13:41,066
 plus one, plus C, for n not equal to
 negative one.
 
-186
-00:13:40,516 --> 00:13:44,698
+189
+00:13:41,516 --> 00:13:45,698
 The integral of x to the n is easy to
 check: differentiate the answer.
 
-187
-00:13:45,833 --> 00:13:51,958
+190
+00:13:46,833 --> 00:13:52,958
 The integral of one over x is ln of the
 absolute value of x. The integral of e to
 
-188
-00:13:51,958 --> 00:13:53,470
+191
+00:13:52,958 --> 00:13:54,470
 the x is e to the x.
 
-189
-00:13:53,920 --> 00:14:00,267
+192
+00:13:54,920 --> 00:14:01,267
 The integral of cosine x is sine x, and of
 sine x is negative cosine x, and of secant
 
-190
-00:14:00,267 --> 00:14:01,984
+193
+00:14:01,267 --> 00:14:02,984
 squared x is tangent x.
 
-191
-00:14:03,133 --> 00:14:08,381
+194
+00:14:04,133 --> 00:14:09,381
 If f prime of x equals six x squared and f
 of one equals five, find f.
 
-192
-00:14:08,831 --> 00:14:15,522
+195
+00:14:09,831 --> 00:14:16,522
 f equals two x cubed plus C. Then two plus
 C equals five, so C equals three: f of x
 
-193
-00:14:15,522 --> 00:14:17,940
+196
+00:14:16,522 --> 00:14:18,940
 equals two x cubed plus three.
 
-194
-00:14:19,066 --> 00:14:24,506
+197
+00:14:20,066 --> 00:14:25,506
 Your turn. Find the integral of four x
 cubed minus three over x plus e to the x.
 
-195
-00:14:24,956 --> 00:14:26,407
+198
+00:14:25,956 --> 00:14:27,407
 Pause the video and try it.
 
-196
-00:14:26,857 --> 00:14:31,593
+199
+00:14:27,857 --> 00:14:32,593
 x to the fourth minus three ln absolute x
 plus e to the x, plus C.
 
-197
-00:14:32,733 --> 00:14:37,654
+200
+00:14:33,733 --> 00:14:38,654
 Let's find a general antiderivative, then
 use an initial condition to pin down the
 
-198
-00:14:37,654 --> 00:14:38,194
+201
+00:14:38,654 --> 00:14:39,194
 constant.
 
-199
-00:14:39,633 --> 00:14:45,655
+202
+00:14:40,633 --> 00:14:46,655
 Find the integral of six x squared minus
 four over x plus three root x plus two e
 
-200
-00:14:45,655 --> 00:14:51,677
+203
+00:14:46,655 --> 00:14:52,677
 to the x. Then find f, given that f prime
 of x is six x minus two and f of one is
 
-201
-00:14:51,677 --> 00:14:52,049
+204
+00:14:52,677 --> 00:14:53,049
 five.
 
-202
-00:14:53,166 --> 00:14:58,982
+205
+00:14:54,166 --> 00:14:59,982
 The power rule in reverse: add one to the
 exponent, then divide by the new exponent.
 
-203
-00:14:58,982 --> 00:15:03,967
+206
+00:14:59,982 --> 00:15:04,967
 The exception is one over x, whose
 antiderivative is l n of the absolute
 
-204
-00:15:03,967 --> 00:15:04,729
+207
+00:15:04,967 --> 00:15:05,729
 value of x.
 
-205
-00:15:05,866 --> 00:15:11,901
+208
+00:15:06,866 --> 00:15:12,901
 Six x squared becomes two x cubed.
 Negative four over x becomes negative four
 
-206
-00:15:11,901 --> 00:15:13,546
+209
+00:15:12,901 --> 00:15:14,546
 l n absolute value x.
 
-207
-00:15:14,666 --> 00:15:20,151
+210
+00:15:15,666 --> 00:15:21,151
 Three root x is three x to the one half.
 Add one to get three halves, and divide by
 
-208
-00:15:20,151 --> 00:15:25,504
+211
+00:15:21,151 --> 00:15:26,504
 three halves: two x to the three halves.
 And two e to the x stays two e to the x.
 
-209
-00:15:26,633 --> 00:15:28,916
+212
+00:15:27,633 --> 00:15:29,916
 Put them together, and don't forget plus
 C.
 
-210
-00:15:30,033 --> 00:15:35,962
+213
+00:15:31,033 --> 00:15:36,962
 For part b, the general antiderivative of
 six x minus two is three x squared minus
 
-211
-00:15:35,962 --> 00:15:36,902
+214
+00:15:36,962 --> 00:15:37,902
 two x plus C.
 
-212
-00:15:38,033 --> 00:15:43,281
+215
+00:15:39,033 --> 00:15:44,281
 Use the condition. At one, three minus two
 plus C equals five, so C is four.
 
-213
-00:15:44,400 --> 00:15:50,686
+216
+00:15:45,400 --> 00:15:51,686
 The integral is two x cubed minus four l n
 absolute value x plus two x to the three
 
-214
-00:15:50,686 --> 00:15:56,821
+217
+00:15:51,686 --> 00:15:57,821
 halves plus two e to the x plus C. And f
 of x is three x squared minus two x plus
 
-215
-00:15:56,821 --> 00:15:57,200
+218
+00:15:57,821 --> 00:15:58,200
 four.
 
-216
-00:15:58,333 --> 00:16:03,325
+219
+00:15:59,333 --> 00:16:04,325
 Watch out. Always write plus C for an
 indefinite integral. The integral of one
 
-217
-00:16:03,325 --> 00:16:08,445
+220
+00:16:04,325 --> 00:16:09,445
 over x is l n absolute value x, because
 the power rule would divide by zero. And
 
-218
-00:16:08,445 --> 00:16:11,773
+221
+00:16:09,445 --> 00:16:12,773
 you can always check by differentiating
 your answer.
 
-219
-00:16:12,900 --> 00:16:17,316
+222
+00:16:13,900 --> 00:16:18,316
 Your turn. Integrate cosine x plus three.
 Pause the video and try it.
 
-220
-00:16:21,833 --> 00:16:23,817
+223
+00:16:22,833 --> 00:16:24,817
 Sine x plus three x plus C.
 
-221
-00:16:24,966 --> 00:16:30,174
+224
+00:16:25,966 --> 00:16:31,174
 Next up: Integration by Substitution. If
 this helped, subscribe to School STEM,
 
-222
-00:16:30,174 --> 00:16:30,833
+225
+00:16:31,174 --> 00:16:31,833
 Explained.
 

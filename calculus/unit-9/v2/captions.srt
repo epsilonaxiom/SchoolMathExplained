@@ -17,1223 +17,1223 @@ pi. That matches pi r squared for a circle
 of radius three.
 
 5
-00:00:14,855 --> 00:00:18,674
+00:00:14,855 --> 00:00:18,866
 By the end of this video, you'll solve
 problems like this on your own.
 
 6
-00:00:19,800 --> 00:00:20,760
+00:00:20,000 --> 00:00:20,960
 Here's the plan.
 
 7
-00:00:21,210 --> 00:00:26,176
+00:00:21,410 --> 00:00:26,376
 We'll cover Derivatives of Parametric
 Equations, Arc Length and Motion Along a
 
 8
-00:00:26,176 --> 00:00:29,487
+00:00:26,376 --> 00:00:29,687
 Parametric Curve, Vector-Valued Functions,
 and more.
 
 9
-00:00:29,937 --> 00:00:34,948
+00:00:30,137 --> 00:00:35,148
 Every topic gets a step-by-step worked
 example, and we finish with a real-world
 
 10
-00:00:34,948 --> 00:00:36,977
+00:00:35,148 --> 00:00:37,177
 problem: tracking a thrown ball.
 
 11
-00:00:37,427 --> 00:00:38,515
+00:00:37,627 --> 00:00:38,737
 Let's get started.
 
 12
-00:00:40,033 --> 00:00:44,577
+00:00:40,266 --> 00:00:44,810
 In this lesson, a BC topic, we'll find
 slopes on parametric curves.
 
 13
-00:00:45,700 --> 00:00:53,323
+00:00:45,933 --> 00:00:53,556
 If x and y both depend on t, the chain
 rule gives d y d x equals d y d t over d x
 
 14
-00:00:53,323 --> 00:00:53,700
+00:00:53,556 --> 00:00:53,933
 d t.
 
 15
-00:00:54,150 --> 00:00:56,966
+00:00:54,383 --> 00:00:57,199
 Divide the vertical rate by the horizontal
 rate.
 
 16
-00:00:58,100 --> 00:01:05,030
+00:00:58,333 --> 00:01:05,263
 For x equals t squared and y equals t
 cubed minus three t: d x d t is two t, d y
 
 17
-00:01:05,030 --> 00:01:08,062
+00:01:05,263 --> 00:01:08,295
 d t is three t squared minus three.
 
 18
-00:01:08,512 --> 00:01:13,078
+00:01:08,745 --> 00:01:13,311
 So d y d x equals three t squared minus
 three, over two t.
 
 19
-00:01:14,200 --> 00:01:21,378
+00:01:14,433 --> 00:01:21,611
 Horizontal tangents occur where d y d t is
 zero and d x d t isn't: t equals plus or
 
 20
-00:01:21,378 --> 00:01:22,242
+00:01:21,611 --> 00:01:22,475
 minus one.
 
 21
-00:01:22,692 --> 00:01:29,306
+00:01:22,925 --> 00:01:29,539
 Vertical tangents occur where d x d t is
 zero and d y d t isn't: t equals zero.
 
 22
-00:01:30,433 --> 00:01:37,112
+00:01:30,666 --> 00:01:37,345
 The second derivative is the derivative of
 d y d x with respect to t, divided by d x
 
 23
-00:01:37,112 --> 00:01:37,430
+00:01:37,345 --> 00:01:37,663
 d t.
 
 24
-00:01:37,880 --> 00:01:40,846
+00:01:38,113 --> 00:01:41,079
 It's not just d squared y over d t
 squared.
 
 25
-00:01:41,966 --> 00:01:47,552
+00:01:42,199 --> 00:01:47,785
 Find the tangent line at t equals two. The
 point is four, two, and the slope is nine
 
 26
-00:01:47,552 --> 00:01:48,217
+00:01:47,785 --> 00:01:48,450
 over four.
 
 27
-00:01:48,667 --> 00:01:52,422
+00:01:48,900 --> 00:01:52,655
 y minus two equals nine fourths times x
 minus four.
 
 28
-00:01:53,566 --> 00:01:59,220
+00:01:53,799 --> 00:01:59,453
 Your turn. Find d y d x for x equals
 cosine t, y equals sine t.
 
 29
-00:01:59,670 --> 00:02:01,120
+00:01:59,903 --> 00:02:01,353
 Pause the video and try it.
 
 30
-00:02:01,570 --> 00:02:06,157
+00:02:01,803 --> 00:02:06,390
 Cosine t over negative sine t, which is
 negative cotangent t.
 
 31
-00:02:07,300 --> 00:02:12,443
+00:02:07,533 --> 00:02:12,676
 Let's find slopes, tangent lines and
 concavity for a curve given by parametric
 
 32
-00:02:12,443 --> 00:02:13,103
+00:02:12,676 --> 00:02:13,336
 equations.
 
 33
-00:02:14,533 --> 00:02:19,996
+00:02:14,766 --> 00:02:20,229
 A curve is given by x equals t squared,
 and y equals t cubed minus three t. Find
 
 34
-00:02:19,996 --> 00:02:25,527
+00:02:20,229 --> 00:02:25,760
 the tangent line at t equals two. Find
 where the tangent is horizontal, and where
 
 35
-00:02:25,527 --> 00:02:29,829
+00:02:25,760 --> 00:02:30,062
 it's vertical. Then find the second
 derivative at t equals two.
 
 36
-00:02:30,967 --> 00:02:37,871
+00:02:31,200 --> 00:02:38,104
 The slope of a parametric curve is d y d t
 divided by d x d t. That's three t squared
 
 37
-00:02:37,871 --> 00:02:39,820
+00:02:38,104 --> 00:02:40,053
 minus three, over two t.
 
 38
-00:02:40,967 --> 00:02:46,805
+00:02:41,200 --> 00:02:47,038
 At t equals two the slope is nine over
 four. The point is x equals four, y equals
 
 39
-00:02:46,805 --> 00:02:48,967
+00:02:47,038 --> 00:02:49,200
 eight minus six, which is two.
 
 40
-00:02:50,100 --> 00:02:55,455
+00:02:50,333 --> 00:02:55,688
 So the tangent line is y minus two equals
 nine fourths times x minus four.
 
 41
-00:02:56,600 --> 00:03:02,873
+00:02:56,833 --> 00:03:03,106
 The tangent is horizontal where d y d t is
 zero: t equals plus or minus one. Those
 
 42
-00:03:02,873 --> 00:03:06,392
+00:03:03,106 --> 00:03:06,625
 are the points one, negative two and one,
 two.
 
 43
-00:03:07,533 --> 00:03:12,611
+00:03:07,766 --> 00:03:12,844
 It's vertical where d x d t is zero: t
 equals zero, at the origin.
 
 44
-00:03:13,733 --> 00:03:18,917
+00:03:13,966 --> 00:03:19,150
 For the second derivative, differentiate
 the slope with respect to t, then divide
 
 45
-00:03:18,917 --> 00:03:23,973
+00:03:19,150 --> 00:03:24,206
 by d x d t again. The slope is three
 halves t minus three halves over t, so its
 
 46
-00:03:23,973 --> 00:03:27,621
+00:03:24,206 --> 00:03:27,854
 derivative is three halves plus three over
 two t squared.
 
 47
-00:03:28,767 --> 00:03:33,811
+00:03:29,000 --> 00:03:34,044
 At t equals two, that's fifteen eighths
 over four: fifteen over thirty two.
 
 48
-00:03:33,811 --> 00:03:36,703
+00:03:34,044 --> 00:03:36,936
 Positive, so the curve is concave up
 there.
 
 49
-00:03:37,833 --> 00:03:43,078
+00:03:38,066 --> 00:03:43,311
 The tangent line is y minus two equals
 nine fourths times x minus four. The
 
 50
-00:03:43,078 --> 00:03:48,672
+00:03:43,311 --> 00:03:48,905
 tangent is horizontal at one, plus or
 minus two, and vertical at the origin. The
 
 51
-00:03:48,672 --> 00:03:52,937
+00:03:48,905 --> 00:03:53,170
 second derivative at t equals two is
 fifteen over thirty two.
 
 52
-00:03:54,067 --> 00:03:59,772
+00:03:54,300 --> 00:04:00,005
 Watch out. The slope is d y d t divided by
 d x d t. For the second derivative,
 
 53
-00:03:59,772 --> 00:04:05,989
+00:04:00,005 --> 00:04:06,222
 differentiate the slope in t and divide by
 d x d t a second time. It is not the ratio
 
 54
-00:04:05,989 --> 00:04:07,891
+00:04:06,222 --> 00:04:08,124
 of the second derivatives.
 
 55
-00:04:09,033 --> 00:04:15,282
+00:04:09,266 --> 00:04:15,515
 Your turn. For x equals two t plus one and
 y equals t squared, find d y d x at t
 
 56
-00:04:15,282 --> 00:04:18,484
+00:04:15,515 --> 00:04:18,717
 equals three. Pause the video and try it.
 
 57
-00:04:23,033 --> 00:04:26,937
+00:04:23,266 --> 00:04:27,170
 Two t over two is t. At t equals three the
 slope is three.
 
 58
-00:04:28,066 --> 00:04:32,887
+00:04:28,300 --> 00:04:33,121
 In this lesson, a BC topic, we'll measure
 distance along parametric paths.
 
 59
-00:04:34,033 --> 00:04:39,607
+00:04:34,267 --> 00:04:39,841
 The arc length from t equals a to b is the
 integral of the square root of x prime
 
 60
-00:04:39,607 --> 00:04:41,947
+00:04:39,841 --> 00:04:42,181
 squared plus y prime squared, d t.
 
 61
-00:04:42,397 --> 00:04:44,957
+00:04:42,631 --> 00:04:45,191
 It adds tiny hypotenuses along the path.
 
 62
-00:04:46,099 --> 00:04:51,155
+00:04:46,333 --> 00:04:51,389
 For x equals t squared, y equals two
 thirds t cubed, from zero to one:
 
 63
-00:04:51,605 --> 00:04:56,946
+00:04:51,839 --> 00:04:57,180
 x prime is two t, y prime is two t
 squared. The integrand is two t times the
 
 64
-00:04:56,946 --> 00:05:02,568
+00:04:57,180 --> 00:05:02,802
 square root of one plus t squared, which
 integrates to two thirds times two root
 
 65
-00:05:02,568 --> 00:05:03,552
+00:05:02,802 --> 00:05:03,786
 two minus one.
 
 66
-00:05:04,699 --> 00:05:09,466
+00:05:04,933 --> 00:05:09,700
 If the curve is a particle's path, the
 speed is the square root of x prime
 
 67
-00:05:09,466 --> 00:05:11,334
+00:05:09,700 --> 00:05:11,568
 squared plus y prime squared.
 
 68
-00:05:11,784 --> 00:05:14,600
+00:05:12,018 --> 00:05:14,834
 Speed is the integrand of the arc length
 formula.
 
 69
-00:05:15,733 --> 00:05:21,413
+00:05:15,967 --> 00:05:21,647
 For x equals three cosine t, y equals
 three sine t, the speed is three at all
 
 70
-00:05:21,413 --> 00:05:21,855
+00:05:21,647 --> 00:05:22,089
 times.
 
 71
-00:05:22,305 --> 00:05:26,209
+00:05:22,539 --> 00:05:26,443
 From zero to two pi, the distance is six
 pi, the circumference.
 
 72
-00:05:27,333 --> 00:05:30,149
+00:05:27,567 --> 00:05:30,383
 Total distance traveled is the integral of
 speed.
 
 73
-00:05:30,599 --> 00:05:33,585
+00:05:30,833 --> 00:05:33,819
 It's always positive, even if the path
 doubles back.
 
 74
-00:05:34,733 --> 00:05:40,791
+00:05:34,967 --> 00:05:41,025
 Your turn. Find the speed at t equals one
 for x equals t squared, y equals four t.
 
 75
-00:05:41,241 --> 00:05:42,692
+00:05:41,475 --> 00:05:42,926
 Pause the video and try it.
 
 76
-00:05:43,142 --> 00:05:48,427
+00:05:43,376 --> 00:05:48,661
 x prime is two, y prime is four, so the
 speed is the square root of twenty, about
 
 77
-00:05:48,427 --> 00:05:49,862
+00:05:48,661 --> 00:05:50,096
 four point four seven.
 
 78
-00:05:51,000 --> 00:05:55,672
+00:05:51,233 --> 00:05:55,905
 Here's a worked example of finding speed,
 and the distance traveled, along a
 
 79
-00:05:55,672 --> 00:05:56,717
+00:05:55,905 --> 00:05:56,950
 parametric curve.
 
 80
-00:05:58,167 --> 00:06:04,069
+00:05:58,400 --> 00:06:04,302
 A particle's position is x equals three t
 squared, y equals two t cubed, for t from
 
 81
-00:06:04,069 --> 00:06:09,260
+00:06:04,302 --> 00:06:09,493
 zero to one. Find its speed at t equals
 one, and the distance it travels.
 
 82
-00:06:10,400 --> 00:06:16,928
+00:06:10,633 --> 00:06:17,161
 Differentiate each coordinate. d x d t is
 six t, and d y d t is six t squared.
 
 83
-00:06:18,067 --> 00:06:22,547
+00:06:18,300 --> 00:06:22,780
 Speed is the length of the velocity: the
 square root of the sum of the squares.
 
 84
-00:06:23,667 --> 00:06:29,124
+00:06:23,900 --> 00:06:29,357
 Factor thirty six t squared out of the
 root. The speed is six t times root one
 
 85
-00:06:29,124 --> 00:06:30,173
+00:06:29,357 --> 00:06:30,406
 plus t squared.
 
 86
-00:06:31,300 --> 00:06:36,504
+00:06:31,533 --> 00:06:36,737
 At t equals one, the speed is six root
 two: about eight point four nine units per
 
 87
-00:06:36,504 --> 00:06:36,953
+00:06:36,737 --> 00:06:37,186
 second.
 
 88
-00:06:38,100 --> 00:06:44,127
+00:06:38,333 --> 00:06:44,360
 Distance traveled is the integral of
 speed. Let u be one plus t squared, so d u
 
 89
-00:06:44,127 --> 00:06:45,119
+00:06:44,360 --> 00:06:45,352
 is two t d t.
 
 90
-00:06:46,267 --> 00:06:51,797
+00:06:46,500 --> 00:06:52,030
 That becomes the integral of three root u
 from one to two. The antiderivative is two
 
 91
-00:06:51,797 --> 00:06:57,196
+00:06:52,030 --> 00:06:57,429
 u to the three halves. We get two times,
 two root two minus one: about three point
 
 92
-00:06:57,196 --> 00:06:57,723
+00:06:57,429 --> 00:06:57,956
 six six.
 
 93
-00:06:58,867 --> 00:07:04,490
+00:06:59,100 --> 00:07:04,723
 The speed at t equals one is six root two,
 and the particle travels about three point
 
 94
-00:07:04,490 --> 00:07:05,416
+00:07:04,723 --> 00:07:05,649
 six six units.
 
 95
-00:07:06,533 --> 00:07:12,484
+00:07:06,766 --> 00:07:12,717
 Watch out. Speed is the square root of d x
 d t squared plus d y d t squared. Distance
 
 96
-00:07:12,484 --> 00:07:18,015
+00:07:12,717 --> 00:07:18,248
 traveled is the integral of speed. And
 factor inside the root before you try to
 
 97
-00:07:18,015 --> 00:07:18,715
+00:07:18,248 --> 00:07:18,948
 integrate.
 
 98
-00:07:19,833 --> 00:07:25,443
+00:07:20,066 --> 00:07:25,676
 Your turn. For x equals three t and y
 equals four t, from t equals zero to two,
 
 99
-00:07:25,443 --> 00:07:29,348
+00:07:25,676 --> 00:07:29,581
 find the distance traveled. Pause the
 video and try it.
 
 100
-00:07:33,867 --> 00:07:38,987
+00:07:34,100 --> 00:07:39,220
 The speed is root nine plus sixteen, which
 is five. Over two seconds, that's ten
 
 101
-00:07:38,987 --> 00:07:39,371
+00:07:39,220 --> 00:07:39,604
 units.
 
 102
-00:07:40,500 --> 00:07:45,236
+00:07:40,733 --> 00:07:45,469
 In this lesson, a BC topic, we'll describe
 motion in the plane with vectors.
 
 103
-00:07:46,367 --> 00:07:52,150
+00:07:46,600 --> 00:07:52,383
 A vector-valued function r of t equals x
 of t, y of t gives a position vector at
 
 104
-00:07:52,150 --> 00:07:52,873
+00:07:52,383 --> 00:07:53,106
 each time.
 
 105
-00:07:53,323 --> 00:07:55,286
+00:07:53,556 --> 00:07:55,519
 Its tip traces the particle's path.
 
 106
-00:07:56,433 --> 00:08:02,508
+00:07:56,666 --> 00:08:02,741
 Differentiate componentwise. Velocity is x
 prime, y prime, and acceleration is x
 
 107
-00:08:02,508 --> 00:08:04,711
+00:08:02,741 --> 00:08:04,944
 double prime, y double prime.
 
 108
-00:08:05,161 --> 00:08:07,571
+00:08:05,394 --> 00:08:07,804
 The velocity vector is tangent to the
 path.
 
 109
-00:08:08,700 --> 00:08:11,495
+00:08:08,933 --> 00:08:11,728
 Speed is the magnitude of the velocity
 vector.
 
 110
-00:08:11,945 --> 00:08:14,057
+00:08:12,178 --> 00:08:14,290
 Direction comes from the vector itself.
 
 111
-00:08:15,200 --> 00:08:21,680
+00:08:15,433 --> 00:08:21,913
 r of t equals t squared, e to the t. Then
 v equals two t, e to the t, and a equals
 
 112
-00:08:21,680 --> 00:08:22,944
+00:08:21,913 --> 00:08:23,177
 two, e to the t.
 
 113
-00:08:23,394 --> 00:08:28,642
+00:08:23,627 --> 00:08:28,875
 At t equals zero, the velocity is zero,
 one: moving straight up with speed one.
 
 114
-00:08:29,767 --> 00:08:35,764
+00:08:30,000 --> 00:08:35,997
 Integrate componentwise to go back. If a
 equals zero, negative thirty two, v of
 
 115
-00:08:35,764 --> 00:08:40,092
+00:08:35,997 --> 00:08:40,325
 zero equals ten, twenty, and r of zero
 equals zero, zero:
 
 116
-00:08:40,542 --> 00:08:46,939
+00:08:40,775 --> 00:08:47,172
 v equals ten, twenty minus thirty two t,
 and r equals ten t, twenty t minus sixteen
 
 117
-00:08:46,939 --> 00:08:47,710
+00:08:47,172 --> 00:08:47,943
 t squared.
 
 118
-00:08:48,833 --> 00:08:55,105
+00:08:49,066 --> 00:08:55,338
 Your turn. Find the velocity of r of t
 equals sine t, cosine t at t equals zero.
 
 119
-00:08:55,555 --> 00:08:57,006
+00:08:55,788 --> 00:08:57,239
 Pause the video and try it.
 
 120
-00:08:57,456 --> 00:09:03,067
+00:08:57,689 --> 00:09:03,300
 v equals cosine t, negative sine t, which
 is one, zero at t equals zero.
 
 121
-00:09:04,200 --> 00:09:08,700
+00:09:04,433 --> 00:09:08,933
 Let's differentiate and integrate
 vector-valued functions to describe motion
 
 122
-00:09:08,700 --> 00:09:09,469
+00:09:08,933 --> 00:09:09,702
 in the plane.
 
 123
-00:09:10,900 --> 00:09:16,312
+00:09:11,133 --> 00:09:16,545
 In part a, the position vector is t cubed
 minus three t, comma, t squared. Find the
 
 124
-00:09:16,312 --> 00:09:21,593
+00:09:16,545 --> 00:09:21,826
 velocity, the acceleration and the speed
 at t equals two. In part b, the velocity
 
 125
-00:09:21,593 --> 00:09:26,810
+00:09:21,826 --> 00:09:27,043
 is two t, comma, three, and the position
 at time zero is one, negative two. Find
 
 126
-00:09:26,810 --> 00:09:28,244
+00:09:27,043 --> 00:09:28,477
 the position function.
 
 127
-00:09:29,367 --> 00:09:34,835
+00:09:29,600 --> 00:09:35,068
 Velocity is the derivative of position,
 one component at a time: three t squared
 
 128
-00:09:34,835 --> 00:09:36,407
+00:09:35,068 --> 00:09:36,640
 minus three, and two t.
 
 129
-00:09:37,533 --> 00:09:40,221
+00:09:37,766 --> 00:09:40,454
 At t equals two, the velocity is nine,
 four.
 
 130
-00:09:41,367 --> 00:09:46,575
+00:09:41,600 --> 00:09:46,808
 Speed is the magnitude: root eighty one
 plus sixteen, root ninety seven, about
 
 131
-00:09:46,575 --> 00:09:48,044
+00:09:46,808 --> 00:09:48,277
 nine point eight five.
 
 132
-00:09:49,167 --> 00:09:54,460
+00:09:49,400 --> 00:09:54,693
 Acceleration is the derivative of
 velocity: six t and two. At t equals two,
 
 133
-00:09:54,460 --> 00:09:55,801
+00:09:54,693 --> 00:09:56,034
 that's twelve, two.
 
 134
-00:09:56,933 --> 00:10:01,371
+00:09:57,166 --> 00:10:01,604
 For part b, integrate each component. Each
 one gets its own constant.
 
 135
-00:10:02,500 --> 00:10:08,299
+00:10:02,733 --> 00:10:08,532
 The initial position gives the constants:
 one and negative two. So the position is t
 
 136
-00:10:08,299 --> 00:10:11,268
+00:10:08,532 --> 00:10:11,501
 squared plus one, comma, three t minus
 two.
 
 137
-00:10:12,400 --> 00:10:17,520
+00:10:12,633 --> 00:10:17,753
 The velocity is nine, four. The
 acceleration is twelve, two. The speed is
 
 138
-00:10:17,520 --> 00:10:22,850
+00:10:17,753 --> 00:10:23,083
 root ninety seven. And in part b, the
 position is t squared plus one, comma,
 
 139
-00:10:22,850 --> 00:10:24,112
+00:10:23,083 --> 00:10:24,345
 three t minus two.
 
 140
-00:10:25,233 --> 00:10:30,217
+00:10:25,466 --> 00:10:30,450
 Watch out. Work one component at a time.
 Velocity is a vector, but speed is its
 
 141
-00:10:30,217 --> 00:10:35,012
+00:10:30,450 --> 00:10:35,245
 length, a single number. And when you
 integrate, each component gets its own
 
 142
-00:10:35,012 --> 00:10:35,580
+00:10:35,245 --> 00:10:35,813
 constant.
 
 143
-00:10:36,700 --> 00:10:42,470
+00:10:36,933 --> 00:10:42,703
 Your turn. For the position cosine t, sine
 t, find the speed. Pause the video and try
 
 144
-00:10:42,470 --> 00:10:42,673
+00:10:42,703 --> 00:10:42,906
 it.
 
 145
-00:10:46,200 --> 00:10:53,215
+00:10:46,433 --> 00:10:53,448
 The velocity is negative sine t, cosine t.
 Its magnitude is the root of sine squared
 
 146
-00:10:53,215 --> 00:10:58,443
+00:10:53,448 --> 00:10:58,676
 plus cosine squared, which is one.
 Constant speed around the unit circle.
 
 147
-00:10:59,566 --> 00:11:03,555
+00:10:59,800 --> 00:11:03,789
 In this lesson, a BC topic, we'll find
 slopes of polar curves.
 
 148
-00:11:04,699 --> 00:11:11,595
+00:11:04,933 --> 00:11:11,829
 A polar curve r equals f of theta is a
 parametric curve: x equals r cosine theta,
 
 149
-00:11:11,595 --> 00:11:13,467
+00:11:11,829 --> 00:11:13,701
 y equals r sine theta.
 
 150
-00:11:13,917 --> 00:11:15,560
+00:11:14,151 --> 00:11:15,794
 Theta plays the role of t.
 
 151
-00:11:16,699 --> 00:11:21,521
+00:11:16,933 --> 00:11:21,755
 So d y d x equals d y d theta over d x d
 theta.
 
 152
-00:11:21,971 --> 00:11:29,325
+00:11:22,205 --> 00:11:29,559
 d y d theta is r prime sine theta plus r
 cosine theta. d x d theta is r prime
 
 153
-00:11:29,325 --> 00:11:32,381
+00:11:29,559 --> 00:11:32,615
 cosine theta minus r sine theta.
 
 154
-00:11:33,499 --> 00:11:39,846
+00:11:33,733 --> 00:11:40,080
 For the cardioid r equals one plus cosine
 theta at theta equals pi over two: r is
 
 155
-00:11:39,846 --> 00:11:42,353
+00:11:40,080 --> 00:11:42,587
 one and r prime is negative one.
 
 156
-00:11:42,803 --> 00:11:48,925
+00:11:43,037 --> 00:11:49,159
 d y d theta is negative one, d x d theta
 is negative one, so the slope is one.
 
 157
-00:11:50,066 --> 00:11:56,607
+00:11:50,300 --> 00:11:56,841
 Horizontal tangents: d y d theta equals
 zero. Vertical tangents: d x d theta
 
 158
-00:11:56,607 --> 00:11:57,639
+00:11:56,841 --> 00:11:57,873
 equals zero.
 
 159
-00:11:58,089 --> 00:12:01,012
+00:11:58,323 --> 00:12:01,246
 Check that the other derivative isn't also
 zero.
 
 160
-00:12:02,133 --> 00:12:05,503
+00:12:02,367 --> 00:12:05,737
 Don't confuse d r d theta with d y d x.
 
 161
-00:12:05,953 --> 00:12:12,317
+00:12:06,187 --> 00:12:12,551
 d r d theta tells whether the curve moves
 toward or away from the origin; d y d x is
 
 162
-00:12:12,317 --> 00:12:14,060
+00:12:12,551 --> 00:12:14,294
 the slope on the graph.
 
 163
-00:12:15,199 --> 00:12:20,789
+00:12:15,433 --> 00:12:21,023
 Your turn. For r equals two, what is d y d
 x at theta equals pi over four?
 
 164
-00:12:21,239 --> 00:12:22,689
+00:12:21,473 --> 00:12:22,923
 Pause the video and try it.
 
 165
-00:12:23,139 --> 00:12:28,707
+00:12:23,373 --> 00:12:28,941
 It's a circle. d y d x equals negative
 cotangent theta, which is negative one.
 
 166
-00:12:29,833 --> 00:12:33,801
+00:12:30,066 --> 00:12:34,034
 Here's a worked example of finding tangent
 slopes on a polar curve.
 
 167
-00:12:35,233 --> 00:12:40,884
+00:12:35,466 --> 00:12:41,117
 For the cardioid r equals one plus cosine
 theta, find the slope of the tangent at
 
 168
-00:12:40,884 --> 00:12:45,558
+00:12:41,117 --> 00:12:45,791
 theta equals pi over two, and find where
 the tangent is horizontal.
 
 169
-00:12:46,700 --> 00:12:52,531
+00:12:46,933 --> 00:12:52,764
 Turn the polar curve into parametric
 equations, with theta as the parameter. x
 
 170
-00:12:52,531 --> 00:12:55,596
+00:12:52,764 --> 00:12:55,829
 is r cosine theta, and y is r sine theta.
 
 171
-00:12:56,733 --> 00:13:02,580
+00:12:56,966 --> 00:13:02,813
 y is sine theta plus sine theta cosine
 theta. Its derivative is cosine theta,
 
 172
-00:13:02,580 --> 00:13:07,592
+00:13:02,813 --> 00:13:07,825
 plus cosine squared minus sine squared,
 which is cosine two theta.
 
 173
-00:13:08,733 --> 00:13:14,789
+00:13:08,966 --> 00:13:15,022
 x is cosine theta plus cosine squared
 theta. Its derivative is negative sine
 
 174
-00:13:14,789 --> 00:13:18,056
+00:13:15,022 --> 00:13:18,289
 theta, minus two sine theta cosine theta.
 
 175
-00:13:19,200 --> 00:13:24,763
+00:13:19,433 --> 00:13:24,996
 At pi over two, the top is zero plus
 negative one. The bottom is negative one
 
 176
-00:13:24,763 --> 00:13:26,858
+00:13:24,996 --> 00:13:27,091
 minus zero. The slope is one.
 
 177
-00:13:28,000 --> 00:13:34,479
+00:13:28,233 --> 00:13:34,712
 For horizontal tangents, set d y d theta
 to zero. Using cosine two theta equals two
 
 178
-00:13:34,479 --> 00:13:38,773
+00:13:34,712 --> 00:13:39,006
 cosine squared minus one, we get a
 quadratic in cosine.
 
 179
-00:13:39,900 --> 00:13:45,367
+00:13:40,133 --> 00:13:45,600
 It factors. Cosine theta equals one half
 gives pi over three and five pi over
 
 180
-00:13:45,367 --> 00:13:50,976
+00:13:45,600 --> 00:13:51,209
 three. Cosine equals negative one gives
 pi, but there d x d theta is also zero.
 
 181
-00:13:50,976 --> 00:13:53,532
+00:13:51,209 --> 00:13:53,765
 That's the cusp, so we leave it out.
 
 182
-00:13:54,666 --> 00:14:00,361
+00:13:54,899 --> 00:14:00,594
 The slope at pi over two is one, and the
 tangent is horizontal at theta equals pi
 
 183
-00:14:00,361 --> 00:14:02,752
+00:14:00,594 --> 00:14:02,985
 over three and five pi over three.
 
 184
-00:14:03,900 --> 00:14:09,465
+00:14:04,133 --> 00:14:09,698
 Watch out. d r d theta is not the slope of
 the tangent. Convert with x equals r
 
 185
-00:14:09,465 --> 00:14:15,102
+00:14:09,698 --> 00:14:15,335
 cosine theta and y equals r sine theta,
 then divide the derivatives. And if both
 
 186
-00:14:15,102 --> 00:14:18,342
+00:14:15,335 --> 00:14:18,575
 derivatives are zero, you need to look
 closer.
 
 187
-00:14:19,466 --> 00:14:25,613
+00:14:19,699 --> 00:14:25,846
 Your turn. For the circle r equals two,
 find d y d x at theta equals pi over four.
 
 188
-00:14:25,613 --> 00:14:27,637
+00:14:25,846 --> 00:14:27,870
 Pause the video and try it.
 
 189
-00:14:32,166 --> 00:14:37,659
+00:14:32,399 --> 00:14:37,892
 x is two cosine theta, y is two sine
 theta. The slope is negative cotangent
 
 190
-00:14:37,659 --> 00:14:39,782
+00:14:37,892 --> 00:14:40,015
 theta, which is negative one.
 
 191
-00:14:40,900 --> 00:14:45,423
+00:14:41,133 --> 00:14:45,656
 In this lesson, a BC topic, we'll find the
 area inside polar curves.
 
 192
-00:14:46,567 --> 00:14:50,727
+00:14:46,800 --> 00:14:50,960
 In polar, we slice regions into thin
 sectors, like pizza slices.
 
 193
-00:14:51,177 --> 00:14:56,937
+00:14:51,410 --> 00:14:57,170
 A sector with radius r and angle d theta
 has area one half r squared d theta.
 
 194
-00:14:58,067 --> 00:15:03,549
+00:14:58,300 --> 00:15:03,782
 The area is one half times the integral of
 r squared d theta, from alpha to beta.
 
 195
-00:15:03,999 --> 00:15:06,943
+00:15:04,232 --> 00:15:07,304
 Make sure the angles trace the region
 exactly once.
 
 196
-00:15:08,067 --> 00:15:12,931
+00:15:08,433 --> 00:15:13,297
 The cardioid r equals one plus cosine
 theta, from zero to two pi:
 
 197
-00:15:13,381 --> 00:15:18,761
+00:15:13,747 --> 00:15:19,127
 One half times the integral of one plus
 two cosine theta plus cosine squared
 
 198
-00:15:18,761 --> 00:15:21,167
+00:15:19,127 --> 00:15:21,534
 theta, which is three pi over two.
 
 199
-00:15:22,300 --> 00:15:28,469
+00:15:22,666 --> 00:15:28,835
 One petal of r equals cosine two theta
 runs from negative pi over four to pi over
 
 200
-00:15:28,469 --> 00:15:28,849
+00:15:28,835 --> 00:15:29,216
 four.
 
 201
-00:15:29,299 --> 00:15:34,859
+00:15:29,666 --> 00:15:35,225
 Its area is one half times the integral of
 cosine squared two theta, which is pi over
 
 202
-00:15:34,859 --> 00:15:35,251
+00:15:35,225 --> 00:15:35,618
 eight.
 
 203
-00:15:36,400 --> 00:15:41,945
+00:15:36,766 --> 00:15:42,311
 The area between two polar curves is one
 half the integral of outer r squared minus
 
 204
-00:15:41,945 --> 00:15:43,013
+00:15:42,311 --> 00:15:43,380
 inner r squared.
 
 205
-00:15:43,463 --> 00:15:45,447
+00:15:43,830 --> 00:15:45,942
 Find where they intersect to get the
 limits.
 
 206
-00:15:46,567 --> 00:15:49,511
+00:15:47,066 --> 00:15:50,010
 Your turn. Find the area inside r equals
 three.
 
 207
-00:15:49,961 --> 00:15:51,411
+00:15:50,460 --> 00:15:51,996
 Pause the video and try it.
 
 208
-00:15:51,861 --> 00:15:55,147
+00:15:52,446 --> 00:15:55,732
 One half times nine times two pi, which is
 nine pi.
 
 209
-00:15:56,266 --> 00:16:01,571
+00:15:56,866 --> 00:16:02,171
 Let's find areas enclosed by two polar
 curves: one petal of a rose, and a whole
 
 210
-00:16:01,571 --> 00:16:02,175
+00:16:02,171 --> 00:16:02,775
 cardioid.
 
 211
-00:16:03,599 --> 00:16:09,905
+00:16:04,199 --> 00:16:10,505
 Find the area of one petal of the rose r
 equals two sine three theta. Then find the
 
 212
-00:16:09,905 --> 00:16:14,159
+00:16:10,505 --> 00:16:14,759
 area inside the cardioid r equals one plus
 cosine theta.
 
 213
-00:16:15,299 --> 00:16:19,203
+00:16:15,899 --> 00:16:19,803
 Polar area is one half the integral of r
 squared d theta.
 
 214
-00:16:20,333 --> 00:16:25,818
+00:16:20,933 --> 00:16:26,418
 One petal is traced between two
 consecutive zeros of r. Sine three theta
 
 215
-00:16:25,818 --> 00:16:29,399
+00:16:26,418 --> 00:16:29,999
 is zero at theta equals zero and pi over
 three.
 
 216
-00:16:30,533 --> 00:16:36,378
+00:16:31,133 --> 00:16:36,978
 Square r to get four sine squared three
 theta. Use the power reducing identity:
 
 217
-00:16:36,378 --> 00:16:39,855
+00:16:36,978 --> 00:16:40,455
 two sine squared is one minus cosine six
 theta.
 
 218
-00:16:40,999 --> 00:16:45,415
+00:16:41,599 --> 00:16:46,015
 Integrate. The sine term vanishes at both
 ends, leaving pi over three.
 
 219
-00:16:46,533 --> 00:16:52,141
+00:16:47,133 --> 00:16:52,741
 For the cardioid, go all the way around,
 from zero to two pi. Expand one plus
 
 220
-00:16:52,141 --> 00:16:53,743
+00:16:52,741 --> 00:16:54,343
 cosine theta, squared.
 
 221
-00:16:54,866 --> 00:17:00,359
+00:16:55,466 --> 00:17:00,959
 Over a full turn, the integral of one is
 two pi, the integral of cosine is zero,
 
 222
-00:17:00,359 --> 00:17:05,853
+00:17:00,959 --> 00:17:06,453
 and the integral of cosine squared is pi.
 Half of three pi is three pi over two.
 
 223
-00:17:06,999 --> 00:17:12,141
+00:17:07,599 --> 00:17:12,741
 One petal has area pi over three. The
 cardioid has area three pi over two.
 
 224
-00:17:12,266 --> 00:17:18,357
+00:17:12,866 --> 00:17:18,957
 Watch out. Don't forget the one half, and
 remember to square r. For one petal, the
 
 225
-00:17:18,357 --> 00:17:23,387
+00:17:18,957 --> 00:17:23,987
 limits are consecutive zeros of r. And use
 the power reducing identities for sine
 
 226
-00:17:23,387 --> 00:17:25,063
+00:17:23,987 --> 00:17:25,663
 squared and cosine squared.
 
 227
-00:17:26,199 --> 00:17:31,903
+00:17:26,799 --> 00:17:32,503
 Your turn. Use the polar area formula to
 find the area inside r equals three. Pause
 
 228
-00:17:31,903 --> 00:17:33,346
+00:17:32,503 --> 00:17:33,946
 the video and try it.
 
 229
-00:17:37,866 --> 00:17:44,019
+00:17:38,466 --> 00:17:44,619
 One half times nine times two pi is nine
 pi. That matches pi r squared for a circle
 
 230
-00:17:44,019 --> 00:17:45,205
+00:17:44,619 --> 00:17:45,805
 of radius three.
 
 231
-00:17:46,333 --> 00:17:51,209
+00:17:46,933 --> 00:17:51,809
 Let's finish Unit Nine by tracking a
 thrown ball with parametric equations and
 
 232
-00:17:51,209 --> 00:17:51,709
+00:17:51,809 --> 00:17:52,309
 vectors.
 
 233
-00:17:53,133 --> 00:17:58,477
+00:17:53,733 --> 00:17:59,077
 A ball's position in meters is x equals
 twelve t, and y equals one point five plus
 
 234
-00:17:58,477 --> 00:18:03,886
+00:17:59,077 --> 00:18:04,486
 sixteen t minus five t squared. Find the
 velocity, speed and slope of the path at t
 
 235
-00:18:03,886 --> 00:18:09,231
+00:18:04,486 --> 00:18:09,831
 equals one. Find the highest point. Find
 when and where it lands. And find how far
 
 236
-00:18:09,231 --> 00:18:10,925
+00:18:09,831 --> 00:18:11,525
 it travels along its path.
 
 237
-00:18:12,066 --> 00:18:18,034
+00:18:12,666 --> 00:18:18,634
 Differentiate each component. The velocity
 is twelve, comma, sixteen minus ten t. At
 
 238
-00:18:18,034 --> 00:18:20,237
+00:18:18,634 --> 00:18:20,837
 t equals one, it's twelve, six.
 
 239
-00:18:21,366 --> 00:18:26,192
+00:18:21,966 --> 00:18:26,792
 The speed is root one hundred eighty,
 about thirteen point four meters per
 
 240
-00:18:26,192 --> 00:18:31,214
+00:18:26,792 --> 00:18:31,814
 second. The slope of the path is six over
 twelve: one half. The ball is still
 
 241
-00:18:31,214 --> 00:18:31,670
+00:18:31,814 --> 00:18:32,270
 rising.
 
 242
-00:18:32,800 --> 00:18:37,889
+00:18:33,400 --> 00:18:38,489
 At the highest point, the vertical
 velocity is zero: t equals one point six
 
 243
-00:18:37,889 --> 00:18:38,432
+00:18:38,489 --> 00:18:39,032
 seconds.
 
 244
-00:18:39,566 --> 00:18:44,871
+00:18:40,166 --> 00:18:45,471
 The height there is one point five plus
 twenty five point six minus twelve point
 
 245
-00:18:44,871 --> 00:18:49,977
+00:18:45,471 --> 00:18:50,577
 eight: fourteen point three meters. It's
 nineteen point two meters downrange.
 
 246
-00:18:51,100 --> 00:18:55,962
+00:18:51,700 --> 00:18:56,562
 The ball lands when y is zero. The
 quadratic formula gives t about three
 
 247
-00:18:55,962 --> 00:18:59,270
+00:18:56,562 --> 00:18:59,870
 point two nine seconds, taking the
 positive root.
 
 248
-00:19:00,400 --> 00:19:05,125
+00:19:01,000 --> 00:19:05,725
 At that time, x is twelve times three
 point two nine: about thirty nine and a
 
 249
-00:19:05,125 --> 00:19:05,861
+00:19:05,725 --> 00:19:06,461
 half meters.
 
 250
-00:19:07,000 --> 00:19:11,688
+00:19:07,600 --> 00:19:12,288
 The distance along the path is the
 integral of the speed. A calculator gives
 
 251
-00:19:11,688 --> 00:19:16,314
+00:19:12,288 --> 00:19:16,914
 about forty nine point seven meters,
 longer than the thirty nine and a half
 
 252
-00:19:16,314 --> 00:19:17,794
+00:19:16,914 --> 00:19:18,394
 meters along the ground.
 
 253
-00:19:18,933 --> 00:19:24,036
+00:19:19,533 --> 00:19:24,636
 At one second the velocity is twelve, six.
 The ball peaks at fourteen point three
 
 254
-00:19:24,036 --> 00:19:28,761
+00:19:24,636 --> 00:19:29,361
 meters, lands after about three point
 three seconds, thirty nine and a half
 
 255
-00:19:28,761 --> 00:19:32,416
+00:19:29,361 --> 00:19:33,016
 meters away, and travels about fifty
 meters along its arc.
 
 256
-00:19:33,533 --> 00:19:38,726
+00:19:34,133 --> 00:19:39,326
 Watch out. The highest point is where d y
 d t is zero. The ball lands when y is
 
 257
-00:19:38,726 --> 00:19:44,181
+00:19:39,326 --> 00:19:44,781
 zero, and you take the positive time. And
 the length of the path is the integral of
 
 258
-00:19:44,181 --> 00:19:45,693
+00:19:44,781 --> 00:19:46,293
 speed, not of velocity.
 
 259
-00:19:46,833 --> 00:19:51,633
+00:19:47,433 --> 00:19:52,233
 Your turn. What is the ball's speed at its
 highest point? Pause the video and try it.
 
 260
-00:19:56,166 --> 00:20:01,783
+00:19:56,766 --> 00:20:02,383
 At the top, the vertical velocity is zero,
 so the velocity is twelve, zero. The speed
 
 261
-00:20:01,783 --> 00:20:03,633
+00:20:02,383 --> 00:20:04,233
 is twelve meters per second.
 
 262
-00:20:04,766 --> 00:20:09,630
+00:20:05,366 --> 00:20:10,230
 That completes this unit. Next up:
 Calculus, Unit 10: Infinite Sequences and
 
 263
-00:20:09,630 --> 00:20:14,238
+00:20:10,230 --> 00:20:14,838
 Series. If this helped, subscribe to
 School STEM, Explained, and turn on
 
 264
-00:20:14,238 --> 00:20:16,478
+00:20:14,838 --> 00:20:17,078
 notifications so you don't miss it.
 

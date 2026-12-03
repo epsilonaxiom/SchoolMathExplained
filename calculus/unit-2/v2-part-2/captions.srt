@@ -12,891 +12,891 @@ One times l n x, plus x times one over x.
 That's l n x plus one.
 
 4
-00:00:10,590 --> 00:00:14,409
+00:00:10,590 --> 00:00:14,601
 By the end of this video, you'll solve
 problems like this on your own.
 
 5
-00:00:15,533 --> 00:00:16,493
+00:00:15,733 --> 00:00:16,693
 Here's the plan.
 
 6
-00:00:16,943 --> 00:00:22,815
+00:00:17,143 --> 00:00:23,015
 We'll cover Derivatives of sine, cosine, e
 to the x and natural log of x, The Product
 
 7
-00:00:22,815 --> 00:00:27,858
+00:00:23,015 --> 00:00:28,058
 Rule, The Quotient Rule, and Derivatives
 of tangent, secant, cosecant and
 
 8
-00:00:27,858 --> 00:00:28,549
+00:00:28,058 --> 00:00:28,749
 cotangent.
 
 9
-00:00:28,999 --> 00:00:34,127
+00:00:29,199 --> 00:00:34,327
 Every topic gets a step-by-step worked
 example, and we finish with a real-world
 
 10
-00:00:34,127 --> 00:00:36,529
+00:00:34,327 --> 00:00:36,729
 problem: a medicine's rate of change.
 
 11
-00:00:36,979 --> 00:00:38,067
+00:00:37,179 --> 00:00:38,289
 Let's get started.
 
 12
-00:00:39,600 --> 00:00:43,709
+00:00:39,833 --> 00:00:43,942
 In this lesson, we'll learn the
 derivatives of four of the most important
 
 13
-00:00:43,709 --> 00:00:44,272
+00:00:43,942 --> 00:00:44,505
 functions.
 
 14
-00:00:45,400 --> 00:00:47,811
+00:00:45,633 --> 00:00:48,044
 The derivative of sine x is cosine x.
 
 15
-00:00:48,261 --> 00:00:52,698
+00:00:48,494 --> 00:00:52,931
 Look at the graphs: where sine is
 steepest, at zero, cosine is at its peak.
 
 16
-00:00:53,833 --> 00:00:57,055
+00:00:54,066 --> 00:00:57,288
 The derivative of cosine x is negative
 sine x.
 
 17
-00:00:57,505 --> 00:01:02,369
+00:00:57,738 --> 00:01:02,602
 Cosine starts at its top, slope zero, then
 falls, matching negative sine.
 
 18
-00:01:03,500 --> 00:01:06,700
+00:01:03,733 --> 00:01:06,933
 The derivative of e to the x is e to the x
 itself.
 
 19
-00:01:07,150 --> 00:01:10,862
+00:01:07,383 --> 00:01:11,095
 That's what makes e special: the slope
 equals the height everywhere.
 
 20
-00:01:12,000 --> 00:01:16,395
+00:01:12,233 --> 00:01:16,628
 The derivative of ln x is one over x, for
 x greater than zero.
 
 21
-00:01:16,845 --> 00:01:19,042
+00:01:17,078 --> 00:01:19,275
 The log grows, but more and more slowly.
 
 22
-00:01:20,167 --> 00:01:25,735
+00:01:20,400 --> 00:01:25,968
 Differentiate y equals three sine x minus
 two e to the x plus four ln x.
 
 23
-00:01:26,185 --> 00:01:30,110
+00:01:26,418 --> 00:01:30,343
 Three cosine x minus two e to the x plus
 four over x.
 
 24
-00:01:31,233 --> 00:01:37,271
+00:01:31,466 --> 00:01:37,504
 Your turn. Find the slope of y equals
 cosine x plus x at x equals pi over two.
 
 25
-00:01:37,721 --> 00:01:39,171
+00:01:37,954 --> 00:01:39,404
 Pause the video and try it.
 
 26
-00:01:39,621 --> 00:01:44,357
+00:01:39,854 --> 00:01:44,590
 y prime is negative sine x plus one, which
 is zero at pi over two.
 
 27
-00:01:45,500 --> 00:01:50,364
+00:01:45,733 --> 00:01:50,597
 Here's a worked example using the
 derivatives of sine, cosine, e to the x
 
 28
-00:01:50,364 --> 00:01:51,431
+00:01:50,597 --> 00:01:51,664
 and natural log.
 
 29
-00:01:52,867 --> 00:01:59,576
+00:01:53,100 --> 00:01:59,809
 Differentiate f of x equals three sine x
 minus two cosine x plus four e to the x
 
 30
-00:01:59,576 --> 00:02:06,285
+00:01:59,809 --> 00:02:06,518
 minus l n x. Then find the tangent line to
 y equals e to the x at x equals zero.
 
 31
-00:02:07,433 --> 00:02:13,234
+00:02:07,666 --> 00:02:13,467
 Four facts to know. The derivative of sine
 is cosine. The derivative of cosine is
 
 32
-00:02:13,234 --> 00:02:18,891
+00:02:13,467 --> 00:02:19,124
 negative sine. e to the x is its own
 derivative. And the derivative of l n x is
 
 33
-00:02:18,891 --> 00:02:19,679
+00:02:19,124 --> 00:02:19,912
 one over x.
 
 34
-00:02:20,800 --> 00:02:22,229
+00:02:21,033 --> 00:02:22,462
 Apply them term by term.
 
 35
-00:02:23,367 --> 00:02:26,759
+00:02:23,600 --> 00:02:26,992
 Minus two times negative sine is plus two
 sine x.
 
 36
-00:02:27,900 --> 00:02:33,681
+00:02:28,133 --> 00:02:33,914
 For part b, the derivative of e to the x
 is e to the x. At zero, the slope is one.
 
 37
-00:02:34,800 --> 00:02:36,187
+00:02:35,033 --> 00:02:36,420
 The point is zero, one.
 
 38
-00:02:37,333 --> 00:02:40,107
+00:02:37,566 --> 00:02:40,340
 The tangent line is y equals x plus one.
 
 39
-00:02:41,233 --> 00:02:47,895
+00:02:41,466 --> 00:02:48,128
 The derivative is three cosine x plus two
 sine x plus four e to the x minus one over
 
 40
-00:02:47,895 --> 00:02:51,623
+00:02:48,128 --> 00:02:51,856
 x. And the tangent line is y equals x plus
 one.
 
 41
-00:02:52,767 --> 00:02:58,396
+00:02:53,000 --> 00:02:58,629
 Watch out. The derivative of cosine is
 negative sine. Remember the minus sign. e
 
 42
-00:02:58,396 --> 00:03:03,604
+00:02:58,629 --> 00:03:03,837
 to the x is its own derivative. And the
 derivative of l n x is one over x.
 
 43
-00:03:04,733 --> 00:03:09,875
+00:03:04,966 --> 00:03:10,108
 Your turn. Differentiate cosine x plus l n
 x. Pause the video and try it.
 
 44
-00:03:14,400 --> 00:03:16,683
+00:03:14,633 --> 00:03:16,916
 Negative sine x plus one over x.
 
 45
-00:03:17,800 --> 00:03:20,915
+00:03:18,033 --> 00:03:21,148
 In this lesson, we'll differentiate
 products of functions.
 
 46
-00:03:22,200 --> 00:03:26,061
+00:03:22,433 --> 00:03:26,294
 The derivative of a product is not the
 product of the derivatives.
 
 47
-00:03:26,511 --> 00:03:31,247
+00:03:26,744 --> 00:03:31,480
 x times x is x squared, with derivative
 two x, not one times one.
 
 48
-00:03:32,367 --> 00:03:37,316
+00:03:32,600 --> 00:03:37,549
 The product rule: the derivative of f g is
 f prime g plus f g prime.
 
 49
-00:03:37,766 --> 00:03:42,748
+00:03:37,999 --> 00:03:42,981
 Derivative of the first times the second,
 plus the first times the derivative of the
 
 50
-00:03:42,748 --> 00:03:43,163
+00:03:42,981 --> 00:03:43,396
 second.
 
 51
-00:03:44,300 --> 00:03:46,327
+00:03:44,533 --> 00:03:46,560
 Differentiate x squared sine x.
 
 52
-00:03:46,777 --> 00:03:49,678
+00:03:47,010 --> 00:03:49,911
 Two x sine x plus x squared cosine x.
 
 53
-00:03:50,800 --> 00:03:55,984
+00:03:51,033 --> 00:03:56,217
 For x e to the x ln x, apply the rule
 twice, or use the three-term version.
 
 54
-00:03:56,434 --> 00:04:03,220
+00:03:56,667 --> 00:04:03,453
 Each term differentiates one factor: e to
 the x ln x plus x e to the x ln x plus e
 
 55
-00:04:03,220 --> 00:04:03,965
+00:04:03,453 --> 00:04:04,198
 to the x.
 
 56
-00:04:05,100 --> 00:04:09,388
+00:04:05,333 --> 00:04:09,621
 Find the slope of y equals x e to the x at
 x equals zero.
 
 57
-00:04:09,838 --> 00:04:14,105
+00:04:10,071 --> 00:04:14,338
 y prime is e to the x plus x e to the x,
 which is one at zero.
 
 58
-00:04:15,233 --> 00:04:18,199
+00:04:15,466 --> 00:04:18,432
 Your turn. Differentiate x cubed cosine x.
 
 59
-00:04:18,649 --> 00:04:20,099
+00:04:18,882 --> 00:04:20,332
 Pause the video and try it.
 
 60
-00:04:20,549 --> 00:04:24,048
+00:04:20,782 --> 00:04:24,281
 Three x squared cosine x minus x cubed
 sine x.
 
 61
-00:04:25,166 --> 00:04:28,003
+00:04:25,400 --> 00:04:28,237
 Let's use the product rule on two
 different products.
 
 62
-00:04:30,266 --> 00:04:36,707
+00:04:30,500 --> 00:04:36,941
 Differentiate y equals x squared sine x,
 and y equals three x plus one, times e to
 
 63
-00:04:36,707 --> 00:04:37,178
+00:04:36,941 --> 00:04:37,412
 the x.
 
 64
-00:04:38,299 --> 00:04:42,805
+00:04:38,533 --> 00:04:43,039
 The product rule: the derivative of the
 first times the second, plus the first
 
 65
-00:04:42,805 --> 00:04:44,827
+00:04:43,039 --> 00:04:45,061
 times the derivative of the second.
 
 66
-00:04:45,966 --> 00:04:52,405
+00:04:46,200 --> 00:04:52,639
 For part a, f is x squared with derivative
 two x. g is sine x with derivative cosine
 
 67
-00:04:52,405 --> 00:04:52,558
+00:04:52,639 --> 00:04:52,792
 x.
 
 68
-00:04:53,699 --> 00:04:57,625
+00:04:53,933 --> 00:04:57,859
 Put them together: two x sine x, plus x
 squared cosine x.
 
 69
-00:04:58,766 --> 00:05:04,273
+00:04:59,000 --> 00:05:04,507
 For part b, f is three x plus one with
 derivative three. g is e to the x, which
 
 70
-00:05:04,273 --> 00:05:05,806
+00:05:04,507 --> 00:05:06,040
 is its own derivative.
 
 71
-00:05:06,933 --> 00:05:12,095
+00:05:07,167 --> 00:05:12,329
 So y prime is three e to the x, plus three
 x plus one times e to the x.
 
 72
-00:05:13,233 --> 00:05:17,307
+00:05:13,467 --> 00:05:17,541
 Factor out e to the x: three x plus four,
 times e to the x.
 
 73
-00:05:18,433 --> 00:05:24,261
+00:05:18,667 --> 00:05:24,495
 The derivatives are two x sine x plus x
 squared cosine x, and three x plus four
 
 74
-00:05:24,261 --> 00:05:25,515
+00:05:24,495 --> 00:05:25,749
 times e to the x.
 
 75
-00:05:26,633 --> 00:05:31,832
+00:05:26,867 --> 00:05:32,066
 Watch out. The derivative of a product is
 not the product of the derivatives. Write
 
 76
-00:05:31,832 --> 00:05:36,655
+00:05:32,066 --> 00:05:36,889
 down f, f prime, g and g prime before
 assembling. And factor your answer when
 
 77
-00:05:36,655 --> 00:05:38,409
+00:05:36,889 --> 00:05:38,643
 there's a common e to the x.
 
 78
-00:05:39,533 --> 00:05:44,034
+00:05:39,767 --> 00:05:44,268
 Your turn. Differentiate x times l n x.
 Pause the video and try it.
 
 79
-00:05:48,566 --> 00:05:54,006
+00:05:48,800 --> 00:05:54,240
 One times l n x, plus x times one over x.
 That's l n x plus one.
 
 80
-00:05:55,133 --> 00:05:57,522
+00:05:55,366 --> 00:05:57,969
 In this lesson, we'll differentiate
 quotients.
 
 81
-00:05:59,533 --> 00:06:05,592
+00:05:59,766 --> 00:06:05,825
 The derivative of f over g is g f prime
 minus f g prime, all over g squared.
 
 82
-00:06:06,042 --> 00:06:09,924
+00:06:06,275 --> 00:06:10,157
 Some remember low d high minus high d low,
 over low squared.
 
 83
-00:06:11,066 --> 00:06:14,544
+00:06:11,299 --> 00:06:14,777
 Differentiate x squared plus one, over x
 minus three.
 
 84
-00:06:14,994 --> 00:06:21,145
+00:06:15,227 --> 00:06:21,226
 x minus three times two x, minus x squared
 plus one times one, over x minus three
 
 85
-00:06:21,145 --> 00:06:27,144
-squared. That simplifies to x squared
-minus six x minus one, over x minus three
-
-86
-00:06:27,144 --> 00:06:27,751
+00:06:21,226 --> 00:06:21,819
 squared.
 
+86
+00:06:22,269 --> 00:06:27,815
+That simplifies to x squared minus six x
+minus one, over x minus three squared.
+
 87
-00:06:28,900 --> 00:06:30,777
+00:06:28,933 --> 00:06:30,810
 Differentiate sine x over x.
 
 88
-00:06:31,227 --> 00:06:34,363
+00:06:31,260 --> 00:06:34,396
 x cosine x minus sine x, over x squared.
 
 89
-00:06:35,500 --> 00:06:41,789
+00:06:35,533 --> 00:06:41,822
 Sometimes simplifying first is faster. x
 cubed plus x over x is just x squared plus
 
 90
-00:06:41,789 --> 00:06:42,092
+00:06:41,822 --> 00:06:42,125
 one.
 
 91
-00:06:42,542 --> 00:06:45,635
+00:06:42,575 --> 00:06:45,668
 Its derivative is two x, no quotient rule
 needed.
 
 92
-00:06:46,766 --> 00:06:52,316
+00:06:46,799 --> 00:06:52,349
 A constant on top can be rewritten. Five
 over x squared is five x to the negative
 
 93
-00:06:52,316 --> 00:06:52,590
+00:06:52,349 --> 00:06:52,623
 two.
 
 94
-00:06:53,040 --> 00:06:55,792
+00:06:53,073 --> 00:06:55,825
 The derivative is negative ten over x
 cubed.
 
 95
-00:06:56,933 --> 00:06:59,664
+00:06:56,966 --> 00:06:59,697
 Your turn. Differentiate e to the x over
 x.
 
 96
-00:07:00,114 --> 00:07:01,564
+00:07:00,147 --> 00:07:01,683
 Pause the video and try it.
 
 97
-00:07:02,014 --> 00:07:08,128
+00:07:02,133 --> 00:07:08,246
 x e to the x minus e to the x, over x
 squared, or e to the x times x minus one,
 
 98
-00:07:08,128 --> 00:07:09,289
+00:07:08,246 --> 00:07:09,407
 over x squared.
 
 99
-00:07:10,433 --> 00:07:14,017
+00:07:10,533 --> 00:07:14,117
 Here's a worked example of the quotient
 rule, laid out carefully.
 
 100
-00:07:15,533 --> 00:07:21,223
+00:07:15,633 --> 00:07:21,323
 Differentiate y equals two x plus one,
 over x squared plus three. Then find the
 
 101
-00:07:21,223 --> 00:07:22,808
+00:07:21,323 --> 00:07:22,908
 slope at x equals one.
 
 102
-00:07:23,933 --> 00:07:28,847
+00:07:24,033 --> 00:07:28,947
 The quotient rule: derivative of the top
 times the bottom, minus the top times the
 
 103
-00:07:28,847 --> 00:07:32,082
+00:07:28,947 --> 00:07:32,182
 derivative of the bottom, all over the
 bottom squared.
 
 104
-00:07:33,200 --> 00:07:38,798
+00:07:33,300 --> 00:07:38,898
 The top is two x plus one, with derivative
 two. The bottom is x squared plus three,
 
 105
-00:07:38,798 --> 00:07:40,282
+00:07:38,898 --> 00:07:40,382
 with derivative two x.
 
 106
-00:07:41,400 --> 00:07:47,083
+00:07:41,500 --> 00:07:47,183
 Assemble: two times x squared plus three,
 minus two x plus one times two x, over the
 
 107
-00:07:47,083 --> 00:07:48,098
+00:07:47,183 --> 00:07:48,198
 bottom squared.
 
 108
-00:07:49,233 --> 00:07:53,542
+00:07:49,333 --> 00:07:53,642
 Expand the top. Be careful to distribute
 the minus sign to both terms.
 
 109
-00:07:54,666 --> 00:08:00,477
+00:07:54,766 --> 00:08:00,577
 Combine like terms: negative two x squared
 minus two x plus six, over x squared plus
 
 110
-00:08:00,477 --> 00:08:01,514
+00:08:00,577 --> 00:08:01,614
 three, squared.
 
 111
-00:08:02,633 --> 00:08:05,982
+00:08:02,733 --> 00:08:06,082
 At x equals one: two over sixteen, which
 is one eighth.
 
 112
-00:08:07,100 --> 00:08:12,573
+00:08:07,200 --> 00:08:12,673
 The derivative is negative two x squared
 minus two x plus six, over x squared plus
 
 113
-00:08:12,573 --> 00:08:15,910
+00:08:12,673 --> 00:08:16,010
 three squared. And the slope at one is one
 eighth.
 
 114
-00:08:17,033 --> 00:08:22,199
+00:08:17,133 --> 00:08:22,299
 Watch out. Order matters in the numerator:
 the derivative of the top times the bottom
 
 115
-00:08:22,199 --> 00:08:27,000
+00:08:22,299 --> 00:08:27,100
 comes first. Distribute the minus sign
 over the whole second product. And leave
 
 116
-00:08:27,000 --> 00:08:29,492
+00:08:27,100 --> 00:08:29,592
 the denominator squared, don't expand it.
 
 117
-00:08:30,633 --> 00:08:35,284
+00:08:30,733 --> 00:08:35,384
 Your turn. Differentiate x over x plus
 one. Pause the video and try it.
 
 118
-00:08:39,833 --> 00:08:45,395
+00:08:39,933 --> 00:08:45,495
 One times x plus one, minus x times one,
 over x plus one squared. The top
 
 119
-00:08:45,395 --> 00:08:46,766
+00:08:45,495 --> 00:08:46,866
 simplifies to one.
 
 120
-00:08:47,900 --> 00:08:52,094
+00:08:48,000 --> 00:08:52,194
 In this lesson, we'll use the quotient
 rule to find the derivatives of the
 
 121
-00:08:52,094 --> 00:08:53,511
+00:08:52,194 --> 00:08:53,611
 remaining trig functions.
 
 122
-00:08:54,633 --> 00:08:59,833
+00:08:54,733 --> 00:08:59,933
 Tangent is sine over cosine. By the
 quotient rule: cosine squared plus sine
 
 123
-00:08:59,833 --> 00:09:01,844
+00:08:59,933 --> 00:09:01,944
 squared, over cosine squared.
 
 124
-00:09:02,294 --> 00:09:07,372
+00:09:02,394 --> 00:09:07,472
 That's one over cosine squared, so the
 derivative of tangent x is secant squared
 
 125
-00:09:07,372 --> 00:09:07,499
+00:09:07,472 --> 00:09:07,599
 x.
 
 126
-00:09:08,633 --> 00:09:13,561
+00:09:08,733 --> 00:09:13,661
 Secant is one over cosine. Its derivative
 is sine over cosine squared.
 
 127
-00:09:14,011 --> 00:09:15,654
+00:09:14,111 --> 00:09:15,754
 That's secant x tangent x.
 
 128
-00:09:16,800 --> 00:09:22,176
+00:09:16,900 --> 00:09:22,276
 Similarly, the derivative of cosecant x is
 negative cosecant x cotangent x.
 
 129
-00:09:22,626 --> 00:09:26,807
+00:09:22,726 --> 00:09:26,907
 And the derivative of cotangent x is
 negative cosecant squared x.
 
 130
-00:09:27,933 --> 00:09:31,389
+00:09:28,033 --> 00:09:31,489
 Notice the pattern: the co functions get a
 negative sign.
 
 131
-00:09:31,839 --> 00:09:35,786
+00:09:31,939 --> 00:09:35,886
 tan pairs with sec squared, cot with
 negative csc squared.
 
 132
-00:09:36,933 --> 00:09:42,053
+00:09:37,033 --> 00:09:42,153
 Find the tangent line to y equals tangent
 x at x equals pi over four.
 
 133
-00:09:42,503 --> 00:09:48,408
+00:09:42,603 --> 00:09:48,508
 The slope is secant squared of pi over
 four, which is two. The point is pi over
 
 134
-00:09:48,408 --> 00:09:53,191
+00:09:48,508 --> 00:09:53,291
 four, one. So y minus one equals two times
 x minus pi over four.
 
 135
-00:09:54,333 --> 00:09:56,552
+00:09:54,433 --> 00:09:56,652
 Your turn. Differentiate x secant x.
 
 136
-00:09:57,002 --> 00:09:58,453
+00:09:57,102 --> 00:09:58,553
 Pause the video and try it.
 
 137
-00:09:58,903 --> 00:10:02,764
+00:09:59,003 --> 00:10:02,864
 By the product rule: secant x plus x
 secant x tangent x.
 
 138
-00:10:02,900 --> 00:10:03,900
+00:10:03,000 --> 00:10:04,000
 Next time, we start Unit 3, the chain rule
 and implicit differentiation. If this
 
 139
-00:10:03,900 --> 00:10:08,237
+00:10:04,000 --> 00:10:08,337
 Let's derive the derivative of tangent
 with the quotient rule, then use it
 
 140
-00:10:08,237 --> 00:10:09,468
+00:10:08,337 --> 00:10:09,568
 together with secant.
 
 141
-00:10:09,900 --> 00:10:17,121
+00:10:10,000 --> 00:10:17,221
 Show that the derivative of tangent x is
 secant squared x. Differentiate y equals x
 
 142
-00:10:17,121 --> 00:10:22,143
+00:10:17,221 --> 00:10:22,243
 tangent x. And find the slope of y equals
 secant x at pi over four.
 
 143
-00:10:23,267 --> 00:10:26,616
+00:10:23,367 --> 00:10:26,716
 Tangent is sine over cosine, so use the
 quotient rule.
 
 144
-00:10:27,733 --> 00:10:32,714
+00:10:27,833 --> 00:10:32,814
 The derivative of the top, cosine, times
 the bottom, minus the top times the
 
 145
-00:10:32,714 --> 00:10:37,694
+00:10:32,814 --> 00:10:37,794
 derivative of the bottom, negative sine.
 That gives cosine squared plus sine
 
 146
-00:10:37,694 --> 00:10:39,595
+00:10:37,794 --> 00:10:39,695
 squared, over cosine squared.
 
 147
-00:10:40,733 --> 00:10:44,467
+00:10:40,833 --> 00:10:44,567
 The top is one. One over cosine squared is
 secant squared.
 
 148
-00:10:45,600 --> 00:10:50,272
+00:10:45,700 --> 00:10:50,372
 For part b, use the product rule: tangent
 x plus x secant squared x.
 
 149
-00:10:51,400 --> 00:10:55,389
+00:10:51,500 --> 00:10:55,489
 For part c, the derivative of secant is
 secant x tangent x.
 
 150
-00:10:56,533 --> 00:11:01,717
+00:10:56,633 --> 00:11:01,817
 At pi over four, secant is root two and
 tangent is one. The slope is root two.
 
 151
-00:11:02,867 --> 00:11:08,288
+00:11:02,967 --> 00:11:08,388
 The derivative of tangent is secant
 squared. The derivative of x tangent x is
 
 152
-00:11:08,288 --> 00:11:14,062
+00:11:08,388 --> 00:11:14,162
 tangent x plus x secant squared x. And the
 slope of secant at pi over four is root
 
 153
-00:11:14,062 --> 00:11:14,344
+00:11:14,162 --> 00:11:14,444
 two.
 
 154
-00:11:15,467 --> 00:11:20,788
+00:11:15,567 --> 00:11:20,888
 Watch out. Tangent goes to secant squared,
 and secant goes to secant tangent. The co
 
 155
-00:11:20,788 --> 00:11:25,856
+00:11:20,888 --> 00:11:25,956
 functions pick up a minus sign: cotangent
 goes to negative cosecant squared, and
 
 156
-00:11:25,856 --> 00:11:30,418
+00:11:25,956 --> 00:11:30,518
 cosecant goes to negative cosecant
 cotangent. And you can always rebuild
 
 157
-00:11:30,418 --> 00:11:32,128
+00:11:30,518 --> 00:11:32,228
 these from sine and cosine.
 
 158
-00:11:33,267 --> 00:11:37,277
+00:11:33,367 --> 00:11:37,377
 Your turn. Differentiate cotangent x.
 Pause the video and try it.
 
 159
-00:11:41,800 --> 00:11:43,549
+00:11:41,900 --> 00:11:43,649
 Negative cosecant squared x.
 
 160
-00:11:44,666 --> 00:11:49,642
+00:11:44,766 --> 00:11:49,742
 Let's finish Unit Two by using derivative
 rules to track how fast a medicine's
 
 161
-00:11:49,642 --> 00:11:51,301
+00:11:49,742 --> 00:11:51,401
 concentration is changing.
 
 162
-00:11:52,733 --> 00:11:57,358
+00:11:52,833 --> 00:11:57,458
 The concentration of a medicine in the
 blood, in milligrams per liter, t hours
 
 163
-00:11:57,358 --> 00:12:02,042
+00:11:57,458 --> 00:12:02,142
 after a dose is five t over e to the t.
 Find C prime of t. Find and interpret C
 
 164
-00:12:02,042 --> 00:12:06,608
+00:12:02,142 --> 00:12:06,708
 prime of zero. Find when the concentration
 peaks, and at what level. Find and
 
 165
-00:12:06,608 --> 00:12:10,759
+00:12:06,708 --> 00:12:10,859
 interpret C prime of two. And write the
 tangent line at t equals zero.
 
 166
-00:12:11,899 --> 00:12:17,211
+00:12:11,999 --> 00:12:17,311
 It's a quotient. The top is five t with
 derivative five. The bottom is e to the t,
 
 167
-00:12:17,211 --> 00:12:19,025
+00:12:17,311 --> 00:12:19,125
 which is its own derivative.
 
 168
-00:12:20,166 --> 00:12:26,217
+00:12:20,266 --> 00:12:26,317
 By the quotient rule: five e to the t
 minus five t e to the t, over e to the two
 
 169
-00:12:26,217 --> 00:12:29,318
+00:12:26,317 --> 00:12:29,418
 t. Factor five e to the t out of the top.
 
 170
-00:12:30,466 --> 00:12:36,503
+00:12:30,566 --> 00:12:36,603
 Cancel one e to the t. The derivative is
 five times one minus t, over e to the t.
 
 171
-00:12:37,633 --> 00:12:43,300
+00:12:37,733 --> 00:12:43,400
 At t equals zero, the derivative is five.
 Right after the dose, the concentration is
 
 172
-00:12:43,300 --> 00:12:46,337
+00:12:43,400 --> 00:12:46,437
 rising at five milligrams per liter per
 hour.
 
 173
-00:12:47,466 --> 00:12:53,123
+00:12:47,566 --> 00:12:53,223
 The peak is where the derivative is zero.
 e to the t is never zero, so one minus t
 
 174
-00:12:53,123 --> 00:12:58,641
+00:12:53,223 --> 00:12:58,741
 is zero, and t is one hour. The peak level
 is five over e, about one point eight
 
 175
-00:12:58,641 --> 00:12:58,986
+00:12:58,741 --> 00:12:59,086
 four.
 
 176
-00:13:00,133 --> 00:13:05,568
+00:13:00,233 --> 00:13:05,668
 At two hours the derivative is negative
 five over e squared, about negative zero
 
 177
-00:13:05,568 --> 00:13:08,965
+00:13:05,668 --> 00:13:09,065
 point six eight. The concentration is now
 falling.
 
 178
-00:13:10,099 --> 00:13:16,206
+00:13:10,199 --> 00:13:16,306
 The tangent line at zero passes through
 the origin with slope five: y equals five
 
 179
-00:13:16,206 --> 00:13:20,126
+00:13:16,306 --> 00:13:20,226
 t. For small t, the concentration is
 roughly five t.
 
 180
-00:13:21,266 --> 00:13:26,598
+00:13:21,366 --> 00:13:26,698
 The derivative is five times one minus t
 over e to the t. The level rises at five
 
 181
-00:13:26,598 --> 00:13:31,865
+00:13:26,698 --> 00:13:31,965
 units per hour at first, peaks at about
 one point eight four after one hour, and
 
 182
-00:13:31,865 --> 00:13:36,605
+00:13:31,965 --> 00:13:36,705
 is falling at about zero point six eight
 units per hour after two hours.
 
 183
-00:13:37,733 --> 00:13:42,661
+00:13:37,833 --> 00:13:42,761
 Watch out. A derivative is a rate, so
 attach units, like per hour. A positive
 
 184
-00:13:42,661 --> 00:13:47,909
+00:13:42,761 --> 00:13:48,009
 derivative means rising and a negative one
 means falling. And a peak happens where
 
 185
-00:13:47,909 --> 00:13:49,381
+00:13:48,009 --> 00:13:49,481
 the derivative is zero.
 
 186
-00:13:50,499 --> 00:13:55,455
+00:13:50,599 --> 00:13:55,555
 Your turn. For the same medicine, find C
 prime of three. Pause the video and try
 
 187
-00:13:55,455 --> 00:13:55,641
+00:13:55,555 --> 00:13:55,741
 it.
 
 188
-00:14:00,166 --> 00:14:05,752
+00:14:00,266 --> 00:14:05,852
 Five times negative two is negative ten,
 over e cubed. That's about negative zero
 
 189
-00:14:05,752 --> 00:14:09,062
+00:14:05,852 --> 00:14:09,162
 point five. It's still falling, but more
 slowly.
 
 190
-00:14:10,199 --> 00:14:15,130
+00:14:10,299 --> 00:14:15,230
 That completes this unit. Next up:
 Calculus, Unit 3: Composite, Implicit and
 
 191
-00:14:15,130 --> 00:14:19,996
+00:14:15,230 --> 00:14:20,096
 Inverse Functions. If this helped,
 subscribe to School STEM, Explained, and
 
 192
-00:14:19,996 --> 00:14:22,786
+00:14:20,096 --> 00:14:22,886
 turn on notifications so you don't miss
 it.
 
