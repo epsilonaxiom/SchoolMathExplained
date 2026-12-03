@@ -3,1399 +3,1399 @@
 Quick challenge.
 
 2
-00:00:01,410 --> 00:00:04,781
+00:00:01,410 --> 00:00:04,994
 How many ways can five different books be
 arranged on a shelf?
 
 3
-00:00:05,900 --> 00:00:10,953
+00:00:06,133 --> 00:00:11,186
 Five factorial: five times four times
 three times two times one, which is one
 
 4
-00:00:10,953 --> 00:00:11,937
+00:00:11,186 --> 00:00:12,171
 hundred twenty.
 
 5
-00:00:12,387 --> 00:00:16,206
+00:00:12,621 --> 00:00:16,631
 By the end of this video, you'll solve
 problems like this on your own.
 
 6
-00:00:17,333 --> 00:00:18,293
+00:00:17,767 --> 00:00:18,727
 Here's the plan.
 
 7
-00:00:18,743 --> 00:00:23,755
+00:00:19,177 --> 00:00:24,189
 We'll cover Counting and Permutations,
 Combinations, Compound Probability, and
 
 8
-00:00:23,755 --> 00:00:24,077
+00:00:24,189 --> 00:00:24,510
 more.
 
 9
-00:00:24,527 --> 00:00:29,538
+00:00:24,960 --> 00:00:29,971
 Every topic gets a step-by-step worked
 example, and we finish with a real-world
 
 10
-00:00:29,538 --> 00:00:31,695
+00:00:29,971 --> 00:00:32,128
 problem: picking a prom committee.
 
 11
-00:00:32,145 --> 00:00:33,233
+00:00:32,578 --> 00:00:33,687
 Let's get started.
 
 12
-00:00:34,766 --> 00:00:37,966
+00:00:35,233 --> 00:00:38,689
 In this lesson, we'll count outcomes
 without listing them all.
 
 13
-00:00:39,166 --> 00:00:44,240
+00:00:39,833 --> 00:00:44,907
 If one choice has m options and a second
 has n, together there are m times n
 
 14
-00:00:44,240 --> 00:00:44,841
+00:00:44,907 --> 00:00:45,508
 outcomes.
 
 15
-00:00:45,291 --> 00:00:49,301
+00:00:45,958 --> 00:00:50,032
 Three shirts and four pants make three
 times four, or twelve outfits.
 
 16
-00:00:50,433 --> 00:00:55,897
+00:00:51,166 --> 00:00:56,631
 Five factorial means five times four times
 three times two times one, which is one
 
 17
-00:00:55,897 --> 00:00:56,897
+00:00:56,631 --> 00:00:57,630
 hundred twenty.
 
 18
-00:00:57,347 --> 00:01:02,063
+00:00:58,080 --> 00:01:02,796
 It counts the ways to line up five
 different books. By definition, zero
 
 19
-00:01:02,063 --> 00:01:03,192
+00:01:02,796 --> 00:01:03,926
 factorial is one.
 
 20
-00:01:04,333 --> 00:01:07,319
+00:01:05,066 --> 00:01:08,245
 A permutation is an arrangement where
 order matters.
 
 21
-00:01:07,769 --> 00:01:13,497
+00:01:08,695 --> 00:01:14,423
 The number of ways to arrange r items
 chosen from n is n P r, equal to n
 
 22
-00:01:13,497 --> 00:01:16,281
+00:01:14,423 --> 00:01:17,207
 factorial over n minus r factorial.
 
 23
-00:01:17,399 --> 00:01:20,898
+00:01:18,333 --> 00:01:21,960
 How many ways can eight runners finish
 first, second and third?
 
 24
-00:01:21,348 --> 00:01:26,221
+00:01:22,410 --> 00:01:27,283
 Eight P three equals eight times seven
 times six, which is three hundred thirty
 
 25
-00:01:26,221 --> 00:01:26,468
+00:01:27,283 --> 00:01:27,530
 six.
 
 26
-00:01:27,599 --> 00:01:32,365
+00:01:28,666 --> 00:01:33,432
 When letters repeat, divide out the
 duplicates. The letters of LEVEL: five
 
 27
-00:01:32,365 --> 00:01:34,426
+00:01:33,432 --> 00:01:35,493
 letters, with two Ls and two Es.
 
 28
-00:01:34,876 --> 00:01:40,169
+00:01:35,943 --> 00:01:41,236
 Five factorial over two factorial times
 two factorial is one twenty over four,
 
 29
-00:01:40,169 --> 00:01:41,255
+00:01:41,236 --> 00:01:42,322
 which is thirty.
 
 30
-00:01:42,399 --> 00:01:47,583
+00:01:43,466 --> 00:01:48,650
 Your turn. How many four digit codes use
 digits zero through nine with no repeats?
 
 31
-00:01:48,033 --> 00:01:49,484
+00:01:49,100 --> 00:01:50,636
 Pause the video and try it.
 
 32
-00:01:49,934 --> 00:01:55,471
+00:01:51,086 --> 00:01:56,623
 Ten P four equals ten times nine times
 eight times seven, which is five thousand
 
 33
-00:01:55,471 --> 00:01:55,886
+00:01:56,623 --> 00:01:57,038
 forty.
 
 34
-00:01:57,033 --> 00:02:01,001
+00:01:58,166 --> 00:02:02,134
 Let's count outcomes with the counting
 principle and with permutations.
 
 35
-00:02:02,433 --> 00:02:07,716
+00:02:03,566 --> 00:02:08,849
 A locker code is three letters followed by
 two digits, and repeats are allowed. How
 
 36
-00:02:07,716 --> 00:02:12,427
+00:02:08,849 --> 00:02:13,560
 many codes are possible? Then, eight
 runners race. How many ways can gold,
 
 37
-00:02:12,427 --> 00:02:14,273
+00:02:13,560 --> 00:02:15,406
 silver and bronze be awarded?
 
 38
-00:02:15,400 --> 00:02:20,727
+00:02:16,533 --> 00:02:21,860
 Use the counting principle: multiply the
 choices for each slot. Twenty six for each
 
 39
-00:02:20,727 --> 00:02:22,653
+00:02:21,860 --> 00:02:23,786
 letter and ten for each digit.
 
 40
-00:02:23,800 --> 00:02:27,874
+00:02:24,933 --> 00:02:29,007
 Twenty six cubed is seventeen thousand,
 five hundred seventy six.
 
 41
-00:02:29,000 --> 00:02:34,256
+00:02:30,133 --> 00:02:35,389
 Times one hundred gives one million, seven
 hundred fifty seven thousand, six hundred
 
 42
-00:02:34,256 --> 00:02:34,632
+00:02:35,389 --> 00:02:35,765
 codes.
 
 43
-00:02:35,766 --> 00:02:40,609
+00:02:36,899 --> 00:02:41,742
 For the race, order matters and nobody can
 win two medals. That's a permutation.
 
 44
-00:02:41,733 --> 00:02:45,893
+00:02:42,866 --> 00:02:47,026
 Eight choices for gold, then seven for
 silver, then six for bronze.
 
 45
-00:02:46,033 --> 00:02:48,974
+00:02:47,166 --> 00:02:50,107
 That's three hundred thirty six ways.
 
 46
-00:02:50,100 --> 00:02:54,958
+00:02:51,233 --> 00:02:56,091
 There are one million, seven hundred fifty
 seven thousand, six hundred codes, and
 
 47
-00:02:54,958 --> 00:02:57,417
+00:02:56,091 --> 00:02:58,550
 three hundred thirty six podium finishes.
 
 48
-00:02:58,566 --> 00:03:03,929
+00:02:59,699 --> 00:03:05,062
 Watch out. Multiply the number of choices
 slot by slot. If repeats are allowed, the
 
 49
-00:03:03,929 --> 00:03:07,676
+00:03:05,062 --> 00:03:08,809
 choices stay the same. If not, they drop
 by one each time.
 
 50
-00:03:08,800 --> 00:03:13,145
+00:03:09,933 --> 00:03:14,278
 Your turn. How many ways can five
 different books be arranged on a shelf?
 
 51
-00:03:13,145 --> 00:03:14,752
+00:03:14,278 --> 00:03:15,885
 Pause the video and try it.
 
 52
-00:03:19,300 --> 00:03:24,353
+00:03:20,433 --> 00:03:25,486
 Five factorial: five times four times
 three times two times one, which is one
 
 53
-00:03:24,353 --> 00:03:25,337
+00:03:25,486 --> 00:03:26,470
 hundred twenty.
 
 54
-00:03:26,466 --> 00:03:29,965
+00:03:27,600 --> 00:03:31,312
 In this lesson, we'll count selections
 where order doesn't matter.
 
 55
-00:03:31,099 --> 00:03:34,513
+00:03:32,433 --> 00:03:35,868
 Picking Ana, then Ben, is the same team as
 Ben, then Ana.
 
 56
-00:03:34,963 --> 00:03:37,693
+00:03:36,318 --> 00:03:39,113
 So a combination counts groups, not
 orderings.
 
 57
-00:03:38,833 --> 00:03:45,153
+00:03:40,233 --> 00:03:46,554
 The number of ways to choose r items from
 n is n C r equals n factorial over r
 
 58
-00:03:45,153 --> 00:03:48,070
+00:03:46,554 --> 00:03:49,471
 factorial times n minus r factorial.
 
 59
-00:03:48,520 --> 00:03:53,661
+00:03:49,921 --> 00:03:55,062
 It's the permutation count divided by r
 factorial, the ways to order each group.
 
 60
-00:03:54,799 --> 00:03:58,191
+00:03:56,200 --> 00:03:59,869
 How many ways can you choose a committee
 of three from ten people?
 
 61
-00:03:58,641 --> 00:04:03,642
+00:04:00,319 --> 00:04:05,320
 Ten C three equals ten times nine times
 eight over six, which is one hundred
 
 62
-00:04:03,642 --> 00:04:04,103
+00:04:05,320 --> 00:04:05,781
 twenty.
 
 63
-00:04:05,233 --> 00:04:08,219
+00:04:06,900 --> 00:04:09,887
 Choose two boys from six and two girls
 from five.
 
 64
-00:04:08,669 --> 00:04:14,123
+00:04:10,337 --> 00:04:15,790
 Six C two is fifteen and five C two is
 ten, so fifteen times ten gives one
 
 65
-00:04:14,123 --> 00:04:15,155
+00:04:15,790 --> 00:04:16,822
 hundred fifty.
 
 66
-00:04:16,299 --> 00:04:19,585
+00:04:17,967 --> 00:04:21,380
 Ask yourself: does swapping two people
 change the outcome?
 
 67
-00:04:20,035 --> 00:04:24,866
+00:04:21,830 --> 00:04:26,662
 Electing a president and vice president,
 order matters, so it's a permutation.
 
 68
-00:04:24,866 --> 00:04:28,397
+00:04:26,662 --> 00:04:30,193
 Picking two delegates, it doesn't, so it's
 a combination.
 
 69
-00:04:29,533 --> 00:04:33,522
+00:04:31,333 --> 00:04:35,387
 Your turn. How many five card hands come
 from a fifty two card deck?
 
 70
-00:04:33,972 --> 00:04:35,423
+00:04:35,837 --> 00:04:37,373
 Pause the video and try it.
 
 71
-00:04:35,873 --> 00:04:40,909
+00:04:37,823 --> 00:04:42,859
 Fifty two C five equals two million, five
 hundred ninety eight thousand, nine
 
 72
-00:04:40,909 --> 00:04:41,825
+00:04:42,859 --> 00:04:43,775
 hundred sixty.
 
 73
-00:04:42,966 --> 00:04:46,742
+00:04:44,900 --> 00:04:48,676
 Here's a worked example of counting groups
 where order doesn't matter.
 
 74
-00:04:48,166 --> 00:04:53,350
+00:04:50,100 --> 00:04:55,284
 A club has six girls and four boys. How
 many four person committees are possible?
 
 75
-00:04:53,350 --> 00:04:56,486
+00:04:55,284 --> 00:04:58,420
 And how many have exactly two girls and
 two boys?
 
 76
-00:04:57,633 --> 00:05:01,899
+00:04:59,567 --> 00:05:03,833
 A committee is just a group. The order
 doesn't matter, so use combinations.
 
 77
-00:05:03,033 --> 00:05:08,547
+00:05:04,967 --> 00:05:10,481
 Choose four from all ten people: ten times
 nine times eight times seven, over four
 
 78
-00:05:08,547 --> 00:05:09,219
+00:05:10,481 --> 00:05:11,153
 factorial.
 
 79
-00:05:10,366 --> 00:05:14,377
+00:05:12,300 --> 00:05:16,311
 Five thousand forty over twenty four is
 two hundred ten committees.
 
 80
-00:05:15,499 --> 00:05:18,678
+00:05:17,433 --> 00:05:20,612
 For part b, choose two girls from six:
 fifteen ways.
 
 81
-00:05:19,799 --> 00:05:22,082
+00:05:21,733 --> 00:05:24,016
 Choose two boys from four: six ways.
 
 82
-00:05:23,199 --> 00:05:26,399
+00:05:25,133 --> 00:05:28,333
 We need both choices, so multiply: ninety
 committees.
 
 83
-00:05:27,533 --> 00:05:31,708
+00:05:29,467 --> 00:05:33,642
 There are two hundred ten possible
 committees, and ninety of them have two
 
 84
-00:05:31,708 --> 00:05:32,781
+00:05:33,642 --> 00:05:34,715
 girls and two boys.
 
 85
-00:05:33,899 --> 00:05:38,781
+00:05:35,833 --> 00:05:40,715
 Watch out. If order matters, it's a
 permutation. If it's just a group, it's a
 
 86
-00:05:38,781 --> 00:05:43,410
+00:05:40,715 --> 00:05:45,344
 combination. A combination is the
 permutation divided by r factorial. And
 
 87
-00:05:43,410 --> 00:05:47,531
+00:05:45,344 --> 00:05:49,465
 when a group has parts, choose each part
 separately and multiply.
 
 88
-00:05:48,666 --> 00:05:52,655
+00:05:50,600 --> 00:05:54,589
 Your turn. Evaluate seven choose two.
 Pause the video and try it.
 
 89
-00:05:57,199 --> 00:05:59,738
+00:05:59,133 --> 00:06:01,672
 Seven times six over two is twenty one.
 
 90
-00:06:00,866 --> 00:06:05,474
+00:06:02,800 --> 00:06:07,408
 In this lesson, we'll find probabilities
 when more than one event is involved.
 
 91
-00:06:06,599 --> 00:06:11,875
+00:06:08,533 --> 00:06:13,809
 The probability of an event is favorable
 outcomes over total outcomes, when all are
 
 92
-00:06:11,875 --> 00:06:12,829
+00:06:13,809 --> 00:06:14,763
 equally likely.
 
 93
-00:06:13,279 --> 00:06:17,012
+00:06:15,213 --> 00:06:18,946
 Rolling an even number on a die: three out
 of six, or one half.
 
 94
-00:06:18,133 --> 00:06:23,637
+00:06:20,067 --> 00:06:25,571
 The complement of A is everything that is
 not A. P of not A equals one minus P of A.
 
 95
-00:06:24,087 --> 00:06:28,716
+00:06:26,021 --> 00:06:30,650
 The chance of not rolling a six is one
 minus one sixth, or five sixths.
 
 96
-00:06:29,833 --> 00:06:34,355
+00:06:31,767 --> 00:06:36,289
 P of A or B equals P of A plus P of B
 minus P of A and B.
 
 97
-00:06:34,805 --> 00:06:40,124
+00:06:36,739 --> 00:06:42,058
 Drawing a heart or a king: thirteen over
 fifty two plus four over fifty two minus
 
 98
-00:06:40,124 --> 00:06:44,917
+00:06:42,058 --> 00:06:46,851
 one over fifty two, which is sixteen over
 fifty two, or four thirteenths.
 
 99
-00:06:46,066 --> 00:06:50,333
+00:06:48,000 --> 00:06:52,267
 For independent events, P of A and B
 equals P of A times P of B.
 
 100
-00:06:50,783 --> 00:06:55,647
+00:06:52,717 --> 00:06:57,581
 Flipping heads and rolling a six: one half
 times one sixth, which is one twelfth.
 
 101
-00:06:56,766 --> 00:07:00,819
+00:06:58,700 --> 00:07:02,753
 Counting helps too. Choose two cards:
 what's the chance both are aces?
 
 102
-00:07:01,269 --> 00:07:07,156
+00:07:03,203 --> 00:07:09,090
 Four C two over fifty two C two equals six
 over one thousand three hundred twenty
 
 103
-00:07:07,156 --> 00:07:09,845
+00:07:09,090 --> 00:07:11,779
 six, about point zero zero four five.
 
 104
-00:07:10,966 --> 00:07:14,571
+00:07:12,900 --> 00:07:16,505
 Your turn. Flip three coins. What's the
 chance of at least one head?
 
 105
-00:07:15,021 --> 00:07:16,472
+00:07:16,955 --> 00:07:18,406
 Pause the video and try it.
 
 106
-00:07:16,922 --> 00:07:20,570
+00:07:18,856 --> 00:07:22,504
 Use the complement: one minus one eighth,
 which is seven eighths.
 
 107
-00:07:21,700 --> 00:07:26,463
+00:07:23,633 --> 00:07:28,396
 Let's find the probability of two events
 that happen together, when the first draw
 
 108
-00:07:26,463 --> 00:07:27,567
+00:07:28,396 --> 00:07:29,500
 changes the second.
 
 109
-00:07:29,000 --> 00:07:34,101
+00:07:30,933 --> 00:07:36,034
 A bag has five red and three blue marbles.
 Two are drawn without replacement. Find
 
 110
-00:07:34,101 --> 00:07:39,389
+00:07:36,034 --> 00:07:41,322
 the probability that both are red, and the
 probability of getting one of each colour.
 
 111
-00:07:40,533 --> 00:07:43,371
+00:07:42,466 --> 00:07:45,304
 On the first draw, five of the eight
 marbles are red.
 
 112
-00:07:44,500 --> 00:07:48,553
+00:07:46,433 --> 00:07:50,486
 Without replacement, one red is gone. Now
 four of the seven are red.
 
 113
-00:07:49,700 --> 00:07:55,007
+00:07:51,633 --> 00:07:56,940
 And means multiply: five eighths times
 four sevenths is twenty over fifty six, or
 
 114
-00:07:55,007 --> 00:07:56,121
+00:07:56,940 --> 00:07:58,054
 five fourteenths.
 
 115
-00:07:57,267 --> 00:08:02,435
+00:07:59,200 --> 00:08:04,368
 For one of each, start with red then blue:
 five eighths times three sevenths, fifteen
 
 116
-00:08:02,435 --> 00:08:03,347
+00:08:04,368 --> 00:08:05,280
 over fifty six.
 
 117
-00:08:04,467 --> 00:08:08,328
+00:08:06,400 --> 00:08:10,261
 Blue then red gives the same value:
 fifteen over fifty six.
 
 118
-00:08:09,467 --> 00:08:13,895
+00:08:11,400 --> 00:08:15,828
 Either order works, and or means add.
 Thirty over fifty six, which is fifteen
 
 119
-00:08:13,895 --> 00:08:14,757
+00:08:15,828 --> 00:08:16,690
 twenty eighths.
 
 120
-00:08:15,900 --> 00:08:20,480
+00:08:17,833 --> 00:08:22,413
 The probability of two reds is five
 fourteenths, and the probability of one of
 
 121
-00:08:20,480 --> 00:08:22,300
+00:08:22,413 --> 00:08:24,233
 each is fifteen twenty eighths.
 
 122
-00:08:23,433 --> 00:08:28,492
+00:08:25,366 --> 00:08:30,425
 Watch out. Without replacement, both the
 count and the total change for the second
 
 123
-00:08:28,492 --> 00:08:33,303
+00:08:30,425 --> 00:08:35,236
 draw. And means multiply, or means add.
 And remember to count every order that
 
 124
-00:08:33,303 --> 00:08:33,673
+00:08:35,236 --> 00:08:35,606
 works.
 
 125
-00:08:34,800 --> 00:08:39,586
+00:08:36,733 --> 00:08:41,519
 Your turn. With the same bag, find the
 probability that both marbles are blue.
 
 126
-00:08:39,586 --> 00:08:41,243
+00:08:41,519 --> 00:08:43,176
 Pause the video and try it.
 
 127
-00:08:45,767 --> 00:08:50,503
+00:08:47,700 --> 00:08:52,436
 Three eighths times two sevenths is six
 over fifty six, or three twenty eighths.
 
 128
-00:08:51,633 --> 00:08:56,134
+00:08:53,566 --> 00:08:58,067
 In this lesson, we'll find probabilities
 when we already know something happened.
 
 129
-00:08:57,266 --> 00:09:00,402
+00:08:59,199 --> 00:09:02,335
 P of A given B is the chance of A, knowing
 B occurred.
 
 130
-00:09:00,852 --> 00:09:04,266
+00:09:02,785 --> 00:09:06,199
 Knowing B shrinks the sample space to just
 the B outcomes.
 
 131
-00:09:05,400 --> 00:09:10,136
+00:09:07,333 --> 00:09:12,069
 The formula is P of A given B equals P of
 A and B over P of B.
 
 132
-00:09:10,586 --> 00:09:15,715
+00:09:12,519 --> 00:09:17,648
 Roll a die. Given the roll is even, what's
 the chance it's a six? One sixth over one
 
 133
-00:09:15,715 --> 00:09:17,242
+00:09:17,648 --> 00:09:19,175
 half, which is one third.
 
 134
-00:09:18,366 --> 00:09:23,806
+00:09:20,299 --> 00:09:25,739
 In a survey of one hundred students, sixty
 play a sport, and forty of those also play
 
 135
-00:09:23,806 --> 00:09:24,190
+00:09:25,739 --> 00:09:26,123
 music.
 
 136
-00:09:24,640 --> 00:09:29,655
+00:09:26,573 --> 00:09:31,588
 Given a student plays a sport, the
 probability they play music is forty over
 
 137
-00:09:29,655 --> 00:09:31,040
+00:09:31,588 --> 00:09:32,973
 sixty, or two thirds.
 
 138
-00:09:32,166 --> 00:09:34,940
+00:09:34,099 --> 00:09:36,873
 Drawing without replacement makes events
 dependent.
 
 139
-00:09:35,390 --> 00:09:40,237
+00:09:37,323 --> 00:09:42,170
 Two cards, both hearts: thirteen over
 fifty two, times twelve over fifty one,
 
 140
-00:09:40,237 --> 00:09:41,811
+00:09:42,170 --> 00:09:43,744
 which is one seventeenth.
 
 141
-00:09:42,933 --> 00:09:46,922
+00:09:44,866 --> 00:09:48,855
 A and B are independent when P of A given
 B equals P of A.
 
 142
-00:09:47,372 --> 00:09:52,372
+00:09:49,305 --> 00:09:54,305
 Suppose thirty of the forty non-athletes
 also play music. Then seventy of one
 
 143
-00:09:52,372 --> 00:09:57,567
+00:09:54,305 --> 00:09:59,500
 hundred students play music overall, but
 only two thirds of athletes do. Seventy
 
 144
-00:09:57,567 --> 00:10:00,684
+00:09:59,500 --> 00:10:02,617
 percent is not two thirds, so they're
 dependent.
 
 145
-00:10:01,833 --> 00:10:06,353
+00:10:03,766 --> 00:10:08,286
 Your turn. A bag has five red and three
 blue marbles. Draw two without
 
 146
-00:10:06,353 --> 00:10:09,065
+00:10:08,286 --> 00:10:10,998
 replacement. Find the chance both are red.
 
 147
-00:10:09,515 --> 00:10:10,966
+00:10:11,448 --> 00:10:12,899
 Pause the video and try it.
 
 148
-00:10:11,416 --> 00:10:15,904
+00:10:13,349 --> 00:10:17,837
 Five eighths times four sevenths, which is
 twenty over fifty six, or five
 
 149
-00:10:15,904 --> 00:10:16,642
+00:10:17,837 --> 00:10:18,575
 fourteenths.
 
 150
-00:10:17,766 --> 00:10:22,353
+00:10:19,700 --> 00:10:24,287
 Here's a worked example of conditional
 probability using a two way table.
 
 151
-00:10:23,799 --> 00:10:28,052
+00:10:25,733 --> 00:10:29,986
 One hundred students were asked whether
 they play a sport. Among juniors, thirty
 
 152
-00:10:28,052 --> 00:10:32,146
+00:10:29,986 --> 00:10:34,080
 play and twenty don't. Among seniors,
 twenty five play and twenty five don't.
 
 153
-00:10:32,146 --> 00:10:36,612
+00:10:34,080 --> 00:10:38,546
 Find the probability a student plays given
 they're a junior, the probability they're
 
 154
-00:10:36,612 --> 00:10:40,439
+00:10:38,546 --> 00:10:42,373
 a junior given they play, and decide
 whether the events are independent.
 
 155
-00:10:41,566 --> 00:10:46,129
+00:10:43,500 --> 00:10:48,063
 First find the totals. Fifty juniors,
 fifty seniors, fifty five who play and
 
 156
-00:10:46,129 --> 00:10:47,390
+00:10:48,063 --> 00:10:49,324
 forty five who don't.
 
 157
-00:10:48,533 --> 00:10:53,589
+00:10:50,467 --> 00:10:55,523
 Given junior means we only look at the
 fifty juniors. Thirty of them play: zero
 
 158
-00:10:53,589 --> 00:10:54,229
+00:10:55,523 --> 00:10:56,163
 point six.
 
 159
-00:10:55,366 --> 00:11:00,667
+00:10:57,300 --> 00:11:02,601
 Given plays means we only look at the
 fifty five players. Thirty are juniors:
 
 160
-00:11:00,667 --> 00:11:03,558
+00:11:02,601 --> 00:11:05,492
 six elevenths, about zero point five five.
 
 161
-00:11:04,699 --> 00:11:09,435
+00:11:06,633 --> 00:11:11,369
 Notice those two answers are different.
 The condition changes the denominator.
 
 162
-00:11:10,566 --> 00:11:15,874
+00:11:12,500 --> 00:11:17,808
 For independence, compare with the overall
 probability of playing: zero point five
 
 163
-00:11:15,874 --> 00:11:16,198
+00:11:17,808 --> 00:11:18,132
 five.
 
 164
-00:11:17,333 --> 00:11:22,955
+00:11:19,267 --> 00:11:24,889
 Knowing the student is a junior changes
 the probability from zero point five five
 
 165
-00:11:22,955 --> 00:11:26,634
+00:11:24,889 --> 00:11:28,568
 to zero point six. So the events are not
 independent.
 
 166
-00:11:26,766 --> 00:11:32,091
+00:11:28,700 --> 00:11:34,025
 The answers are zero point six, six
 elevenths, and the events are not
 
 167
-00:11:32,091 --> 00:11:32,843
+00:11:34,025 --> 00:11:34,777
 independent.
 
 168
-00:11:33,966 --> 00:11:38,662
+00:11:35,900 --> 00:11:40,596
 Watch out. The word given tells you which
 group becomes the denominator. The
 
 169
-00:11:38,662 --> 00:11:43,172
+00:11:40,596 --> 00:11:45,106
 probability of A given B is usually not
 the probability of B given A. And
 
 170
-00:11:43,172 --> 00:11:47,065
+00:11:45,106 --> 00:11:48,999
 independent means the condition doesn't
 change the probability.
 
 171
-00:11:48,199 --> 00:11:52,934
+00:11:50,133 --> 00:11:54,868
 Your turn. With the same table, find the
 probability a student is a senior given
 
 172
-00:11:52,934 --> 00:11:55,538
+00:11:54,868 --> 00:11:57,472
 they don't play. Pause the video and try
 it.
 
 173
-00:12:00,066 --> 00:12:05,506
+00:12:02,000 --> 00:12:07,440
 Forty five students don't play, and twenty
 five of them are seniors. Twenty five over
 
 174
-00:12:05,506 --> 00:12:07,170
+00:12:07,440 --> 00:12:09,104
 forty five is five ninths.
 
 175
-00:12:08,300 --> 00:12:11,927
+00:12:10,233 --> 00:12:14,137
 In this lesson, we'll study the bell
 shaped normal distribution.
 
 176
-00:12:13,067 --> 00:12:17,965
+00:12:15,266 --> 00:12:20,199
 Many measurements, like heights or test
 scores, pile up around an average and thin
 
 177
-00:12:17,965 --> 00:12:19,040
+00:12:20,199 --> 00:12:21,282
 out on both sides.
 
 178
-00:12:19,490 --> 00:12:22,007
+00:12:21,732 --> 00:12:24,399
 That symmetric bell shape is the normal
 curve.
 
 179
-00:12:23,133 --> 00:12:27,571
+00:12:25,533 --> 00:12:30,098
 The mean, mu, is the center. The standard
 deviation, sigma, measures spread.
 
 180
-00:12:28,021 --> 00:12:30,837
+00:12:30,548 --> 00:12:33,407
 A larger sigma makes the bell wider and
 flatter.
 
 181
-00:12:31,967 --> 00:12:36,865
+00:12:34,533 --> 00:12:39,432
 The empirical rule: about sixty eight
 percent of data falls within one standard
 
 182
-00:12:36,865 --> 00:12:41,950
+00:12:39,432 --> 00:12:44,516
 deviation of the mean, ninety five percent
 within two, and ninety nine point seven
 
 183
-00:12:41,950 --> 00:12:43,252
+00:12:44,516 --> 00:12:45,818
 percent within three.
 
 184
-00:12:43,702 --> 00:12:47,350
+00:12:46,268 --> 00:12:50,194
 That's the sixty eight, ninety five,
 ninety nine point seven rule.
 
 185
-00:12:48,467 --> 00:12:53,918
+00:12:51,333 --> 00:12:56,784
 A z score tells how many standard
 deviations a value is from the mean: z
 
 186
-00:12:53,918 --> 00:12:56,189
+00:12:56,784 --> 00:12:59,056
 equals x minus mu, over sigma.
 
 187
-00:12:56,639 --> 00:13:02,147
+00:12:59,506 --> 00:13:05,013
 Scores have mean seventy and sigma eight.
 A score of eighty six has z equals sixteen
 
 188
-00:13:02,147 --> 00:13:03,786
+00:13:05,013 --> 00:13:06,652
 over eight, which is two.
 
 189
-00:13:04,933 --> 00:13:06,768
+00:13:07,800 --> 00:13:09,805
 What percent score above eighty six?
 
 190
-00:13:07,218 --> 00:13:12,844
+00:13:10,255 --> 00:13:15,881
 Ninety five percent are within two sigma,
 so five percent are outside, split evenly.
 
 191
-00:13:12,844 --> 00:13:16,327
+00:13:15,881 --> 00:13:19,364
 That leaves two point five percent above
 eighty six.
 
 192
-00:13:17,467 --> 00:13:22,425
+00:13:20,500 --> 00:13:25,458
 Your turn. Heights have mean sixty six
 inches and sigma three. What percent are
 
 193
-00:13:22,425 --> 00:13:25,061
+00:13:25,458 --> 00:13:28,094
 between sixty three and sixty nine inches?
 
 194
-00:13:25,511 --> 00:13:26,962
+00:13:28,544 --> 00:13:30,080
 Pause the video and try it.
 
 195
-00:13:27,412 --> 00:13:31,231
+00:13:30,530 --> 00:13:34,498
 That's within one standard deviation, so
 about sixty eight percent.
 
 196
-00:13:32,366 --> 00:13:36,633
+00:13:35,633 --> 00:13:39,900
 Let's use the empirical rule and z scores
 on a normal distribution.
 
 197
-00:13:38,066 --> 00:13:42,263
+00:13:41,333 --> 00:13:45,530
 Battery life is normal with mean five
 hundred hours and standard deviation
 
 198
-00:13:42,263 --> 00:13:46,743
+00:13:45,530 --> 00:13:50,010
 twenty hours. What percent last between
 four eighty and five twenty hours? What
 
 199
-00:13:46,743 --> 00:13:51,223
+00:13:50,010 --> 00:13:54,490
 percent last between four sixty and five
 twenty? Of two thousand batteries, how
 
 200
-00:13:51,223 --> 00:13:55,816
+00:13:54,490 --> 00:13:59,083
 many last more than five forty hours? And
 what is the z score of five thirty five
 
 201
-00:13:55,816 --> 00:13:56,157
+00:13:59,083 --> 00:13:59,424
 hours?
 
 202
-00:13:57,299 --> 00:14:02,423
+00:14:00,566 --> 00:14:05,690
 Mark off the mean and steps of twenty:
 four sixty, four eighty, five hundred,
 
 203
-00:14:02,423 --> 00:14:04,019
+00:14:05,690 --> 00:14:07,286
 five twenty, five forty.
 
 204
-00:14:05,166 --> 00:14:10,274
+00:14:08,433 --> 00:14:13,541
 Four eighty to five twenty is within one
 standard deviation: about sixty eight
 
 205
-00:14:10,274 --> 00:14:10,798
+00:14:13,541 --> 00:14:14,065
 percent.
 
 206
-00:14:11,933 --> 00:14:17,274
+00:14:15,200 --> 00:14:20,541
 For part b we need the extra slice from
 four sixty to four eighty. Ninety five
 
 207
-00:14:17,274 --> 00:14:22,478
+00:14:20,541 --> 00:14:25,745
 minus sixty eight is twenty seven, split
 over two sides: thirteen point five
 
 208
-00:14:22,478 --> 00:14:23,026
+00:14:25,745 --> 00:14:26,293
 percent.
 
 209
-00:14:24,166 --> 00:14:27,835
+00:14:27,433 --> 00:14:31,102
 Add it to the sixty eight percent: eighty
 one point five percent.
 
 210
-00:14:28,966 --> 00:14:34,416
+00:14:32,233 --> 00:14:37,683
 Above five forty is the upper tail beyond
 two standard deviations: two point five
 
 211
-00:14:34,416 --> 00:14:37,713
+00:14:37,683 --> 00:14:40,980
 percent. Of two thousand batteries, that's
 fifty.
 
 212
-00:14:38,833 --> 00:14:44,428
+00:14:42,100 --> 00:14:47,695
 The z score of five thirty five is thirty
 five over twenty: one point seven five
 
 213
-00:14:44,428 --> 00:14:46,875
+00:14:47,695 --> 00:14:50,142
 standard deviations above the mean.
 
 214
-00:14:47,999 --> 00:14:52,825
+00:14:51,266 --> 00:14:56,092
 The answers are sixty eight percent,
 eighty one point five percent, fifty
 
 215
-00:14:52,825 --> 00:14:56,063
+00:14:56,092 --> 00:14:59,330
 batteries, and a z score of one point
 seven five.
 
 216
-00:14:57,199 --> 00:15:02,271
+00:15:00,466 --> 00:15:05,538
 Watch out. Sketch the bell curve and label
 the mean and each standard deviation.
 
 217
-00:15:02,271 --> 00:15:07,597
+00:15:05,538 --> 00:15:10,864
 Split any leftover percent equally between
 the two sides. And a z score is the value
 
 218
-00:15:07,597 --> 00:15:10,767
+00:15:10,864 --> 00:15:14,034
 minus the mean, divided by the standard
 deviation.
 
 219
-00:15:11,899 --> 00:15:16,971
+00:15:15,166 --> 00:15:20,238
 Your turn. For the same batteries, find
 the z score of four hundred seventy hours.
 
 220
-00:15:16,971 --> 00:15:18,641
+00:15:20,238 --> 00:15:21,908
 Pause the video and try it.
 
 221
-00:15:23,166 --> 00:15:28,468
+00:15:26,433 --> 00:15:31,735
 Four seventy minus five hundred is
 negative thirty. Divided by twenty, that's
 
 222
-00:15:28,468 --> 00:15:30,121
+00:15:31,735 --> 00:15:33,388
 negative one point five.
 
 223
-00:15:31,266 --> 00:15:35,414
+00:15:34,533 --> 00:15:38,681
 In this lesson, we'll see how a small
 sample can tell us about a whole
 
 224
-00:15:35,414 --> 00:15:36,066
+00:15:38,681 --> 00:15:39,333
 population.
 
 225
-00:15:37,199 --> 00:15:42,234
+00:15:40,466 --> 00:15:45,501
 The population is everyone you care about.
 A sample is the part you actually measure.
 
 226
-00:15:42,684 --> 00:15:46,780
+00:15:45,951 --> 00:15:50,047
 A statistic from the sample estimates a
 parameter of the population.
 
 227
-00:15:47,899 --> 00:15:52,486
+00:15:51,166 --> 00:15:55,753
 A simple random sample gives every member
 an equal chance of being chosen.
 
 228
-00:15:52,936 --> 00:15:58,056
+00:15:56,203 --> 00:16:01,323
 Surveying only your friends, or only
 people who volunteer, introduces bias.
 
 229
-00:15:59,199 --> 00:16:04,553
+00:16:02,466 --> 00:16:07,820
 A survey asks questions. An observational
 study watches without interfering. An
 
 230
-00:16:04,553 --> 00:16:07,263
+00:16:07,820 --> 00:16:10,530
 experiment assigns treatments at random.
 
 231
-00:16:07,713 --> 00:16:11,084
+00:16:10,980 --> 00:16:14,351
 Only a randomized experiment can show
 cause and effect.
 
 232
-00:16:12,233 --> 00:16:17,167
+00:16:15,500 --> 00:16:20,434
 For a sample proportion, the margin of
 error is about one over the square root of
 
 233
-00:16:17,167 --> 00:16:17,289
+00:16:20,434 --> 00:16:20,556
 n.
 
 234
-00:16:17,739 --> 00:16:21,408
+00:16:21,006 --> 00:16:24,675
 With four hundred people, that's one over
 twenty, or five percent.
 
 235
-00:16:22,533 --> 00:16:26,863
+00:16:25,800 --> 00:16:30,130
 A poll of four hundred voters finds fifty
 four percent support a measure.
 
 236
-00:16:27,313 --> 00:16:32,819
+00:16:30,580 --> 00:16:36,086
 The interval is fifty four plus or minus
 five, so forty nine to fifty nine percent.
 
 237
-00:16:32,819 --> 00:16:36,999
+00:16:36,086 --> 00:16:40,266
 Since it includes values below fifty, the
 result isn't certain.
 
 238
-00:16:38,133 --> 00:16:42,708
+00:16:41,400 --> 00:16:45,975
 Your turn. Estimate the margin of error
 for a sample of two thousand five hundred
 
 239
-00:16:42,708 --> 00:16:43,103
+00:16:45,975 --> 00:16:46,370
 people.
 
 240
-00:16:43,553 --> 00:16:45,004
+00:16:46,820 --> 00:16:48,271
 Pause the video and try it.
 
 241
-00:16:45,454 --> 00:16:50,425
+00:16:48,721 --> 00:16:53,692
 One over the square root of twenty five
 hundred is one over fifty, or two percent.
 
 242
-00:16:51,566 --> 00:16:56,089
+00:16:54,833 --> 00:16:59,356
 Here's a worked example of estimating a
 whole school's opinion from a sample.
 
 243
-00:16:57,533 --> 00:17:02,299
+00:17:00,800 --> 00:17:05,566
 A random sample of two hundred twenty five
 students finds that one hundred thirty
 
 244
-00:17:02,299 --> 00:17:07,182
+00:17:05,566 --> 00:17:10,449
 five prefer a later start time. Estimate
 the percent of all students who prefer it,
 
 245
-00:17:07,182 --> 00:17:11,477
+00:17:10,449 --> 00:17:14,744
 with a margin of error. Can we say a
 majority prefers it? And how large a
 
 246
-00:17:11,477 --> 00:17:14,066
+00:17:14,744 --> 00:17:17,333
 sample gives a four percent margin of
 error?
 
 247
-00:17:15,199 --> 00:17:19,999
+00:17:18,466 --> 00:17:23,266
 The sample proportion is one thirty five
 over two twenty five: sixty percent.
 
 248
-00:17:21,133 --> 00:17:26,673
+00:17:24,400 --> 00:17:29,940
 The margin of error is about one over the
 square root of n. Root two twenty five is
 
 249
-00:17:26,673 --> 00:17:29,943
+00:17:29,940 --> 00:17:33,210
 fifteen, so that's about six point seven
 percent.
 
 250
-00:17:31,066 --> 00:17:36,329
+00:17:34,333 --> 00:17:39,596
 So the interval is sixty percent plus or
 minus six point seven: from about fifty
 
 251
-00:17:36,329 --> 00:17:39,685
+00:17:39,596 --> 00:17:42,952
 three point three to sixty six point seven
 percent.
 
 252
-00:17:40,833 --> 00:17:46,327
+00:17:44,100 --> 00:17:49,594
 The whole interval is above fifty percent,
 so yes, it's reasonable to say a majority
 
 253
-00:17:46,327 --> 00:17:47,766
+00:17:49,594 --> 00:17:51,033
 prefers a later start.
 
 254
-00:17:48,899 --> 00:17:54,995
+00:17:52,166 --> 00:17:58,262
 For a four percent margin, set one over
 root n equal to zero point zero four. Root
 
 255
-00:17:54,995 --> 00:17:56,259
+00:17:58,262 --> 00:17:59,526
 n is twenty five.
 
 256
-00:17:57,399 --> 00:17:59,853
+00:18:00,666 --> 00:18:03,120
 Square it: six hundred twenty five
 students.
 
 257
-00:18:00,999 --> 00:18:06,159
+00:18:04,266 --> 00:18:09,426
 About sixty percent prefer a later start,
 give or take six point seven percent.
 
 258
-00:18:06,159 --> 00:18:10,993
+00:18:09,426 --> 00:18:14,260
 That's a majority. And a four percent
 margin needs six hundred twenty five
 
 259
-00:18:10,993 --> 00:18:11,581
+00:18:14,260 --> 00:18:14,848
 students.
 
 260
-00:18:12,699 --> 00:18:18,056
+00:18:15,966 --> 00:18:21,323
 Watch out. The sample has to be random for
 any of this to work. A bigger sample gives
 
 261
-00:18:18,056 --> 00:18:23,224
+00:18:21,323 --> 00:18:26,491
 a smaller margin of error. And cutting the
 margin in half takes four times as many
 
 262
-00:18:23,224 --> 00:18:23,665
+00:18:26,491 --> 00:18:26,932
 people.
 
 263
-00:18:24,799 --> 00:18:29,708
+00:18:28,066 --> 00:18:32,975
 Your turn. A poll of nine hundred people
 finds forty eight percent support. Give
 
 264
-00:18:29,708 --> 00:18:32,223
+00:18:32,975 --> 00:18:35,490
 the interval. Pause the video and try it.
 
 265
-00:18:36,766 --> 00:18:41,147
+00:18:40,033 --> 00:18:44,414
 One over root nine hundred is one
 thirtieth, about three point three
 
 266
-00:18:41,147 --> 00:18:46,366
+00:18:44,414 --> 00:18:49,633
 percent. The interval is forty four point
 seven to fifty one point three percent.
 
 267
-00:18:47,500 --> 00:18:52,531
+00:18:50,766 --> 00:18:55,797
 Let's finish Unit Eleven, and Algebra Two,
 with a counting and probability problem
 
 268
-00:18:52,531 --> 00:18:53,943
+00:18:55,797 --> 00:18:57,209
 about a prom committee.
 
 269
-00:18:55,367 --> 00:18:59,387
+00:18:58,633 --> 00:19:02,653
 A class has twelve juniors and eight
 seniors. Three students are chosen at
 
 270
-00:18:59,387 --> 00:19:03,789
+00:19:02,653 --> 00:19:07,055
 random. How many three person committees
 are possible? How many ways are there to
 
 271
-00:19:03,789 --> 00:19:07,810
+00:19:07,055 --> 00:19:11,076
 pick a president, vice president and
 treasurer? What's the probability all
 
 272
-00:19:07,810 --> 00:19:11,559
+00:19:11,076 --> 00:19:14,825
 three are juniors? And what's the
 probability of at least one senior?
 
 273
-00:19:12,700 --> 00:19:17,666
+00:19:15,966 --> 00:19:20,932
 A committee is a group, so use a
 combination. Twenty times nineteen times
 
 274
-00:19:17,666 --> 00:19:21,340
+00:19:20,932 --> 00:19:24,606
 eighteen, over six, is one thousand one
 hundred forty.
 
 275
-00:19:22,467 --> 00:19:27,332
+00:19:25,733 --> 00:19:30,598
 With three different jobs, order matters.
 That's a permutation: six thousand eight
 
 276
-00:19:27,332 --> 00:19:28,163
+00:19:30,598 --> 00:19:31,429
 hundred forty.
 
 277
-00:19:29,300 --> 00:19:34,568
+00:19:32,566 --> 00:19:37,834
 Notice the permutation count is six times
 the combination count, because each group
 
 278
-00:19:34,568 --> 00:19:36,916
+00:19:37,834 --> 00:19:40,182
 of three can be arranged in six ways.
 
 279
-00:19:38,033 --> 00:19:42,964
+00:19:41,299 --> 00:19:46,230
 For part c, count the committees made only
 of juniors: twelve choose three, two
 
 280
-00:19:42,964 --> 00:19:43,900
+00:19:46,230 --> 00:19:47,166
 hundred twenty.
 
 281
-00:19:45,033 --> 00:19:49,744
+00:19:48,299 --> 00:19:53,010
 Divide by the total: two twenty over
 eleven forty, which is eleven fifty
 
 282
-00:19:49,744 --> 00:19:51,903
+00:19:53,010 --> 00:19:55,169
 sevenths, about nineteen percent.
 
 283
-00:19:53,033 --> 00:19:58,424
+00:19:56,299 --> 00:20:01,690
 At least one senior is the opposite of no
 seniors. So subtract from one: forty six
 
 284
-00:19:58,424 --> 00:20:01,119
+00:20:01,690 --> 00:20:04,385
 fifty sevenths, about eighty one percent.
 
 285
-00:20:02,267 --> 00:20:06,857
+00:20:05,533 --> 00:20:10,123
 There are one thousand one hundred forty
 committees and six thousand eight hundred
 
 286
-00:20:06,857 --> 00:20:11,167
+00:20:10,123 --> 00:20:14,433
 forty ways to fill three jobs. The chance
 of an all junior committee is about
 
 287
-00:20:11,167 --> 00:20:15,366
+00:20:14,433 --> 00:20:18,632
 nineteen percent, and the chance of at
 least one senior is about eighty one
 
 288
-00:20:15,366 --> 00:20:15,813
+00:20:18,632 --> 00:20:19,079
 percent.
 
 289
-00:20:16,933 --> 00:20:22,073
+00:20:20,199 --> 00:20:25,339
 Watch out. A plain group is a combination,
 and assigned roles make a permutation.
 
 290
-00:20:22,073 --> 00:20:27,213
+00:20:25,339 --> 00:20:30,479
 Probability is favourable outcomes over
 total outcomes. And for at least one, use
 
 291
-00:20:27,213 --> 00:20:29,371
+00:20:30,479 --> 00:20:32,637
 one minus the probability of none.
 
 292
-00:20:29,500 --> 00:20:35,254
+00:20:32,766 --> 00:20:38,520
 Your turn. For the same class, find the
 probability that all three are seniors.
 
 293
-00:20:35,254 --> 00:20:36,879
+00:20:38,520 --> 00:20:40,145
 Pause the video and try it.
 
 294
-00:20:41,400 --> 00:20:47,475
+00:20:44,666 --> 00:20:50,741
 Eight choose three is fifty six. Fifty six
 over eleven forty is about zero point zero
 
 295
-00:20:47,475 --> 00:20:49,976
+00:20:50,741 --> 00:20:53,242
 four nine, or roughly five percent.
 
 296
-00:20:51,100 --> 00:20:55,831
+00:20:54,366 --> 00:20:59,097
 That completes this unit. Next up:
 Pre-calculus, Unit 1: Functions and Their
 
 297
-00:20:55,831 --> 00:21:00,313
+00:20:59,097 --> 00:21:03,579
 Graphs. If this helped, subscribe to
 School STEM, Explained, and turn on
 
 298
-00:21:00,313 --> 00:21:02,492
+00:21:03,579 --> 00:21:05,758
 notifications so you don't miss it.
 

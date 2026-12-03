@@ -3,931 +3,931 @@
 Quick challenge.
 
 2
-00:00:01,410 --> 00:00:04,247
+00:00:01,410 --> 00:00:04,269
 Find the sine and cosine of three pi over
 four.
 
 3
-00:00:05,367 --> 00:00:10,148
+00:00:05,400 --> 00:00:09,792
 That's one thirty five degrees, in
 quadrant two, with a forty five degree
 
 4
-00:00:10,148 --> 00:00:15,387
-reference angle. Sine is root two over
-two, and cosine is negative root two over
+00:00:09,792 --> 00:00:10,755
+reference angle.
 
 5
-00:00:15,387 --> 00:00:15,649
-two.
+00:00:11,205 --> 00:00:15,749
+Sine is root two over two, and cosine is
+negative root two over two.
 
 6
-00:00:16,099 --> 00:00:19,918
+00:00:16,199 --> 00:00:20,209
 By the end of this video, you'll solve
 problems like this on your own.
 
 7
-00:00:21,067 --> 00:00:22,027
+00:00:21,333 --> 00:00:22,293
 Here's the plan.
 
 8
-00:00:22,477 --> 00:00:27,679
+00:00:22,743 --> 00:00:27,946
 We'll cover Angles and Radian Measure, The
 Unit Circle, Graphs of Sine and Cosine,
 
 9
-00:00:27,679 --> 00:00:29,773
+00:00:27,946 --> 00:00:30,039
 and Amplitude, Period and Shifts.
 
 10
-00:00:30,223 --> 00:00:35,339
+00:00:30,489 --> 00:00:35,606
 Every topic gets a step-by-step worked
 example, and we finish with a real-world
 
 11
-00:00:35,339 --> 00:00:37,476
+00:00:35,606 --> 00:00:37,743
 problem: modeling a Ferris wheel.
 
 12
-00:00:37,926 --> 00:00:39,014
+00:00:38,193 --> 00:00:39,302
 Let's get started.
 
 13
-00:00:40,533 --> 00:00:43,861
+00:00:40,833 --> 00:00:44,161
 In this lesson, we'll measure angles a new
 way, in radians.
 
 14
-00:00:45,000 --> 00:00:50,091
+00:00:45,300 --> 00:00:50,391
 An angle in standard position starts on
 the positive x axis and rotates.
 
 15
-00:00:50,091 --> 00:00:53,768
+00:00:50,391 --> 00:00:54,068
 Counterclockwise is positive, clockwise is
 negative.
 
 16
-00:00:54,218 --> 00:00:58,967
+00:00:54,518 --> 00:00:59,267
 Angles that end in the same place, like
 thirty degrees and three hundred ninety
 
 17
-00:00:58,967 --> 00:01:00,831
+00:00:59,267 --> 00:01:01,131
 degrees, are called coterminal.
 
 18
-00:01:01,966 --> 00:01:06,169
+00:01:02,266 --> 00:01:06,469
 One radian is the angle that cuts off an
 arc as long as the radius.
 
 19
-00:01:06,619 --> 00:01:12,161
+00:01:06,919 --> 00:01:12,461
 A full circle is two pi radians, so three
 hundred sixty degrees equals two pi, and
 
 20
-00:01:12,161 --> 00:01:14,662
+00:01:12,461 --> 00:01:14,962
 one hundred eighty degrees equals pi.
 
 21
-00:01:15,800 --> 00:01:20,386
+00:01:16,100 --> 00:01:20,686
 To change degrees to radians, multiply by
 pi over one hundred eighty.
 
 22
-00:01:20,836 --> 00:01:26,592
+00:01:21,136 --> 00:01:26,892
 Sixty degrees times pi over one eighty is
 pi over three. One hundred thirty five
 
 23
-00:01:26,592 --> 00:01:28,751
+00:01:26,892 --> 00:01:29,051
 degrees is three pi over four.
 
 24
-00:01:29,900 --> 00:01:33,185
+00:01:30,200 --> 00:01:33,485
 To go back, multiply by one hundred eighty
 over pi.
 
 25
-00:01:33,635 --> 00:01:38,499
+00:01:33,935 --> 00:01:38,799
 Five pi over six times one eighty over pi
 is one hundred fifty degrees.
 
 26
-00:01:39,633 --> 00:01:44,732
+00:01:39,933 --> 00:01:45,032
 Radians make arc length simple: s equals r
 theta, with theta in radians.
 
 27
-00:01:45,182 --> 00:01:51,060
+00:01:45,482 --> 00:01:51,360
 On a circle of radius six, an angle of pi
 over three cuts off an arc of six times pi
 
 28
-00:01:51,060 --> 00:01:54,910
+00:01:51,360 --> 00:01:55,210
 over three, which is two pi, about six
 point two eight.
 
 29
-00:01:56,033 --> 00:01:59,681
+00:01:56,333 --> 00:01:59,981
 Your turn. Convert two hundred twenty five
 degrees to radians.
 
 30
-00:02:00,131 --> 00:02:01,582
+00:02:00,431 --> 00:02:01,882
 Pause the video and try it.
 
 31
-00:02:02,032 --> 00:02:06,341
+00:02:02,332 --> 00:02:06,641
 Two twenty five times pi over one eighty
 is five pi over four.
 
 32
-00:02:07,466 --> 00:02:12,351
+00:02:07,766 --> 00:02:12,651
 Let's convert between degrees and radians,
 and use radians to find an arc length.
 
 33
-00:02:13,799 --> 00:02:18,923
+00:02:14,099 --> 00:02:19,223
 Convert one hundred fifty degrees to
 radians. Convert seven pi over four to
 
 34
-00:02:18,923 --> 00:02:24,388
+00:02:19,223 --> 00:02:24,688
 degrees. And find the arc length for a
 radius of six centimeters and an angle of
 
 35
-00:02:24,388 --> 00:02:25,618
+00:02:24,688 --> 00:02:25,918
 two pi over three.
 
 36
-00:02:26,766 --> 00:02:31,459
+00:02:27,066 --> 00:02:31,759
 Everything comes from one fact: one
 hundred eighty degrees equals pi radians.
 
 37
-00:02:32,599 --> 00:02:35,949
+00:02:32,899 --> 00:02:36,249
 To go to radians, multiply by pi over one
 eighty.
 
 38
-00:02:37,066 --> 00:02:40,543
+00:02:37,366 --> 00:02:40,843
 Divide top and bottom by thirty: five pi
 over six.
 
 39
-00:02:41,666 --> 00:02:46,210
+00:02:41,966 --> 00:02:46,510
 To go to degrees, multiply by one eighty
 over pi. The pi's cancel.
 
 40
-00:02:47,333 --> 00:02:53,034
+00:02:47,633 --> 00:02:53,334
 One eighty over four is forty five. Seven
 times forty five is three hundred fifteen
 
 41
-00:02:53,034 --> 00:02:53,583
+00:02:53,334 --> 00:02:53,883
 degrees.
 
 42
-00:02:54,733 --> 00:03:00,744
+00:02:55,033 --> 00:03:01,044
 Arc length is radius times angle, with the
 angle in radians. Six times two pi over
 
 43
-00:03:00,744 --> 00:03:05,143
+00:03:01,044 --> 00:03:05,443
 three is four pi, about twelve point five
 seven centimeters.
 
 44
-00:03:06,266 --> 00:03:11,148
+00:03:06,566 --> 00:03:11,448
 The answers are five pi over six, three
 hundred fifteen degrees, and four pi
 
 45
-00:03:11,148 --> 00:03:11,919
+00:03:11,448 --> 00:03:12,219
 centimeters.
 
 46
-00:03:13,066 --> 00:03:18,617
+00:03:13,366 --> 00:03:18,917
 Watch out. To get radians, multiply by pi
 over one eighty. To get degrees, multiply
 
 47
-00:03:18,617 --> 00:03:23,968
+00:03:18,917 --> 00:03:24,268
 by one eighty over pi. The unit you want
 goes on top. And the arc length formula
 
 48
-00:03:23,968 --> 00:03:25,439
+00:03:24,268 --> 00:03:25,739
 only works in radians.
 
 49
-00:03:26,566 --> 00:03:31,332
+00:03:26,866 --> 00:03:31,632
 Your turn. Convert two hundred forty
 degrees to radians. Pause the video and
 
 50
-00:03:31,332 --> 00:03:31,771
+00:03:31,632 --> 00:03:32,071
 try it.
 
 51
-00:03:36,299 --> 00:03:41,441
+00:03:36,599 --> 00:03:41,741
 Two forty over one eighty reduces to four
 thirds. So it's four pi over three.
 
 52
-00:03:42,566 --> 00:03:46,470
+00:03:42,866 --> 00:03:46,770
 In this lesson, we'll meet the unit
 circle, the key to trigonometry.
 
 53
-00:03:47,599 --> 00:03:53,129
+00:03:47,899 --> 00:03:53,429
 The unit circle has radius one, centered
 at the origin. Rotate by an angle theta
 
 54
-00:03:53,129 --> 00:03:54,511
+00:03:53,429 --> 00:03:54,811
 and land on a point.
 
 55
-00:03:54,961 --> 00:04:00,273
+00:03:55,261 --> 00:04:00,573
 That point's x coordinate is cosine theta,
 and its y coordinate is sine theta.
 
 56
-00:04:01,399 --> 00:04:06,835
+00:04:01,699 --> 00:04:07,135
 At pi over six, the point is root three
 over two, one half. At pi over three, it's
 
 57
-00:04:06,835 --> 00:04:08,823
+00:04:07,135 --> 00:04:09,123
 one half, root three over two.
 
 58
-00:04:09,273 --> 00:04:11,919
+00:04:09,573 --> 00:04:12,219
 These come from the thirty sixty ninety
 triangle.
 
 59
-00:04:13,066 --> 00:04:16,394
+00:04:13,366 --> 00:04:16,694
 At pi over four, both coordinates are root
 two over two.
 
 60
-00:04:16,844 --> 00:04:20,321
+00:04:17,144 --> 00:04:20,621
 The triangle is isosceles, so x and y are
 equal.
 
 61
-00:04:21,466 --> 00:04:25,050
+00:04:21,766 --> 00:04:25,350
 In other quadrants, reuse the reference
 angle and fix the signs.
 
 62
-00:04:25,500 --> 00:04:31,108
+00:04:25,800 --> 00:04:31,408
 Five pi over six has reference angle pi
 over six, but it's in quadrant two, where
 
 63
-00:04:31,108 --> 00:04:36,508
+00:04:31,408 --> 00:04:36,808
 x is negative. So cosine is negative root
 three over two and sine is one half.
 
 64
-00:04:37,633 --> 00:04:40,939
+00:04:37,933 --> 00:04:41,239
 Tangent is sine over cosine, the slope of
 the radius.
 
 65
-00:04:41,389 --> 00:04:47,388
+00:04:41,689 --> 00:04:47,688
 Tangent of pi over four is one. Tangent of
 pi over two is undefined, since cosine is
 
 66
-00:04:47,388 --> 00:04:48,173
+00:04:47,688 --> 00:04:48,473
 zero there.
 
 67
-00:04:49,299 --> 00:04:52,798
+00:04:49,599 --> 00:04:53,098
 Your turn. Find cosine and sine of four pi
 over three.
 
 68
-00:04:53,248 --> 00:04:54,699
+00:04:53,548 --> 00:04:54,999
 Pause the video and try it.
 
 69
-00:04:55,149 --> 00:05:00,741
+00:04:55,449 --> 00:05:01,041
 Reference angle pi over three in quadrant
 three, so cosine is negative one half and
 
 70
-00:05:00,741 --> 00:05:03,234
+00:05:01,041 --> 00:05:03,534
 sine is negative root three over two.
 
 71
-00:05:04,366 --> 00:05:08,910
+00:05:04,666 --> 00:05:09,210
 Here's a worked example of finding exact
 trig values with a reference angle.
 
 72
-00:05:10,333 --> 00:05:15,431
+00:05:10,633 --> 00:05:15,731
 Find the exact values of sine, cosine and
 tangent of four pi over three.
 
 73
-00:05:16,566 --> 00:05:19,489
+00:05:16,866 --> 00:05:19,789
 Four pi over three is two hundred forty
 degrees.
 
 74
-00:05:20,633 --> 00:05:24,430
+00:05:20,933 --> 00:05:24,730
 That's between one eighty and two seventy,
 so it's in quadrant three.
 
 75
-00:05:25,566 --> 00:05:31,177
+00:05:25,866 --> 00:05:31,477
 The reference angle is the distance to the
 x axis: sixty degrees, or pi over three.
 
 76
-00:05:32,299 --> 00:05:36,737
+00:05:32,599 --> 00:05:37,037
 For sixty degrees, cosine is one half and
 sine is root three over two.
 
 77
-00:05:37,866 --> 00:05:43,201
+00:05:38,166 --> 00:05:43,501
 In quadrant three, both x and y are
 negative. So cosine is negative one half
 
 78
-00:05:43,201 --> 00:05:46,079
+00:05:43,501 --> 00:05:46,379
 and sine is negative root three over two.
 
 79
-00:05:47,199 --> 00:05:52,447
+00:05:47,499 --> 00:05:52,747
 Tangent is sine over cosine. The negatives
 cancel, giving positive root three.
 
 80
-00:05:53,566 --> 00:05:58,865
+00:05:53,866 --> 00:05:59,165
 Sine is negative root three over two,
 cosine is negative one half, and tangent
 
 81
-00:05:58,865 --> 00:05:59,817
+00:05:59,165 --> 00:06:00,117
 is root three.
 
 82
-00:06:00,966 --> 00:06:06,169
+00:06:01,266 --> 00:06:06,469
 Watch out. Cosine is the x coordinate and
 sine is the y coordinate. The reference
 
 83
-00:06:06,169 --> 00:06:11,371
+00:06:06,469 --> 00:06:11,671
 angle gives the size, and the quadrant
 gives the sign. And tangent is positive in
 
 84
-00:06:11,371 --> 00:06:12,913
+00:06:11,671 --> 00:06:13,213
 quadrants one and three.
 
 85
-00:06:14,033 --> 00:06:18,986
+00:06:14,333 --> 00:06:19,286
 Your turn. Find the sine and cosine of
 three pi over four. Pause the video and
 
 86
-00:06:18,986 --> 00:06:19,430
+00:06:19,286 --> 00:06:19,730
 try it.
 
 87
-00:06:23,966 --> 00:06:28,747
+00:06:24,266 --> 00:06:29,047
 That's one thirty five degrees, in
 quadrant two, with a forty five degree
 
 88
-00:06:28,747 --> 00:06:33,987
+00:06:29,047 --> 00:06:34,287
 reference angle. Sine is root two over
 two, and cosine is negative root two over
 
 89
-00:06:33,987 --> 00:06:34,249
+00:06:34,287 --> 00:06:34,549
 two.
 
 90
-00:06:34,366 --> 00:06:35,366
+00:06:34,666 --> 00:06:35,666
 Next up: Graphs of Sine and Cosine. If
 this helped, subscribe to School STEM,
 
 91
-00:06:35,366 --> 00:06:38,331
+00:06:35,666 --> 00:06:38,802
 In this lesson, we'll turn the unit circle
 into waves.
 
 92
-00:06:39,766 --> 00:06:44,225
+00:06:40,066 --> 00:06:44,610
 As the angle goes around the circle, the
 height of the point rises and falls.
 
 93
-00:06:44,675 --> 00:06:47,427
+00:06:45,060 --> 00:06:48,089
 Plot that height against the angle, and
 you get a wave.
 
 94
-00:06:48,566 --> 00:06:54,638
+00:06:49,233 --> 00:06:55,305
 y equals sine x starts at zero, peaks at
 one at pi over two, returns to zero at pi,
 
 95
-00:06:54,638 --> 00:07:00,491
+00:06:55,305 --> 00:07:01,158
 bottoms out at negative one at three pi
 over two, and is back to zero at two pi.
 
 96
-00:07:00,941 --> 00:07:01,923
+00:07:01,608 --> 00:07:02,589
 Then it repeats.
 
 97
-00:07:03,066 --> 00:07:07,525
+00:07:03,733 --> 00:07:08,191
 y equals cosine x has the same shape, but
 starts at its peak, one.
 
 98
-00:07:07,975 --> 00:07:11,111
+00:07:08,641 --> 00:07:11,777
 It's just the sine wave shifted left by pi
 over two.
 
 99
-00:07:12,233 --> 00:07:15,966
+00:07:12,899 --> 00:07:16,633
 Both waves have period two pi, the length
 of one full cycle.
 
 100
-00:07:16,416 --> 00:07:21,695
+00:07:17,083 --> 00:07:22,362
 Their amplitude is one: half the distance
 from the lowest to the highest point. The
 
 101
-00:07:21,695 --> 00:07:23,285
+00:07:22,362 --> 00:07:23,952
 midline is y equals zero.
 
 102
-00:07:24,433 --> 00:07:29,925
+00:07:25,099 --> 00:07:30,592
 Use the pattern to read values. Where is
 sine x equal to one between zero and two
 
 103
-00:07:29,925 --> 00:07:30,129
+00:07:30,592 --> 00:07:30,795
 pi?
 
 104
-00:07:30,579 --> 00:07:35,464
+00:07:31,245 --> 00:07:36,131
 Only at pi over two. And cosine x equals
 negative one only at pi.
 
 105
-00:07:36,599 --> 00:07:41,122
+00:07:37,266 --> 00:07:41,789
 Your turn. Between zero and two pi, where
 does cosine x equal zero?
 
 106
-00:07:41,572 --> 00:07:43,023
+00:07:42,239 --> 00:07:43,775
 Pause the video and try it.
 
 107
-00:07:43,473 --> 00:07:45,755
+00:07:44,225 --> 00:07:46,507
 At pi over two and three pi over two.
 
 108
-00:07:46,900 --> 00:07:50,996
+00:07:47,633 --> 00:07:51,729
 Let's graph a stretched and flipped cosine
 curve using five key points.
 
 109
-00:07:52,433 --> 00:07:58,145
+00:07:53,166 --> 00:07:58,878
 Find the five key points for one period of
 y equals negative two cosine x, and give
 
 110
-00:07:58,145 --> 00:07:58,833
+00:07:58,878 --> 00:07:59,566
 the range.
 
 111
-00:07:59,967 --> 00:08:05,548
+00:08:00,700 --> 00:08:06,281
 One period is two pi. Split it into
 quarters: zero, pi over two, pi, three pi
 
 112
-00:08:05,548 --> 00:08:07,071
+00:08:06,281 --> 00:08:07,804
 over two, and two pi.
 
 113
-00:08:08,200 --> 00:08:12,787
+00:08:08,933 --> 00:08:13,520
 Plain cosine at those points is one, zero,
 negative one, zero, one.
 
 114
-00:08:13,933 --> 00:08:19,750
+00:08:14,666 --> 00:08:20,483
 Multiply each value by negative two:
 negative two, zero, two, zero, negative
 
 115
-00:08:19,750 --> 00:08:20,056
+00:08:20,483 --> 00:08:20,789
 two.
 
 116
-00:08:21,200 --> 00:08:26,833
+00:08:21,933 --> 00:08:27,566
 Those are the five key points. The curve
 starts at its minimum, rises to a maximum
 
 117
-00:08:26,833 --> 00:08:28,688
+00:08:27,566 --> 00:08:29,421
 at pi, and comes back down.
 
 118
-00:08:29,833 --> 00:08:35,426
+00:08:30,566 --> 00:08:36,159
 The amplitude is the absolute value, two.
 The negative sign flips the graph over the
 
 119
-00:08:35,426 --> 00:08:35,892
+00:08:36,159 --> 00:08:36,625
 x axis.
 
 120
-00:08:37,033 --> 00:08:39,444
+00:08:37,766 --> 00:08:40,177
 So the range is from negative two to two.
 
 121
-00:08:40,567 --> 00:08:44,822
+00:08:41,300 --> 00:08:45,555
 The graph has amplitude two, range
 negative two to two, and starts at a
 
 122
-00:08:44,822 --> 00:08:46,860
+00:08:45,555 --> 00:08:47,593
 minimum because of the reflection.
 
 123
-00:08:48,000 --> 00:08:53,171
+00:08:48,733 --> 00:08:53,904
 Watch out. Plot five key points, one every
 quarter period. The amplitude is the
 
 124
-00:08:53,171 --> 00:08:58,539
+00:08:53,904 --> 00:08:59,272
 absolute value of a, never negative. And a
 negative a flips the graph upside down.
 
 125
-00:08:59,667 --> 00:09:05,135
+00:09:00,400 --> 00:09:05,868
 Your turn. What is the maximum of y equals
 four sine x, and where does it first occur
 
 126
-00:09:05,135 --> 00:09:07,901
+00:09:05,868 --> 00:09:08,634
 for positive x? Pause the video and try
 it.
 
 127
-00:09:12,433 --> 00:09:15,441
+00:09:13,166 --> 00:09:16,174
 The maximum is four, at x equals pi over
 two.
 
 128
-00:09:16,566 --> 00:09:21,118
+00:09:17,300 --> 00:09:21,852
 In this lesson, we'll transform sine and
 cosine graphs, just like any other
 
 129
-00:09:21,118 --> 00:09:21,665
+00:09:21,852 --> 00:09:22,399
 function.
 
 130
-00:09:22,799 --> 00:09:26,703
+00:09:23,533 --> 00:09:27,437
 In y equals a sine x, the number a
 stretches the wave vertically.
 
 131
-00:09:27,153 --> 00:09:32,734
+00:09:27,887 --> 00:09:33,468
 y equals three sine x swings from negative
 three to three. Its amplitude is the
 
 132
-00:09:32,734 --> 00:09:34,641
+00:09:33,468 --> 00:09:35,375
 absolute value of a, three.
 
 133
-00:09:35,766 --> 00:09:39,883
+00:09:36,500 --> 00:09:40,617
 In y equals sine of b x, the period
 becomes two pi over b.
 
 134
-00:09:40,333 --> 00:09:44,685
+00:09:41,067 --> 00:09:45,419
 y equals sine two x completes a cycle in
 pi, twice as fast.
 
 135
-00:09:45,833 --> 00:09:52,083
+00:09:46,567 --> 00:09:52,817
 Adding d moves the midline. y equals sine
 x plus two oscillates around y equals two.
 
 136
-00:09:52,533 --> 00:09:54,069
+00:09:53,267 --> 00:09:54,803
 It goes from one up to three.
 
 137
-00:09:55,199 --> 00:09:58,997
+00:09:55,933 --> 00:09:59,731
 Replacing x with x minus c shifts the wave
 right by c.
 
 138
-00:09:59,447 --> 00:10:05,292
+00:10:00,181 --> 00:10:06,026
 y equals sine of x minus pi over two is
 the cosine wave flipped, it starts at its
 
 139
-00:10:05,292 --> 00:10:06,231
+00:10:06,026 --> 00:10:06,965
 lowest point.
 
 140
-00:10:07,366 --> 00:10:13,595
+00:10:08,100 --> 00:10:14,329
 The tide height is h equals four cosine of
 pi over six t, plus ten, with t in hours.
 
 141
-00:10:14,045 --> 00:10:19,976
+00:10:14,779 --> 00:10:20,710
 Amplitude four, midline ten feet, period
 two pi over pi over six, which is twelve
 
 142
-00:10:19,976 --> 00:10:23,709
+00:10:20,710 --> 00:10:24,443
 hours. High tide is fourteen feet, low
 tide is six.
 
 143
-00:10:24,833 --> 00:10:30,738
+00:10:25,567 --> 00:10:31,472
 Your turn. Find the amplitude, period and
 midline of y equals two sine three x minus
 
 144
-00:10:30,738 --> 00:10:31,019
+00:10:31,472 --> 00:10:31,753
 one.
 
 145
-00:10:31,469 --> 00:10:32,920
+00:10:32,203 --> 00:10:33,654
 Pause the video and try it.
 
 146
-00:10:33,370 --> 00:10:38,575
+00:10:34,104 --> 00:10:39,309
 Amplitude two, period two pi over three,
 midline y equals negative one.
 
 147
-00:10:39,700 --> 00:10:43,348
+00:10:40,433 --> 00:10:44,081
 Here's a worked example of reading
 everything off a sine equation.
 
 148
-00:10:44,800 --> 00:10:50,414
+00:10:45,533 --> 00:10:51,147
 Find the amplitude, period, midline,
 maximum, minimum and five key points of y
 
 149
-00:10:50,414 --> 00:10:53,077
+00:10:51,147 --> 00:10:53,810
 equals three sine of two x, plus one.
 
 150
-00:10:54,200 --> 00:10:59,320
+00:10:54,933 --> 00:11:00,053
 Match the form a sine b x plus d. Here a
 is three, b is two, and d is one.
 
 151
-00:11:00,467 --> 00:11:01,811
+00:11:01,200 --> 00:11:02,544
 The amplitude is three.
 
 152
-00:11:02,933 --> 00:11:08,316
+00:11:03,666 --> 00:11:09,049
 The period is two pi over b, which is pi.
 The graph is squeezed to half its usual
 
 153
-00:11:08,316 --> 00:11:08,715
+00:11:09,049 --> 00:11:09,448
 width.
 
 154
-00:11:09,833 --> 00:11:13,823
+00:11:10,566 --> 00:11:14,556
 The plus one shifts the graph up, so the
 midline is y equals one.
 
 155
-00:11:14,967 --> 00:11:19,806
+00:11:15,700 --> 00:11:20,539
 The maximum is the midline plus the
 amplitude, four. The minimum is the
 
 156
-00:11:19,806 --> 00:11:22,668
+00:11:20,539 --> 00:11:23,401
 midline minus the amplitude, negative two.
 
 157
-00:11:23,800 --> 00:11:29,341
+00:11:24,533 --> 00:11:30,074
 Split the period into quarters of pi over
 four. The y values go midline, max,
 
 158
-00:11:29,341 --> 00:11:33,443
+00:11:30,074 --> 00:11:34,176
 midline, min, midline: one, four, one,
 negative two, one.
 
 159
-00:11:34,567 --> 00:11:40,187
+00:11:35,300 --> 00:11:40,920
 The amplitude is three, the period is pi,
 the midline is y equals one, the maximum
 
 160
-00:11:40,187 --> 00:11:42,929
+00:11:40,920 --> 00:11:43,662
 is four and the minimum is negative two.
 
 161
-00:11:44,067 --> 00:11:49,979
+00:11:44,800 --> 00:11:50,712
 Watch out. The period is two pi divided by
 b, not times b. A bigger b means a shorter
 
 162
-00:11:49,979 --> 00:11:55,544
+00:11:50,712 --> 00:11:56,277
 period. And the maximum and minimum are
 the midline plus or minus the amplitude.
 
 163
-00:11:56,667 --> 00:12:02,342
+00:11:57,400 --> 00:12:03,075
 Your turn. Find the period of y equals
 cosine of four x. Pause the video and try
 
 164
-00:12:02,342 --> 00:12:02,555
+00:12:03,075 --> 00:12:03,288
 it.
 
 165
-00:12:07,100 --> 00:12:09,169
+00:12:07,833 --> 00:12:09,902
 Two pi over four is pi over two.
 
 166
-00:12:10,300 --> 00:12:14,225
+00:12:11,033 --> 00:12:14,958
 Let's finish Unit Ten by modeling a
 rider's height on a Ferris wheel.
 
 167
-00:12:15,667 --> 00:12:19,914
+00:12:16,400 --> 00:12:20,647
 A Ferris wheel has a diameter of forty
 meters. Its lowest point is two meters
 
 168
-00:12:19,914 --> 00:12:23,941
+00:12:20,647 --> 00:12:24,674
 above the ground. It turns once every
 sixty seconds, and you board at the
 
 169
-00:12:23,941 --> 00:12:28,189
+00:12:24,674 --> 00:12:28,922
 bottom. Write a model for your height.
 Find your height after ten seconds and
 
 170
-00:12:28,189 --> 00:12:32,051
+00:12:28,922 --> 00:12:32,784
 after thirty seconds. And find when you
 first reach thirty two meters.
 
 171
-00:12:33,200 --> 00:12:36,912
+00:12:33,933 --> 00:12:37,645
 The amplitude is the radius: half of
 forty, twenty meters.
 
 172
-00:12:38,033 --> 00:12:42,671
+00:12:38,766 --> 00:12:43,404
 The centre is the lowest point plus the
 radius: twenty two meters. That's the
 
 173
-00:12:42,671 --> 00:12:43,153
+00:12:43,404 --> 00:12:43,886
 midline.
 
 174
-00:12:44,300 --> 00:12:49,804
+00:12:45,033 --> 00:12:50,537
 The period is sixty seconds, so b is two
 pi over sixty, which is pi over thirty.
 
 175
-00:12:50,933 --> 00:12:56,714
+00:12:51,666 --> 00:12:57,447
 You start at the bottom, the minimum. A
 negative cosine starts at its minimum, so
 
 176
-00:12:56,714 --> 00:13:01,067
+00:12:57,447 --> 00:13:01,800
 h of t is twenty two minus twenty cosine
 of pi over thirty t.
 
 177
-00:13:02,200 --> 00:13:07,340
+00:13:02,933 --> 00:13:08,073
 After ten seconds the angle is pi over
 three. Cosine of pi over three is one
 
 178
-00:13:07,340 --> 00:13:11,331
+00:13:08,073 --> 00:13:12,064
 half, so the height is twenty two minus
 ten: twelve meters.
 
 179
-00:13:12,467 --> 00:13:17,269
+00:13:13,200 --> 00:13:18,002
 After thirty seconds the angle is pi.
 Cosine of pi is negative one, so the
 
 180
-00:13:17,269 --> 00:13:21,747
+00:13:18,002 --> 00:13:22,480
 height is forty two meters. That's the
 top, halfway through the ride.
 
 181
-00:13:22,867 --> 00:13:28,051
+00:13:23,600 --> 00:13:28,784
 For part c, set the height to thirty two.
 That gives cosine equal to negative one
 
 182
-00:13:28,051 --> 00:13:28,371
+00:13:28,784 --> 00:13:29,104
 half.
 
 183
-00:13:29,500 --> 00:13:35,347
+00:13:30,233 --> 00:13:36,080
 The first angle with cosine negative one
 half is two pi over three. Multiply by
 
 184
-00:13:35,347 --> 00:13:38,012
+00:13:36,080 --> 00:13:38,745
 thirty over pi: t is twenty seconds.
 
 185
-00:13:39,133 --> 00:13:44,100
+00:13:39,866 --> 00:13:44,833
 The model is twenty two minus twenty
 cosine of pi over thirty t. You're twelve
 
 186
-00:13:44,100 --> 00:13:49,002
+00:13:44,833 --> 00:13:49,735
 meters up after ten seconds, forty two
 meters at the top, and you first reach
 
 187
-00:13:49,002 --> 00:13:51,485
+00:13:49,735 --> 00:13:52,218
 thirty two meters after twenty seconds.
 
 188
-00:13:52,633 --> 00:13:57,287
+00:13:53,366 --> 00:13:58,020
 Watch out. The amplitude is the radius,
 and the midline is the height of the
 
 189
-00:13:57,287 --> 00:14:02,430
+00:13:58,020 --> 00:14:03,163
 centre. b is two pi divided by the period.
 And starting at the bottom means negative
 
 190
-00:14:02,430 --> 00:14:05,369
+00:14:03,163 --> 00:14:06,102
 cosine, while starting at the middle means
 sine.
 
 191
-00:14:06,500 --> 00:14:12,059
+00:14:07,233 --> 00:14:12,792
 Your turn. A wheel has radius ten meters,
 its centre is twelve meters high, and its
 
 192
-00:14:12,059 --> 00:14:17,350
+00:14:12,792 --> 00:14:18,083
 period is forty seconds. Find b and the
 maximum height. Pause the video and try
 
 193
-00:14:17,350 --> 00:14:17,551
+00:14:18,083 --> 00:14:18,284
 it.
 
 194
-00:14:22,100 --> 00:14:27,814
+00:14:22,833 --> 00:14:28,547
 b is two pi over forty, which is pi over
 twenty. The maximum height is twelve plus
 
 195
-00:14:27,814 --> 00:14:29,417
+00:14:28,547 --> 00:14:30,150
 ten, twenty two meters.
 
 196
-00:14:30,567 --> 00:14:36,180
+00:14:31,300 --> 00:14:36,913
 That completes this unit. Next up: Algebra
 II, Unit 11: Probability and Statistics.
 
 197
-00:14:36,180 --> 00:14:41,659
+00:14:36,913 --> 00:14:42,392
 If this helped, subscribe to School STEM,
 Explained, and turn on notifications so
 
 198
-00:14:41,659 --> 00:14:42,876
+00:14:42,392 --> 00:14:43,609
 you don't miss it.
 
