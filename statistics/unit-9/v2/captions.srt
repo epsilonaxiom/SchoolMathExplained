@@ -1,0 +1,846 @@
+1
+00:00:00,000 --> 00:00:00,960
+Quick challenge.
+
+2
+00:00:01,410 --> 00:00:04,994
+If the P-value had been point one two,
+what would you conclude?
+
+3
+00:00:06,133 --> 00:00:11,019
+Fail to reject the null. There wouldn't be
+convincing evidence the coin is biased.
+
+4
+00:00:11,469 --> 00:00:15,479
+By the end of this video, you'll solve
+problems like this on your own.
+
+5
+00:00:16,600 --> 00:00:17,560
+Here's the plan.
+
+6
+00:00:18,010 --> 00:00:22,661
+We'll cover Confidence Intervals,
+Intervals for Proportions and Means, The
+
+7
+00:00:22,661 --> 00:00:27,375
+Logic of Hypothesis Tests, and Tests for
+Proportions and Means, and Errors.
+
+8
+00:00:27,825 --> 00:00:33,017
+Every topic gets a step-by-step worked
+example, and we finish with a real-world
+
+9
+00:00:33,017 --> 00:00:35,185
+problem: statistics in decisions.
+
+10
+00:00:35,635 --> 00:00:36,745
+Let's get started.
+
+11
+00:00:38,266 --> 00:00:41,957
+A single number from a sample is almost
+never exactly right.
+
+12
+00:00:42,407 --> 00:00:46,503
+A confidence interval gives a range of
+plausible values instead.
+
+13
+00:00:48,133 --> 00:00:52,591
+A confidence interval is an estimate plus
+or minus a margin of error.
+
+14
+00:00:53,041 --> 00:00:56,924
+The margin of error is a critical value
+times the standard error.
+
+15
+00:00:57,374 --> 00:01:01,833
+For ninety five percent confidence, z star
+is about one point nine six.
+
+16
+00:01:02,966 --> 00:01:08,065
+Ninety five percent confidence means: if
+we repeated this many times, about ninety
+
+17
+00:01:08,065 --> 00:01:11,734
+five percent of the intervals would
+capture the true value.
+
+18
+00:01:12,184 --> 00:01:17,167
+It does not mean there's a ninety five
+percent chance the true value is in this
+
+19
+00:01:17,167 --> 00:01:19,437
+one interval. It either is or isn't.
+
+20
+00:01:20,566 --> 00:01:25,409
+Higher confidence makes the interval
+wider. A larger sample makes it narrower.
+
+21
+00:01:25,859 --> 00:01:30,232
+To cut the margin of error in half, you
+need four times the sample size.
+
+22
+00:01:31,366 --> 00:01:34,737
+Let's read and interpret a confidence
+interval correctly.
+
+23
+00:01:36,466 --> 00:01:41,630
+A poll reports that fifty eight percent of
+a random sample of one thousand adults
+
+24
+00:01:41,630 --> 00:01:46,857
+support a park bond, with a ninety five
+percent margin of error of three point one
+
+25
+00:01:46,857 --> 00:01:47,303
+points.
+
+26
+00:01:47,753 --> 00:01:52,652
+Give the interval, interpret it, and say
+whether a majority clearly supports the
+
+27
+00:01:52,652 --> 00:01:52,959
+bond.
+
+28
+00:01:54,099 --> 00:01:59,545
+The interval is fifty eight percent plus
+or minus three point one: fifty four point
+
+29
+00:01:59,545 --> 00:02:01,907
+nine to sixty one point one percent.
+
+30
+00:02:03,033 --> 00:02:08,140
+We're ninety five percent confident that
+between fifty four point nine and sixty
+
+31
+00:02:08,140 --> 00:02:11,523
+one point one percent of all adults
+support the bond.
+
+32
+00:02:12,666 --> 00:02:15,077
+The whole interval is above fifty percent.
+
+33
+00:02:16,199 --> 00:02:19,677
+So there's convincing evidence that a
+majority supports it.
+
+34
+00:02:20,799 --> 00:02:25,933
+The interval is fifty four point nine to
+sixty one point one percent, and since
+
+35
+00:02:25,933 --> 00:02:30,613
+it's entirely above fifty percent, a
+majority clearly supports the bond.
+
+36
+00:02:31,733 --> 00:02:32,799
+Here are the tips.
+
+37
+00:02:33,249 --> 00:02:36,876
+Interpret the interval in terms of the
+population parameter.
+
+38
+00:02:37,326 --> 00:02:39,779
+Check whether a claimed value falls
+inside.
+
+39
+00:02:40,229 --> 00:02:44,517
+And remember, the confidence is about the
+method, not this one interval.
+
+40
+00:02:45,666 --> 00:02:50,499
+Your turn. With a sample of four thousand
+instead, about what would the margin of
+
+41
+00:02:50,499 --> 00:02:52,706
+error be? Pause the video and try it.
+
+42
+00:02:57,233 --> 00:03:02,667
+Four times the sample size cuts the margin
+in half, to about one point five five
+
+43
+00:03:02,667 --> 00:03:03,142
+points.
+
+44
+00:03:04,266 --> 00:03:06,186
+Now let's build actual intervals.
+
+45
+00:03:06,636 --> 00:03:09,068
+One for a proportion, and one for a mean.
+
+46
+00:03:10,699 --> 00:03:17,158
+Use p hat, plus or minus z star times the
+square root of p hat times one minus p hat
+
+47
+00:03:17,158 --> 00:03:17,697
+over n.
+
+48
+00:03:18,147 --> 00:03:22,584
+Conditions: a random sample, and at least
+ten successes and ten failures.
+
+49
+00:03:23,733 --> 00:03:28,597
+We usually don't know sigma, so we use s
+and the t distribution instead of z.
+
+50
+00:03:29,047 --> 00:03:34,463
+The t distribution looks like the normal
+but with fatter tails. It uses n minus one
+
+51
+00:03:34,463 --> 00:03:35,703
+degrees of freedom.
+
+52
+00:03:36,833 --> 00:03:41,953
+State what you're estimating. Plan: name
+the method and check conditions. Do the
+
+53
+00:03:41,953 --> 00:03:44,065
+calculation. Conclude in context.
+
+54
+00:03:45,200 --> 00:03:48,507
+Here's a worked example that builds an
+interval for a mean.
+
+55
+00:03:50,300 --> 00:03:55,145
+A random sample of twenty five phone
+batteries lasted a mean of twenty one
+
+56
+00:03:55,145 --> 00:04:00,711
+point two hours, with a standard deviation
+of two point five. There's no strong skew.
+
+57
+00:04:01,161 --> 00:04:05,854
+Build a ninety five percent confidence
+interval for the true mean battery life.
+
+58
+00:04:06,304 --> 00:04:09,227
+The critical t value is two point oh six
+four.
+
+59
+00:04:10,367 --> 00:04:15,992
+Plan: a one sample t interval. The sample
+is random, and with no strong skew, n of
+
+60
+00:04:15,992 --> 00:04:17,364
+twenty five is fine.
+
+61
+00:04:18,500 --> 00:04:22,020
+The standard error is two point five over
+five, point five.
+
+62
+00:04:23,167 --> 00:04:28,351
+The margin of error is two point oh six
+four times point five, about one point oh
+
+63
+00:04:28,351 --> 00:04:28,735
+three.
+
+64
+00:04:29,867 --> 00:04:34,539
+The interval is twenty point one seven to
+twenty two point two three hours.
+
+65
+00:04:35,667 --> 00:04:40,245
+We're ninety five percent confident the
+mean life of all these batteries is
+
+66
+00:04:40,245 --> 00:04:44,029
+between about twenty point two and twenty
+two point two hours.
+
+67
+00:04:45,167 --> 00:04:50,010
+We're ninety five percent confident the
+true mean battery life is between about
+
+68
+00:04:50,010 --> 00:04:52,953
+twenty point two and twenty two point two
+hours.
+
+69
+00:04:54,100 --> 00:04:55,423
+Here's what to remember.
+
+70
+00:04:55,873 --> 00:05:00,033
+When sigma is unknown, use t with n minus
+one degrees of freedom.
+
+71
+00:05:00,483 --> 00:05:02,680
+The standard error is s over root n.
+
+72
+00:05:03,130 --> 00:05:05,285
+And follow State, Plan, Do, Conclude.
+
+73
+00:05:06,433 --> 00:05:11,188
+Your turn. The company claims a mean of
+twenty three hours. Is that plausible?
+
+74
+00:05:11,188 --> 00:05:12,833
+Pause the video and try it.
+
+75
+00:05:17,367 --> 00:05:21,740
+No. Twenty three is above the whole
+interval, so the claim looks too high.
+
+76
+00:05:22,866 --> 00:05:28,050
+A significance test asks: is our result
+surprising if nothing special is going on?
+
+77
+00:05:28,500 --> 00:05:32,489
+It's like a trial. We assume innocence
+until the evidence is strong.
+
+78
+00:05:34,133 --> 00:05:39,167
+The null hypothesis, H zero, says nothing
+special: no effect, no difference.
+
+79
+00:05:39,617 --> 00:05:43,223
+The alternative, H a, is what we're
+looking for evidence of.
+
+80
+00:05:43,673 --> 00:05:48,281
+Hypotheses are always about parameters,
+never about sample statistics.
+
+81
+00:05:49,399 --> 00:05:54,715
+Assume H zero is true. The P-value is the
+chance of getting a result at least as
+
+82
+00:05:54,715 --> 00:05:55,778
+extreme as ours.
+
+83
+00:05:56,228 --> 00:06:01,970
+A small P-value means our data would be
+rare if H zero were true. That's evidence
+
+84
+00:06:01,970 --> 00:06:03,033
+against H zero.
+
+85
+00:06:04,166 --> 00:06:08,966
+Compare the P-value to a significance
+level, alpha, usually point oh five.
+
+86
+00:06:09,416 --> 00:06:14,914
+If P is less than alpha, reject H zero:
+there's convincing evidence for H a.
+
+87
+00:06:14,914 --> 00:06:19,037
+Otherwise, fail to reject. We never say we
+accept H zero.
+
+88
+00:06:20,166 --> 00:06:23,067
+Let's run a complete significance test on
+a coin.
+
+89
+00:06:25,266 --> 00:06:29,981
+A coin is flipped two hundred times and
+lands heads one hundred sixteen times.
+
+90
+00:06:30,431 --> 00:06:34,356
+Is this convincing evidence that the coin
+is biased toward heads?
+
+91
+00:06:34,806 --> 00:06:37,345
+Use a significance level of point oh five.
+
+92
+00:06:38,466 --> 00:06:43,676
+The null says the coin is fair: p is one
+half. The alternative says p is more than
+
+93
+00:06:43,676 --> 00:06:44,247
+one half.
+
+94
+00:06:45,366 --> 00:06:47,755
+The sample proportion is point five eight.
+
+95
+00:06:48,899 --> 00:06:54,101
+The standard deviation under the null is
+about point oh three five four, so z is
+
+96
+00:06:54,101 --> 00:06:55,662
+about two point two six.
+
+97
+00:06:56,799 --> 00:06:59,061
+The P-value is about point oh one two.
+
+98
+00:07:00,199 --> 00:07:04,647
+That's less than point oh five, so we
+reject the null. There's convincing
+
+99
+00:07:04,647 --> 00:07:06,535
+evidence the coin favors heads.
+
+100
+00:07:07,666 --> 00:07:12,779
+The P-value is about point oh one two,
+below point oh five, so there's convincing
+
+101
+00:07:12,779 --> 00:07:15,367
+evidence the coin is biased toward heads.
+
+102
+00:07:16,499 --> 00:07:17,822
+Here's what to remember.
+
+103
+00:07:18,272 --> 00:07:21,643
+Write hypotheses about the parameter p,
+not p hat.
+
+104
+00:07:22,093 --> 00:07:24,802
+Use the null value in the standard
+deviation.
+
+105
+00:07:25,252 --> 00:07:27,407
+And state the conclusion in context.
+
+106
+00:07:28,533 --> 00:07:33,230
+Your turn. If the P-value had been point
+one two, what would you conclude? Pause
+
+107
+00:07:33,230 --> 00:07:34,463
+the video and try it.
+
+108
+00:07:38,999 --> 00:07:43,885
+Fail to reject the null. There wouldn't be
+convincing evidence the coin is biased.
+
+109
+00:07:45,033 --> 00:07:48,382
+Now let's run real tests, and look at what
+can go wrong.
+
+110
+00:07:48,832 --> 00:07:50,155
+No test is perfect.
+
+111
+00:07:51,800 --> 00:07:57,090
+For a proportion, the test statistic is a
+z score, using the null value p zero.
+
+112
+00:07:57,540 --> 00:08:01,807
+For a mean, use a t statistic with n minus
+one degrees of freedom.
+
+113
+00:08:02,933 --> 00:08:07,712
+A Type one error rejects H zero when it's
+actually true. A false alarm.
+
+114
+00:08:08,162 --> 00:08:13,274
+A Type two error fails to reject H zero
+when it's actually false. A missed
+
+115
+00:08:13,274 --> 00:08:13,964
+discovery.
+
+116
+00:08:14,414 --> 00:08:19,564
+The chance of a Type one error is alpha.
+Lowering alpha makes Type two errors more
+
+117
+00:08:19,564 --> 00:08:20,004
+likely.
+
+118
+00:08:21,133 --> 00:08:24,802
+Power is the chance of correctly rejecting
+a false H zero.
+
+119
+00:08:25,252 --> 00:08:28,900
+Larger samples give more power. So does a
+bigger true effect.
+
+120
+00:08:30,033 --> 00:08:34,193
+Here's a worked example with a t test and
+the errors that could happen.
+
+121
+00:08:35,633 --> 00:08:38,321
+Cereal boxes should hold five hundred
+grams.
+
+122
+00:08:38,771 --> 00:08:43,678
+Inspectors weigh a random sample of
+sixteen boxes: the mean is four ninety
+
+123
+00:08:43,678 --> 00:08:46,728
+four grams, and the standard deviation is
+ten.
+
+124
+00:08:47,178 --> 00:08:52,103
+Test whether the true mean is less than
+five hundred at the point oh five level,
+
+125
+00:08:52,103 --> 00:08:55,242
+then describe a Type one and a Type two
+error here.
+
+126
+00:08:56,366 --> 00:09:01,817
+The standard error is ten over four, two
+and a half. t is minus six over two and a
+
+127
+00:09:01,817 --> 00:09:03,812
+half, negative two point four.
+
+128
+00:09:04,933 --> 00:09:09,242
+With fifteen degrees of freedom, the
+P-value is about point oh one five.
+
+129
+00:09:10,366 --> 00:09:15,216
+That's below point oh five. Reject the
+null: there's convincing evidence boxes
+
+130
+00:09:15,216 --> 00:09:16,894
+are underfilled on average.
+
+131
+00:09:18,033 --> 00:09:22,491
+A Type one error would be concluding the
+boxes are underfilled when they're
+
+132
+00:09:22,491 --> 00:09:23,324
+actually fine.
+
+133
+00:09:23,774 --> 00:09:26,611
+The company would adjust the machine for
+no reason.
+
+134
+00:09:27,733 --> 00:09:32,675
+A Type two error would be missing real
+underfilling. Customers would keep getting
+
+135
+00:09:32,675 --> 00:09:33,408
+less cereal.
+
+136
+00:09:34,533 --> 00:09:39,797
+t is negative two point four with a
+P-value of about point oh one five, so we
+
+137
+00:09:39,797 --> 00:09:40,890
+reject the null.
+
+138
+00:09:41,340 --> 00:09:44,476
+There's convincing evidence the boxes are
+underfilled.
+
+139
+00:09:45,600 --> 00:09:46,922
+Here's what to remember.
+
+140
+00:09:47,372 --> 00:09:51,063
+The t test uses s and n minus one degrees
+of freedom.
+
+141
+00:09:51,513 --> 00:09:53,646
+Always describe errors in context.
+
+142
+00:09:54,096 --> 00:09:56,656
+And the chance of a Type one error is
+alpha.
+
+143
+00:09:57,800 --> 00:10:02,424
+Your turn. How could the inspectors
+increase the power of this test? Pause the
+
+144
+00:10:02,424 --> 00:10:03,432
+video and try it.
+
+145
+00:10:07,966 --> 00:10:13,022
+Weigh more boxes. A larger sample
+increases power. Raising alpha would too.
+
+146
+00:10:14,166 --> 00:10:17,963
+Let's put the whole course together with a
+real business decision.
+
+147
+00:10:19,399 --> 00:10:24,166
+An online store's old checkout page
+converts twelve percent of visitors into
+
+148
+00:10:24,166 --> 00:10:24,605
+buyers.
+
+149
+00:10:25,055 --> 00:10:29,911
+A new page is shown to a random eight
+hundred visitors, and one hundred eighteen
+
+150
+00:10:29,911 --> 00:10:30,153
+buy.
+
+151
+00:10:30,603 --> 00:10:35,387
+Test if the new page converts better at
+the point oh five level, give a ninety
+
+152
+00:10:35,387 --> 00:10:39,435
+five percent interval for the new rate,
+and make a recommendation.
+
+153
+00:10:40,566 --> 00:10:42,742
+The null is p equals point one two.
+
+154
+00:10:43,192 --> 00:10:46,115
+The alternative is p greater than point
+one two.
+
+155
+00:10:46,565 --> 00:10:51,791
+The sample proportion is one eighteen over
+eight hundred, point one four seven five.
+
+156
+00:10:52,933 --> 00:10:58,449
+The standard deviation under the null is
+about point oh one one five, so z is about
+
+157
+00:10:58,449 --> 00:10:59,845
+two point three nine.
+
+158
+00:11:00,966 --> 00:11:05,821
+The P-value is about point oh oh eight.
+Reject the null: the new page converts
+
+159
+00:11:05,821 --> 00:11:06,257
+better.
+
+160
+00:11:07,399 --> 00:11:12,478
+The ninety five percent interval is about
+twelve point three to seventeen point two
+
+161
+00:11:12,478 --> 00:11:12,967
+percent.
+
+162
+00:11:14,099 --> 00:11:18,850
+Both agree: the new rate is very likely
+above twelve percent. Switch to the new
+
+163
+00:11:18,850 --> 00:11:20,414
+page, and keep monitoring.
+
+164
+00:11:21,533 --> 00:11:26,360
+The P-value is about point oh oh eight,
+and we're ninety five percent confident
+
+165
+00:11:26,360 --> 00:11:31,554
+the new rate is between twelve point three
+and seventeen point two percent. Switch to
+
+166
+00:11:31,554 --> 00:11:32,349
+the new page.
+
+167
+00:11:33,466 --> 00:11:34,789
+Here's what to remember.
+
+168
+00:11:35,239 --> 00:11:37,841
+Tests and intervals answer related
+questions.
+
+169
+00:11:38,291 --> 00:11:41,555
+Use the null value in a test and p hat in
+an interval.
+
+170
+00:11:42,005 --> 00:11:46,860
+And a real decision should consider how
+big the effect is, not just whether it
+
+171
+00:11:46,860 --> 00:11:47,296
+exists.
+
+172
+00:11:48,433 --> 00:11:49,222
+Your turn.
+
+173
+00:11:49,672 --> 00:11:51,485
+Each sale earns thirty dollars.
+
+174
+00:11:51,935 --> 00:11:56,782
+At the low end of the interval, twelve
+point three percent, how many extra sales
+
+175
+00:11:56,782 --> 00:11:58,357
+per ten thousand visitors?
+
+176
+00:11:58,807 --> 00:12:00,343
+Pause the video and try it.
+
+177
+00:12:04,866 --> 00:12:09,717
+Point three percent of ten thousand is
+thirty extra sales, about nine hundred
+
+178
+00:12:09,717 --> 00:12:10,221
+dollars.
+
+179
+00:12:11,366 --> 00:12:12,817
+That completes this unit.
+
+180
+00:12:13,267 --> 00:12:15,677
+Next up: AP Precalculus, Unit 1.
+
+181
+00:12:16,127 --> 00:12:20,997
+If this helped, subscribe to School STEM,
+Explained, and turn on notifications so
+
+182
+00:12:20,997 --> 00:12:22,079
+you don't miss it.
+

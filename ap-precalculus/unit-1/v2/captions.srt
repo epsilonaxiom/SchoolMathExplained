@@ -1,0 +1,791 @@
+1
+00:00:00,000 --> 00:00:00,960
+Quick challenge.
+
+2
+00:00:01,410 --> 00:00:06,952
+y is ten, seven, four, one for x equals
+zero, one, two, three. What kind of model
+
+3
+00:00:06,952 --> 00:00:07,362
+is it?
+
+4
+00:00:08,500 --> 00:00:11,615
+The differences are all negative three, so
+it's linear.
+
+5
+00:00:12,065 --> 00:00:16,075
+By the end of this video, you'll solve
+problems like this on your own.
+
+6
+00:00:17,200 --> 00:00:18,160
+Here's the plan.
+
+7
+00:00:18,610 --> 00:00:23,666
+We'll cover Change in Tandem and Average
+Rate of Change, Rates of Change and
+
+8
+00:00:23,666 --> 00:00:28,988
+Concavity, Polynomial Functions and Their
+Zeros, and End Behavior and Polynomial
+
+9
+00:00:28,988 --> 00:00:29,853
+Inequalities.
+
+10
+00:00:30,303 --> 00:00:35,515
+Every topic gets a step-by-step worked
+example, and we finish with a real-world
+
+11
+00:00:35,515 --> 00:00:37,428
+problem: polynomial modeling.
+
+12
+00:00:37,878 --> 00:00:38,987
+Let's get started.
+
+13
+00:00:40,533 --> 00:00:45,770
+A function describes how one quantity
+changes as another changes. We call that
+
+14
+00:00:45,770 --> 00:00:46,912
+change in tandem.
+
+15
+00:00:47,362 --> 00:00:52,121
+In this course, we care less about single
+values and more about how a function
+
+16
+00:00:52,121 --> 00:00:52,610
+changes.
+
+17
+00:00:54,233 --> 00:00:59,725
+A function is increasing on an interval if
+the outputs rise as the inputs rise. It's
+
+18
+00:00:59,725 --> 00:01:01,294
+decreasing if they fall.
+
+19
+00:01:01,744 --> 00:01:05,499
+Here, the graph increases until x equals
+two, then decreases.
+
+20
+00:01:06,633 --> 00:01:11,707
+The average rate of change from a to b is
+the slope of the secant line between those
+
+21
+00:01:11,707 --> 00:01:12,372
+two points.
+
+22
+00:01:12,822 --> 00:01:18,484
+For f of x equals x squared, from one to
+three: nine minus one, over two, equals
+
+23
+00:01:18,484 --> 00:01:18,838
+four.
+
+24
+00:01:19,288 --> 00:01:23,704
+In context, it has units of output per
+input, like meters per second.
+
+25
+00:01:24,833 --> 00:01:29,872
+Where a function switches from increasing
+to decreasing, it has a local maximum.
+
+26
+00:01:29,872 --> 00:01:32,833
+From decreasing to increasing, a local
+minimum.
+
+27
+00:01:33,283 --> 00:01:36,654
+The largest output overall is the global
+maximum.
+
+28
+00:01:37,800 --> 00:01:41,811
+Let's use average rate of change to
+describe a real situation.
+
+29
+00:01:43,233 --> 00:01:48,832
+The height of a ball is h of t equals
+negative five t squared plus twenty t plus
+
+30
+00:01:48,832 --> 00:01:50,721
+one meters after t seconds.
+
+31
+00:01:51,171 --> 00:01:56,065
+Find the average rate of change from zero
+to one second, and from one to three
+
+32
+00:01:56,065 --> 00:01:57,571
+seconds. Interpret each.
+
+33
+00:01:58,700 --> 00:02:04,698
+First, evaluate: h of zero is one, h of
+one is sixteen, and h of three is also
+
+34
+00:02:04,698 --> 00:02:05,313
+sixteen.
+
+35
+00:02:06,433 --> 00:02:11,105
+From zero to one second, the rate is
+fifteen over one, fifteen meters per
+
+36
+00:02:11,105 --> 00:02:11,553
+second.
+
+37
+00:02:12,700 --> 00:02:17,180
+From one to three seconds, it's zero over
+two, zero meters per second.
+
+38
+00:02:18,300 --> 00:02:21,863
+On average the ball rose fifteen meters
+per second at first.
+
+39
+00:02:22,313 --> 00:02:27,277
+From one to three seconds, it went up and
+came back down to the same height, so the
+
+40
+00:02:27,277 --> 00:02:28,414
+net change is zero.
+
+41
+00:02:29,533 --> 00:02:34,202
+The average rate is fifteen meters per
+second on the first interval and zero
+
+42
+00:02:34,202 --> 00:02:36,168
+meters per second on the second.
+
+43
+00:02:37,300 --> 00:02:38,367
+Here are the tips.
+
+44
+00:02:38,817 --> 00:02:41,825
+The rate is change in output over change
+in input.
+
+45
+00:02:42,275 --> 00:02:44,216
+Include units: output per input.
+
+46
+00:02:44,666 --> 00:02:48,229
+And a zero average rate doesn't mean the
+ball wasn't moving.
+
+47
+00:02:49,367 --> 00:02:54,220
+Your turn. What's the average rate of
+change of x cubed from zero to two? Pause
+
+48
+00:02:54,220 --> 00:02:55,511
+the video and try it.
+
+49
+00:03:00,033 --> 00:03:02,465
+Eight minus zero, over two, equals four.
+
+50
+00:03:03,600 --> 00:03:08,551
+Is a function speeding up or slowing down
+as it changes? That's the idea of
+
+51
+00:03:08,551 --> 00:03:09,211
+concavity.
+
+52
+00:03:09,661 --> 00:03:11,922
+It comes from comparing rates of change.
+
+53
+00:03:13,567 --> 00:03:18,601
+A graph is concave up when its rate of
+change is increasing. It bends like a cup.
+
+54
+00:03:19,051 --> 00:03:23,958
+It's concave down when its rate of change
+is decreasing. It bends like a frown.
+
+55
+00:03:24,408 --> 00:03:27,309
+A point of inflection is where concavity
+switches.
+
+56
+00:03:28,433 --> 00:03:33,378
+A linear function has a constant rate of
+change. Equal input steps give equal
+
+57
+00:03:33,378 --> 00:03:34,599
+output differences.
+
+58
+00:03:35,049 --> 00:03:40,211
+If inputs go up by one, and outputs go
+three, five, seven, nine, the rate is
+
+59
+00:03:40,211 --> 00:03:40,958
+always two.
+
+60
+00:03:42,100 --> 00:03:46,452
+For a quadratic, the rates of change
+themselves change at a constant rate.
+
+61
+00:03:46,902 --> 00:03:51,977
+Outputs one, four, nine, sixteen have
+differences three, five, seven. Those
+
+62
+00:03:51,977 --> 00:03:55,563
+differ by two each time: constant second
+differences.
+
+63
+00:03:56,700 --> 00:04:01,137
+Here's a worked example that uses rates of
+change to identify a model.
+
+64
+00:04:02,567 --> 00:04:03,527
+Here's a table.
+
+65
+00:04:03,977 --> 00:04:09,181
+When x is zero, one, two, three, four, y
+is five, eight, thirteen, twenty, twenty
+
+66
+00:04:09,181 --> 00:04:09,502
+nine.
+
+67
+00:04:09,952 --> 00:04:12,405
+Is the data linear, quadratic, or neither?
+
+68
+00:04:12,855 --> 00:04:14,775
+Is the graph concave up or down?
+
+69
+00:04:15,900 --> 00:04:20,808
+The first differences are three, five,
+seven, nine. Not constant, so it's not
+
+70
+00:04:20,808 --> 00:04:21,255
+linear.
+
+71
+00:04:22,400 --> 00:04:26,197
+The second differences are all two.
+Constant, so it's quadratic.
+
+72
+00:04:27,333 --> 00:04:31,109
+The rates of change are increasing, so the
+graph is concave up.
+
+73
+00:04:32,233 --> 00:04:36,799
+In fact y equals x squared plus two x plus
+five fits every point.
+
+74
+00:04:37,933 --> 00:04:40,963
+The data is quadratic and the graph is
+concave up.
+
+75
+00:04:42,100 --> 00:04:42,932
+Watch out.
+
+76
+00:04:43,382 --> 00:04:45,857
+Make sure the input steps are equal first.
+
+77
+00:04:46,307 --> 00:04:50,690
+Constant first differences mean linear,
+constant second differences mean
+
+78
+00:04:50,690 --> 00:04:51,299
+quadratic.
+
+79
+00:04:51,749 --> 00:04:53,903
+And increasing rates mean concave up.
+
+80
+00:04:55,033 --> 00:05:00,612
+Your turn. y is ten, seven, four, one for
+x equals zero, one, two, three. What kind
+
+81
+00:05:00,612 --> 00:05:03,503
+of model is it? Pause the video and try
+it.
+
+82
+00:05:08,033 --> 00:05:11,148
+The differences are all negative three, so
+it's linear.
+
+83
+00:05:12,266 --> 00:05:16,746
+A polynomial is a sum of terms like a
+times x to a whole number power.
+
+84
+00:05:17,196 --> 00:05:20,247
+Its zeros tell us where the graph meets
+the x axis.
+
+85
+00:05:21,866 --> 00:05:27,185
+The degree is the highest power. A
+polynomial of degree n has at most n real
+
+86
+00:05:27,185 --> 00:05:27,605
+zeros.
+
+87
+00:05:28,055 --> 00:05:33,592
+In factored form, the zeros are easy to
+read. x plus two, times x minus one
+
+88
+00:05:33,592 --> 00:05:36,545
+squared, has zeros at minus two and one.
+
+89
+00:05:37,666 --> 00:05:41,506
+A zero's multiplicity is how many times
+its factor appears.
+
+90
+00:05:41,956 --> 00:05:47,199
+Odd multiplicity: the graph crosses the
+axis. Even multiplicity: it touches and
+
+91
+00:05:47,199 --> 00:05:47,929
+turns back.
+
+92
+00:05:49,066 --> 00:05:55,189
+A degree n polynomial has exactly n zeros
+if we count complex ones and multiplicity.
+
+93
+00:05:55,639 --> 00:06:01,770
+Complex zeros come in conjugate pairs. If
+three plus two i is a zero, so is three
+
+94
+00:06:01,770 --> 00:06:02,679
+minus two i.
+
+95
+00:06:03,800 --> 00:06:07,277
+Let's build a polynomial from information
+about its zeros.
+
+96
+00:06:08,900 --> 00:06:14,639
+Find a degree four polynomial with real
+coefficients that has a zero at x equals
+
+97
+00:06:14,639 --> 00:06:19,588
+two with multiplicity two, a zero at i,
+and p of zero equal to eight.
+
+98
+00:06:20,733 --> 00:06:26,771
+Real coefficients mean complex zeros come
+in pairs, so negative i is also a zero.
+
+99
+00:06:27,900 --> 00:06:30,140
+Together they give x squared plus one.
+
+100
+00:06:31,267 --> 00:06:37,194
+So p of x is a times x minus two squared,
+times x squared plus one. That's degree
+
+101
+00:06:37,194 --> 00:06:37,560
+four.
+
+102
+00:06:38,700 --> 00:06:41,537
+Plug in zero: four a equals eight, so a is
+two.
+
+103
+00:06:42,667 --> 00:06:47,595
+p of x equals two times x minus two
+squared, times x squared plus one.
+
+104
+00:06:48,733 --> 00:06:50,056
+Here's what to remember.
+
+105
+00:06:50,506 --> 00:06:53,066
+Complex zeros come in conjugate pairs.
+
+106
+00:06:53,516 --> 00:06:55,863
+Multiplicity is the power on the factor.
+
+107
+00:06:56,313 --> 00:06:59,449
+And use a given point to find the leading
+coefficient.
+
+108
+00:07:00,567 --> 00:07:05,367
+Your turn. Does this graph cross the x
+axis at two? Pause the video and try it.
+
+109
+00:07:09,900 --> 00:07:13,463
+No. The multiplicity is even, so it
+touches and turns back.
+
+110
+00:07:14,600 --> 00:07:18,440
+What does a polynomial do far to the left
+and far to the right?
+
+111
+00:07:18,890 --> 00:07:20,661
+Only the leading term matters.
+
+112
+00:07:22,300 --> 00:07:27,498
+For large x, the leading term dominates.
+So end behavior depends on the degree and
+
+113
+00:07:27,498 --> 00:07:29,020
+the leading coefficient.
+
+114
+00:07:29,470 --> 00:07:34,718
+Even degree: both ends go the same way.
+Odd degree: the ends go opposite ways.
+
+115
+00:07:35,168 --> 00:07:39,861
+We write it with limits: as x goes to
+infinity, p of x goes to infinity.
+
+116
+00:07:41,000 --> 00:07:46,930
+A function is even if f of negative x
+equals f of x. Its graph is symmetric
+
+117
+00:07:46,930 --> 00:07:48,275
+about the y axis.
+
+118
+00:07:48,725 --> 00:07:54,241
+It's odd if f of negative x equals
+negative f of x. Its graph is symmetric
+
+119
+00:07:54,241 --> 00:07:55,509
+about the origin.
+
+120
+00:07:56,633 --> 00:08:01,628
+To solve p of x greater than zero, find
+the zeros, then test the sign in each
+
+121
+00:08:01,628 --> 00:08:03,055
+interval between them.
+
+122
+00:08:03,505 --> 00:08:08,895
+For x plus two times x minus three, the
+product is positive when x is less than
+
+123
+00:08:08,895 --> 00:08:11,078
+minus two or greater than three.
+
+124
+00:08:12,200 --> 00:08:17,363
+Here's a worked example on end behavior
+and solving a polynomial inequality.
+
+125
+00:08:18,800 --> 00:08:24,176
+p of x equals negative x, times x minus
+three, times x plus one squared.
+
+126
+00:08:24,626 --> 00:08:29,706
+Describe the end behavior with limits, and
+solve p of x greater than or equal to
+
+127
+00:08:29,706 --> 00:08:30,023
+zero.
+
+128
+00:08:31,167 --> 00:08:36,766
+Multiply the leading terms: negative x
+times x times x squared is negative x to
+
+129
+00:08:36,766 --> 00:08:37,545
+the fourth.
+
+130
+00:08:38,667 --> 00:08:42,912
+Even degree with a negative leading
+coefficient: both ends go down.
+
+131
+00:08:44,033 --> 00:08:46,679
+The zeros are negative one, zero, and
+three.
+
+132
+00:08:47,800 --> 00:08:48,781
+Test the signs.
+
+133
+00:08:49,231 --> 00:08:54,340
+It's negative before negative one, still
+negative between negative one and zero
+
+134
+00:08:54,340 --> 00:08:59,578
+because that zero bounces, positive from
+zero to three, and negative after three.
+
+135
+00:09:00,700 --> 00:09:06,177
+So p is at least zero at x equals negative
+one, and on the interval from zero to
+
+136
+00:09:06,177 --> 00:09:06,588
+three.
+
+137
+00:09:07,733 --> 00:09:13,543
+Both ends go to negative infinity, and p
+of x is at least zero when x is negative
+
+138
+00:09:13,543 --> 00:09:16,843
+one, or x is between zero and three
+inclusive.
+
+139
+00:09:17,967 --> 00:09:19,289
+Here's what to remember.
+
+140
+00:09:19,739 --> 00:09:22,150
+The leading term decides the end behavior.
+
+141
+00:09:22,600 --> 00:09:25,864
+At an even multiplicity zero, the sign
+doesn't change.
+
+142
+00:09:26,314 --> 00:09:28,981
+And greater than or equal includes the
+zeros.
+
+143
+00:09:30,100 --> 00:09:34,790
+Your turn. What's the end behavior of
+three x to the fifth minus x squared?
+
+144
+00:09:34,790 --> 00:09:36,479
+Pause the video and try it.
+
+145
+00:09:41,000 --> 00:09:45,523
+Odd degree, positive leading coefficient:
+down on the left, up on the right.
+
+146
+00:09:46,666 --> 00:09:50,399
+Let's put the whole unit together with a
+classic design problem.
+
+147
+00:09:51,833 --> 00:09:56,768
+Squares of side x centimeters are cut from
+the corners of a twenty by twelve
+
+148
+00:09:56,768 --> 00:10:00,665
+centimeter sheet, and the sides fold up to
+make an open box.
+
+149
+00:10:01,115 --> 00:10:05,706
+Write the volume function, give its
+domain, find the average rate of change
+
+150
+00:10:05,706 --> 00:10:09,563
+from one to two, and estimate the x that
+gives the most volume.
+
+151
+00:10:10,699 --> 00:10:15,499
+The base is twenty minus two x by twelve
+minus two x, and the height is x.
+
+152
+00:10:16,633 --> 00:10:22,765
+x must be positive, and twelve minus two x
+must be positive, so x is between zero and
+
+153
+00:10:22,765 --> 00:10:23,054
+six.
+
+154
+00:10:24,199 --> 00:10:27,719
+V of one is one eighty, and V of two is
+two fifty six.
+
+155
+00:10:28,866 --> 00:10:33,312
+So the volume grows by an average of
+seventy six cubic centimeters per
+
+156
+00:10:33,312 --> 00:10:34,455
+centimeter of cut.
+
+157
+00:10:35,599 --> 00:10:41,364
+A table or graph shows the maximum near x
+equals two point four three, with volume
+
+158
+00:10:41,364 --> 00:10:44,175
+about two sixty three cubic centimeters.
+
+159
+00:10:45,299 --> 00:10:51,263
+The volume is x times twenty minus two x
+times twelve minus two x, for x between
+
+160
+00:10:51,263 --> 00:10:52,233
+zero and six.
+
+161
+00:10:52,683 --> 00:10:58,148
+The average rate on one to two is seventy
+six, and the volume is largest when x is
+
+162
+00:10:58,148 --> 00:11:00,747
+about two point four three centimeters.
+
+163
+00:11:01,866 --> 00:11:07,122
+Here's what to remember. Draw and label
+the net first. The domain comes from the
+
+164
+00:11:07,122 --> 00:11:10,933
+context. And use a graph or table to
+estimate the maximum.
+
+165
+00:11:12,066 --> 00:11:17,159
+Your turn. Is the volume increasing or
+decreasing between four and five? Pause
+
+166
+00:11:17,159 --> 00:11:18,530
+the video and try it.
+
+167
+00:11:23,066 --> 00:11:27,930
+V of four is one ninety two and V of five
+is one hundred, so it's decreasing.
+
+168
+00:11:29,066 --> 00:11:30,517
+That completes this unit.
+
+169
+00:11:30,967 --> 00:11:34,700
+Next up: Unit 2: Rational Functions and
+Transformations.
+
+170
+00:11:35,150 --> 00:11:40,020
+If this helped, subscribe to School STEM,
+Explained, and turn on notifications so
+
+171
+00:11:40,020 --> 00:11:41,102
+you don't miss it.
+

@@ -1,0 +1,721 @@
+1
+00:00:00,000 --> 00:00:00,960
+Quick challenge.
+
+2
+00:00:01,410 --> 00:00:03,693
+Evaluate log base four of thirty two.
+
+3
+00:00:04,833 --> 00:00:08,908
+Four to the five halves is thirty two, so
+the answer is five halves.
+
+4
+00:00:09,358 --> 00:00:13,369
+By the end of this video, you'll solve
+problems like this on your own.
+
+5
+00:00:14,500 --> 00:00:15,460
+Here's the plan.
+
+6
+00:00:15,910 --> 00:00:20,154
+We'll cover Composition and Inverse
+Functions, Logarithms and Their
+
+7
+00:00:20,154 --> 00:00:24,777
+Properties, Solving Exponential and Log
+Equations, and Semi-Log Plots and
+
+8
+00:00:24,777 --> 00:00:26,107
+Exponential Modeling.
+
+9
+00:00:26,557 --> 00:00:31,771
+Every topic gets a step-by-step worked
+example, and we finish with a real-world
+
+10
+00:00:31,771 --> 00:00:33,619
+problem: logarithmic scales.
+
+11
+00:00:34,069 --> 00:00:35,178
+Let's get started.
+
+12
+00:00:36,700 --> 00:00:40,263
+To understand logarithms, we first need
+inverse functions.
+
+13
+00:00:40,713 --> 00:00:44,254
+An inverse function undoes what the
+original function does.
+
+14
+00:00:45,900 --> 00:00:52,070
+Composing means plugging one function into
+another. f of g of x applies g first, then
+
+15
+00:00:52,070 --> 00:00:52,215
+f.
+
+16
+00:00:52,665 --> 00:00:59,317
+If f of x is x squared and g of x is x
+plus one, then f of g of x is x plus one,
+
+17
+00:00:59,317 --> 00:00:59,982
+squared.
+
+18
+00:01:01,100 --> 00:01:06,327
+g is the inverse of f if each undoes the
+other: f of g of x equals x.
+
+19
+00:01:06,777 --> 00:01:13,054
+To find an inverse, swap x and y and solve
+for y. Its graph is the reflection over
+
+20
+00:01:13,054 --> 00:01:14,585
+the line y equals x.
+
+21
+00:01:15,733 --> 00:01:21,081
+A function has an inverse only if it's one
+to one: each output comes from just one
+
+22
+00:01:21,081 --> 00:01:21,472
+input.
+
+23
+00:01:21,922 --> 00:01:26,866
+Sometimes we restrict the domain to make
+it one to one, like x squared for x at
+
+24
+00:01:26,866 --> 00:01:27,554
+least zero.
+
+25
+00:01:28,700 --> 00:01:31,388
+Let's find an inverse function and verify
+it.
+
+26
+00:01:33,800 --> 00:01:39,300
+f of x equals two x minus three, over
+five. Find the inverse, verify it, and
+
+27
+00:01:39,300 --> 00:01:41,181
+give the inverse of seven.
+
+28
+00:01:42,300 --> 00:01:45,436
+Write y equals f of x, then swap x and y.
+
+29
+00:01:46,567 --> 00:01:49,553
+Multiply by five, add three, and divide by
+two.
+
+30
+00:01:50,700 --> 00:01:53,132
+Check: f of the inverse simplifies to x.
+
+31
+00:01:54,267 --> 00:01:59,663
+The inverse of seven is thirty eight over
+two, nineteen. And f of nineteen is indeed
+
+32
+00:01:59,663 --> 00:02:00,048
+seven.
+
+33
+00:02:01,167 --> 00:02:06,244
+The inverse is five x plus three, over
+two, and the inverse of seven is nineteen.
+
+34
+00:02:07,367 --> 00:02:12,648
+Here are the tips. Swap x and y, then
+solve for y. Verify by composing. And
+
+35
+00:02:12,648 --> 00:02:16,028
+remember, the inverse trades inputs and
+outputs.
+
+36
+00:02:17,167 --> 00:02:21,881
+Your turn. What's the inverse of x cubed
+plus one? Pause the video and try it.
+
+37
+00:02:26,400 --> 00:02:28,192
+The cube root of x minus one.
+
+38
+00:02:29,333 --> 00:02:33,066
+A logarithm answers one question: what
+exponent do I need?
+
+39
+00:02:33,516 --> 00:02:37,186
+Log base two of eight is three, because
+two to the third is eight.
+
+40
+00:02:38,833 --> 00:02:42,481
+Log base b of c equals a means b to the a
+equals c.
+
+41
+00:02:42,931 --> 00:02:47,667
+The log function is the inverse of the
+exponential function with the same base.
+
+42
+00:02:48,117 --> 00:02:53,173
+Two special bases: log with no base means
+base ten, and l n means base e.
+
+43
+00:02:54,300 --> 00:02:58,638
+The log of a product is the sum of the
+logs. The log of a quotient is the
+
+44
+00:02:58,638 --> 00:02:59,292
+difference.
+
+45
+00:02:59,742 --> 00:03:02,835
+The log of a power brings the exponent
+down in front.
+
+46
+00:03:03,285 --> 00:03:05,482
+These come straight from exponent rules.
+
+47
+00:03:06,600 --> 00:03:11,186
+To evaluate any log on a calculator,
+divide two logs in a base you have.
+
+48
+00:03:11,636 --> 00:03:17,212
+Log base three of twenty is l n twenty
+over l n three, about two point seven
+
+49
+00:03:17,212 --> 00:03:17,652
+three.
+
+50
+00:03:18,800 --> 00:03:23,195
+Here's a worked example that uses log
+properties to expand and condense.
+
+51
+00:03:24,633 --> 00:03:27,791
+Expand log base three of nine x squared
+over y.
+
+52
+00:03:28,241 --> 00:03:33,105
+Condense two l n x plus l n five minus l n
+of x plus one.
+
+53
+00:03:33,555 --> 00:03:37,395
+And given log two is about point three oh
+one, find log eighty.
+
+54
+00:03:38,533 --> 00:03:40,261
+Split the product and quotient.
+
+55
+00:03:41,400 --> 00:03:45,560
+Log base three of nine is two, and the
+power rule brings the two down.
+
+56
+00:03:46,700 --> 00:03:50,903
+For the second, move the two up as a
+power, then combine into one log.
+
+57
+00:03:52,033 --> 00:03:53,847
+Eighty is two cubed times ten.
+
+58
+00:03:54,967 --> 00:04:00,131
+So log eighty is about three times point
+three oh one plus one, one point nine oh
+
+59
+00:04:00,131 --> 00:04:00,513
+three.
+
+60
+00:04:01,633 --> 00:04:07,329
+The expanded form is two plus two log base
+three of x minus log base three of y.
+
+61
+00:04:07,779 --> 00:04:11,982
+The condensed form is l n of five x
+squared over x plus one.
+
+62
+00:04:12,432 --> 00:04:15,376
+And log eighty is about one point nine oh
+three.
+
+63
+00:04:16,500 --> 00:04:17,332
+Watch out.
+
+64
+00:04:17,782 --> 00:04:21,323
+A product becomes a sum and a quotient
+becomes a difference.
+
+65
+00:04:21,773 --> 00:04:23,587
+A power becomes a coefficient.
+
+66
+00:04:24,037 --> 00:04:26,405
+And the log of a sum does not split apart.
+
+67
+00:04:27,533 --> 00:04:32,269
+Your turn. Evaluate log base four of
+thirty two. Pause the video and try it.
+
+68
+00:04:36,800 --> 00:04:40,875
+Four to the five halves is thirty two, so
+the answer is five halves.
+
+69
+00:04:42,000 --> 00:04:46,937
+Logs and exponentials undo each other.
+That's how we solve equations with either
+
+70
+00:04:46,937 --> 00:04:47,184
+one.
+
+71
+00:04:47,634 --> 00:04:49,319
+Use one to cancel the other.
+
+72
+00:04:50,967 --> 00:04:56,469
+To solve five times two to the x equals
+forty, first isolate the exponential: two
+
+73
+00:04:56,469 --> 00:04:57,964
+to the x equals eight.
+
+74
+00:04:58,414 --> 00:05:04,014
+If it doesn't come out neatly, take the
+log of both sides. Three to the x equals
+
+75
+00:05:04,014 --> 00:05:07,374
+twenty gives x equals l n twenty over l n
+three.
+
+76
+00:05:08,500 --> 00:05:11,935
+To solve a log equation, rewrite it in
+exponential form.
+
+77
+00:05:12,385 --> 00:05:17,531
+Always check: logs are only defined for
+positive inputs. Throw out any extra
+
+78
+00:05:17,531 --> 00:05:18,209
+solutions.
+
+79
+00:05:19,333 --> 00:05:24,700
+The graph of log base b of x, for b
+greater than one, increases, is concave
+
+80
+00:05:24,700 --> 00:05:28,421
+down, and has a vertical asymptote at x
+equals zero.
+
+81
+00:05:28,871 --> 00:05:33,586
+Its domain is positive x only, but its
+range is all real numbers.
+
+82
+00:05:34,733 --> 00:05:38,125
+Let's solve exponential and log equations
+with algebra.
+
+83
+00:05:39,833 --> 00:05:46,036
+Solve four times three to the two x equals
+one hundred. Then solve log base two of x
+
+84
+00:05:46,036 --> 00:05:49,433
+plus log base two of x minus two equals
+three.
+
+85
+00:05:50,566 --> 00:05:53,937
+Divide by four: three to the two x equals
+twenty five.
+
+86
+00:05:55,066 --> 00:06:02,011
+Take l n of both sides: two x equals l n
+twenty five over l n three. x is about one
+
+87
+00:06:02,011 --> 00:06:03,685
+point four six five.
+
+88
+00:06:04,833 --> 00:06:10,508
+Combine the logs into log of x times x
+minus two, then rewrite: x squared minus
+
+89
+00:06:10,508 --> 00:06:11,873
+two x equals eight.
+
+90
+00:06:13,000 --> 00:06:15,133
+Factor: x is four or negative two.
+
+91
+00:06:16,266 --> 00:06:21,030
+Negative two would make the log inputs
+negative, so reject it. The answer is
+
+92
+00:06:21,030 --> 00:06:21,344
+four.
+
+93
+00:06:22,466 --> 00:06:27,654
+x is about one point four six five in the
+first equation, and x is four in the
+
+94
+00:06:27,654 --> 00:06:28,120
+second.
+
+95
+00:06:29,266 --> 00:06:30,589
+Here's what to remember.
+
+96
+00:06:31,039 --> 00:06:32,852
+Isolate the exponential first.
+
+97
+00:06:33,302 --> 00:06:35,030
+Then take l n of both sides.
+
+98
+00:06:35,480 --> 00:06:38,808
+And always check log solutions in the
+original equation.
+
+99
+00:06:39,933 --> 00:06:44,242
+Your turn. Solve e to the x equals seven.
+Pause the video and try it.
+
+100
+00:06:48,766 --> 00:06:52,030
+x is l n seven, about one point nine four
+six.
+
+101
+00:06:53,166 --> 00:06:57,390
+How can we tell if data is really
+exponential? Logs straighten it out.
+
+102
+00:06:57,840 --> 00:07:00,208
+That's the idea behind a semi-log plot.
+
+103
+00:07:01,833 --> 00:07:08,160
+If y equals a times b to the x, then log y
+equals log a plus x times log b. That's
+
+104
+00:07:08,160 --> 00:07:09,086
+linear in x!
+
+105
+00:07:09,536 --> 00:07:14,528
+So plotting log y against x makes
+exponential data fall on a straight line.
+
+106
+00:07:15,666 --> 00:07:20,146
+The slope of the semi log line is log b.
+The intercept is log a.
+
+107
+00:07:20,596 --> 00:07:25,380
+Undo the logs to recover the model: b is
+ten to the slope, and a is ten to the
+
+108
+00:07:25,380 --> 00:07:25,993
+intercept.
+
+109
+00:07:27,133 --> 00:07:31,933
+Technology fits exponential models
+directly. Check the residuals, just like
+
+110
+00:07:31,933 --> 00:07:33,405
+with linear regression.
+
+111
+00:07:34,533 --> 00:07:38,437
+Here's a worked example that builds a
+model from a semi log line.
+
+112
+00:07:39,866 --> 00:07:45,740
+For a bacteria culture, the best fit line
+for t versus log N is log N equals two
+
+113
+00:07:45,740 --> 00:07:49,338
+point one plus point one five t, with t in
+hours.
+
+114
+00:07:49,788 --> 00:07:53,010
+Find the exponential model and the hourly
+growth rate.
+
+115
+00:07:54,133 --> 00:07:56,693
+Undo the log by raising ten to both sides.
+
+116
+00:07:57,833 --> 00:08:02,505
+Split it: ten to the two point one, times
+ten to the point one five, to the t.
+
+117
+00:08:03,633 --> 00:08:07,793
+That's about one twenty six times one
+point four one three to the t.
+
+118
+00:08:08,933 --> 00:08:13,651
+So the culture grows about forty one
+percent per hour, starting from about one
+
+119
+00:08:13,651 --> 00:08:14,800
+hundred twenty six.
+
+120
+00:08:15,933 --> 00:08:21,425
+N of t is about one twenty six times one
+point four one three to the t, growing
+
+121
+00:08:21,425 --> 00:08:23,720
+about forty one percent per hour.
+
+122
+00:08:24,866 --> 00:08:26,189
+Here's what to remember.
+
+123
+00:08:26,639 --> 00:08:29,946
+A straight semi log line means an
+exponential model.
+
+124
+00:08:30,396 --> 00:08:33,489
+b is ten to the slope and a is ten to the
+intercept.
+
+125
+00:08:33,939 --> 00:08:36,072
+And the growth rate is b minus one.
+
+126
+00:08:37,200 --> 00:08:40,826
+Your turn. What's the doubling time? Pause
+the video and try it.
+
+127
+00:08:45,366 --> 00:08:49,718
+l n two over l n one point four one three,
+about two hours.
+
+128
+00:08:50,866 --> 00:08:53,981
+Let's put the whole unit together with the
+decibel scale.
+
+129
+00:08:55,966 --> 00:08:59,955
+Sound level in decibels is ten times log
+of I over I zero.
+
+130
+00:09:00,405 --> 00:09:02,517
+A conversation is sixty decibels.
+
+131
+00:09:02,967 --> 00:09:05,399
+How many times I zero is its intensity?
+
+132
+00:09:05,849 --> 00:09:10,841
+A concert is a thousand times as intense
+as a conversation. What's its level?
+
+133
+00:09:11,291 --> 00:09:14,363
+And hearing damage starts near eighty five
+decibels.
+
+134
+00:09:14,813 --> 00:09:17,949
+How many times as intense as a
+conversation is that?
+
+135
+00:09:19,099 --> 00:09:24,456
+Divide by ten and rewrite: the intensity
+is ten to the sixth, a million times I
+
+136
+00:09:24,456 --> 00:09:24,795
+zero.
+
+137
+00:09:25,933 --> 00:09:30,882
+The concert is ten to the ninth times I
+zero, so its level is ninety decibels.
+
+138
+00:09:31,999 --> 00:09:37,518
+A thousand times the intensity only adds
+thirty decibels. Logs turn multiplying
+
+139
+00:09:37,518 --> 00:09:38,357
+into adding.
+
+140
+00:09:39,499 --> 00:09:44,839
+Eighty five decibels is twenty five more
+than sixty, which is ten to the two point
+
+141
+00:09:44,839 --> 00:09:48,161
+five, about three hundred sixteen times as
+intense.
+
+142
+00:09:49,299 --> 00:09:51,945
+A conversation is a million times I zero.
+
+143
+00:09:52,395 --> 00:09:54,272
+The concert is ninety decibels.
+
+144
+00:09:54,722 --> 00:09:59,687
+And eighty five decibels is about three
+hundred sixteen times as intense as a
+
+145
+00:09:59,687 --> 00:10:00,525
+conversation.
+
+146
+00:10:01,666 --> 00:10:02,989
+Here's what to remember.
+
+147
+00:10:03,439 --> 00:10:07,428
+Logarithmic scales compress huge ranges
+into small numbers.
+
+148
+00:10:07,878 --> 00:10:10,779
+Every ten decibels is ten times the
+intensity.
+
+149
+00:10:11,229 --> 00:10:13,683
+And rewrite in exponential form to solve.
+
+150
+00:10:14,833 --> 00:10:20,169
+Your turn. How many times as intense is
+seventy decibels as fifty decibels? Pause
+
+151
+00:10:20,169 --> 00:10:21,553
+the video and try it.
+
+152
+00:10:26,099 --> 00:10:29,406
+Twenty decibels more is ten squared, one
+hundred times.
+
+153
+00:10:30,533 --> 00:10:31,983
+That completes this unit.
+
+154
+00:10:32,433 --> 00:10:35,335
+Next up: Unit 5: Trigonometric Functions.
+
+155
+00:10:35,785 --> 00:10:40,654
+If this helped, subscribe to School STEM,
+Explained, and turn on notifications so
+
+156
+00:10:40,654 --> 00:10:41,737
+you don't miss it.
+

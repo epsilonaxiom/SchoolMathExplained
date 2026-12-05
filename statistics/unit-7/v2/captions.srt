@@ -1,0 +1,769 @@
+1
+00:00:00,000 --> 00:00:00,960
+Quick challenge.
+
+2
+00:00:01,410 --> 00:00:04,482
+What prize for rolling a six would make
+the game fair?
+
+3
+00:00:05,600 --> 00:00:09,973
+We need the net for a six to be seven, so
+the prize must be nine dollars.
+
+4
+00:00:10,423 --> 00:00:14,434
+By the end of this video, you'll solve
+problems like this on your own.
+
+5
+00:00:15,567 --> 00:00:16,527
+Here's the plan.
+
+6
+00:00:16,977 --> 00:00:21,768
+We'll cover Discrete Random Variables and
+Expected Value, Combining Random
+
+7
+00:00:21,768 --> 00:00:26,235
+Variables, The Binomial Distribution, and
+The Geometric Distribution.
+
+8
+00:00:26,685 --> 00:00:31,710
+Every topic gets a step-by-step worked
+example, and we finish with a real-world
+
+9
+00:00:31,710 --> 00:00:33,555
+problem: overbooking flights.
+
+10
+00:00:34,005 --> 00:00:35,114
+Let's get started.
+
+11
+00:00:36,633 --> 00:00:41,724
+A random variable is a number that comes
+from a random process, like the sum of two
+
+12
+00:00:41,724 --> 00:00:42,030
+dice.
+
+13
+00:00:42,480 --> 00:00:46,726
+Its probability distribution lists every
+value and its probability.
+
+14
+00:00:48,366 --> 00:00:53,337
+Let X be the number of heads in two coin
+flips. X can be zero, one, or two.
+
+15
+00:00:53,787 --> 00:00:58,667
+The probabilities are one quarter, one
+half, and one quarter. They add to one, as
+
+16
+00:00:58,667 --> 00:00:59,270
+they must.
+
+17
+00:01:00,400 --> 00:01:06,185
+The expected value, or mean, is the long
+run average. Multiply each value by its
+
+18
+00:01:06,185 --> 00:01:07,632
+probability and add.
+
+19
+00:01:08,082 --> 00:01:13,266
+For two coin flips: zero times a quarter,
+plus one times a half, plus two times a
+
+20
+00:01:13,266 --> 00:01:14,866
+quarter, equals one head.
+
+21
+00:01:16,000 --> 00:01:20,713
+The variance is the weighted average of
+squared deviations from the mean. The
+
+22
+00:01:20,713 --> 00:01:23,040
+standard deviation is its square root.
+
+23
+00:01:23,490 --> 00:01:28,140
+For the coins, that's the square root of
+one half, about point seven one heads.
+
+24
+00:01:29,266 --> 00:01:33,383
+Let's use expected value to decide whether
+a game is worth playing.
+
+25
+00:01:34,833 --> 00:01:37,521
+A game costs two dollars to play. Roll a
+die.
+
+26
+00:01:37,971 --> 00:01:42,501
+A six wins eight dollars, a five wins
+three dollars, and anything else wins
+
+27
+00:01:42,501 --> 00:01:42,984
+nothing.
+
+28
+00:01:43,434 --> 00:01:46,442
+Find the expected net gain per game. Is it
+fair?
+
+29
+00:01:47,566 --> 00:01:52,586
+First find the net gains: six dollars for
+a six, one dollar for a five, and minus
+
+30
+00:01:52,586 --> 00:01:53,454
+two otherwise.
+
+31
+00:01:54,599 --> 00:01:58,183
+The probabilities are one sixth, one
+sixth, and four sixths.
+
+32
+00:01:59,333 --> 00:02:02,447
+Multiply each value by its probability and
+add.
+
+33
+00:02:03,566 --> 00:02:07,513
+That's negative one sixth, about minus
+seventeen cents per game.
+
+34
+00:02:08,633 --> 00:02:13,398
+The expected net gain is about minus
+seventeen cents per game, so the game
+
+35
+00:02:13,398 --> 00:02:15,459
+isn't fair. It favors the house.
+
+36
+00:02:16,599 --> 00:02:21,933
+Here are the tips. Use net values, prize
+minus cost. Check that the probabilities
+
+37
+00:02:21,933 --> 00:02:25,751
+add to one. And a fair game has an
+expected value of zero.
+
+38
+00:02:26,899 --> 00:02:31,802
+Your turn. What prize for rolling a six
+would make the game fair? Pause the video
+
+39
+00:02:31,802 --> 00:02:32,467
+and try it.
+
+40
+00:02:36,999 --> 00:02:41,373
+We need the net for a six to be seven, so
+the prize must be nine dollars.
+
+41
+00:02:42,500 --> 00:02:47,172
+What happens to the mean and spread when
+we transform or add random variables?
+
+42
+00:02:47,622 --> 00:02:50,374
+There are a few simple rules, and one
+surprise.
+
+43
+00:02:52,000 --> 00:02:57,021
+If Y equals a plus b X, the mean
+transforms the same way, but the spread
+
+44
+00:02:57,021 --> 00:02:58,485
+only gets multiplied.
+
+45
+00:02:58,935 --> 00:03:01,325
+Just like transforming data in Unit 2.
+
+46
+00:03:02,467 --> 00:03:04,237
+Means always add or subtract.
+
+47
+00:03:04,687 --> 00:03:08,506
+For independent variables, variances add,
+even for a difference!
+
+48
+00:03:08,956 --> 00:03:13,786
+Subtracting doesn't cancel out the
+randomness. Two uncertain things combined
+
+49
+00:03:13,786 --> 00:03:14,993
+are more uncertain.
+
+50
+00:03:16,133 --> 00:03:20,378
+Here's a worked example that combines two
+independent random variables.
+
+51
+00:03:21,800 --> 00:03:23,378
+Your commute has two parts.
+
+52
+00:03:23,828 --> 00:03:27,924
+Bus time has mean twenty five minutes and
+standard deviation four.
+
+53
+00:03:28,374 --> 00:03:32,545
+Walk time has mean eight minutes and
+standard deviation two. They're
+
+54
+00:03:32,545 --> 00:03:33,281
+independent.
+
+55
+00:03:33,731 --> 00:03:38,829
+Find the mean and standard deviation of
+the total time, and of the difference, bus
+
+56
+00:03:38,829 --> 00:03:39,512
+minus walk.
+
+57
+00:03:40,633 --> 00:03:42,574
+The means add: thirty three minutes.
+
+58
+00:03:43,700 --> 00:03:48,779
+For the spread, add variances, not
+standard deviations: sixteen plus four is
+
+59
+00:03:48,779 --> 00:03:49,246
+twenty.
+
+60
+00:03:50,366 --> 00:03:55,370
+The standard deviation is the square root
+of twenty, about four point four seven
+
+61
+00:03:55,370 --> 00:03:55,870
+minutes.
+
+62
+00:03:57,000 --> 00:04:00,114
+For the difference, the means subtract:
+seventeen minutes.
+
+63
+00:04:01,233 --> 00:04:06,032
+But the variances still add, so the
+standard deviation is the same, about four
+
+64
+00:04:06,032 --> 00:04:07,078
+point four seven.
+
+65
+00:04:08,200 --> 00:04:13,004
+The total has mean thirty three and
+standard deviation about four point four
+
+66
+00:04:13,004 --> 00:04:13,384
+seven.
+
+67
+00:04:13,834 --> 00:04:17,738
+The difference has mean seventeen and the
+same standard deviation.
+
+68
+00:04:18,866 --> 00:04:20,850
+Watch out. Means add or subtract.
+
+69
+00:04:21,300 --> 00:04:25,268
+Variances always add, as long as the
+variables are independent.
+
+70
+00:04:25,718 --> 00:04:28,278
+And never add standard deviations
+directly.
+
+71
+00:04:29,400 --> 00:04:34,270
+Your turn. Why is it wrong to say the
+total's standard deviation is four plus
+
+72
+00:04:34,270 --> 00:04:36,610
+two, six? Pause the video and try it.
+
+73
+00:04:41,133 --> 00:04:46,221
+Standard deviations don't add. Variances
+do, so it's the square root of twenty,
+
+74
+00:04:46,221 --> 00:04:48,024
+about four point four seven.
+
+75
+00:04:49,166 --> 00:04:53,901
+Count the successes in a fixed number of
+independent tries. That's a binomial
+
+76
+00:04:53,901 --> 00:04:54,393
+setting.
+
+77
+00:04:54,843 --> 00:04:56,144
+Remember it with BINS.
+
+78
+00:04:57,766 --> 00:05:03,984
+Binary: each trial is success or failure.
+Independent trials. Number of trials n is
+
+79
+00:05:03,984 --> 00:05:07,281
+fixed. Same success probability p each
+time.
+
+80
+00:05:08,399 --> 00:05:14,371
+The chance of exactly k successes is n
+choose k, times p to the k, times one
+
+81
+00:05:14,371 --> 00:05:16,335
+minus p to the n minus k.
+
+82
+00:05:16,785 --> 00:05:22,699
+n choose k counts the arrangements. On a
+calculator, use binompdf for exactly k and
+
+83
+00:05:22,699 --> 00:05:24,337
+binomcdf for at most k.
+
+84
+00:05:25,466 --> 00:05:30,707
+The mean is n p, and the standard
+deviation is the square root of n p times
+
+85
+00:05:30,707 --> 00:05:31,546
+one minus p.
+
+86
+00:05:31,996 --> 00:05:37,306
+Ten free throws at seventy percent: the
+mean is seven, and the standard deviation
+
+87
+00:05:37,306 --> 00:05:39,207
+is about one point four five.
+
+88
+00:05:40,333 --> 00:05:43,618
+Let's calculate binomial probabilities
+step by step.
+
+89
+00:05:45,433 --> 00:05:49,508
+A quiz has six multiple choice questions
+with four choices each.
+
+90
+00:05:49,958 --> 00:05:52,091
+A student guesses on every question.
+
+91
+00:05:52,541 --> 00:05:57,133
+Find the probability of exactly two
+correct, the probability of at least one
+
+92
+00:05:57,133 --> 00:06:01,181
+correct, and the mean and standard
+deviation of the number correct.
+
+93
+00:06:02,300 --> 00:06:07,232
+Check BINS: right or wrong, independent
+guesses, six questions, and the same one
+
+94
+00:06:07,232 --> 00:06:08,465
+in four chance each.
+
+95
+00:06:09,600 --> 00:06:15,093
+Exactly two: six choose two is fifteen,
+times point two five squared, times point
+
+96
+00:06:15,093 --> 00:06:16,789
+seven five to the fourth.
+
+97
+00:06:17,933 --> 00:06:19,853
+That's about point two nine seven.
+
+98
+00:06:21,000 --> 00:06:23,666
+At least one is one minus the chance of
+none.
+
+99
+00:06:24,116 --> 00:06:28,980
+Point seven five to the sixth is about
+point one seven eight, so the answer is
+
+100
+00:06:28,980 --> 00:06:30,602
+about point eight two two.
+
+101
+00:06:31,733 --> 00:06:36,872
+The mean is six times point two five, one
+and a half. The standard deviation is
+
+102
+00:06:36,872 --> 00:06:38,368
+about one point oh six.
+
+103
+00:06:39,500 --> 00:06:44,498
+Exactly two correct has probability about
+point three, at least one is about point
+
+104
+00:06:44,498 --> 00:06:49,374
+eight two, and the mean is one and a half
+with a standard deviation of about one
+
+105
+00:06:49,374 --> 00:06:50,166
+point oh six.
+
+106
+00:06:51,300 --> 00:06:56,676
+Here's what to remember. Check BINS first.
+For at least one, use the complement. And
+
+107
+00:06:56,676 --> 00:06:59,428
+the mean of a binomial is simply n times
+p.
+
+108
+00:07:00,566 --> 00:07:05,285
+Your turn. What's the probability of
+getting all six correct by guessing? Pause
+
+109
+00:07:05,285 --> 00:07:06,540
+the video and try it.
+
+110
+00:07:11,066 --> 00:07:15,956
+Point two five to the sixth, about point
+oh oh oh two four. About one in four
+
+111
+00:07:15,956 --> 00:07:16,528
+thousand.
+
+112
+00:07:17,666 --> 00:07:21,122
+Now count how many tries it takes to get
+the first success.
+
+113
+00:07:21,572 --> 00:07:23,705
+That's a geometric random variable.
+
+114
+00:07:25,333 --> 00:07:30,721
+Trials are independent, each with success
+probability p, and we count trials until
+
+115
+00:07:30,721 --> 00:07:31,903
+the first success.
+
+116
+00:07:32,353 --> 00:07:37,559
+The chance the first success is on trial
+k: k minus one failures, then a success.
+
+117
+00:07:38,699 --> 00:07:41,494
+The expected number of trials is one over
+p.
+
+118
+00:07:41,944 --> 00:07:46,211
+If you roll a die until you get a six, you
+expect six rolls on average.
+
+119
+00:07:47,333 --> 00:07:51,941
+The chance of needing more than k trials
+is the chance the first k all fail.
+
+120
+00:07:52,391 --> 00:07:57,386
+So the chance of at least one six in four
+rolls is one minus five sixths to the
+
+121
+00:07:57,386 --> 00:07:59,409
+fourth, about fifty two percent.
+
+122
+00:08:00,533 --> 00:08:03,904
+Here's a worked example with the geometric
+distribution.
+
+123
+00:08:05,633 --> 00:08:09,622
+Each cereal box has a one in five chance
+of containing a prize.
+
+124
+00:08:10,072 --> 00:08:15,013
+Find the probability the first prize is in
+the third box, the expected number of
+
+125
+00:08:15,013 --> 00:08:19,459
+boxes to get a prize, and the probability
+you need more than five boxes.
+
+126
+00:08:20,600 --> 00:08:24,717
+The first prize in box three means two
+boxes without, then one with.
+
+127
+00:08:25,866 --> 00:08:30,624
+Point eight squared is point six four,
+times point two is point one two eight.
+
+128
+00:08:31,766 --> 00:08:36,140
+The expected number of boxes is one over
+point two, five boxes.
+
+129
+00:08:37,266 --> 00:08:42,029
+Needing more than five boxes means the
+first five all fail: point eight to the
+
+130
+00:08:42,029 --> 00:08:43,922
+fifth, about point three three.
+
+131
+00:08:45,066 --> 00:08:49,362
+The first prize in box three has
+probability point one two eight, you
+
+132
+00:08:49,362 --> 00:08:54,342
+expect five boxes, and there's about a
+thirty three percent chance you need more
+
+133
+00:08:54,342 --> 00:08:54,965
+than five.
+
+134
+00:08:56,100 --> 00:08:57,422
+Here's what to remember.
+
+135
+00:08:57,872 --> 00:09:03,888
+A geometric variable counts trials until
+the first success. Its mean is one over p.
+
+136
+00:09:04,338 --> 00:09:07,624
+And more than k trials means the first k
+all failed.
+
+137
+00:09:08,766 --> 00:09:13,789
+Your turn. What's the probability you get
+a prize within the first two boxes? Pause
+
+138
+00:09:13,789 --> 00:09:15,060
+the video and try it.
+
+139
+00:09:19,600 --> 00:09:24,592
+One minus the chance both fail: one minus
+point six four, point three six.
+
+140
+00:09:25,733 --> 00:09:29,338
+Let's put the whole unit together with a
+real business problem.
+
+141
+00:09:30,833 --> 00:09:32,710
+A small plane has twenty seats.
+
+142
+00:09:33,160 --> 00:09:37,512
+Each ticket holder shows up with
+probability point nine, independently.
+
+143
+00:09:37,962 --> 00:09:40,117
+The airline sells twenty two tickets.
+
+144
+00:09:40,567 --> 00:09:42,658
+What's the expected number who show up?
+
+145
+00:09:43,108 --> 00:09:45,668
+What's the probability more than twenty
+show up?
+
+146
+00:09:46,118 --> 00:09:48,123
+Is overbooking by two reasonable?
+
+147
+00:09:49,266 --> 00:09:53,661
+The number who show up is binomial, with n
+twenty two and p point nine.
+
+148
+00:09:54,800 --> 00:09:58,533
+The expected number is nineteen point
+eight, just under twenty.
+
+149
+00:09:59,666 --> 00:10:04,958
+Exactly twenty one: twenty two times point
+nine to the twenty first, times point one,
+
+150
+00:10:04,958 --> 00:10:06,514
+about point two four one.
+
+151
+00:10:07,633 --> 00:10:12,305
+Exactly twenty two: point nine to the
+twenty second, about point oh nine eight.
+
+152
+00:10:13,433 --> 00:10:17,060
+So there's about a thirty four percent
+chance someone gets bumped.
+
+153
+00:10:18,200 --> 00:10:22,902
+On average nineteen point eight people
+show up, but there's about a thirty four
+
+154
+00:10:22,902 --> 00:10:25,282
+percent chance the flight is overbooked.
+
+155
+00:10:26,400 --> 00:10:27,722
+Here's what to remember.
+
+156
+00:10:28,172 --> 00:10:32,311
+Identify the binomial setting: n tickets
+and p for showing up.
+
+157
+00:10:32,761 --> 00:10:34,617
+For more than, add the top values.
+
+158
+00:10:35,067 --> 00:10:38,950
+And a business decision weighs that risk
+against the extra revenue.
+
+159
+00:10:39,400 --> 00:10:43,496
+A thirty four percent chance of bumping
+someone is probably too high.
+
+160
+00:10:44,633 --> 00:10:49,520
+Your turn. If the airline sells twenty one
+tickets instead, what's the chance all
+
+161
+00:10:49,520 --> 00:10:52,356
+twenty one show up? Pause the video and
+try it.
+
+162
+00:10:56,900 --> 00:11:01,188
+Point nine to the twenty first, about
+point one one. Much less risky.
+
+163
+00:11:02,333 --> 00:11:03,784
+That completes this unit.
+
+164
+00:11:04,234 --> 00:11:06,900
+Next up: Unit 8: Sampling Distributions.
+
+165
+00:11:07,350 --> 00:11:12,220
+If this helped, subscribe to School STEM,
+Explained, and turn on notifications so
+
+166
+00:11:12,220 --> 00:11:13,302
+you don't miss it.
+

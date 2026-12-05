@@ -1,0 +1,854 @@
+1
+00:00:00,000 --> 00:00:00,960
+Quick challenge.
+
+2
+00:00:01,410 --> 00:00:06,253
+A survey asks: don't you agree the park
+needs repairs? What kind of bias is this?
+
+3
+00:00:07,400 --> 00:00:11,987
+Response bias from leading wording. The
+question pushes people toward yes.
+
+4
+00:00:12,437 --> 00:00:16,447
+By the end of this video, you'll solve
+problems like this on your own.
+
+5
+00:00:17,567 --> 00:00:18,527
+Here's the plan.
+
+6
+00:00:18,977 --> 00:00:24,200
+We'll cover Populations, Samples and Bias,
+Random Sampling Methods, Observational
+
+7
+00:00:24,200 --> 00:00:27,489
+Studies and Experiments, and Designing
+Experiments.
+
+8
+00:00:27,939 --> 00:00:32,979
+Every topic gets a step-by-step worked
+example, and we finish with a real-world
+
+9
+00:00:32,979 --> 00:00:34,637
+problem: planning a study.
+
+10
+00:00:35,087 --> 00:00:36,197
+Let's get started.
+
+11
+00:00:37,733 --> 00:00:40,890
+Conclusions are only as good as the data
+behind them.
+
+12
+00:00:41,340 --> 00:00:44,839
+This unit is about collecting data in a
+way you can trust.
+
+13
+00:00:46,466 --> 00:00:51,305
+The population is the whole group we want
+to know about. A sample is the part we
+
+14
+00:00:51,305 --> 00:00:52,333
+actually measure.
+
+15
+00:00:52,783 --> 00:00:58,017
+A census measures every member of the
+population. That's usually too slow or too
+
+16
+00:00:58,017 --> 00:00:58,671
+expensive.
+
+17
+00:00:59,800 --> 00:01:04,798
+A convenience sample uses whoever is easy
+to reach, like the first fifty people at
+
+18
+00:01:04,798 --> 00:01:05,346
+the mall.
+
+19
+00:01:05,796 --> 00:01:11,109
+A voluntary response sample lets people
+choose to respond, like an online poll.
+
+20
+00:01:11,109 --> 00:01:13,732
+People with strong opinions reply most.
+
+21
+00:01:14,182 --> 00:01:17,638
+Both are biased: they systematically favor
+certain answers.
+
+22
+00:01:18,766 --> 00:01:23,589
+Undercoverage: some groups are left out,
+like a phone survey that misses people
+
+23
+00:01:23,589 --> 00:01:24,505
+without phones.
+
+24
+00:01:24,955 --> 00:01:30,115
+Nonresponse: people chosen don't answer.
+And response bias: people lie, or the
+
+25
+00:01:30,115 --> 00:01:32,166
+question's wording pushes them.
+
+26
+00:01:33,300 --> 00:01:36,884
+Let's practice identifying bias in real
+survey methods.
+
+27
+00:01:38,400 --> 00:01:41,835
+A city wants to know if residents support
+a new bus line.
+
+28
+00:01:42,285 --> 00:01:46,338
+In plan A, a survey is posted on the
+city's social media page.
+
+29
+00:01:46,788 --> 00:01:50,201
+In plan B, interviewers ask people waiting
+at bus stops.
+
+30
+00:01:50,651 --> 00:01:53,723
+Identify the bias in each and its likely
+direction.
+
+31
+00:01:54,867 --> 00:02:00,176
+Plan A is a voluntary response sample.
+Only people who care strongly will bother
+
+32
+00:02:00,176 --> 00:02:00,840
+answering.
+
+33
+00:02:01,967 --> 00:02:06,901
+It overrepresents strong opinions, for or
+against, and misses residents who don't
+
+34
+00:02:06,901 --> 00:02:08,303
+follow the city online.
+
+35
+00:02:09,433 --> 00:02:13,252
+Plan B is a convenience sample of people
+who are easy to reach.
+
+36
+00:02:14,400 --> 00:02:19,136
+People at bus stops already ride buses, so
+they likely overestimate support.
+
+37
+00:02:20,267 --> 00:02:25,817
+Plan A has voluntary response bias, and
+plan B is a convenience sample that likely
+
+38
+00:02:25,817 --> 00:02:27,307
+overestimates support.
+
+39
+00:02:28,433 --> 00:02:29,500
+Here are the tips.
+
+40
+00:02:29,950 --> 00:02:32,126
+Name the sampling method, then the bias.
+
+41
+00:02:32,576 --> 00:02:35,221
+Say which direction the estimate is likely
+off.
+
+42
+00:02:35,671 --> 00:02:38,765
+And remember, a bigger biased sample is
+still biased.
+
+43
+00:02:39,900 --> 00:02:44,974
+Your turn. A survey asks: don't you agree
+the park needs repairs? What kind of bias
+
+44
+00:02:44,974 --> 00:02:47,175
+is this? Pause the video and try it.
+
+45
+00:02:51,700 --> 00:02:56,287
+Response bias from leading wording. The
+question pushes people toward yes.
+
+46
+00:02:57,433 --> 00:03:00,526
+The cure for bias is to let chance choose
+the sample.
+
+47
+00:03:00,976 --> 00:03:03,366
+Here are the main random sampling methods.
+
+48
+00:03:05,000 --> 00:03:10,066
+In a simple random sample, every group of
+n individuals has the same chance to be
+
+49
+00:03:10,066 --> 00:03:10,504
+chosen.
+
+50
+00:03:10,954 --> 00:03:15,732
+Number everyone, then use a random number
+generator to pick n different numbers.
+
+51
+00:03:16,866 --> 00:03:22,344
+A stratified sample splits the population
+into similar groups called strata, then
+
+52
+00:03:22,344 --> 00:03:24,034
+takes an S R S from each.
+
+53
+00:03:24,484 --> 00:03:29,380
+A cluster sample splits the population
+into groups, randomly picks some groups,
+
+54
+00:03:29,380 --> 00:03:30,991
+and uses everyone in them.
+
+55
+00:03:31,441 --> 00:03:35,857
+Stratified gives more precise results.
+Cluster is cheaper and easier.
+
+56
+00:03:37,000 --> 00:03:42,605
+A systematic sample picks a random start,
+then every k-th individual, like every
+
+57
+00:03:42,605 --> 00:03:43,656
+tenth customer.
+
+58
+00:03:44,106 --> 00:03:49,232
+Random sampling doesn't remove all error.
+Different samples still vary by chance.
+
+59
+00:03:49,232 --> 00:03:51,700
+But it removes bias in who gets picked.
+
+60
+00:03:52,833 --> 00:03:56,417
+Here's a worked example that compares
+random sampling methods.
+
+61
+00:03:57,933 --> 00:04:02,417
+A school has twelve hundred students,
+three hundred in each of grades nine
+
+62
+00:04:02,417 --> 00:04:06,296
+through twelve, split into forty eight
+homerooms of twenty five.
+
+63
+00:04:06,746 --> 00:04:10,500
+The principal wants a sample of one
+hundred about lunch options.
+
+64
+00:04:10,950 --> 00:04:13,937
+Describe a stratified sample and a cluster
+sample.
+
+65
+00:04:15,066 --> 00:04:19,906
+For a stratified sample, use grades as
+strata, since opinions may differ by
+
+66
+00:04:19,906 --> 00:04:20,293
+grade.
+
+67
+00:04:21,433 --> 00:04:25,572
+Take a simple random sample of twenty five
+students from each grade.
+
+68
+00:04:26,700 --> 00:04:29,558
+For a cluster sample, use homerooms as
+clusters.
+
+69
+00:04:30,700 --> 00:04:35,311
+Randomly choose four of the forty eight
+homerooms, and survey every student in
+
+70
+00:04:35,311 --> 00:04:35,606
+them.
+
+71
+00:04:36,733 --> 00:04:41,956
+The stratified sample guarantees every
+grade is represented. The cluster sample
+
+72
+00:04:41,956 --> 00:04:43,410
+is much easier to run.
+
+73
+00:04:44,533 --> 00:04:49,077
+For a stratified sample, take twenty five
+random students from each grade.
+
+74
+00:04:49,527 --> 00:04:54,220
+For a cluster sample, randomly pick four
+homerooms and survey everyone in them.
+
+75
+00:04:55,366 --> 00:04:56,689
+Here's what to remember.
+
+76
+00:04:57,139 --> 00:05:00,638
+Strata should be similar inside and
+different from each other.
+
+77
+00:05:01,088 --> 00:05:05,013
+Clusters should each look like a mini
+version of the population.
+
+78
+00:05:05,463 --> 00:05:07,234
+And randomize at every stage.
+
+79
+00:05:08,366 --> 00:05:09,156
+Your turn.
+
+80
+00:05:09,606 --> 00:05:14,327
+You pick a random number from one to
+twelve, then every twelfth name on a list
+
+81
+00:05:14,327 --> 00:05:16,688
+of twelve hundred. What method is that?
+
+82
+00:05:17,138 --> 00:05:18,674
+Pause the video and try it.
+
+83
+00:05:23,200 --> 00:05:27,274
+That's a systematic random sample, and it
+gives one hundred students.
+
+84
+00:05:28,400 --> 00:05:33,267
+Does a new drug lower blood pressure? To
+show cause and effect, how you collect
+
+85
+00:05:33,267 --> 00:05:34,437
+data matters a lot.
+
+86
+00:05:34,887 --> 00:05:36,509
+There are two kinds of studies.
+
+87
+00:05:38,133 --> 00:05:42,699
+In an observational study, we observe and
+measure, but don't change anything.
+
+88
+00:05:43,149 --> 00:05:47,757
+In an experiment, we deliberately impose a
+treatment and measure the response.
+
+89
+00:05:48,207 --> 00:05:51,705
+Only a well designed experiment can show
+cause and effect.
+
+90
+00:05:52,833 --> 00:05:57,867
+The experimental units are what we apply
+treatments to. If they're people, they're
+
+91
+00:05:57,867 --> 00:05:58,849
+called subjects.
+
+92
+00:05:59,299 --> 00:06:04,299
+A factor is an explanatory variable we
+control. A treatment is a specific
+
+93
+00:06:04,299 --> 00:06:07,449
+condition, like twenty milligrams of the
+drug.
+
+94
+00:06:08,567 --> 00:06:12,556
+Two variables are confounded when we can't
+tell their effects apart.
+
+95
+00:06:13,006 --> 00:06:18,410
+If the people who chose to take vitamins
+also exercise more, we can't tell whether
+
+96
+00:06:18,410 --> 00:06:21,113
+vitamins or exercise made them healthier.
+
+97
+00:06:22,233 --> 00:06:25,454
+Let's classify studies and see what they
+can conclude.
+
+98
+00:06:27,333 --> 00:06:32,157
+In study A, researchers compare test
+scores of students who chose to take music
+
+99
+00:06:32,157 --> 00:06:33,989
+lessons with those who didn't.
+
+100
+00:06:34,439 --> 00:06:39,692
+In study B, researchers randomly assign
+sixty volunteers to sleep six or eight
+
+101
+00:06:39,692 --> 00:06:41,308
+hours, then test memory.
+
+102
+00:06:41,758 --> 00:06:44,340
+Classify each and say what can be
+concluded.
+
+103
+00:06:45,466 --> 00:06:50,373
+Study A is observational: students chose
+for themselves, nothing was imposed.
+
+104
+00:06:51,500 --> 00:06:56,269
+Families who pay for music lessons may
+differ in other ways, like income or
+
+105
+00:06:56,269 --> 00:06:58,049
+support. That's confounding.
+
+106
+00:06:59,166 --> 00:07:04,030
+So study A can show an association, but
+not that music causes higher scores.
+
+107
+00:07:05,166 --> 00:07:08,089
+Study B is an experiment with random
+assignment.
+
+108
+00:07:09,233 --> 00:07:14,038
+If memory differs significantly, we can
+conclude sleep caused it, but only for
+
+109
+00:07:14,038 --> 00:07:15,825
+people like these volunteers.
+
+110
+00:07:16,966 --> 00:07:22,770
+Study A is observational and can only show
+association. Study B is an experiment and
+
+111
+00:07:22,770 --> 00:07:26,225
+can show causation for people like the
+volunteers.
+
+112
+00:07:27,366 --> 00:07:28,198
+Watch out.
+
+113
+00:07:28,648 --> 00:07:31,315
+If a treatment is imposed, it's an
+experiment.
+
+114
+00:07:31,765 --> 00:07:34,965
+Random assignment lets you conclude cause
+and effect.
+
+115
+00:07:35,415 --> 00:07:39,980
+And random sampling is what lets you
+generalize to a larger population.
+
+116
+00:07:41,100 --> 00:07:41,889
+Your turn.
+
+117
+00:07:42,339 --> 00:07:46,911
+A study tracks five thousand adults'
+coffee drinking and heart health for ten
+
+118
+00:07:46,911 --> 00:07:47,267
+years.
+
+119
+00:07:47,717 --> 00:07:49,189
+What type of study is it?
+
+120
+00:07:49,639 --> 00:07:51,175
+Pause the video and try it.
+
+121
+00:07:55,700 --> 00:07:59,561
+It's observational. Nobody was assigned
+how much coffee to drink.
+
+122
+00:08:00,700 --> 00:08:03,239
+A good experiment follows four principles.
+
+123
+00:08:03,689 --> 00:08:07,081
+Control, randomization, replication, and
+comparison.
+
+124
+00:08:08,700 --> 00:08:14,113
+Compare at least two treatments. Often one
+is a control group that gets a placebo or
+
+125
+00:08:14,113 --> 00:08:14,951
+no treatment.
+
+126
+00:08:15,401 --> 00:08:20,435
+Randomly assign subjects to treatments, so
+groups are alike except for the treatment.
+
+127
+00:08:20,885 --> 00:08:24,917
+Use enough subjects in each group, and
+keep everything else the same.
+
+128
+00:08:26,067 --> 00:08:30,779
+A placebo is a fake treatment. People can
+feel better just because they think
+
+129
+00:08:30,779 --> 00:08:32,125
+they're being treated.
+
+130
+00:08:32,575 --> 00:08:37,320
+In a double blind experiment, neither the
+subjects nor the people measuring them
+
+131
+00:08:37,320 --> 00:08:39,039
+know who got which treatment.
+
+132
+00:08:40,167 --> 00:08:44,905
+A block is a group of similar subjects,
+like men and women. Randomly assign
+
+133
+00:08:44,905 --> 00:08:46,737
+treatments within each block.
+
+134
+00:08:47,187 --> 00:08:52,516
+In a matched pairs design, each block has
+two units, like twins, or the same person
+
+135
+00:08:52,516 --> 00:08:53,993
+trying both treatments.
+
+136
+00:08:55,133 --> 00:08:58,461
+Here's a worked example that designs a
+full experiment.
+
+137
+00:09:00,233 --> 00:09:04,756
+A company wants to test whether a new
+energy drink improves reaction time.
+
+138
+00:09:05,206 --> 00:09:09,952
+They have forty volunteers: twenty
+athletes and twenty non athletes. Design
+
+139
+00:09:09,952 --> 00:09:10,838
+an experiment.
+
+140
+00:09:11,966 --> 00:09:16,873
+Use two treatments: the energy drink and a
+placebo that looks and tastes the same.
+
+141
+00:09:18,000 --> 00:09:21,861
+Athletes probably react faster, so block
+by athlete status.
+
+142
+00:09:23,000 --> 00:09:27,531
+Within each block, randomly assign ten
+people to the drink and ten to the
+
+143
+00:09:27,531 --> 00:09:29,890
+placebo, for example by drawing names.
+
+144
+00:09:31,033 --> 00:09:35,553
+Make it double blind: neither the
+volunteers nor the testers know who drank
+
+145
+00:09:35,553 --> 00:09:35,854
+what.
+
+146
+00:09:37,000 --> 00:09:41,441
+After thirty minutes, measure reaction
+time, and compare the groups within each
+
+147
+00:09:41,441 --> 00:09:41,778
+block.
+
+148
+00:09:42,900 --> 00:09:48,238
+Use a randomized block design: block by
+athlete status, randomly assign drink or
+
+149
+00:09:48,238 --> 00:09:53,310
+placebo within each block, keep it double
+blind, and compare reaction times.
+
+150
+00:09:54,433 --> 00:09:55,756
+Here's what to remember.
+
+151
+00:09:56,206 --> 00:09:58,808
+Always include a control or placebo group.
+
+152
+00:09:59,258 --> 00:10:02,010
+Block on variables you know affect the
+response.
+
+153
+00:10:02,460 --> 00:10:04,295
+And randomize within each block.
+
+154
+00:10:05,433 --> 00:10:10,193
+Your turn. Each volunteer tries both
+drinks on different days, in a random
+
+155
+00:10:10,193 --> 00:10:13,732
+order. What design is that? Pause the
+video and try it.
+
+156
+00:10:18,266 --> 00:10:23,024
+That's a matched pairs design, since each
+person serves as their own comparison.
+
+157
+00:10:24,166 --> 00:10:28,463
+Let's put the whole unit together by
+planning a real study from start to
+
+158
+00:10:28,463 --> 00:10:28,881
+finish.
+
+159
+00:10:30,299 --> 00:10:34,946
+A student club wants to know if listening
+to music while studying affects quiz
+
+160
+00:10:34,946 --> 00:10:38,043
+scores for students at their school of
+nine hundred.
+
+161
+00:10:38,493 --> 00:10:43,265
+Plan how to get participants, design the
+experiment, and state what conclusions
+
+162
+00:10:43,265 --> 00:10:44,232
+will be allowed.
+
+163
+00:10:45,366 --> 00:10:50,310
+First, take a simple random sample of
+sixty students from the school roster, so
+
+164
+00:10:50,310 --> 00:10:52,875
+the results can generalize to the school.
+
+165
+00:10:53,999 --> 00:10:57,989
+Randomly assign thirty to study with music
+and thirty in silence.
+
+166
+00:10:59,133 --> 00:11:03,954
+Everyone studies the same material for
+twenty minutes, then takes the same quiz.
+
+167
+00:11:05,099 --> 00:11:08,769
+The person grading the quizzes doesn't
+know who was in which group.
+
+168
+00:11:09,899 --> 00:11:14,672
+Because of random sampling and random
+assignment, a clear difference would show
+
+169
+00:11:14,672 --> 00:11:18,177
+that music causes the change, for students
+at this school.
+
+170
+00:11:19,299 --> 00:11:24,345
+Randomly sample sixty students, randomly
+assign them to music or silence, keep
+
+171
+00:11:24,345 --> 00:11:27,385
+everything else the same, and blind the
+grader.
+
+172
+00:11:27,835 --> 00:11:31,696
+Then you can draw a cause and effect
+conclusion for the whole school.
+
+173
+00:11:32,833 --> 00:11:34,155
+Here's what to remember.
+
+174
+00:11:34,605 --> 00:11:36,760
+Random sampling lets you generalize.
+
+175
+00:11:37,210 --> 00:11:39,855
+Random assignment lets you claim
+causation.
+
+176
+00:11:40,305 --> 00:11:42,695
+And control everything except the
+treatment.
+
+177
+00:11:43,833 --> 00:11:48,898
+Your turn. If the club used only its own
+members as subjects, what changes? Pause
+
+178
+00:11:48,898 --> 00:11:50,211
+the video and try it.
+
+179
+00:11:54,733 --> 00:11:59,213
+With random assignment they can still
+conclude causation, but only for club
+
+180
+00:11:59,213 --> 00:12:01,005
+members, not the whole school.
+
+181
+00:12:02,133 --> 00:12:03,583
+That completes this unit.
+
+182
+00:12:04,033 --> 00:12:06,124
+Next up: Unit 6: Probability.
+
+183
+00:12:06,574 --> 00:12:11,444
+If this helped, subscribe to School STEM,
+Explained, and turn on notifications so
+
+184
+00:12:11,444 --> 00:12:12,526
+you don't miss it.
+

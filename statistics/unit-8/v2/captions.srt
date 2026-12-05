@@ -1,0 +1,829 @@
+1
+00:00:00,000 --> 00:00:00,960
+Quick challenge.
+
+2
+00:00:01,410 --> 00:00:05,545
+Could you find the probability one
+customer stays more than twenty one
+
+3
+00:00:05,545 --> 00:00:06,786
+minutes the same way?
+
+4
+00:00:07,933 --> 00:00:12,861
+No. The population is skewed, and the
+normal model only applies to the sample
+
+5
+00:00:12,861 --> 00:00:13,181
+mean.
+
+6
+00:00:13,631 --> 00:00:17,642
+By the end of this video, you'll solve
+problems like this on your own.
+
+7
+00:00:18,767 --> 00:00:19,727
+Here's the plan.
+
+8
+00:00:20,177 --> 00:00:24,474
+We'll cover Parameters, Statistics and
+Sampling Variability, Sampling
+
+9
+00:00:24,474 --> 00:00:29,331
+Distribution of a Proportion, Sampling
+Distribution of a Mean, and The Central
+
+10
+00:00:29,331 --> 00:00:30,203
+Limit Theorem.
+
+11
+00:00:30,653 --> 00:00:36,166
+Every topic gets a step-by-step worked
+example, and we finish with a real-world
+
+12
+00:00:36,166 --> 00:00:38,120
+problem: CLT in engineering.
+
+13
+00:00:38,570 --> 00:00:39,679
+Let's get started.
+
+14
+00:00:41,200 --> 00:00:46,035
+We almost never know the truth about a
+whole population. We estimate it from a
+
+15
+00:00:46,035 --> 00:00:46,469
+sample.
+
+16
+00:00:46,919 --> 00:00:51,372
+But a different sample would give a
+different answer. How much do samples
+
+17
+00:00:51,372 --> 00:00:51,677
+vary?
+
+18
+00:00:53,300 --> 00:00:58,791
+A parameter describes the population. It's
+usually unknown, like the true percent of
+
+19
+00:00:58,791 --> 00:01:00,425
+voters who support a law.
+
+20
+00:01:00,875 --> 00:01:06,023
+A statistic describes a sample, like the
+percent in our poll. We use it to estimate
+
+21
+00:01:06,023 --> 00:01:06,891
+the parameter.
+
+22
+00:01:07,341 --> 00:01:12,727
+Remember: Population and Parameter both
+start with P. Sample and Statistic both
+
+23
+00:01:12,727 --> 00:01:13,613
+start with S.
+
+24
+00:01:14,733 --> 00:01:19,822
+Take many samples of the same size, and
+compute the statistic each time. Their
+
+25
+00:01:19,822 --> 00:01:22,563
+distribution is the sampling distribution.
+
+26
+00:01:23,013 --> 00:01:26,511
+It tells us how much the statistic varies
+just by chance.
+
+27
+00:01:27,633 --> 00:01:32,001
+An unbiased statistic has a sampling
+distribution centered on the true
+
+28
+00:01:32,001 --> 00:01:32,625
+parameter.
+
+29
+00:01:33,075 --> 00:01:37,875
+Larger samples have less variability.
+Their statistics bunch closer together.
+
+30
+00:01:38,325 --> 00:01:43,408
+Think of darts. Bias is aiming off center.
+Variability is how scattered the darts
+
+31
+00:01:43,408 --> 00:01:43,659
+are.
+
+32
+00:01:44,800 --> 00:01:47,744
+Let's practice telling parameters from
+statistics.
+
+33
+00:01:49,900 --> 00:01:53,015
+A factory makes fifty thousand phone
+batteries a day.
+
+34
+00:01:53,465 --> 00:01:58,702
+An inspector tests two hundred and finds a
+mean life of twenty one point four hours,
+
+35
+00:01:58,702 --> 00:02:00,697
+and three percent are defective.
+
+36
+00:02:01,147 --> 00:02:06,013
+The company's spec says the mean life of
+all batteries is twenty two hours.
+
+37
+00:02:06,013 --> 00:02:07,376
+Identify each number.
+
+38
+00:02:08,500 --> 00:02:12,169
+The population is all fifty thousand
+batteries made that day.
+
+39
+00:02:13,300 --> 00:02:18,100
+Twenty one point four hours comes from the
+sample of two hundred, so it's a
+
+40
+00:02:18,100 --> 00:02:19,188
+statistic, x bar.
+
+41
+00:02:20,333 --> 00:02:24,643
+Three percent defective is also from the
+sample: a statistic, p hat.
+
+42
+00:02:25,767 --> 00:02:29,351
+Twenty two hours describes all batteries:
+a parameter, mu.
+
+43
+00:02:30,500 --> 00:02:35,348
+The sample mean differs from twenty two.
+The question for later units is whether
+
+44
+00:02:35,348 --> 00:02:37,348
+that's just sampling variability.
+
+45
+00:02:38,467 --> 00:02:43,451
+The twenty one point four hours and three
+percent are statistics. The twenty two
+
+46
+00:02:43,451 --> 00:02:44,760
+hours is a parameter.
+
+47
+00:02:45,900 --> 00:02:46,967
+Here are the tips.
+
+48
+00:02:47,417 --> 00:02:49,337
+Population goes with parameter.
+
+49
+00:02:49,787 --> 00:02:51,429
+Sample goes with statistic.
+
+50
+00:02:51,879 --> 00:02:56,167
+And statistics vary from sample to sample,
+while the parameter is fixed.
+
+51
+00:02:57,300 --> 00:03:02,611
+Your turn. In a poll of a thousand voters,
+fifty two percent favor a bill. Is that a
+
+52
+00:03:02,611 --> 00:03:05,961
+statistic or a parameter? Pause the video
+and try it.
+
+53
+00:03:10,500 --> 00:03:13,785
+It's a statistic, p hat, because it comes
+from a sample.
+
+54
+00:03:14,933 --> 00:03:20,166
+Suppose sixty percent of all students at a
+school like the new schedule. We survey a
+
+55
+00:03:20,166 --> 00:03:21,973
+random sample of one hundred.
+
+56
+00:03:22,423 --> 00:03:24,514
+What sample proportions are likely?
+
+57
+00:03:26,133 --> 00:03:30,912
+The mean of p hat equals the true
+proportion p. So p hat is unbiased.
+
+58
+00:03:31,362 --> 00:03:36,290
+The standard deviation is the square root
+of p times one minus p over n.
+
+59
+00:03:36,740 --> 00:03:41,156
+For p of point six and n of one hundred,
+that's about point oh four nine.
+
+60
+00:03:42,300 --> 00:03:48,086
+The sampling distribution is approximately
+normal when n p and n times one minus p
+
+61
+00:03:48,086 --> 00:03:49,638
+are both at least ten.
+
+62
+00:03:50,088 --> 00:03:54,526
+Here, sixty and forty are both at least
+ten, so it's approximately normal.
+
+63
+00:03:55,666 --> 00:04:00,832
+So about ninety five percent of samples
+give p hat within two standard deviations
+
+64
+00:04:00,832 --> 00:04:01,661
+of point six.
+
+65
+00:04:02,111 --> 00:04:07,147
+Getting a p hat of point four five would
+be very unusual if p were really point
+
+66
+00:04:07,147 --> 00:04:07,402
+six.
+
+67
+00:04:08,533 --> 00:04:12,693
+Here's a worked example with the sampling
+distribution of a proportion.
+
+68
+00:04:14,133 --> 00:04:17,909
+A company claims ninety percent of its
+customers are satisfied.
+
+69
+00:04:18,359 --> 00:04:23,371
+In a random sample of one hundred fifty
+customers, only one hundred twenty six,
+
+70
+00:04:23,371 --> 00:04:25,591
+eighty four percent, are satisfied.
+
+71
+00:04:26,041 --> 00:04:29,881
+If the claim is true, how likely is a
+sample proportion this low?
+
+72
+00:04:31,000 --> 00:04:36,212
+Check normality: one fifty times point
+nine is one thirty five, and one fifty
+
+73
+00:04:36,212 --> 00:04:39,597
+times point one is fifteen. Both are at
+least ten.
+
+74
+00:04:40,733 --> 00:04:45,886
+The standard deviation is the square root
+of point oh nine over one fifty, about
+
+75
+00:04:45,886 --> 00:04:47,368
+point oh two four five.
+
+76
+00:04:48,500 --> 00:04:54,218
+The z score is minus point oh six over
+point oh two four five, about negative two
+
+77
+00:04:54,218 --> 00:04:55,348
+point four five.
+
+78
+00:04:56,466 --> 00:04:59,688
+The chance of a z this low is about point
+oh oh seven.
+
+79
+00:05:00,833 --> 00:05:05,710
+Less than one percent of samples would be
+this low if the claim were true. That's
+
+80
+00:05:05,710 --> 00:05:08,961
+strong evidence the true rate is below
+ninety percent.
+
+81
+00:05:10,100 --> 00:05:14,741
+If the claim were true, a sample this low
+would happen only about point seven
+
+82
+00:05:14,741 --> 00:05:17,694
+percent of the time, so the claim looks
+doubtful.
+
+83
+00:05:18,833 --> 00:05:19,665
+Watch out.
+
+84
+00:05:20,115 --> 00:05:24,232
+Check that n p and n times one minus p are
+both at least ten.
+
+85
+00:05:24,682 --> 00:05:27,413
+Use the claimed p, not p hat, in the
+formula.
+
+86
+00:05:27,863 --> 00:05:31,148
+And a tiny probability is a reason to
+doubt the claim.
+
+87
+00:05:32,266 --> 00:05:37,457
+Your turn. If p is one half and n is four
+hundred, what's the standard deviation of
+
+88
+00:05:37,457 --> 00:05:39,584
+p hat? Pause the video and try it.
+
+89
+00:05:44,133 --> 00:05:48,634
+The square root of point two five over
+four hundred is point oh two five.
+
+90
+00:05:49,766 --> 00:05:53,137
+Now we take the mean of a sample instead
+of a proportion.
+
+91
+00:05:53,587 --> 00:05:54,952
+The same ideas apply.
+
+92
+00:05:56,599 --> 00:06:01,378
+The mean of x bar equals the population
+mean mu. x bar is unbiased.
+
+93
+00:06:01,828 --> 00:06:05,348
+The standard deviation is sigma over the
+square root of n.
+
+94
+00:06:05,798 --> 00:06:09,830
+To cut the spread in half, you need four
+times as many observations.
+
+95
+00:06:10,966 --> 00:06:16,363
+If the population is normal, then x bar is
+exactly normal for any sample size.
+
+96
+00:06:16,813 --> 00:06:20,696
+The distribution of x bar is just narrower
+than the population.
+
+97
+00:06:21,833 --> 00:06:24,628
+Let's compare one value with the mean of a
+sample.
+
+98
+00:06:26,933 --> 00:06:32,017
+Adult male heights are normal with mean
+one seventy six centimeters and standard
+
+99
+00:06:32,017 --> 00:06:33,034
+deviation seven.
+
+100
+00:06:33,484 --> 00:06:38,007
+What's the probability one randomly chosen
+man is taller than one eighty?
+
+101
+00:06:38,457 --> 00:06:43,567
+And what's the probability the mean height
+of ten randomly chosen men is above one
+
+102
+00:06:43,567 --> 00:06:44,004
+eighty?
+
+103
+00:06:45,133 --> 00:06:49,613
+For one man, the z score is four over
+seven, about point five seven.
+
+104
+00:06:50,733 --> 00:06:52,888
+The chance is about point two eight four.
+
+105
+00:06:54,033 --> 00:06:58,799
+For a mean of ten men, the standard
+deviation is seven over root ten, about
+
+106
+00:06:58,799 --> 00:06:59,942
+two point two one.
+
+107
+00:07:01,066 --> 00:07:05,866
+Now the z score is four over two point two
+one, about one point eight one.
+
+108
+00:07:07,000 --> 00:07:09,624
+The chance is only about point oh three
+five.
+
+109
+00:07:10,766 --> 00:07:14,222
+One tall man is fairly common, about
+twenty eight percent.
+
+110
+00:07:14,672 --> 00:07:19,208
+But a group of ten averaging over one
+eighty is rare, about three and a half
+
+111
+00:07:19,208 --> 00:07:19,686
+percent.
+
+112
+00:07:20,833 --> 00:07:22,156
+Here's what to remember.
+
+113
+00:07:22,606 --> 00:07:24,398
+For one individual, use sigma.
+
+114
+00:07:24,848 --> 00:07:27,450
+For a sample mean, use sigma over root n.
+
+115
+00:07:27,900 --> 00:07:30,567
+And averages vary much less than
+individuals.
+
+116
+00:07:31,700 --> 00:07:37,178
+Your turn. Sigma is twelve and n is thirty
+six. What's the standard deviation of x
+
+117
+00:07:37,178 --> 00:07:39,316
+bar? Pause the video and try it.
+
+118
+00:07:43,833 --> 00:07:47,993
+Twelve over the square root of thirty six,
+twelve over six, which is two.
+
+119
+00:07:49,133 --> 00:07:53,948
+What if the population isn't normal?
+Here's one of the most surprising facts in
+
+120
+00:07:53,948 --> 00:07:55,106
+all of mathematics.
+
+121
+00:07:55,556 --> 00:07:57,583
+It's called the Central Limit Theorem.
+
+122
+00:07:59,200 --> 00:08:04,056
+For a large enough sample, the sampling
+distribution of x bar is approximately
+
+123
+00:08:04,056 --> 00:08:06,858
+normal, whatever the shape of the
+population.
+
+124
+00:08:07,308 --> 00:08:10,956
+A common rule of thumb: n of at least
+thirty is large enough.
+
+125
+00:08:12,100 --> 00:08:15,534
+Start with a strongly skewed population,
+like wait times.
+
+126
+00:08:15,984 --> 00:08:20,102
+Means of samples of size thirty are nearly
+symmetric and bell shaped.
+
+127
+00:08:21,233 --> 00:08:25,478
+This is why the normal distribution shows
+up everywhere in statistics.
+
+128
+00:08:25,928 --> 00:08:30,703
+It lets us calculate probabilities for
+sample means, even when we know nothing
+
+129
+00:08:30,703 --> 00:08:32,478
+about the population's shape.
+
+130
+00:08:33,600 --> 00:08:37,886
+Here's a worked example where the
+population is skewed, but the Central
+
+131
+00:08:37,886 --> 00:08:39,275
+Limit Theorem saves us.
+
+132
+00:08:40,700 --> 00:08:45,542
+Time customers spend at a coffee shop is
+skewed right, with mean eighteen minutes
+
+133
+00:08:45,542 --> 00:08:47,335
+and standard deviation twelve.
+
+134
+00:08:47,785 --> 00:08:52,917
+For a random sample of forty customers,
+find the probability the mean time is more
+
+135
+00:08:52,917 --> 00:08:54,419
+than twenty one minutes.
+
+136
+00:08:55,567 --> 00:09:00,894
+The population is skewed, but n is forty,
+at least thirty. By the Central Limit
+
+137
+00:09:00,894 --> 00:09:03,524
+Theorem, x bar is approximately normal.
+
+138
+00:09:04,667 --> 00:09:10,064
+The standard deviation of x bar is twelve
+over root forty, about one point nine.
+
+139
+00:09:11,200 --> 00:09:15,445
+The z score is three over one point nine,
+about one point five eight.
+
+140
+00:09:16,567 --> 00:09:19,276
+The probability is about point oh five
+seven.
+
+141
+00:09:20,400 --> 00:09:25,414
+There's about a five point seven percent
+chance the sample mean is more than twenty
+
+142
+00:09:25,414 --> 00:09:26,139
+one minutes.
+
+143
+00:09:27,267 --> 00:09:28,589
+Here's what to remember.
+
+144
+00:09:29,039 --> 00:09:32,303
+With a skewed population, you need n of at
+least thirty.
+
+145
+00:09:32,753 --> 00:09:36,977
+The Central Limit Theorem is about x bar,
+not individual values.
+
+146
+00:09:37,427 --> 00:09:40,841
+So for one customer, you can't use the
+normal model here.
+
+147
+00:09:41,967 --> 00:09:46,872
+Your turn. Could you find the probability
+one customer stays more than twenty one
+
+148
+00:09:46,872 --> 00:09:49,839
+minutes the same way? Pause the video and
+try it.
+
+149
+00:09:54,367 --> 00:09:59,295
+No. The population is skewed, and the
+normal model only applies to the sample
+
+150
+00:09:59,295 --> 00:09:59,615
+mean.
+
+151
+00:10:00,733 --> 00:10:03,997
+Let's put the whole unit together with a
+safety problem.
+
+152
+00:10:05,833 --> 00:10:10,505
+An elevator's limit is sixteen hundred
+kilograms with twenty people on board.
+
+153
+00:10:10,955 --> 00:10:15,801
+Adult weights have mean seventy five
+kilograms and standard deviation fifteen,
+
+154
+00:10:15,801 --> 00:10:16,608
+skewed right.
+
+155
+00:10:17,058 --> 00:10:20,962
+What's the probability that twenty random
+adults exceed the limit?
+
+156
+00:10:22,100 --> 00:10:27,707
+A total over sixteen hundred is the same
+as a mean over sixteen hundred divided by
+
+157
+00:10:27,707 --> 00:10:29,417
+twenty, eighty kilograms.
+
+158
+00:10:30,566 --> 00:10:35,227
+The standard deviation of the mean is
+fifteen over root twenty, about three
+
+159
+00:10:35,227 --> 00:10:36,284
+point three five.
+
+160
+00:10:37,433 --> 00:10:41,981
+With n of twenty and only mild skew, the
+normal model is a reasonable
+
+161
+00:10:41,981 --> 00:10:45,540
+approximation, but treat the answer with
+some caution.
+
+162
+00:10:46,666 --> 00:10:51,488
+The z score is five over three point three
+five, about one point four nine.
+
+163
+00:10:52,633 --> 00:10:56,452
+So the chance is about point oh six eight,
+almost seven percent.
+
+164
+00:10:56,902 --> 00:10:58,480
+That's too high for safety.
+
+165
+00:10:58,930 --> 00:11:01,896
+The limit should be set lower, maybe
+sixteen people.
+
+166
+00:11:03,033 --> 00:11:07,780
+There's roughly a seven percent chance
+twenty random adults exceed the limit,
+
+167
+00:11:07,780 --> 00:11:11,417
+which is too risky. The elevator should
+allow fewer people.
+
+168
+00:11:12,566 --> 00:11:13,889
+Here's what to remember.
+
+169
+00:11:14,339 --> 00:11:19,310
+To handle a total, divide by n to make it
+a mean. Use sigma over root n.
+
+170
+00:11:19,760 --> 00:11:23,871
+And check the Central Limit Theorem
+condition, and be honest when it's
+
+171
+00:11:23,871 --> 00:11:24,517
+borderline.
+
+172
+00:11:25,666 --> 00:11:30,252
+Your turn. With sixteen people and the
+same limit, what would the mean weight
+
+173
+00:11:30,252 --> 00:11:32,813
+have to exceed? Pause the video and try
+it.
+
+174
+00:11:37,333 --> 00:11:42,410
+Sixteen hundred over sixteen is one
+hundred kilograms. That's very unlikely.
+
+175
+00:11:43,533 --> 00:11:44,984
+That completes this unit.
+
+176
+00:11:45,434 --> 00:11:49,551
+Next up: Unit 9: Confidence Intervals and
+Hypothesis Tests.
+
+177
+00:11:50,001 --> 00:11:54,871
+If this helped, subscribe to School STEM,
+Explained, and turn on notifications so
+
+178
+00:11:54,871 --> 00:11:55,953
+you don't miss it.
+
