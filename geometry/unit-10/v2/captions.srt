@@ -1,0 +1,829 @@
+1
+00:00:00,000 --> 00:00:00,960
+Quick challenge.
+
+2
+00:00:01,410 --> 00:00:07,682
+A B is a diameter and C is on the circle.
+Angle A is thirty five degrees. Find angle
+
+3
+00:00:07,682 --> 00:00:07,831
+B.
+
+4
+00:00:08,967 --> 00:00:14,804
+Angle C is inscribed in a semicircle, so
+it's ninety. Then angle B is fifty five
+
+5
+00:00:14,804 --> 00:00:15,388
+degrees.
+
+6
+00:00:15,838 --> 00:00:19,849
+By the end of this video, you'll solve
+problems like this on your own.
+
+7
+00:00:20,967 --> 00:00:21,927
+Here's the plan.
+
+8
+00:00:22,377 --> 00:00:27,659
+We'll cover Arcs, Central Angles and Arc
+Length, Inscribed Angles, Tangents, Chords
+
+9
+00:00:27,659 --> 00:00:30,078
+and Secants, and Equations of Circles.
+
+10
+00:00:30,528 --> 00:00:35,696
+Every topic gets a step-by-step worked
+example, and we finish with a real-world
+
+11
+00:00:35,696 --> 00:00:37,397
+problem: circles on a map.
+
+12
+00:00:37,847 --> 00:00:38,957
+Let's get started.
+
+13
+00:00:40,500 --> 00:00:45,408
+A circle is every point the same distance
+from a center. That distance is the
+
+14
+00:00:45,408 --> 00:00:45,855
+radius.
+
+15
+00:00:46,305 --> 00:00:49,654
+Let's name the parts of a circle and
+measure pieces of it.
+
+16
+00:00:51,300 --> 00:00:56,507
+A chord connects two points on the circle.
+A diameter is a chord through the center.
+
+17
+00:00:56,507 --> 00:00:57,871
+It's twice the radius.
+
+18
+00:00:58,321 --> 00:01:03,158
+A central angle has its vertex at the
+center. The arc it cuts off has the same
+
+19
+00:01:03,158 --> 00:01:03,654
+measure.
+
+20
+00:01:04,800 --> 00:01:09,834
+A minor arc is less than one eighty
+degrees. A major arc is more than one
+
+21
+00:01:09,834 --> 00:01:12,800
+eighty. A semicircle is exactly one
+eighty.
+
+22
+00:01:13,250 --> 00:01:18,313
+If the minor arc is sixty degrees, the
+major arc is three sixty minus sixty,
+
+23
+00:01:18,313 --> 00:01:19,778
+three hundred degrees.
+
+24
+00:01:20,900 --> 00:01:25,763
+Arc length is a fraction of the whole
+circumference. The fraction is the arc's
+
+25
+00:01:25,763 --> 00:01:27,321
+degrees over three sixty.
+
+26
+00:01:27,771 --> 00:01:33,753
+A sixty degree arc on a circle of radius
+nine is one sixth of eighteen pi, which is
+
+27
+00:01:33,753 --> 00:01:36,347
+three pi, about nine point four two.
+
+28
+00:01:37,467 --> 00:01:42,480
+A sector is a pizza slice. Its area is the
+same fraction of pi r squared.
+
+29
+00:01:42,930 --> 00:01:48,826
+A ninety degree sector of radius ten has
+area one quarter of one hundred pi, twenty
+
+30
+00:01:48,826 --> 00:01:49,394
+five pi.
+
+31
+00:01:50,533 --> 00:01:54,373
+Let's find an arc length and a sector area
+on a real object.
+
+32
+00:01:55,800 --> 00:02:00,054
+A windshield wiper arm is fifty
+centimeters long and sweeps through one
+
+33
+00:02:00,054 --> 00:02:01,432
+hundred twenty degrees.
+
+34
+00:02:01,882 --> 00:02:03,524
+How far does the tip travel?
+
+35
+00:02:03,974 --> 00:02:08,812
+And the rubber blade covers only the outer
+forty centimeters. What area does it
+
+36
+00:02:08,812 --> 00:02:09,180
+clean?
+
+37
+00:02:10,300 --> 00:02:13,820
+One twenty out of three sixty is one third
+of a full turn.
+
+38
+00:02:14,966 --> 00:02:19,601
+The tip travels one third of the
+circumference: one hundred pi over three,
+
+39
+00:02:19,601 --> 00:02:21,793
+about one hundred five centimeters.
+
+40
+00:02:22,933 --> 00:02:27,931
+The cleaned area is the big sector minus
+the small sector near the pivot, radius
+
+41
+00:02:27,931 --> 00:02:28,181
+ten.
+
+42
+00:02:29,300 --> 00:02:34,213
+That's one third pi times twenty four
+hundred, eight hundred pi, about twenty
+
+43
+00:02:34,213 --> 00:02:36,254
+five hundred square centimeters.
+
+44
+00:02:37,400 --> 00:02:42,157
+The tip travels about one hundred five
+centimeters, and the blade cleans eight
+
+45
+00:02:42,157 --> 00:02:45,634
+hundred pi, about twenty five hundred
+square centimeters.
+
+46
+00:02:46,766 --> 00:02:47,833
+Here are the tips.
+
+47
+00:02:48,283 --> 00:02:50,864
+The fraction is the angle over three
+sixty.
+
+48
+00:02:51,314 --> 00:02:55,240
+Arc length uses two pi r, and area uses pi
+r squared.
+
+49
+00:02:55,690 --> 00:02:59,018
+And for a ring shaped region, subtract the
+small sector.
+
+50
+00:03:00,166 --> 00:03:05,366
+Your turn. A sector has radius six and
+angle forty five degrees. What's its area?
+
+51
+00:03:05,366 --> 00:03:07,100
+Pause the video and try it.
+
+52
+00:03:11,633 --> 00:03:17,153
+Forty five is one eighth of three sixty.
+One eighth of thirty six pi is four and a
+
+53
+00:03:17,153 --> 00:03:17,692
+half pi.
+
+54
+00:03:18,833 --> 00:03:23,292
+An inscribed angle has its vertex on the
+circle, and its sides are chords.
+
+55
+00:03:23,742 --> 00:03:27,112
+It has a surprising relationship with the
+arc it cuts off.
+
+56
+00:03:28,733 --> 00:03:31,741
+An inscribed angle is half of its
+intercepted arc.
+
+57
+00:03:32,191 --> 00:03:37,317
+So if the arc is one hundred degrees, the
+inscribed angle is fifty. The central
+
+58
+00:03:37,317 --> 00:03:40,042
+angle on the same arc is the full hundred.
+
+59
+00:03:41,166 --> 00:03:44,004
+Inscribed angles on the same arc are
+congruent.
+
+60
+00:03:44,454 --> 00:03:48,251
+An angle inscribed in a semicircle is
+always a right angle.
+
+61
+00:03:48,701 --> 00:03:53,586
+And opposite angles of a quadrilateral
+inscribed in a circle add to one eighty.
+
+62
+00:03:54,733 --> 00:03:59,128
+Here's a worked example that uses
+inscribed angle rules with algebra.
+
+63
+00:04:00,566 --> 00:04:04,001
+Quadrilateral A B C D is inscribed in a
+circle.
+
+64
+00:04:04,451 --> 00:04:10,120
+Angle A is three x plus five degrees,
+angle C is two x plus twenty five degrees,
+
+65
+00:04:10,120 --> 00:04:12,600
+and angle B is eighty five degrees.
+
+66
+00:04:13,050 --> 00:04:15,568
+Find x, angle D, and arc B C D.
+
+67
+00:04:16,700 --> 00:04:21,464
+A and C are opposite angles of an
+inscribed quadrilateral, so they add to
+
+68
+00:04:21,464 --> 00:04:22,182
+one eighty.
+
+69
+00:04:23,300 --> 00:04:29,508
+Five x plus thirty is one eighty, so x is
+thirty. Angle A is ninety five and angle C
+
+70
+00:04:29,508 --> 00:04:30,617
+is eighty five.
+
+71
+00:04:31,766 --> 00:04:35,436
+B and D are opposite too, so angle D is
+ninety five.
+
+72
+00:04:36,566 --> 00:04:42,549
+Angle A is inscribed and intercepts arc B
+C D, so that arc is twice angle A, one
+
+73
+00:04:42,549 --> 00:04:43,073
+ninety.
+
+74
+00:04:44,200 --> 00:04:49,473
+x is thirty, angle D is ninety five
+degrees, and arc B C D is one hundred
+
+75
+00:04:49,473 --> 00:04:50,557
+ninety degrees.
+
+76
+00:04:51,700 --> 00:04:53,022
+Here's what to remember.
+
+77
+00:04:53,472 --> 00:04:55,584
+An inscribed angle is half its arc.
+
+78
+00:04:56,034 --> 00:05:00,024
+Opposite angles of an inscribed
+quadrilateral add to one eighty.
+
+79
+00:05:00,474 --> 00:05:03,354
+And always find which arc the angle opens
+onto.
+
+80
+00:05:04,500 --> 00:05:09,914
+Your turn. A B is a diameter and C is on
+the circle. Angle A is thirty five
+
+81
+00:05:09,914 --> 00:05:13,524
+degrees. Find angle B. Pause the video and
+try it.
+
+82
+00:05:18,066 --> 00:05:23,904
+Angle C is inscribed in a semicircle, so
+it's ninety. Then angle B is fifty five
+
+83
+00:05:23,904 --> 00:05:24,488
+degrees.
+
+84
+00:05:25,633 --> 00:05:29,516
+Lines can touch a circle once, cut through
+it, or cross inside it.
+
+85
+00:05:29,966 --> 00:05:31,950
+Each case comes with its own rule.
+
+86
+00:05:33,566 --> 00:05:38,728
+A tangent touches the circle at exactly
+one point. It's always perpendicular to
+
+87
+00:05:38,728 --> 00:05:39,838
+the radius there.
+
+88
+00:05:40,288 --> 00:05:43,808
+And two tangents from the same outside
+point are congruent.
+
+89
+00:05:44,933 --> 00:05:49,562
+When two chords cross inside a circle, the
+products of their pieces are equal.
+
+90
+00:05:50,012 --> 00:05:54,723
+If one chord is split into four and six,
+and the other has a piece of three, the
+
+91
+00:05:54,723 --> 00:05:55,900
+last piece is eight.
+
+92
+00:05:57,033 --> 00:06:02,025
+For two secants from an outside point:
+outside piece times whole secant is the
+
+93
+00:06:02,025 --> 00:06:02,921
+same for both.
+
+94
+00:06:03,371 --> 00:06:08,000
+For a tangent and a secant, the tangent
+squared equals outside times whole.
+
+95
+00:06:09,133 --> 00:06:13,933
+When chords cross inside, the angle is
+half the sum of the two intercepted arcs.
+
+96
+00:06:14,383 --> 00:06:18,415
+When lines meet outside, the angle is half
+the difference of the arcs.
+
+97
+00:06:19,533 --> 00:06:21,858
+Let's use tangent rules to find lengths.
+
+98
+00:06:24,633 --> 00:06:31,081
+From point P outside a circle with center
+O and radius five, a tangent touches the
+
+99
+00:06:31,081 --> 00:06:34,148
+circle at T. O P is thirteen. Find P T.
+
+100
+00:06:34,598 --> 00:06:39,142
+Then, a secant from P has an outside piece
+of eight. Find the whole secant.
+
+101
+00:06:40,266 --> 00:06:46,014
+The radius to the point of tangency is
+perpendicular to the tangent, so triangle
+
+102
+00:06:46,014 --> 00:06:47,882
+O T P is a right triangle.
+
+103
+00:06:49,000 --> 00:06:53,480
+P T is the square root of one sixty nine
+minus twenty five, twelve.
+
+104
+00:06:54,600 --> 00:06:59,250
+Now the tangent secant rule: tangent
+squared equals outside times whole.
+
+105
+00:07:00,400 --> 00:07:04,965
+One forty four equals eight times the
+whole, so the whole secant is eighteen.
+
+106
+00:07:06,100 --> 00:07:09,300
+The tangent is twelve and the whole secant
+is eighteen.
+
+107
+00:07:10,433 --> 00:07:11,265
+Watch out.
+
+108
+00:07:11,715 --> 00:07:14,126
+Look for the right angle at the tangent
+point.
+
+109
+00:07:14,576 --> 00:07:17,136
+Tangent squared equals outside times
+whole.
+
+110
+00:07:17,586 --> 00:07:21,319
+And use the whole secant, not just the
+part inside the circle.
+
+111
+00:07:22,466 --> 00:07:23,256
+Your turn.
+
+112
+00:07:23,706 --> 00:07:26,586
+Two tangents from P touch the circle at A
+and B.
+
+113
+00:07:27,036 --> 00:07:31,729
+P A is three x minus two and P B is x plus
+ten. Find x.
+
+114
+00:07:32,179 --> 00:07:33,715
+Pause the video and try it.
+
+115
+00:07:38,233 --> 00:07:44,040
+Tangents from one point are equal, so
+three x minus two equals x plus ten, and x
+
+116
+00:07:44,040 --> 00:07:44,548
+is six.
+
+117
+00:07:45,666 --> 00:07:49,741
+On the coordinate plane, a circle has an
+equation, just like a line.
+
+118
+00:07:50,191 --> 00:07:52,431
+It comes straight from the distance
+formula.
+
+119
+00:07:54,066 --> 00:07:59,396
+Every point x, y on the circle is r away
+from the center h, k. Square the distance
+
+120
+00:07:59,396 --> 00:08:01,021
+formula and you get this.
+
+121
+00:08:01,471 --> 00:08:07,472
+Center two, negative one, radius three: x
+minus two squared plus y plus one squared
+
+122
+00:08:07,472 --> 00:08:08,340
+equals nine.
+
+123
+00:08:08,790 --> 00:08:12,993
+Watch the signs. Plus one in the equation
+means k is negative one.
+
+124
+00:08:14,133 --> 00:08:19,504
+Sometimes the equation comes expanded.
+Complete the square in x and in y to find
+
+125
+00:08:19,504 --> 00:08:20,981
+the center and radius.
+
+126
+00:08:21,431 --> 00:08:26,787
+Add nine and four to both sides. You get x
+minus three squared plus y plus two
+
+127
+00:08:26,787 --> 00:08:28,641
+squared equals twenty five.
+
+128
+00:08:29,091 --> 00:08:32,803
+So the center is three, negative two, and
+the radius is five.
+
+129
+00:08:33,933 --> 00:08:37,581
+Here's a worked example that writes and
+reads circle equations.
+
+130
+00:08:39,033 --> 00:08:43,544
+Write the equation of the circle with
+center negative one, four that passes
+
+131
+00:08:43,544 --> 00:08:44,686
+through two, eight.
+
+132
+00:08:45,136 --> 00:08:50,837
+Then find the center and radius of x
+squared plus y squared plus eight x minus
+
+133
+00:08:50,837 --> 00:08:53,030
+two y minus eight equals zero.
+
+134
+00:08:54,166 --> 00:08:59,044
+The radius is the distance from the center
+to the point: the square root of three
+
+135
+00:08:59,044 --> 00:09:00,972
+squared plus four squared, five.
+
+136
+00:09:02,100 --> 00:09:07,646
+So the equation is x plus one squared plus
+y minus four squared equals twenty five.
+
+137
+00:09:08,766 --> 00:09:14,057
+For the second, complete the square. Add
+sixteen for x and one for y to both sides.
+
+138
+00:09:15,200 --> 00:09:20,128
+That gives x plus four squared plus y
+minus one squared equals twenty five.
+
+139
+00:09:21,266 --> 00:09:24,765
+The center is negative four, one, and the
+radius is five.
+
+140
+00:09:25,900 --> 00:09:31,072
+The first circle is x plus one squared
+plus y minus four squared equals twenty
+
+141
+00:09:31,072 --> 00:09:31,404
+five.
+
+142
+00:09:31,854 --> 00:09:35,480
+The second has center negative four, one
+and radius five.
+
+143
+00:09:36,600 --> 00:09:37,922
+Here's what to remember.
+
+144
+00:09:38,372 --> 00:09:41,892
+The signs flip: x plus one means h is
+negative one.
+
+145
+00:09:42,342 --> 00:09:45,457
+The right side is r squared, so take the
+square root.
+
+146
+00:09:45,907 --> 00:09:49,875
+And when completing the square, add the
+same amounts to both sides.
+
+147
+00:09:51,000 --> 00:09:56,201
+Your turn. What are the center and radius
+of x minus five squared plus y squared
+
+148
+00:09:56,201 --> 00:09:59,192
+equals forty nine? Pause the video and try
+it.
+
+149
+00:10:03,733 --> 00:10:06,762
+The center is five, zero, and the radius
+is seven.
+
+150
+00:10:07,900 --> 00:10:11,548
+Let's put the whole unit together with a
+coverage map problem.
+
+151
+00:10:13,000 --> 00:10:18,198
+On a town map measured in kilometers, a
+cell tower at three, two covers everything
+
+152
+00:10:18,198 --> 00:10:19,656
+within five kilometers.
+
+153
+00:10:20,106 --> 00:10:22,559
+Write the equation of the coverage
+boundary.
+
+154
+00:10:23,009 --> 00:10:25,036
+Is a house at seven, six covered?
+
+155
+00:10:25,486 --> 00:10:30,563
+And a straight road along y equals
+negative two crosses the boundary. Where?
+
+156
+00:10:31,700 --> 00:10:35,689
+The boundary is the circle with center
+three, two and radius five.
+
+157
+00:10:36,833 --> 00:10:41,499
+For the house, four squared plus four
+squared is thirty two. That's more than
+
+158
+00:10:41,499 --> 00:10:44,044
+twenty five, so it's outside. Not covered.
+
+159
+00:10:45,167 --> 00:10:50,792
+For the road, substitute y equals negative
+two. Negative two minus two is negative
+
+160
+00:10:50,792 --> 00:10:53,124
+four, and that squared is sixteen.
+
+161
+00:10:54,267 --> 00:10:58,149
+So x minus three squared is nine, and x is
+zero or six.
+
+162
+00:10:59,267 --> 00:11:04,858
+The road enters coverage at zero, negative
+two and leaves at six, negative two. Six
+
+163
+00:11:04,858 --> 00:11:06,947
+kilometers of road are covered.
+
+164
+00:11:08,067 --> 00:11:13,379
+The boundary is x minus three squared plus
+y minus two squared equals twenty five.
+
+165
+00:11:13,829 --> 00:11:18,611
+The house is not covered, and the road
+crosses at zero, negative two and six,
+
+166
+00:11:18,611 --> 00:11:19,418
+negative two.
+
+167
+00:11:20,567 --> 00:11:21,889
+Here's what to remember.
+
+168
+00:11:22,339 --> 00:11:23,982
+To test a point, plug it in.
+
+169
+00:11:24,432 --> 00:11:27,248
+Less than r squared is inside, more is
+outside.
+
+170
+00:11:27,698 --> 00:11:31,133
+Substitute a line into the circle to find
+where they cross.
+
+171
+00:11:31,583 --> 00:11:34,121
+And two solutions mean two crossing
+points.
+
+172
+00:11:35,267 --> 00:11:40,651
+Your turn. Is the point one, five inside
+the circle x squared plus y squared equals
+
+173
+00:11:40,651 --> 00:11:43,245
+twenty five? Pause the video and try it.
+
+174
+00:11:47,767 --> 00:11:52,501
+One plus twenty five is twenty six, which
+is more than twenty five. It's just
+
+175
+00:11:52,501 --> 00:11:52,993
+outside.
+
+176
+00:11:54,133 --> 00:11:55,584
+That completes this unit.
+
+177
+00:11:56,034 --> 00:11:58,637
+Next up: Unit 11: Area and Volume.
+
+178
+00:11:59,087 --> 00:12:03,956
+If this helped, subscribe to School STEM,
+Explained, and turn on notifications so
+
+179
+00:12:03,956 --> 00:12:05,039
+you don't miss it.
+

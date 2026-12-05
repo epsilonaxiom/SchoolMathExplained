@@ -1,0 +1,808 @@
+1
+00:00:00,000 --> 00:00:00,960
+Quick challenge.
+
+2
+00:00:01,410 --> 00:00:04,887
+What is the standard deviation of five,
+five, five, five?
+
+3
+00:00:06,033 --> 00:00:11,065
+Every value equals the mean, so all the
+deviations are zero, and the standard
+
+4
+00:00:11,065 --> 00:00:12,241
+deviation is zero.
+
+5
+00:00:12,691 --> 00:00:16,702
+By the end of this video, you'll solve
+problems like this on your own.
+
+6
+00:00:17,833 --> 00:00:18,793
+Here's the plan.
+
+7
+00:00:19,243 --> 00:00:24,566
+We'll cover Measuring Center, Standard
+Deviation, Quartiles, IQR and Box Plots,
+
+8
+00:00:24,566 --> 00:00:26,049
+and Transforming Data.
+
+9
+00:00:26,499 --> 00:00:31,571
+Every topic gets a step-by-step worked
+example, and we finish with a real-world
+
+10
+00:00:31,571 --> 00:00:33,240
+problem: comparing spread.
+
+11
+00:00:33,690 --> 00:00:34,799
+Let's get started.
+
+12
+00:00:36,333 --> 00:00:40,472
+The center of a distribution is a single
+number for a typical value.
+
+13
+00:00:40,922 --> 00:00:45,786
+The two main choices are the mean and the
+median, and they behave very differently.
+
+14
+00:00:47,433 --> 00:00:52,937
+The mean, x bar, is the sum divided by the
+count. It's the balance point of the data.
+
+15
+00:00:53,387 --> 00:00:58,166
+The median is the middle value in order.
+Half the data is below it, half above.
+
+16
+00:00:59,300 --> 00:01:02,948
+The median is resistant. Extreme values
+barely move it.
+
+17
+00:01:03,398 --> 00:01:07,024
+The mean is not. One huge value drags it
+toward the tail.
+
+18
+00:01:07,474 --> 00:01:12,565
+In a skewed right distribution, the mean
+is bigger than the median. In skewed left,
+
+19
+00:01:12,565 --> 00:01:13,362
+it's smaller.
+
+20
+00:01:14,500 --> 00:01:19,762
+Use the mean for roughly symmetric data
+without outliers. Use the median for
+
+21
+00:01:19,762 --> 00:01:22,116
+skewed data or data with outliers.
+
+22
+00:01:22,566 --> 00:01:26,790
+That's why news reports give median house
+prices, not mean prices.
+
+23
+00:01:27,933 --> 00:01:31,240
+Let's see how an outlier affects the mean
+and the median.
+
+24
+00:01:33,033 --> 00:01:38,409
+Salaries at a small company, in thousands
+of dollars, are thirty eight, forty, forty
+
+25
+00:01:38,409 --> 00:01:42,121
+two, forty five, forty five, fifty, and
+two hundred fifty.
+
+26
+00:01:42,571 --> 00:01:44,064
+Find the mean and median.
+
+27
+00:01:44,514 --> 00:01:46,797
+Which better describes a typical salary?
+
+28
+00:01:47,933 --> 00:01:49,618
+The sum is five hundred ten.
+
+29
+00:01:50,766 --> 00:01:55,012
+Divide by seven: the mean is about seventy
+two point nine thousand.
+
+30
+00:01:56,133 --> 00:01:59,290
+The median is the fourth value: forty five
+thousand.
+
+31
+00:02:00,433 --> 00:02:05,654
+The boss's salary of two fifty pulls the
+mean way up. Six of seven people earn less
+
+32
+00:02:05,654 --> 00:02:06,534
+than the mean.
+
+33
+00:02:07,666 --> 00:02:12,893
+The mean is about seventy three thousand
+and the median is forty five thousand. The
+
+34
+00:02:12,893 --> 00:02:15,474
+median better describes a typical salary.
+
+35
+00:02:16,600 --> 00:02:21,163
+Here are the tips. With outliers, the
+median is safer. The mean follows the
+
+36
+00:02:21,163 --> 00:02:23,597
+tail. And if you're unsure, report both.
+
+37
+00:02:24,733 --> 00:02:29,618
+Your turn. Remove the two fifty. What's
+the new mean? Pause the video and try it.
+
+38
+00:02:34,166 --> 00:02:39,212
+The other six add to two hundred sixty.
+Divided by six, that's about forty three
+
+39
+00:02:39,212 --> 00:02:39,969
+point three.
+
+40
+00:02:41,100 --> 00:02:44,812
+Two data sets can have the same mean but
+very different spread.
+
+41
+00:02:45,262 --> 00:02:49,571
+Standard deviation measures how far values
+typically are from the mean.
+
+42
+00:02:51,200 --> 00:02:55,083
+For each value, find its deviation: how
+far it is from the mean.
+
+43
+00:02:55,533 --> 00:03:00,539
+Square the deviations so negatives don't
+cancel, average them, and take the square
+
+44
+00:03:00,539 --> 00:03:00,845
+root.
+
+45
+00:03:01,295 --> 00:03:05,967
+We divide by n minus one for a sample.
+Your calculator does this for you.
+
+46
+00:03:07,100 --> 00:03:10,300
+Data: two, four, four, six, nine. The mean
+is five.
+
+47
+00:03:10,750 --> 00:03:16,187
+The deviations are minus three, minus one,
+minus one, one, and four. Their squares
+
+48
+00:03:16,187 --> 00:03:17,513
+add to twenty eight.
+
+49
+00:03:17,963 --> 00:03:23,239
+Divide by four and take the root. The
+standard deviation is about two point six
+
+50
+00:03:23,239 --> 00:03:23,573
+five.
+
+51
+00:03:24,700 --> 00:03:29,787
+Say it in context: “The scores typically
+vary by about two point six five points
+
+52
+00:03:29,787 --> 00:03:31,249
+from the mean of five.”
+
+53
+00:03:31,699 --> 00:03:37,355
+Standard deviation is zero only when every
+value is the same. It's not resistant:
+
+54
+00:03:37,355 --> 00:03:39,379
+outliers make it much bigger.
+
+55
+00:03:40,500 --> 00:03:44,169
+Here's a worked example of standard
+deviation, step by step.
+
+56
+00:03:45,600 --> 00:03:50,549
+Here are hours of sleep for five students:
+six, seven, seven, eight, and twelve.
+
+57
+00:03:50,999 --> 00:03:55,735
+Find the mean and the standard deviation,
+and interpret the standard deviation.
+
+58
+00:03:56,867 --> 00:03:59,491
+The sum is forty, so the mean is eight
+hours.
+
+59
+00:04:00,633 --> 00:04:05,476
+Subtract eight from each: minus two, minus
+one, minus one, zero, and four.
+
+60
+00:04:06,600 --> 00:04:08,541
+Square them and add: twenty two.
+
+61
+00:04:09,667 --> 00:04:14,862
+Divide by n minus one, which is four, then
+take the square root: about two point
+
+62
+00:04:14,862 --> 00:04:15,576
+three five.
+
+63
+00:04:16,700 --> 00:04:21,691
+So these students' sleep typically differs
+from the mean of eight hours by about two
+
+64
+00:04:21,691 --> 00:04:23,057
+point three five hours.
+
+65
+00:04:24,200 --> 00:04:29,082
+The mean is eight hours and the standard
+deviation is about two point three five
+
+66
+00:04:29,082 --> 00:04:29,448
+hours.
+
+67
+00:04:30,567 --> 00:04:31,399
+Watch out.
+
+68
+00:04:31,849 --> 00:04:35,262
+The deviations always add to zero, which
+is a good check.
+
+69
+00:04:35,712 --> 00:04:38,037
+Divide by n minus one for a sample.
+
+70
+00:04:38,487 --> 00:04:41,282
+And interpret the answer with units and
+context.
+
+71
+00:04:42,400 --> 00:04:47,719
+Your turn. What is the standard deviation
+of five, five, five, five? Pause the video
+
+72
+00:04:47,719 --> 00:04:48,416
+and try it.
+
+73
+00:04:52,933 --> 00:04:57,965
+Every value equals the mean, so all the
+deviations are zero, and the standard
+
+74
+00:04:57,965 --> 00:04:59,141
+deviation is zero.
+
+75
+00:05:00,266 --> 00:05:04,213
+The median splits data in half. Quartiles
+split it into quarters.
+
+76
+00:05:04,663 --> 00:05:08,353
+They give a resistant way to measure
+spread and spot outliers.
+
+77
+00:05:09,999 --> 00:05:15,205
+Q one is the median of the lower half. Q
+three is the median of the upper half.
+
+78
+00:05:15,655 --> 00:05:21,288
+The interquartile range is Q three minus Q
+one. It's the spread of the middle half of
+
+79
+00:05:21,288 --> 00:05:21,884
+the data.
+
+80
+00:05:23,033 --> 00:05:28,451
+The five number summary is the minimum, Q
+one, the median, Q three, and the maximum.
+
+81
+00:05:28,901 --> 00:05:34,704
+A box plot draws it. The box runs from Q
+one to Q three, with a line at the median.
+
+82
+00:05:35,154 --> 00:05:39,549
+Whiskers reach out to the smallest and
+largest values that aren't outliers.
+
+83
+00:05:40,666 --> 00:05:46,669
+A value is an outlier if it's more than
+one and a half IQRs below Q one or above Q
+
+84
+00:05:46,669 --> 00:05:47,109
+three.
+
+85
+00:05:47,559 --> 00:05:53,126
+Here, the IQR is six, so the fences are
+minus three and twenty one. Eighteen isn't
+
+86
+00:05:53,126 --> 00:05:53,873
+an outlier.
+
+87
+00:05:55,000 --> 00:05:58,392
+Let's build a five number summary and
+check for outliers.
+
+88
+00:06:00,100 --> 00:06:05,030
+Here are points scored in ten games:
+eight, eleven, twelve, fourteen, fifteen,
+
+89
+00:06:05,030 --> 00:06:08,633
+sixteen, eighteen, nineteen, twenty one,
+and thirty five.
+
+90
+00:06:09,083 --> 00:06:12,134
+Find the five number summary and test for
+outliers.
+
+91
+00:06:13,267 --> 00:06:18,246
+With ten values, the median is the average
+of the fifth and sixth: fifteen point
+
+92
+00:06:18,246 --> 00:06:18,557
+five.
+
+93
+00:06:19,700 --> 00:06:24,650
+The lower half is eight to fifteen, with
+median twelve. The upper half is sixteen
+
+94
+00:06:24,650 --> 00:06:26,911
+to thirty five, with median nineteen.
+
+95
+00:06:28,033 --> 00:06:33,428
+The IQR is seven. One and a half times
+seven is ten and a half, so the fences are
+
+96
+00:06:33,428 --> 00:06:36,225
+one point five and twenty nine point five.
+
+97
+00:06:37,367 --> 00:06:42,478
+Thirty five is above twenty nine point
+five, so it's an outlier. Nothing is below
+
+98
+00:06:42,478 --> 00:06:43,361
+the low fence.
+
+99
+00:06:44,500 --> 00:06:49,618
+The upper whisker stops at twenty one, the
+largest non outlier, and thirty five is
+
+100
+00:06:49,618 --> 00:06:51,241
+drawn as a separate point.
+
+101
+00:06:52,367 --> 00:06:57,437
+The five number summary is eight, twelve,
+fifteen point five, nineteen, and thirty
+
+102
+00:06:57,437 --> 00:06:59,663
+five, and thirty five is an outlier.
+
+103
+00:07:00,800 --> 00:07:02,123
+Here's what to remember.
+
+104
+00:07:02,573 --> 00:07:06,327
+For an odd number of values, leave the
+median out of both halves.
+
+105
+00:07:06,777 --> 00:07:10,169
+The fences are one and a half IQRs past
+the quartiles.
+
+106
+00:07:10,619 --> 00:07:12,795
+And plot outliers as separate points.
+
+107
+00:07:13,933 --> 00:07:19,459
+Your turn. Q one is forty and Q three is
+sixty. Is ninety five an outlier? Pause
+
+108
+00:07:19,459 --> 00:07:20,909
+the video and try it.
+
+109
+00:07:25,433 --> 00:07:31,205
+The IQR is twenty, so the high fence is
+sixty plus thirty, ninety. Ninety five is
+
+110
+00:07:31,205 --> 00:07:32,345
+past it, so yes.
+
+111
+00:07:33,466 --> 00:07:38,203
+What happens to the mean and standard
+deviation if you change every value the
+
+112
+00:07:38,203 --> 00:07:38,757
+same way?
+
+113
+00:07:39,207 --> 00:07:41,703
+This matters every time you convert units.
+
+114
+00:07:43,333 --> 00:07:47,834
+Add five to every value. The whole
+distribution slides over by five.
+
+115
+00:07:48,284 --> 00:07:53,067
+Center and location measures go up by
+five. But the spread doesn't change at
+
+116
+00:07:53,067 --> 00:07:53,319
+all.
+
+117
+00:07:54,466 --> 00:07:58,455
+Multiply every value by two. Now the
+distribution stretches.
+
+118
+00:07:58,905 --> 00:08:02,041
+Center and spread both double. Shape stays
+the same.
+
+119
+00:08:03,166 --> 00:08:08,474
+Temperatures have a mean of twenty degrees
+Celsius and a standard deviation of five.
+
+120
+00:08:08,474 --> 00:08:09,865
+Convert to Fahrenheit.
+
+121
+00:08:10,315 --> 00:08:15,645
+The mean becomes one point eight times
+twenty plus thirty two, sixty eight. The
+
+122
+00:08:15,645 --> 00:08:18,613
+standard deviation is only multiplied:
+nine.
+
+123
+00:08:19,733 --> 00:08:22,378
+Here's a worked example of transforming
+data.
+
+124
+00:08:24,833 --> 00:08:30,670
+A teacher's test scores have mean sixty
+two, median sixty four, standard deviation
+
+125
+00:08:30,670 --> 00:08:32,022
+eight, and IQR ten.
+
+126
+00:08:32,472 --> 00:08:37,611
+First ten points are added to every score,
+then every score is multiplied by one
+
+127
+00:08:37,611 --> 00:08:38,254
+point two.
+
+128
+00:08:38,704 --> 00:08:42,074
+Find the new mean, median, standard
+deviation, and IQR.
+
+129
+00:08:43,200 --> 00:08:48,351
+Adding ten moves the center up: the mean
+becomes seventy two and the median seventy
+
+130
+00:08:48,351 --> 00:08:48,661
+four.
+
+131
+00:08:49,800 --> 00:08:54,921
+Adding doesn't change spread. The standard
+deviation is still eight, and the IQR is
+
+132
+00:08:54,921 --> 00:08:55,538
+still ten.
+
+133
+00:08:56,666 --> 00:09:01,682
+Multiplying by one point two scales the
+center: eighty six point four and eighty
+
+134
+00:09:01,682 --> 00:09:02,810
+eight point eight.
+
+135
+00:09:03,933 --> 00:09:07,240
+It also scales the spread: nine point six
+and twelve.
+
+136
+00:09:08,366 --> 00:09:13,664
+The new mean is eighty six point four, the
+median is eighty eight point eight, the
+
+137
+00:09:13,664 --> 00:09:17,540
+standard deviation is nine point six, and
+the IQR is twelve.
+
+138
+00:09:18,666 --> 00:09:19,989
+Here's what to remember.
+
+139
+00:09:20,439 --> 00:09:22,743
+Adding moves the center but not the
+spread.
+
+140
+00:09:23,193 --> 00:09:24,772
+Multiplying changes both.
+
+141
+00:09:25,222 --> 00:09:29,662
+And the order matters: adding then
+multiplying is different from multiplying
+
+142
+00:09:29,662 --> 00:09:30,363
+then adding.
+
+143
+00:09:31,500 --> 00:09:36,440
+Your turn. Heights have mean one sixty
+centimeters and standard deviation six.
+
+144
+00:09:36,440 --> 00:09:39,734
+What are they in meters? Pause the video
+and try it.
+
+145
+00:09:44,266 --> 00:09:49,979
+Divide both by one hundred: a mean of one
+point six meters and a standard deviation
+
+146
+00:09:49,979 --> 00:09:51,562
+of point oh six meters.
+
+147
+00:09:52,700 --> 00:09:55,900
+Let's put the whole unit together with a
+buying decision.
+
+148
+00:09:57,800 --> 00:10:00,531
+Here's battery life in hours, six tests
+each.
+
+149
+00:10:00,981 --> 00:10:05,482
+Brand A: eighteen, twenty, twenty one,
+twenty one, twenty two, twenty four.
+
+150
+00:10:05,932 --> 00:10:10,796
+Brand B: twelve, nineteen, twenty three,
+twenty four, twenty five, twenty nine.
+
+151
+00:10:11,246 --> 00:10:13,998
+A flashlight must run at least seventeen
+hours.
+
+152
+00:10:14,448 --> 00:10:16,517
+Compare the brands and recommend one.
+
+153
+00:10:17,667 --> 00:10:22,509
+Brand A's mean is twenty one hours. Brand
+B's is twenty two, slightly higher.
+
+154
+00:10:23,633 --> 00:10:28,130
+The medians are twenty one and twenty
+three and a half. B looks better on
+
+155
+00:10:28,130 --> 00:10:28,561
+center.
+
+156
+00:10:29,700 --> 00:10:35,293
+But the standard deviations are about two
+hours for A and almost six hours for B. B
+
+157
+00:10:35,293 --> 00:10:36,911
+is much less consistent.
+
+158
+00:10:38,033 --> 00:10:43,006
+Every Brand A battery lasted at least
+eighteen hours. One Brand B battery died
+
+159
+00:10:43,006 --> 00:10:43,644
+at twelve.
+
+160
+00:10:44,767 --> 00:10:49,944
+Since the flashlight must reach seventeen
+hours, consistency matters more than a
+
+161
+00:10:49,944 --> 00:10:52,532
+slightly higher average. Choose Brand A.
+
+162
+00:10:53,667 --> 00:10:58,987
+Brand B lasts slightly longer on average,
+but Brand A is much more consistent and
+
+163
+00:10:58,987 --> 00:11:02,797
+always met the seventeen hour requirement.
+Choose Brand A.
+
+164
+00:11:03,933 --> 00:11:05,256
+Here's what to remember.
+
+165
+00:11:05,706 --> 00:11:07,519
+Compare both center and spread.
+
+166
+00:11:07,969 --> 00:11:10,551
+A small standard deviation means reliable.
+
+167
+00:11:11,001 --> 00:11:14,649
+And let the real requirement, here
+seventeen hours, decide.
+
+168
+00:11:15,767 --> 00:11:20,588
+Your turn. If we drop Brand B's twelve
+hour test, what's the new mean? Pause the
+
+169
+00:11:20,588 --> 00:11:21,612
+video and try it.
+
+170
+00:11:26,133 --> 00:11:31,342
+The other five add to one hundred twenty.
+Divided by five, the mean is twenty four
+
+171
+00:11:31,342 --> 00:11:31,723
+hours.
+
+172
+00:11:32,867 --> 00:11:34,317
+That completes this unit.
+
+173
+00:11:34,767 --> 00:11:37,477
+Next up: Unit 3: The Normal Distribution.
+
+174
+00:11:37,927 --> 00:11:42,796
+If this helped, subscribe to School STEM,
+Explained, and turn on notifications so
+
+175
+00:11:42,796 --> 00:11:43,879
+you don't miss it.
+

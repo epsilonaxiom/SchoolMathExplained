@@ -1,0 +1,804 @@
+1
+00:00:00,000 --> 00:00:00,960
+Quick challenge.
+
+2
+00:00:01,410 --> 00:00:05,506
+What's the probability someone is over
+thirty, given they prefer tea?
+
+3
+00:00:06,633 --> 00:00:10,068
+Fifty out of one hundred ten, about point
+four five five.
+
+4
+00:00:10,518 --> 00:00:14,529
+By the end of this video, you'll solve
+problems like this on your own.
+
+5
+00:00:15,667 --> 00:00:16,627
+Here's the plan.
+
+6
+00:00:17,077 --> 00:00:21,893
+We'll cover What Probability Means,
+Probability Rules, Conditional Probability
+
+7
+00:00:21,893 --> 00:00:25,845
+and Independence, and The Multiplication
+Rule and Tree Diagrams.
+
+8
+00:00:26,295 --> 00:00:31,472
+Every topic gets a step-by-step worked
+example, and we finish with a real-world
+
+9
+00:00:31,472 --> 00:00:34,487
+problem: conditional probability in real
+life.
+
+10
+00:00:34,937 --> 00:00:36,046
+Let's get started.
+
+11
+00:00:37,566 --> 00:00:42,478
+Flip a coin once and you can't predict it.
+Flip it a thousand times and a pattern
+
+12
+00:00:42,478 --> 00:00:42,963
+appears.
+
+13
+00:00:43,413 --> 00:00:46,101
+Probability describes that long run
+pattern.
+
+14
+00:00:47,733 --> 00:00:52,478
+The probability of an outcome is the
+proportion of times it happens in a very
+
+15
+00:00:52,478 --> 00:00:53,834
+long series of trials.
+
+16
+00:00:54,284 --> 00:00:59,340
+This is the law of large numbers: with
+more trials, the proportion settles down
+
+17
+00:00:59,340 --> 00:01:01,004
+near the true probability.
+
+18
+00:01:02,133 --> 00:01:07,201
+Chance doesn't correct itself in the short
+run. After five heads in a row, the next
+
+19
+00:01:07,201 --> 00:01:08,789
+flip is still fifty fifty.
+
+20
+00:01:09,933 --> 00:01:14,918
+We can estimate probabilities by
+simulation: model the random process with
+
+21
+00:01:14,918 --> 00:01:17,613
+random numbers and repeat it many times.
+
+22
+00:01:18,063 --> 00:01:23,141
+For example, to estimate the chance a
+family of four children has at least three
+
+23
+00:01:23,141 --> 00:01:25,935
+girls, flip four coins many times and
+count.
+
+24
+00:01:27,066 --> 00:01:29,690
+Let's estimate a probability by
+simulation.
+
+25
+00:01:32,166 --> 00:01:35,729
+A basketball player makes seventy percent
+of her free throws.
+
+26
+00:01:36,179 --> 00:01:40,696
+Estimate the probability she makes all
+three of her next three shots by
+
+27
+00:01:40,696 --> 00:01:43,432
+simulation with random digits zero to
+nine.
+
+28
+00:01:43,882 --> 00:01:45,887
+Then compare with the exact answer.
+
+29
+00:01:47,033 --> 00:01:52,020
+Assign digits: zero through six means a
+make, seven, eight or nine means a miss.
+
+30
+00:01:52,020 --> 00:01:53,454
+That's seventy percent.
+
+31
+00:01:54,599 --> 00:01:59,616
+One trial is three random digits, for
+three shots. Record whether all three are
+
+32
+00:01:59,616 --> 00:01:59,997
+makes.
+
+33
+00:02:01,133 --> 00:02:05,891
+Repeat many times. In a hundred trials, we
+might get about thirty four with all
+
+34
+00:02:05,891 --> 00:02:06,253
+makes.
+
+35
+00:02:07,399 --> 00:02:10,813
+So the simulated probability is about
+point three four.
+
+36
+00:02:11,933 --> 00:02:17,364
+If shots are independent, the exact answer
+is point seven cubed, point three four
+
+37
+00:02:17,364 --> 00:02:19,442
+three. The simulation is close.
+
+38
+00:02:20,566 --> 00:02:25,753
+The simulation estimates about point three
+four, and the exact answer is point three
+
+39
+00:02:25,753 --> 00:02:26,433
+four three.
+
+40
+00:02:27,566 --> 00:02:32,612
+Here are the tips. Assign digits so they
+match the probabilities. Define exactly
+
+41
+00:02:32,612 --> 00:02:36,270
+what one trial is. And more trials give a
+better estimate.
+
+42
+00:02:37,399 --> 00:02:42,009
+Your turn. What's the probability she
+misses at least one of the three? Pause
+
+43
+00:02:42,009 --> 00:02:43,266
+the video and try it.
+
+44
+00:02:47,799 --> 00:02:52,602
+That's the complement: one minus point
+three four three, which is point six five
+
+45
+00:02:52,602 --> 00:02:52,962
+seven.
+
+46
+00:02:54,100 --> 00:02:58,857
+A few simple rules let us calculate
+probabilities without long experiments.
+
+47
+00:02:59,307 --> 00:03:02,529
+They all come from counting and from the
+whole being one.
+
+48
+00:03:04,167 --> 00:03:09,543
+Every probability is between zero and one,
+and all the outcomes together add to one.
+
+49
+00:03:09,993 --> 00:03:14,922
+The complement rule: the chance something
+doesn't happen is one minus the chance it
+
+50
+00:03:14,922 --> 00:03:15,219
+does.
+
+51
+00:03:15,669 --> 00:03:20,443
+If outcomes are equally likely, P of A is
+the number of outcomes in A over the
+
+52
+00:03:20,443 --> 00:03:20,811
+total.
+
+53
+00:03:21,933 --> 00:03:26,963
+For A or B, add the probabilities, then
+subtract the overlap so you don't count it
+
+54
+00:03:26,963 --> 00:03:27,331
+twice.
+
+55
+00:03:27,781 --> 00:03:32,599
+If A and B can't happen together, they're
+mutually exclusive, and the overlap is
+
+56
+00:03:32,599 --> 00:03:32,901
+zero.
+
+57
+00:03:34,033 --> 00:03:39,583
+A Venn diagram shows the overlap clearly.
+Forty percent play sports, thirty percent
+
+58
+00:03:39,583 --> 00:03:41,991
+play music, and ten percent do both.
+
+59
+00:03:42,441 --> 00:03:47,625
+So the chance of sports or music is forty
+plus thirty minus ten, sixty percent.
+
+60
+00:03:48,766 --> 00:03:53,203
+Here's a worked example with the addition
+rule and a standard deck of cards.
+
+61
+00:03:54,633 --> 00:03:57,918
+One card is drawn from a standard fifty
+two card deck.
+
+62
+00:03:58,368 --> 00:04:03,781
+Find the probability of a heart or a king.
+Then a heart or a spade. Then not a face
+
+63
+00:04:03,781 --> 00:04:04,107
+card.
+
+64
+00:04:05,233 --> 00:04:10,182
+There are thirteen hearts and four kings,
+and one card is both: the king of hearts.
+
+65
+00:04:11,299 --> 00:04:16,078
+Add and subtract the overlap: sixteen out
+of fifty two, about point three one.
+
+66
+00:04:17,199 --> 00:04:20,741
+Hearts and spades can't both happen, so
+just add: one half.
+
+67
+00:04:21,866 --> 00:04:27,228
+There are twelve face cards, so not a face
+card is one minus twelve over fifty two,
+
+68
+00:04:27,228 --> 00:04:28,778
+about point seven seven.
+
+69
+00:04:29,899 --> 00:04:33,590
+The answers are four thirteenths, one
+half, and ten thirteenths.
+
+70
+00:04:34,733 --> 00:04:35,565
+Watch out.
+
+71
+00:04:36,015 --> 00:04:38,361
+For or, add and then subtract the overlap.
+
+72
+00:04:38,811 --> 00:04:42,225
+If the events are mutually exclusive,
+there's no overlap.
+
+73
+00:04:42,675 --> 00:04:44,552
+And for not, use the complement.
+
+74
+00:04:45,699 --> 00:04:50,795
+Your turn. What's the probability of a red
+card or a face card? Pause the video and
+
+75
+00:04:50,795 --> 00:04:51,225
+try it.
+
+76
+00:04:55,766 --> 00:05:01,440
+Twenty six red plus twelve face cards,
+minus six red face cards: thirty two over
+
+77
+00:05:01,440 --> 00:05:03,638
+fifty two, about point six two.
+
+78
+00:05:04,766 --> 00:05:08,222
+Sometimes knowing one thing changes the
+chances of another.
+
+79
+00:05:08,672 --> 00:05:11,168
+That's what conditional probability
+measures.
+
+80
+00:05:12,799 --> 00:05:16,746
+P of B given A is the probability of B
+when we know A happened.
+
+81
+00:05:17,196 --> 00:05:20,951
+With a two way table, just restrict to the
+row or column for A.
+
+82
+00:05:22,099 --> 00:05:27,748
+Of one hundred students, sixty own a dog.
+Of those sixty, twenty four also own a
+
+83
+00:05:27,748 --> 00:05:28,030
+cat.
+
+84
+00:05:28,480 --> 00:05:33,152
+So P of cat, given dog, is twenty four
+over sixty, which is point four.
+
+85
+00:05:34,299 --> 00:05:38,950
+A and B are independent if knowing one
+doesn't change the chance of the other.
+
+86
+00:05:39,400 --> 00:05:42,557
+Here, P of cat is forty over one hundred,
+point four.
+
+87
+00:05:43,007 --> 00:05:44,949
+That matches P of cat given dog.
+
+88
+00:05:45,399 --> 00:05:48,812
+So owning a dog and a cat are independent
+in this group.
+
+89
+00:05:49,262 --> 00:05:54,681
+Don't mix up independent with mutually
+exclusive. Mutually exclusive events are
+
+90
+00:05:54,681 --> 00:05:58,179
+never independent, unless one has
+probability zero.
+
+91
+00:05:59,300 --> 00:06:02,351
+Let's use a two way table to test for
+independence.
+
+92
+00:06:04,400 --> 00:06:09,343
+A survey of two hundred adults: ninety
+prefer coffee, and sixty of them are over
+
+93
+00:06:09,343 --> 00:06:09,776
+thirty.
+
+94
+00:06:10,226 --> 00:06:13,959
+One hundred ten prefer tea, and fifty of
+them are over thirty.
+
+95
+00:06:14,409 --> 00:06:19,639
+Find the probability of coffee given over
+thirty, and decide if drink preference is
+
+96
+00:06:19,639 --> 00:06:21,215
+independent of age group.
+
+97
+00:06:22,333 --> 00:06:26,941
+First, find how many are over thirty:
+sixty plus fifty, one hundred ten.
+
+98
+00:06:28,067 --> 00:06:33,549
+Restrict to those one hundred ten. Sixty
+prefer coffee: about point five four five.
+
+99
+00:06:34,667 --> 00:06:38,528
+Overall, ninety of two hundred prefer
+coffee: point four five.
+
+100
+00:06:39,667 --> 00:06:44,532
+These aren't equal. Knowing someone is
+over thirty raises the chance they prefer
+
+101
+00:06:44,532 --> 00:06:44,957
+coffee.
+
+102
+00:06:46,100 --> 00:06:50,806
+The probability of coffee given over
+thirty is about point five four five,
+
+103
+00:06:50,806 --> 00:06:55,257
+which isn't point four five, so drink
+preference and age group are not
+
+104
+00:06:55,257 --> 00:06:56,020
+independent.
+
+105
+00:06:57,167 --> 00:06:58,489
+Here's what to remember.
+
+106
+00:06:58,939 --> 00:07:01,521
+Given means restrict to that row or
+column.
+
+107
+00:07:01,971 --> 00:07:04,403
+Then compare P of B given A with P of B.
+
+108
+00:07:04,853 --> 00:07:07,434
+If they're equal, the events are
+independent.
+
+109
+00:07:08,567 --> 00:07:13,336
+Your turn. What's the probability someone
+is over thirty, given they prefer tea?
+
+110
+00:07:13,336 --> 00:07:14,945
+Pause the video and try it.
+
+111
+00:07:19,467 --> 00:07:22,901
+Fifty out of one hundred ten, about point
+four five five.
+
+112
+00:07:24,033 --> 00:07:26,401
+For A and B both happening, we multiply.
+
+113
+00:07:26,851 --> 00:07:29,048
+Tree diagrams keep track of the steps.
+
+114
+00:07:30,666 --> 00:07:34,272
+The chance of A and B is P of A times P of
+B given A.
+
+115
+00:07:34,722 --> 00:07:40,129
+If they're independent, it's just P of A
+times P of B. Two heads in a row: one half
+
+116
+00:07:40,129 --> 00:07:41,954
+times one half, one quarter.
+
+117
+00:07:43,100 --> 00:07:48,642
+A tree diagram shows each stage as a set
+of branches. Multiply along a path, and
+
+118
+00:07:48,642 --> 00:07:49,820
+add across paths.
+
+119
+00:07:50,270 --> 00:07:55,118
+Five percent of people have a condition. A
+test catches it ninety percent of the
+
+120
+00:07:55,118 --> 00:07:58,632
+time, but gives false positives eight
+percent of the time.
+
+121
+00:07:59,766 --> 00:08:05,264
+P of a positive test is the sum of both
+positive paths: point oh four five plus
+
+122
+00:08:05,264 --> 00:08:08,534
+point oh seven six, which is point one two
+one.
+
+123
+00:08:08,984 --> 00:08:14,644
+So P of having it, given a positive test,
+is point oh four five over point one two
+
+124
+00:08:14,644 --> 00:08:17,198
+one. Only about thirty seven percent!
+
+125
+00:08:18,333 --> 00:08:21,576
+Here's a worked example with a two stage
+tree diagram.
+
+126
+00:08:23,433 --> 00:08:25,886
+A bag has five red and three blue marbles.
+
+127
+00:08:26,336 --> 00:08:28,150
+Two are drawn without replacement.
+
+128
+00:08:28,600 --> 00:08:33,516
+Find the probability both are red, the
+probability of one of each color, and the
+
+129
+00:08:33,516 --> 00:08:36,834
+probability the first was red given one of
+each color.
+
+130
+00:08:37,966 --> 00:08:43,113
+For two reds, multiply along the path:
+five eighths, then four sevenths, because
+
+131
+00:08:43,113 --> 00:08:46,073
+one red is gone. That's twenty over fifty
+six.
+
+132
+00:08:47,200 --> 00:08:51,701
+Red then blue: five eighths times three
+sevenths, fifteen over fifty six.
+
+133
+00:08:52,833 --> 00:08:57,825
+Blue then red: three eighths times five
+sevenths, also fifteen over fifty six.
+
+134
+00:08:58,966 --> 00:09:03,754
+One of each is the sum of both paths:
+thirty over fifty six, about point five
+
+135
+00:09:03,754 --> 00:09:04,065
+four.
+
+136
+00:09:05,200 --> 00:09:08,997
+Given one of each, red first is fifteen
+out of thirty: one half.
+
+137
+00:09:10,133 --> 00:09:15,092
+Both red is five fourteenths, one of each
+is fifteen twenty eighths, and the first
+
+138
+00:09:15,092 --> 00:09:18,176
+is red given one of each with probability
+one half.
+
+139
+00:09:19,300 --> 00:09:20,622
+Here's what to remember.
+
+140
+00:09:21,072 --> 00:09:24,251
+Without replacement, the second stage
+numbers change.
+
+141
+00:09:24,701 --> 00:09:26,237
+Multiply along each path.
+
+142
+00:09:26,687 --> 00:09:29,204
+And add across paths that give the same
+result.
+
+143
+00:09:30,333 --> 00:09:35,206
+Your turn. What's the probability both
+marbles are blue? Pause the video and try
+
+144
+00:09:35,206 --> 00:09:35,389
+it.
+
+145
+00:09:39,933 --> 00:09:44,552
+Three eighths times two sevenths is six
+over fifty six, which is three twenty
+
+146
+00:09:44,552 --> 00:09:45,032
+eighths.
+
+147
+00:09:46,166 --> 00:09:50,027
+Let's put the whole unit together with a
+real technology problem.
+
+148
+00:09:51,466 --> 00:09:53,471
+Twenty percent of emails are spam.
+
+149
+00:09:53,921 --> 00:09:59,271
+A filter flags ninety five percent of
+spam, and also wrongly flags two percent
+
+150
+00:09:59,271 --> 00:10:00,300
+of real emails.
+
+151
+00:10:00,750 --> 00:10:02,841
+What percent of all emails are flagged?
+
+152
+00:10:03,291 --> 00:10:06,555
+If an email is flagged, what's the chance
+it's really spam?
+
+153
+00:10:07,005 --> 00:10:09,031
+And are flagged and spam independent?
+
+154
+00:10:10,166 --> 00:10:14,134
+Spam and flagged: point two times point
+nine five, point one nine.
+
+155
+00:10:15,266 --> 00:10:19,277
+Real and flagged: point eight times point
+oh two, point oh one six.
+
+156
+00:10:20,399 --> 00:10:23,599
+So twenty point six percent of all emails
+are flagged.
+
+157
+00:10:24,733 --> 00:10:29,372
+Given flagged, the chance it's spam is
+point one nine over point two oh six,
+
+158
+00:10:29,372 --> 00:10:30,898
+about ninety two percent.
+
+159
+00:10:32,033 --> 00:10:37,132
+That's very different from twenty percent,
+so flagged and spam are not independent.
+
+160
+00:10:37,132 --> 00:10:39,713
+That's exactly what we want from a filter!
+
+161
+00:10:40,833 --> 00:10:45,991
+About twenty point six percent of emails
+are flagged, a flagged email is spam about
+
+162
+00:10:45,991 --> 00:10:50,155
+ninety two percent of the time, and the
+events are not independent.
+
+163
+00:10:51,299 --> 00:10:52,622
+Here's what to remember.
+
+164
+00:10:53,072 --> 00:10:55,013
+Build the tree from the given rates.
+
+165
+00:10:55,463 --> 00:10:59,581
+For given flagged, divide by the total
+probability of being flagged.
+
+166
+00:11:00,031 --> 00:11:02,868
+And a useful test should make the events
+dependent.
+
+167
+00:11:03,999 --> 00:11:08,922
+Your turn. What percent of real emails get
+through without being flagged? Pause the
+
+168
+00:11:08,922 --> 00:11:09,930
+video and try it.
+
+169
+00:11:14,466 --> 00:11:17,133
+One minus point oh two: ninety eight
+percent.
+
+170
+00:11:18,266 --> 00:11:19,717
+That completes this unit.
+
+171
+00:11:20,167 --> 00:11:22,577
+Next up: Unit 7: Random Variables.
+
+172
+00:11:23,027 --> 00:11:27,897
+If this helped, subscribe to School STEM,
+Explained, and turn on notifications so
+
+173
+00:11:27,897 --> 00:11:28,979
+you don't miss it.
+

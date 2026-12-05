@@ -1,0 +1,784 @@
+1
+00:00:00,000 --> 00:00:00,960
+Quick challenge.
+
+2
+00:00:01,410 --> 00:00:06,103
+A square pyramid has a six by six base and
+height ten. What's its volume?
+
+3
+00:00:07,233 --> 00:00:11,905
+One third times thirty six times ten is
+one hundred twenty cubic units.
+
+4
+00:00:12,355 --> 00:00:16,366
+By the end of this video, you'll solve
+problems like this on your own.
+
+5
+00:00:17,500 --> 00:00:18,460
+Here's the plan.
+
+6
+00:00:18,910 --> 00:00:24,621
+We'll cover Area of Polygons and Circles,
+Surface Area, Volume, and Scaling Area and
+
+7
+00:00:24,621 --> 00:00:25,097
+Volume.
+
+8
+00:00:25,547 --> 00:00:30,587
+Every topic gets a step-by-step worked
+example, and we finish with a real-world
+
+9
+00:00:30,587 --> 00:00:32,629
+problem: designing a water tank.
+
+10
+00:00:33,079 --> 00:00:34,189
+Let's get started.
+
+11
+00:00:35,733 --> 00:00:39,701
+Area measures how much flat space a shape
+covers, in square units.
+
+12
+00:00:40,151 --> 00:00:43,223
+Almost every area formula comes from the
+rectangle.
+
+13
+00:00:44,866 --> 00:00:49,899
+A rectangle is base times height. A
+parallelogram is the same, because you can
+
+14
+00:00:49,899 --> 00:00:52,738
+slide a triangle across to make a
+rectangle.
+
+15
+00:00:53,188 --> 00:00:58,198
+A triangle is half of a parallelogram. A
+trapezoid is the average of the bases
+
+16
+00:00:58,198 --> 00:00:59,290
+times the height.
+
+17
+00:00:59,740 --> 00:01:03,793
+The height is always perpendicular to the
+base, not the slanted side.
+
+18
+00:01:04,933 --> 00:01:11,087
+A circle's area is pi r squared. A circle
+of radius four has area sixteen pi, about
+
+19
+00:01:11,087 --> 00:01:12,421
+fifty point three.
+
+20
+00:01:12,871 --> 00:01:17,821
+Think of slicing the circle into thin
+wedges and lining them up. They make a
+
+21
+00:01:17,821 --> 00:01:20,231
+near rectangle, pi r wide and r tall.
+
+22
+00:01:21,366 --> 00:01:26,383
+For a regular polygon, the apothem is the
+distance from the center to the middle of
+
+23
+00:01:26,383 --> 00:01:26,806
+a side.
+
+24
+00:01:27,256 --> 00:01:30,222
+The area is half the apothem times the
+perimeter.
+
+25
+00:01:31,366 --> 00:01:36,102
+For an odd shape, break it into pieces you
+know, then add, or subtract the holes.
+
+26
+00:01:37,233 --> 00:01:40,476
+Let's find the area of a shape made of
+simpler pieces.
+
+27
+00:01:42,333 --> 00:01:47,182
+A running track is shaped like a one
+hundred by sixty meter rectangle with a
+
+28
+00:01:47,182 --> 00:01:49,416
+semicircle on each sixty meter end.
+
+29
+00:01:49,866 --> 00:01:53,236
+Find the area inside the track and the
+distance around it.
+
+30
+00:01:54,366 --> 00:01:58,676
+The rectangle is one hundred by sixty, six
+thousand square meters.
+
+31
+00:01:59,800 --> 00:02:03,938
+The two semicircles together make one full
+circle, radius thirty.
+
+32
+00:02:05,066 --> 00:02:09,397
+That circle's area is nine hundred pi,
+about twenty eight twenty seven.
+
+33
+00:02:10,533 --> 00:02:14,757
+The total area is about eighty eight
+hundred twenty seven square meters.
+
+34
+00:02:15,900 --> 00:02:20,488
+The distance around is two straights plus
+one full circumference: about three
+
+35
+00:02:20,488 --> 00:02:22,812
+hundred eighty eight and a half meters.
+
+36
+00:02:23,933 --> 00:02:28,362
+The area is about eighty eight hundred
+twenty seven square meters, and the
+
+37
+00:02:28,362 --> 00:02:32,552
+distance around is about three hundred
+eighty eight and a half meters.
+
+38
+00:02:33,700 --> 00:02:34,766
+Here are the tips.
+
+39
+00:02:35,216 --> 00:02:37,734
+Two matching semicircles make one circle.
+
+40
+00:02:38,184 --> 00:02:40,829
+Don't count the inside edges in the
+perimeter.
+
+41
+00:02:41,279 --> 00:02:43,498
+And keep pi in your work until the end.
+
+42
+00:02:44,633 --> 00:02:49,815
+Your turn. A ten by ten square has a
+circle of radius three cut out. What area
+
+43
+00:02:49,815 --> 00:02:52,206
+is left? Pause the video and try it.
+
+44
+00:02:56,733 --> 00:03:00,445
+One hundred minus nine pi, about seventy
+one point seven.
+
+45
+00:03:01,566 --> 00:03:05,214
+Surface area is the total area of every
+face of a solid.
+
+46
+00:03:05,664 --> 00:03:08,352
+It's how much wrapping paper or paint
+you'd need.
+
+47
+00:03:09,999 --> 00:03:15,375
+Unfold a prism into a net. It's two bases
+plus a band of rectangles. The band is the
+
+48
+00:03:15,375 --> 00:03:17,103
+perimeter times the height.
+
+49
+00:03:17,553 --> 00:03:22,652
+A cylinder unrolls the same way. The band
+is a rectangle, the circumference wide.
+
+50
+00:03:23,799 --> 00:03:29,251
+A pyramid has one base plus triangle
+faces. Use the slant height, the height of
+
+51
+00:03:29,251 --> 00:03:30,562
+each triangle face.
+
+52
+00:03:31,012 --> 00:03:33,871
+A cone is the round version, with slant
+height l.
+
+53
+00:03:34,999 --> 00:03:39,799
+A sphere's surface area is exactly four
+times the area of its biggest circle.
+
+54
+00:03:40,933 --> 00:03:45,136
+Here's a worked example with the surface
+area of a cylinder and a cone.
+
+55
+00:03:46,566 --> 00:03:49,937
+A soup can has radius four centimeters and
+height eleven.
+
+56
+00:03:50,387 --> 00:03:52,670
+How much metal does the closed can need?
+
+57
+00:03:53,120 --> 00:03:56,490
+Then, a paper cone cup has radius three
+and height four.
+
+58
+00:03:56,940 --> 00:03:58,967
+How much paper does the side need?
+
+59
+00:04:00,100 --> 00:04:03,193
+The top and bottom are two circles: thirty
+two pi.
+
+60
+00:04:04,333 --> 00:04:09,040
+The side unrolls to a rectangle,
+circumference eight pi wide and eleven
+
+61
+00:04:09,040 --> 00:04:10,498
+tall: eighty eight pi.
+
+62
+00:04:11,633 --> 00:04:16,710
+Total metal: one hundred twenty pi, about
+three seventy seven square centimeters.
+
+63
+00:04:17,833 --> 00:04:22,652
+For the cone, find the slant height first:
+the square root of nine plus sixteen,
+
+64
+00:04:22,652 --> 00:04:22,953
+five.
+
+65
+00:04:24,100 --> 00:04:29,605
+The cup has no lid, so we only need the
+side: pi times three times five, fifteen
+
+66
+00:04:29,605 --> 00:04:31,118
+pi, about forty seven.
+
+67
+00:04:32,266 --> 00:04:37,335
+The can needs about three hundred seventy
+seven square centimeters of metal, and the
+
+68
+00:04:37,335 --> 00:04:40,714
+cup needs about forty seven square
+centimeters of paper.
+
+69
+00:04:41,833 --> 00:04:42,665
+Watch out.
+
+70
+00:04:43,115 --> 00:04:45,163
+Draw the net so you don't miss a face.
+
+71
+00:04:45,613 --> 00:04:47,810
+Cones use the slant height, not the
+height.
+
+72
+00:04:48,260 --> 00:04:51,951
+And check which faces actually exist, like
+a cup with no lid.
+
+73
+00:04:53,100 --> 00:04:57,920
+Your turn. What's the surface area of a
+sphere with radius five? Pause the video
+
+74
+00:04:57,920 --> 00:04:58,582
+and try it.
+
+75
+00:05:03,100 --> 00:05:05,980
+Four pi times twenty five is one hundred
+pi.
+
+76
+00:05:07,100 --> 00:05:10,983
+Volume measures how much space a solid
+fills, in cubic units.
+
+77
+00:05:11,433 --> 00:05:14,953
+One idea covers most solids: base area
+times height.
+
+78
+00:05:16,600 --> 00:05:21,144
+Stack copies of the base to height h.
+Volume is base area times height.
+
+79
+00:05:21,594 --> 00:05:26,223
+For a cylinder, the base is a circle, so
+the volume is pi r squared h.
+
+80
+00:05:27,367 --> 00:05:32,504
+A pyramid or cone holds exactly one third
+of the prism or cylinder with the same
+
+81
+00:05:32,504 --> 00:05:33,532
+base and height.
+
+82
+00:05:33,982 --> 00:05:37,993
+Fill a cone with water three times and you
+fill the matching cylinder.
+
+83
+00:05:39,133 --> 00:05:41,885
+A sphere's volume is four thirds pi r
+cubed.
+
+84
+00:05:42,335 --> 00:05:47,797
+A ball of radius three holds four thirds
+pi times twenty seven, thirty six pi,
+
+85
+00:05:47,797 --> 00:05:50,527
+about one hundred thirteen cubic units.
+
+86
+00:05:51,667 --> 00:05:56,688
+If two solids have the same height and the
+same cross section area at every level,
+
+87
+00:05:56,688 --> 00:05:58,280
+they have the same volume.
+
+88
+00:05:58,730 --> 00:06:03,125
+That's why a slanted stack of coins has
+the same volume as a straight one.
+
+89
+00:06:04,266 --> 00:06:06,869
+Let's compare the volumes of a cone and a
+sphere.
+
+90
+00:06:09,366 --> 00:06:13,121
+An ice cream cone has radius three
+centimeters and height ten.
+
+91
+00:06:13,571 --> 00:06:16,600
+It's topped with a scoop that's a sphere
+of radius three.
+
+92
+00:06:17,050 --> 00:06:20,335
+If the scoop melts completely, will it
+overflow the cone?
+
+93
+00:06:21,466 --> 00:06:25,669
+The cone holds one third pi times nine
+times ten, thirty pi.
+
+94
+00:06:26,799 --> 00:06:30,767
+The scoop is four thirds pi times twenty
+seven, thirty six pi.
+
+95
+00:06:31,899 --> 00:06:34,139
+Thirty six pi is more than thirty pi.
+
+96
+00:06:35,266 --> 00:06:39,682
+So it overflows by six pi, about nineteen
+cubic centimeters.
+
+97
+00:06:40,799 --> 00:06:45,237
+Yes, the melted scoop overflows by about
+nineteen cubic centimeters.
+
+98
+00:06:46,366 --> 00:06:47,689
+Here's what to remember.
+
+99
+00:06:48,139 --> 00:06:50,251
+A cone is one third of its cylinder.
+
+100
+00:06:50,701 --> 00:06:52,791
+The sphere formula uses r cubed.
+
+101
+00:06:53,241 --> 00:06:56,143
+And you can compare exact answers in terms
+of pi.
+
+102
+00:06:57,266 --> 00:07:02,218
+Your turn. A square pyramid has a six by
+six base and height ten. What's its
+
+103
+00:07:02,218 --> 00:07:04,498
+volume? Pause the video and try it.
+
+104
+00:07:09,033 --> 00:07:13,705
+One third times thirty six times ten is
+one hundred twenty cubic units.
+
+105
+00:07:14,833 --> 00:07:18,396
+What happens to area and volume when you
+make a solid bigger?
+
+106
+00:07:18,846 --> 00:07:21,000
+The answer surprises a lot of people.
+
+107
+00:07:22,633 --> 00:07:29,184
+Multiply every length by k. Lengths scale
+by k, areas by k squared, and volumes by k
+
+108
+00:07:29,184 --> 00:07:29,652
+cubed.
+
+109
+00:07:30,102 --> 00:07:34,998
+Double a cube's edge. Its surface area
+becomes four times bigger, and its volume
+
+110
+00:07:34,998 --> 00:07:36,160
+eight times bigger.
+
+111
+00:07:37,300 --> 00:07:42,645
+Two similar jars have volumes of fifty
+four and two hundred fifty. The volume
+
+112
+00:07:42,645 --> 00:07:45,492
+ratio is twenty seven to one twenty five.
+
+113
+00:07:45,942 --> 00:07:49,440
+Take the cube root to get the length
+ratio, three to five.
+
+114
+00:07:50,566 --> 00:07:55,659
+Big animals have less skin per unit of
+body. That's why elephants need big ears
+
+115
+00:07:55,659 --> 00:07:56,433
+to cool off.
+
+116
+00:07:56,883 --> 00:08:00,424
+And a pizza twice as wide has four times
+as much pizza.
+
+117
+00:08:01,566 --> 00:08:04,105
+Here's a worked example with similar
+solids.
+
+118
+00:08:06,666 --> 00:08:11,210
+Two similar water bottles have heights
+fifteen and twenty five centimeters.
+
+119
+00:08:11,660 --> 00:08:16,459
+The small one holds two hundred seventy
+milliliters and has three hundred square
+
+120
+00:08:16,459 --> 00:08:17,719
+centimeters of label.
+
+121
+00:08:18,169 --> 00:08:21,177
+Find the large bottle's capacity and label
+area.
+
+122
+00:08:22,299 --> 00:08:25,841
+The length ratio is twenty five over
+fifteen, five thirds.
+
+123
+00:08:26,966 --> 00:08:29,803
+Areas scale by k squared, twenty five
+ninths.
+
+124
+00:08:30,933 --> 00:08:35,805
+So the label is three hundred times twenty
+five ninths, about eight hundred thirty
+
+125
+00:08:35,805 --> 00:08:37,290
+three square centimeters.
+
+126
+00:08:38,433 --> 00:08:42,529
+Volumes scale by k cubed, one twenty five
+over twenty seven.
+
+127
+00:08:43,666 --> 00:08:48,679
+Two seventy times one twenty five over
+twenty seven is twelve fifty milliliters.
+
+128
+00:08:49,799 --> 00:08:54,264
+The large bottle holds twelve hundred
+fifty milliliters and has about eight
+
+129
+00:08:54,264 --> 00:08:57,181
+hundred thirty three square centimeters of
+label.
+
+130
+00:08:58,299 --> 00:08:59,622
+Here's what to remember.
+
+131
+00:09:00,072 --> 00:09:01,864
+Find k from the lengths first.
+
+132
+00:09:02,314 --> 00:09:06,133
+Multiply areas by k squared and volumes by
+k cubed.
+
+133
+00:09:06,583 --> 00:09:11,809
+And notice: a bottle only five thirds as
+tall holds almost five times as much.
+
+134
+00:09:12,933 --> 00:09:18,130
+Your turn. Two similar cubes have volumes
+eight and sixty four. What's the ratio of
+
+135
+00:09:18,130 --> 00:09:20,634
+their edges? Pause the video and try it.
+
+136
+00:09:25,166 --> 00:09:28,558
+Take cube roots: two and four. The ratio
+is one to two.
+
+137
+00:09:29,700 --> 00:09:33,391
+Let's put the whole course together with a
+real design problem.
+
+138
+00:09:34,833 --> 00:09:39,619
+A farm needs a tank holding at least ten
+thousand liters, which is ten cubic
+
+139
+00:09:39,619 --> 00:09:40,060
+meters.
+
+140
+00:09:40,510 --> 00:09:45,444
+Option A is a cylinder with radius one and
+a half meters and height one and a half
+
+141
+00:09:45,444 --> 00:09:45,865
+meters.
+
+142
+00:09:46,315 --> 00:09:51,688
+Option B is a cylinder with radius one
+point two and height two point four, plus
+
+143
+00:09:51,688 --> 00:09:55,381
+a cone roof half a meter tall. Which hold
+enough water?
+
+144
+00:09:55,831 --> 00:09:58,562
+And which needs less steel for the walls
+and the top?
+
+145
+00:09:59,700 --> 00:10:05,950
+Tank A holds pi times two point two five
+times one point five, about ten point six
+
+146
+00:10:05,950 --> 00:10:07,551
+cubic meters. Enough.
+
+147
+00:10:08,700 --> 00:10:14,400
+Tank B's cylinder holds about ten point
+nine cubic meters. Also enough. The roof
+
+148
+00:10:14,400 --> 00:10:15,825
+just adds air space.
+
+149
+00:10:16,967 --> 00:10:21,819
+Tank A's steel is the walls, about
+fourteen point one, plus the flat top,
+
+150
+00:10:21,819 --> 00:10:23,281
+about seven point one.
+
+151
+00:10:23,731 --> 00:10:26,483
+Total about twenty one point two square
+meters.
+
+152
+00:10:27,633 --> 00:10:32,955
+For tank B, the cone roof's slant height
+is the square root of one point four four
+
+153
+00:10:32,955 --> 00:10:35,356
+plus point two five, one point three.
+
+154
+00:10:36,500 --> 00:10:41,620
+Tank B's walls are about eighteen point
+one, and the roof about four point nine.
+
+155
+00:10:41,620 --> 00:10:44,116
+Total about twenty three square meters.
+
+156
+00:10:45,233 --> 00:10:50,385
+Both tanks hold enough water, but tank A
+uses less steel: about twenty one square
+
+157
+00:10:50,385 --> 00:10:52,103
+meters versus twenty three.
+
+158
+00:10:53,233 --> 00:10:54,556
+Here's what to remember.
+
+159
+00:10:55,006 --> 00:10:57,310
+One cubic meter is a thousand liters.
+
+160
+00:10:57,760 --> 00:11:02,539
+Volume decides whether a design works, and
+surface area decides what it costs.
+
+161
+00:11:02,989 --> 00:11:08,095
+And for the same volume, a wide, short
+tank usually uses less material than a
+
+162
+00:11:08,095 --> 00:11:09,090
+tall, thin one.
+
+163
+00:11:10,233 --> 00:11:15,433
+Your turn. How many liters does a box two
+meters by one meter by half a meter hold?
+
+164
+00:11:15,433 --> 00:11:17,124
+Pause the video and try it.
+
+165
+00:11:21,667 --> 00:11:25,507
+The volume is one cubic meter, which is
+one thousand liters.
+
+166
+00:11:26,633 --> 00:11:29,471
+That completes this unit. Next up:
+Statistics.
+
+167
+00:11:29,921 --> 00:11:34,790
+If this helped, subscribe to School STEM,
+Explained, and turn on notifications so
+
+168
+00:11:34,790 --> 00:11:35,873
+you don't miss it.
+

@@ -1,0 +1,781 @@
+1
+00:00:00,000 --> 00:00:00,960
+Quick challenge.
+
+2
+00:00:01,410 --> 00:00:06,133
+A right triangle has legs eight and
+fifteen. What is the tangent of the angle
+
+3
+00:00:06,133 --> 00:00:07,298
+opposite the eight?
+
+4
+00:00:08,433 --> 00:00:10,887
+Opposite over adjacent: eight fifteenths.
+
+5
+00:00:11,337 --> 00:00:15,347
+By the end of this video, you'll solve
+problems like this on your own.
+
+6
+00:00:16,467 --> 00:00:17,427
+Here's the plan.
+
+7
+00:00:17,877 --> 00:00:22,883
+We'll cover The Pythagorean Theorem,
+Special Right Triangles, Sine, Cosine and
+
+8
+00:00:22,883 --> 00:00:25,258
+Tangent, and Solving Right Triangles.
+
+9
+00:00:25,708 --> 00:00:30,796
+Every topic gets a step-by-step worked
+example, and we finish with a real-world
+
+10
+00:00:30,796 --> 00:00:32,471
+problem: designing a ramp.
+
+11
+00:00:32,921 --> 00:00:34,030
+Let's get started.
+
+12
+00:00:35,566 --> 00:00:40,366
+In a right triangle, the three sides are
+tied together by one famous equation.
+
+13
+00:00:40,816 --> 00:00:44,955
+It's over two thousand years old, and
+builders still use it every day.
+
+14
+00:00:46,599 --> 00:00:52,119
+The two shorter sides are the legs, a and
+b. The longest side, across from the right
+
+15
+00:00:52,119 --> 00:00:53,959
+angle, is the hypotenuse, c.
+
+16
+00:00:54,409 --> 00:00:58,036
+The squares of the legs add up to the
+square of the hypotenuse.
+
+17
+00:00:58,486 --> 00:01:03,533
+With legs six and eight, the hypotenuse is
+the square root of one hundred, which is
+
+18
+00:01:03,533 --> 00:01:03,777
+ten.
+
+19
+00:01:04,899 --> 00:01:10,187
+If you know the hypotenuse, subtract.
+Hypotenuse thirteen, one leg five: the
+
+20
+00:01:10,187 --> 00:01:13,945
+other leg squared is one sixty nine minus
+twenty five.
+
+21
+00:01:15,066 --> 00:01:20,424
+The converse classifies triangles. Compare
+c squared to a squared plus b squared,
+
+22
+00:01:20,424 --> 00:01:22,277
+where c is the longest side.
+
+23
+00:01:22,727 --> 00:01:26,353
+Equal means right. Smaller means acute.
+Bigger means obtuse.
+
+24
+00:01:26,803 --> 00:01:31,753
+Seven, eight, eleven: one twenty one is
+bigger than one thirteen, so it's obtuse.
+
+25
+00:01:32,900 --> 00:01:36,932
+Let's use the Pythagorean theorem twice to
+answer a real question.
+
+26
+00:01:38,367 --> 00:01:42,719
+A TV screen is forty eight inches wide and
+twenty seven inches tall.
+
+27
+00:01:43,169 --> 00:01:44,683
+What's its diagonal size?
+
+28
+00:01:45,133 --> 00:01:50,403
+And will a fifty inch rod fit diagonally
+in a box forty by thirty by ten inches?
+
+29
+00:01:51,533 --> 00:01:56,133
+The diagonal squared is forty eight
+squared plus twenty seven squared, three
+
+30
+00:01:56,133 --> 00:01:57,464
+thousand thirty three.
+
+31
+00:01:58,600 --> 00:02:03,293
+The square root is about fifty five, so
+it's sold as a fifty five inch TV.
+
+32
+00:02:04,433 --> 00:02:08,645
+For the box, first find the floor
+diagonal: forty squared plus thirty
+
+33
+00:02:08,645 --> 00:02:11,452
+squared is twenty five hundred, so it's
+fifty.
+
+34
+00:02:12,600 --> 00:02:16,922
+Then use the floor diagonal and the
+height: twenty five hundred plus one
+
+35
+00:02:16,922 --> 00:02:18,723
+hundred is twenty six hundred.
+
+36
+00:02:19,173 --> 00:02:21,455
+The space diagonal is about fifty one.
+
+37
+00:02:22,600 --> 00:02:25,395
+Fifty one is more than fifty, so the rod
+fits.
+
+38
+00:02:26,533 --> 00:02:31,479
+The screen is about fifty five inches
+diagonally, and the fifty inch rod does
+
+39
+00:02:31,479 --> 00:02:32,443
+fit in the box.
+
+40
+00:02:33,567 --> 00:02:34,633
+Here are the tips.
+
+41
+00:02:35,083 --> 00:02:38,262
+The hypotenuse is always across from the
+right angle.
+
+42
+00:02:38,712 --> 00:02:41,208
+In three dimensions, use the theorem
+twice.
+
+43
+00:02:41,658 --> 00:02:43,898
+And take the square root only at the end.
+
+44
+00:02:45,033 --> 00:02:50,181
+Your turn. Is a triangle with sides nine,
+twelve and fifteen right, acute, or
+
+45
+00:02:50,181 --> 00:02:52,521
+obtuse? Pause the video and try it.
+
+46
+00:02:57,067 --> 00:03:02,203
+Eighty one plus one forty four is two
+twenty five, which equals fifteen squared.
+
+47
+00:03:02,203 --> 00:03:03,616
+It's a right triangle.
+
+48
+00:03:04,733 --> 00:03:09,789
+Two right triangles show up so often that
+it pays to memorize their side ratios.
+
+49
+00:03:10,239 --> 00:03:14,399
+They're the forty five forty five ninety
+and the thirty sixty ninety.
+
+50
+00:03:16,033 --> 00:03:20,812
+Cut a square along its diagonal and you
+get two isosceles right triangles.
+
+51
+00:03:21,262 --> 00:03:25,208
+The legs are equal, and the hypotenuse is
+a leg times root two.
+
+52
+00:03:25,658 --> 00:03:31,120
+If each leg is five, the hypotenuse is
+five root two, about seven point oh seven.
+
+53
+00:03:32,266 --> 00:03:37,045
+Cut an equilateral triangle in half and
+you get a thirty sixty ninety triangle.
+
+54
+00:03:37,495 --> 00:03:42,658
+The short leg is x, the hypotenuse is two
+x, and the long leg is x root three.
+
+55
+00:03:43,108 --> 00:03:46,670
+The short leg is always across from the
+thirty degree angle.
+
+56
+00:03:47,800 --> 00:03:53,064
+If the hypotenuse of a thirty sixty ninety
+is twelve, the short leg is six and the
+
+57
+00:03:53,064 --> 00:03:54,797
+long leg is six root three.
+
+58
+00:03:55,933 --> 00:03:59,709
+Here's a worked example that uses both
+special right triangles.
+
+59
+00:04:01,133 --> 00:04:06,929
+A square has a diagonal of ten. Find its
+side length. Then, an equilateral triangle
+
+60
+00:04:06,929 --> 00:04:10,072
+has sides of eight. Find its height and
+area.
+
+61
+00:04:11,200 --> 00:04:16,637
+The diagonal splits the square into forty
+five forty five ninety triangles. The
+
+62
+00:04:16,637 --> 00:04:18,496
+diagonal is the hypotenuse.
+
+63
+00:04:19,633 --> 00:04:24,006
+Divide by root two. That's five root two,
+about seven point oh seven.
+
+64
+00:04:25,133 --> 00:04:30,528
+The height splits the equilateral triangle
+into two thirty sixty ninety triangles.
+
+65
+00:04:30,528 --> 00:04:32,962
+The short leg is half the base, four.
+
+66
+00:04:34,100 --> 00:04:38,430
+The height is the long leg: four root
+three, about six point nine three.
+
+67
+00:04:39,566 --> 00:04:44,698
+The area is half of eight times four root
+three, sixteen root three, about twenty
+
+68
+00:04:44,698 --> 00:04:45,838
+seven point seven.
+
+69
+00:04:46,966 --> 00:04:51,963
+The square's side is five root two. The
+triangle's height is four root three and
+
+70
+00:04:51,963 --> 00:04:53,900
+its area is sixteen root three.
+
+71
+00:04:55,033 --> 00:04:56,356
+Here's what to remember.
+
+72
+00:04:56,806 --> 00:05:00,134
+Squares hide forty five forty five ninety
+triangles.
+
+73
+00:05:00,584 --> 00:05:04,360
+Equilateral triangles hide thirty sixty
+ninety triangles.
+
+74
+00:05:04,810 --> 00:05:08,543
+And in a thirty sixty ninety, always find
+the short leg first.
+
+75
+00:05:09,666 --> 00:05:14,843
+Your turn. In a thirty sixty ninety
+triangle, the long leg is nine root three.
+
+76
+00:05:14,843 --> 00:05:18,029
+Find the hypotenuse. Pause the video and
+try it.
+
+77
+00:05:22,566 --> 00:05:25,809
+The short leg is nine, so the hypotenuse
+is eighteen.
+
+78
+00:05:26,933 --> 00:05:31,946
+Trigonometry connects the angles of a
+right triangle to the ratios of its sides.
+
+79
+00:05:32,396 --> 00:05:37,196
+Three ratios, remembered as SOH CAH TOA,
+are all you need.
+
+80
+00:05:38,833 --> 00:05:43,793
+Pick an acute angle, theta. The side
+across from it is the opposite. The side
+
+81
+00:05:43,793 --> 00:05:45,532
+next to it is the adjacent.
+
+82
+00:05:45,982 --> 00:05:49,032
+The hypotenuse is still across from the
+right angle.
+
+83
+00:05:50,166 --> 00:05:56,281
+Sine is opposite over hypotenuse. Cosine
+is adjacent over hypotenuse. Tangent is
+
+84
+00:05:56,281 --> 00:05:58,038
+opposite over adjacent.
+
+85
+00:05:58,488 --> 00:06:03,380
+For a three four five triangle, the angle
+across from the three has sine three
+
+86
+00:06:03,380 --> 00:06:06,830
+fifths, cosine four fifths, and tangent
+three quarters.
+
+87
+00:06:07,966 --> 00:06:13,334
+Every right triangle with the same angle
+theta is similar. So these ratios depend
+
+88
+00:06:13,334 --> 00:06:15,454
+only on the angle, not the size.
+
+89
+00:06:16,600 --> 00:06:19,885
+Let's practice writing the trig ratios
+from a triangle.
+
+90
+00:06:21,700 --> 00:06:28,154
+Right triangle A B C has its right angle
+at C. A C is twelve and B C is five. Find
+
+91
+00:06:28,154 --> 00:06:32,089
+A B, then sine A, cosine A, tangent A, and
+sine B.
+
+92
+00:06:33,233 --> 00:06:38,481
+First, the hypotenuse: the square root of
+one forty four plus twenty five, thirteen.
+
+93
+00:06:39,600 --> 00:06:44,888
+From angle A, the opposite side is B C,
+five, and the adjacent side is A C,
+
+94
+00:06:44,888 --> 00:06:45,381
+twelve.
+
+95
+00:06:46,500 --> 00:06:51,992
+So sine A is five thirteenths, cosine A is
+twelve thirteenths, and tangent A is five
+
+96
+00:06:51,992 --> 00:06:52,580
+twelfths.
+
+97
+00:06:53,700 --> 00:06:59,628
+From angle B, opposite and adjacent swap.
+Sine B is twelve thirteenths, the same as
+
+98
+00:06:59,628 --> 00:07:00,271
+cosine A.
+
+99
+00:07:01,400 --> 00:07:05,560
+A B is thirteen. Sine A is five
+thirteenths, cosine A is twelve
+
+100
+00:07:05,560 --> 00:07:10,445
+thirteenths, tangent A is five twelfths,
+and sine B is twelve thirteenths.
+
+101
+00:07:11,567 --> 00:07:12,399
+Watch out.
+
+102
+00:07:12,849 --> 00:07:16,241
+Label opposite and adjacent from the angle
+you're using.
+
+103
+00:07:16,691 --> 00:07:18,355
+Switching angles swaps them.
+
+104
+00:07:18,805 --> 00:07:22,602
+And the sine of one acute angle equals the
+cosine of the other.
+
+105
+00:07:23,733 --> 00:07:28,800
+Your turn. A right triangle has legs eight
+and fifteen. What is the tangent of the
+
+106
+00:07:28,800 --> 00:07:32,075
+angle opposite the eight? Pause the video
+and try it.
+
+107
+00:07:36,600 --> 00:07:39,053
+Opposite over adjacent: eight fifteenths.
+
+108
+00:07:40,200 --> 00:07:43,677
+Now let's use trig to find missing sides
+and missing angles.
+
+109
+00:07:44,127 --> 00:07:48,437
+Your calculator does the heavy lifting.
+Make sure it's in degree mode.
+
+110
+00:07:50,067 --> 00:07:55,571
+An angle is thirty five degrees and the
+hypotenuse is ten. Find the opposite side.
+
+111
+00:07:56,021 --> 00:08:01,955
+Opposite and hypotenuse means sine. So the
+side is ten times sine thirty five, about
+
+112
+00:08:01,955 --> 00:08:03,509
+five point seven four.
+
+113
+00:08:03,959 --> 00:08:06,945
+If the unknown is on the bottom, you
+divide instead.
+
+114
+00:08:07,395 --> 00:08:13,056
+The adjacent is eight and the angle is
+forty: the hypotenuse is eight over cosine
+
+115
+00:08:13,056 --> 00:08:13,475
+forty.
+
+116
+00:08:14,600 --> 00:08:19,322
+To find an angle, use the inverse
+function. If tan theta is five over
+
+117
+00:08:19,322 --> 00:08:21,853
+twelve, theta is the inverse tangent.
+
+118
+00:08:23,000 --> 00:08:27,994
+An angle of elevation is measured up from
+horizontal. An angle of depression is
+
+119
+00:08:27,994 --> 00:08:29,891
+measured down from horizontal.
+
+120
+00:08:30,341 --> 00:08:33,797
+They're alternate interior angles, so
+they're always equal.
+
+121
+00:08:34,933 --> 00:08:37,856
+Here's a worked example with angles of
+elevation.
+
+122
+00:08:40,033 --> 00:08:44,536
+From fifty meters away, the angle of
+elevation to the top of a building is
+
+123
+00:08:44,536 --> 00:08:45,814
+thirty eight degrees.
+
+124
+00:08:46,264 --> 00:08:47,651
+How tall is the building?
+
+125
+00:08:48,101 --> 00:08:51,557
+And what is the angle of elevation from
+eighty meters away?
+
+126
+00:08:52,700 --> 00:08:57,628
+The height is opposite the angle and the
+fifty meters is adjacent. That's tangent.
+
+127
+00:08:58,766 --> 00:09:03,929
+Multiply: fifty times tangent thirty eight
+is about thirty nine point one meters.
+
+128
+00:09:05,066 --> 00:09:09,588
+From eighty meters, tangent of the new
+angle is thirty nine point one over
+
+129
+00:09:09,588 --> 00:09:10,016
+eighty.
+
+130
+00:09:11,133 --> 00:09:16,004
+Inverse tangent gives about twenty six
+degrees. Farther away, the angle is
+
+131
+00:09:16,004 --> 00:09:16,530
+smaller.
+
+132
+00:09:17,666 --> 00:09:22,667
+The building is about thirty nine meters
+tall, and from eighty meters the angle of
+
+133
+00:09:22,667 --> 00:09:24,984
+elevation is about twenty six degrees.
+
+134
+00:09:26,133 --> 00:09:27,456
+Here's what to remember.
+
+135
+00:09:27,906 --> 00:09:29,826
+Always draw the triangle first.
+
+136
+00:09:30,276 --> 00:09:33,369
+For an unknown side, use sine, cosine or
+tangent.
+
+137
+00:09:33,819 --> 00:09:37,574
+For an unknown angle, use the inverse
+function, in degree mode.
+
+138
+00:09:38,700 --> 00:09:43,463
+Your turn. A six meter ladder makes a
+seventy degree angle with the ground. How
+
+139
+00:09:43,463 --> 00:09:47,020
+high up the wall does it reach? Pause the
+video and try it.
+
+140
+00:09:51,566 --> 00:09:56,468
+Height is opposite and the ladder is the
+hypotenuse, so it's six sine seventy,
+
+141
+00:09:56,468 --> 00:09:58,542
+about five point six four meters.
+
+142
+00:09:59,666 --> 00:10:03,698
+Let's put the whole unit together with a
+real accessibility problem.
+
+143
+00:10:05,133 --> 00:10:08,375
+A doorway is seventy five centimeters
+above the ground.
+
+144
+00:10:08,825 --> 00:10:14,140
+Building guidelines say a ramp can rise at
+most one meter for every twelve meters of
+
+145
+00:10:14,140 --> 00:10:14,393
+run.
+
+146
+00:10:14,843 --> 00:10:16,593
+What's the shortest legal run?
+
+147
+00:10:17,043 --> 00:10:18,707
+How long is the ramp surface?
+
+148
+00:10:19,157 --> 00:10:21,397
+And what angle does it make with the
+ground?
+
+149
+00:10:22,533 --> 00:10:26,479
+At one to twelve, the run is twelve times
+the rise: nine meters.
+
+150
+00:10:27,599 --> 00:10:32,905
+The ramp surface is the hypotenuse: the
+square root of eighty one plus about point
+
+151
+00:10:32,905 --> 00:10:33,487
+five six.
+
+152
+00:10:34,633 --> 00:10:36,851
+That's about nine point oh three meters.
+
+153
+00:10:37,999 --> 00:10:43,490
+The angle is the inverse tangent of rise
+over run, about four point eight degrees.
+
+154
+00:10:43,490 --> 00:10:45,231
+Gentle enough to wheel up.
+
+155
+00:10:46,366 --> 00:10:51,719
+The shortest run is nine meters, the ramp
+is about nine point oh three meters long,
+
+156
+00:10:51,719 --> 00:10:54,750
+and it rises at about four point eight
+degrees.
+
+157
+00:10:55,899 --> 00:10:57,222
+Here's what to remember.
+
+158
+00:10:57,672 --> 00:11:01,939
+A slope ratio is rise over run, which is
+tangent of the angle.
+
+159
+00:11:02,389 --> 00:11:05,226
+Use the Pythagorean theorem for the ramp
+length.
+
+160
+00:11:05,676 --> 00:11:07,895
+And use inverse tangent for the angle.
+
+161
+00:11:09,033 --> 00:11:14,409
+Your turn. A ramp rises half a meter over
+a six meter run. What angle does it make?
+
+162
+00:11:14,409 --> 00:11:16,158
+Pause the video and try it.
+
+163
+00:11:20,699 --> 00:11:26,193
+Inverse tangent of point five over six is
+about four point eight degrees. It's the
+
+164
+00:11:26,193 --> 00:11:27,867
+same one to twelve slope.
+
+165
+00:11:28,999 --> 00:11:30,450
+That completes this unit.
+
+166
+00:11:30,900 --> 00:11:32,756
+Next up: Unit 10: Circles.
+
+167
+00:11:33,206 --> 00:11:38,076
+If this helped, subscribe to School STEM,
+Explained, and turn on notifications so
+
+168
+00:11:38,076 --> 00:11:39,158
+you don't miss it.
+
