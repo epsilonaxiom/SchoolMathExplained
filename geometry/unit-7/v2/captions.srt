@@ -1,0 +1,848 @@
+1
+00:00:00,000 --> 00:00:00,960
+Quick challenge.
+
+2
+00:00:01,410 --> 00:00:04,738
+What's the interior angle sum of a nine
+sided polygon?
+
+3
+00:00:05,867 --> 00:00:11,218
+Nine minus two is seven, and seven times
+one hundred eighty is twelve hundred sixty
+
+4
+00:00:11,218 --> 00:00:11,733
+degrees.
+
+5
+00:00:12,183 --> 00:00:16,194
+By the end of this video, you'll solve
+problems like this on your own.
+
+6
+00:00:17,333 --> 00:00:18,293
+Here's the plan.
+
+7
+00:00:18,743 --> 00:00:23,677
+We'll cover Angles of Polygons,
+Parallelograms, Rectangles, Rhombuses and
+
+8
+00:00:23,677 --> 00:00:25,975
+Squares, and Trapezoids and Kites.
+
+9
+00:00:26,425 --> 00:00:31,452
+Every topic gets a step-by-step worked
+example, and we finish with a real-world
+
+10
+00:00:31,452 --> 00:00:33,743
+problem: checking a frame is square.
+
+11
+00:00:34,193 --> 00:00:35,302
+Let's get started.
+
+12
+00:00:36,833 --> 00:00:42,196
+A polygon is a closed figure made of
+straight sides. Triangles, squares, and
+
+13
+00:00:42,196 --> 00:00:44,172
+stop signs are all polygons.
+
+14
+00:00:44,622 --> 00:00:48,035
+Let's find out how many degrees are inside
+any polygon.
+
+15
+00:00:49,666 --> 00:00:54,684
+From one vertex, draw every diagonal you
+can. A pentagon splits into three
+
+16
+00:00:54,684 --> 00:00:55,362
+triangles.
+
+17
+00:00:55,812 --> 00:01:00,625
+Each triangle has one hundred eighty
+degrees, so the pentagon's angles add to
+
+18
+00:01:00,625 --> 00:01:03,812
+three times one hundred eighty, five
+hundred forty.
+
+19
+00:01:04,262 --> 00:01:08,700
+A polygon with n sides always splits into
+n minus two triangles.
+
+20
+00:01:09,833 --> 00:01:13,929
+A regular polygon has all sides equal and
+all angles equal.
+
+21
+00:01:14,379 --> 00:01:20,005
+To find one angle, divide the total by n.
+A regular hexagon has seven hundred twenty
+
+22
+00:01:20,005 --> 00:01:23,019
+degrees, so each angle is one hundred
+twenty.
+
+23
+00:01:24,166 --> 00:01:29,152
+Walk around any convex polygon, turning at
+each corner. By the time you're back,
+
+24
+00:01:29,152 --> 00:01:31,270
+you've turned exactly once around.
+
+25
+00:01:31,720 --> 00:01:36,924
+So the exterior angles of any convex
+polygon add up to three hundred sixty
+
+26
+00:01:36,924 --> 00:01:39,315
+degrees, no matter how many sides.
+
+27
+00:01:39,765 --> 00:01:45,476
+Each exterior angle of a regular polygon
+is three sixty divided by n. For an
+
+28
+00:01:45,476 --> 00:01:48,106
+octagon, that's forty five degrees.
+
+29
+00:01:49,233 --> 00:01:53,137
+Let's use the polygon angle sum formulas
+forwards and backwards.
+
+30
+00:01:54,566 --> 00:01:58,620
+Find each interior angle of a regular
+twelve sided polygon.
+
+31
+00:01:59,070 --> 00:02:04,191
+Then: each interior angle of another
+regular polygon is one hundred fifty six
+
+32
+00:02:04,191 --> 00:02:04,723
+degrees.
+
+33
+00:02:05,173 --> 00:02:06,752
+How many sides does it have?
+
+34
+00:02:07,900 --> 00:02:12,422
+The interior sum is ten times one hundred
+eighty, eighteen hundred degrees.
+
+35
+00:02:13,566 --> 00:02:17,257
+Divide by twelve: each angle is one
+hundred fifty degrees.
+
+36
+00:02:18,400 --> 00:02:23,755
+For the second part, use exterior angles.
+Each exterior angle is one hundred eighty
+
+37
+00:02:23,755 --> 00:02:26,400
+minus one fifty six, twenty four degrees.
+
+38
+00:02:27,533 --> 00:02:33,293
+The exterior angles add to three sixty, so
+n is three sixty divided by twenty four,
+
+39
+00:02:33,293 --> 00:02:33,848
+fifteen.
+
+40
+00:02:34,966 --> 00:02:40,070
+Each angle of a regular twelve-gon is one
+hundred fifty degrees, and the second
+
+41
+00:02:40,070 --> 00:02:41,750
+polygon has fifteen sides.
+
+42
+00:02:42,900 --> 00:02:43,966
+Here are the tips.
+
+43
+00:02:44,416 --> 00:02:48,000
+The interior sum is n minus two times one
+hundred eighty.
+
+44
+00:02:48,450 --> 00:02:51,373
+The exterior angles always total three
+sixty.
+
+45
+00:02:51,823 --> 00:02:56,132
+And to find n from an angle, the exterior
+angle route is the fastest.
+
+46
+00:02:57,266 --> 00:03:02,488
+Your turn. What's the interior angle sum
+of a nine sided polygon? Pause the video
+
+47
+00:03:02,488 --> 00:03:03,197
+and try it.
+
+48
+00:03:07,733 --> 00:03:13,084
+Nine minus two is seven, and seven times
+one hundred eighty is twelve hundred sixty
+
+49
+00:03:13,084 --> 00:03:13,600
+degrees.
+
+50
+00:03:14,733 --> 00:03:19,725
+A parallelogram is a quadrilateral with
+both pairs of opposite sides parallel.
+
+51
+00:03:20,175 --> 00:03:23,055
+That one fact leads to several useful
+properties.
+
+52
+00:03:24,700 --> 00:03:27,580
+Opposite sides of a parallelogram are
+congruent.
+
+53
+00:03:28,030 --> 00:03:32,552
+Opposite angles are congruent, and
+consecutive angles are supplementary.
+
+54
+00:03:33,002 --> 00:03:37,376
+And the diagonals bisect each other: they
+cut each other exactly in half.
+
+55
+00:03:38,500 --> 00:03:44,069
+In parallelogram A B C D, angle A is
+seventy degrees. Then angle C is also
+
+56
+00:03:44,069 --> 00:03:48,057
+seventy, and angles B and D are each one
+hundred ten.
+
+57
+00:03:48,507 --> 00:03:54,099
+If the diagonals meet at E, and A E is
+three x and E C is x plus eight, then
+
+58
+00:03:54,099 --> 00:03:57,190
+three x equals x plus eight, so x is four.
+
+59
+00:03:58,333 --> 00:04:02,984
+You can prove a quadrilateral is a
+parallelogram by showing any one of these.
+
+60
+00:04:03,434 --> 00:04:07,768
+Both pairs of opposite sides are
+congruent, or both pairs of opposite
+
+61
+00:04:07,768 --> 00:04:09,087
+angles are congruent.
+
+62
+00:04:09,537 --> 00:04:14,822
+The diagonals bisect each other, or one
+pair of opposite sides is both congruent
+
+63
+00:04:14,822 --> 00:04:15,681
+and parallel.
+
+64
+00:04:16,800 --> 00:04:21,173
+Here's a worked example that uses
+parallelogram properties with algebra.
+
+65
+00:04:22,600 --> 00:04:28,759
+In parallelogram A B C D, angle A is four
+x plus ten degrees and angle B is two x
+
+66
+00:04:28,759 --> 00:04:30,280
+plus twenty degrees.
+
+67
+00:04:30,730 --> 00:04:35,082
+Also, A B is three y minus four and C D is
+y plus twelve.
+
+68
+00:04:35,532 --> 00:04:37,580
+Find x, y, and all four angles.
+
+69
+00:04:38,700 --> 00:04:42,668
+Angles A and B are consecutive, so they
+add to one hundred eighty.
+
+70
+00:04:43,800 --> 00:04:47,533
+Six x plus thirty is one eighty, so x is
+twenty five.
+
+71
+00:04:48,667 --> 00:04:53,488
+Angle A is one hundred ten, angle B is
+seventy, and opposite angles match.
+
+72
+00:04:54,633 --> 00:04:57,727
+A B and C D are opposite sides, so they're
+equal.
+
+73
+00:04:58,867 --> 00:05:02,963
+Two y is sixteen, so y is eight. Each of
+those sides is twenty.
+
+74
+00:05:04,100 --> 00:05:09,207
+x is twenty five and y is eight. The
+angles are one hundred ten, seventy, one
+
+75
+00:05:09,207 --> 00:05:11,396
+hundred ten, and seventy degrees.
+
+76
+00:05:12,533 --> 00:05:13,856
+Here's what to remember.
+
+77
+00:05:14,306 --> 00:05:16,994
+Consecutive angles add to one hundred
+eighty.
+
+78
+00:05:17,444 --> 00:05:20,153
+Opposite angles and opposite sides are
+equal.
+
+79
+00:05:20,603 --> 00:05:23,099
+And the four angles should total three
+sixty.
+
+80
+00:05:24,233 --> 00:05:25,023
+Your turn.
+
+81
+00:05:25,473 --> 00:05:28,139
+The diagonals of a parallelogram meet at
+E.
+
+82
+00:05:28,589 --> 00:05:33,517
+A E is two x plus one, and E C is five x
+minus eight. Find A C.
+
+83
+00:05:33,967 --> 00:05:35,503
+Pause the video and try it.
+
+84
+00:05:40,033 --> 00:05:46,118
+The diagonals bisect each other, so two x
+plus one equals five x minus eight, and x
+
+85
+00:05:46,118 --> 00:05:49,271
+is three. A E is seven, so A C is
+fourteen.
+
+86
+00:05:50,400 --> 00:05:54,261
+Rectangles, rhombuses, and squares are
+special parallelograms.
+
+87
+00:05:54,711 --> 00:05:58,103
+They have every parallelogram property,
+plus some extras.
+
+88
+00:05:59,733 --> 00:06:02,997
+A rectangle is a parallelogram with four
+right angles.
+
+89
+00:06:03,447 --> 00:06:06,434
+Its extra property: the diagonals are
+congruent.
+
+90
+00:06:06,884 --> 00:06:11,769
+Builders use this to check a frame is
+square. Measure both diagonals. If they're
+
+91
+00:06:11,769 --> 00:06:13,967
+equal, the corners are right angles.
+
+92
+00:06:15,100 --> 00:06:18,449
+A rhombus is a parallelogram with four
+congruent sides.
+
+93
+00:06:18,899 --> 00:06:23,788
+Its diagonals are perpendicular, and each
+diagonal bisects a pair of opposite
+
+94
+00:06:23,788 --> 00:06:24,233
+angles.
+
+95
+00:06:25,367 --> 00:06:29,444
+A square is both a rectangle and a
+rhombus. So it has all of their
+
+96
+00:06:29,444 --> 00:06:30,124
+properties.
+
+97
+00:06:30,574 --> 00:06:34,994
+Its diagonals are congruent,
+perpendicular, bisect each other, and
+
+98
+00:06:34,994 --> 00:06:37,806
+bisect the angles into forty five degrees.
+
+99
+00:06:38,933 --> 00:06:43,733
+Every square is a rhombus and a rectangle.
+Every rhombus and rectangle is a
+
+100
+00:06:43,733 --> 00:06:44,629
+parallelogram.
+
+101
+00:06:45,079 --> 00:06:49,026
+But not the other way around. A rectangle
+is not always a square.
+
+102
+00:06:50,166 --> 00:06:53,473
+Let's use the special diagonal properties
+of a rhombus.
+
+103
+00:06:55,266 --> 00:07:00,477
+A rhombus has diagonals of ten centimeters
+and twenty four centimeters. Find the
+
+104
+00:07:00,477 --> 00:07:02,626
+length of each side and the area.
+
+105
+00:07:03,766 --> 00:07:07,755
+The diagonals bisect each other, so the
+halves are five and twelve.
+
+106
+00:07:08,899 --> 00:07:13,305
+In a rhombus, the diagonals are
+perpendicular, so they form four right
+
+107
+00:07:13,305 --> 00:07:13,934
+triangles.
+
+108
+00:07:15,066 --> 00:07:20,173
+Each side is a hypotenuse: the square root
+of twenty five plus one forty four,
+
+109
+00:07:20,173 --> 00:07:20,762
+thirteen.
+
+110
+00:07:21,899 --> 00:07:26,721
+The area of a rhombus is half the product
+of the diagonals: one hundred twenty.
+
+111
+00:07:27,866 --> 00:07:32,527
+Each side is thirteen centimeters, and the
+area is one hundred twenty square
+
+112
+00:07:32,527 --> 00:07:33,263
+centimeters.
+
+113
+00:07:34,399 --> 00:07:35,231
+Watch out.
+
+114
+00:07:35,681 --> 00:07:39,137
+Halve the diagonals before using the
+Pythagorean theorem.
+
+115
+00:07:39,587 --> 00:07:42,339
+Perpendicular diagonals give right
+triangles.
+
+116
+00:07:42,789 --> 00:07:47,291
+And the area of a rhombus, or a kite, is
+half the product of the diagonals.
+
+117
+00:07:48,433 --> 00:07:54,531
+Your turn. A rectangle's diagonals measure
+three x plus five and five x minus seven.
+
+118
+00:07:54,531 --> 00:07:57,073
+Find x. Pause the video and try it.
+
+119
+00:08:01,599 --> 00:08:07,241
+Rectangle diagonals are congruent, so
+three x plus five equals five x minus
+
+120
+00:08:07,241 --> 00:08:08,746
+seven, and x is six.
+
+121
+00:08:09,866 --> 00:08:14,327
+Not every quadrilateral is a
+parallelogram. Trapezoids and kites have
+
+122
+00:08:14,327 --> 00:08:16,202
+their own special properties.
+
+123
+00:08:16,652 --> 00:08:17,996
+Let's look at each one.
+
+124
+00:08:19,633 --> 00:08:24,442
+A trapezoid has exactly one pair of
+parallel sides, called the bases. The
+
+125
+00:08:24,442 --> 00:08:26,353
+other two sides are the legs.
+
+126
+00:08:26,803 --> 00:08:31,717
+The midsegment connects the midpoints of
+the legs. It's parallel to the bases, and
+
+127
+00:08:31,717 --> 00:08:33,395
+its length is their average.
+
+128
+00:08:33,845 --> 00:08:37,514
+If the bases are eight and fourteen, the
+midsegment is eleven.
+
+129
+00:08:38,633 --> 00:08:41,811
+In an isosceles trapezoid, the legs are
+congruent.
+
+130
+00:08:42,261 --> 00:08:46,592
+Each pair of base angles is congruent, and
+the diagonals are congruent.
+
+131
+00:08:47,733 --> 00:08:52,675
+A kite has two pairs of consecutive
+congruent sides, and no opposite sides
+
+132
+00:08:52,675 --> 00:08:53,343
+congruent.
+
+133
+00:08:53,793 --> 00:08:58,737
+Its diagonals are perpendicular, and one
+pair of opposite angles, between the
+
+134
+00:08:58,737 --> 00:09:00,535
+unequal sides, is congruent.
+
+135
+00:09:01,666 --> 00:09:04,759
+Here's a worked example with a trapezoid's
+midsegment.
+
+136
+00:09:06,766 --> 00:09:12,850
+A trapezoid has bases two x plus three and
+four x minus one, and its midsegment is
+
+137
+00:09:12,850 --> 00:09:15,150
+thirteen. Find x and the bases.
+
+138
+00:09:15,600 --> 00:09:21,104
+If it's isosceles with one base angle of
+sixty five degrees, find the other angles.
+
+139
+00:09:22,233 --> 00:09:24,729
+The midsegment is the average of the
+bases.
+
+140
+00:09:25,866 --> 00:09:30,495
+Double both sides: twenty six equals six x
+plus two, so x is four.
+
+141
+00:09:31,633 --> 00:09:33,617
+The bases are eleven and fifteen.
+
+142
+00:09:34,766 --> 00:09:39,694
+Base angles of an isosceles trapezoid
+match, so there's another sixty five.
+
+143
+00:09:40,144 --> 00:09:44,880
+Angles along a leg are supplementary, so
+the other two are one hundred fifteen.
+
+144
+00:09:45,999 --> 00:09:50,965
+x is four, the bases are eleven and
+fifteen, and the angles are sixty five,
+
+145
+00:09:50,965 --> 00:09:53,679
+sixty five, one fifteen, and one fifteen.
+
+146
+00:09:54,799 --> 00:09:56,122
+Here's what to remember.
+
+147
+00:09:56,572 --> 00:09:59,068
+The midsegment is the average of the
+bases.
+
+148
+00:09:59,518 --> 00:10:04,361
+Angles along each leg add to one hundred
+eighty, because the bases are parallel.
+
+149
+00:10:04,811 --> 00:10:08,117
+And in an isosceles trapezoid, the base
+angles match.
+
+150
+00:10:09,266 --> 00:10:10,055
+Your turn.
+
+151
+00:10:10,505 --> 00:10:16,813
+In kite A B C D, angles B and D are each
+one hundred five degrees, and angle A is
+
+152
+00:10:16,813 --> 00:10:18,527
+seventy. Find angle C.
+
+153
+00:10:18,977 --> 00:10:20,513
+Pause the video and try it.
+
+154
+00:10:25,033 --> 00:10:30,800
+The angles total three sixty. Three sixty
+minus one oh five minus one oh five minus
+
+155
+00:10:30,800 --> 00:10:32,606
+seventy is eighty degrees.
+
+156
+00:10:33,733 --> 00:10:37,424
+Let's put the whole unit together with a
+real building problem.
+
+157
+00:10:38,866 --> 00:10:44,158
+A builder's deck frame has corners at
+zero, zero; twelve, zero; twelve, nine;
+
+158
+00:10:44,158 --> 00:10:46,632
+and zero, nine on the plan, in feet.
+
+159
+00:10:47,082 --> 00:10:52,774
+On site she measures the diagonals: A C is
+fifteen feet exactly, but B D is fourteen
+
+160
+00:10:52,774 --> 00:10:53,994
+feet eight inches.
+
+161
+00:10:54,444 --> 00:10:58,241
+What should the diagonals be, and is the
+real frame a rectangle?
+
+162
+00:10:59,366 --> 00:11:04,431
+On the plan, each diagonal is the square
+root of one forty four plus eighty one,
+
+163
+00:11:04,431 --> 00:11:05,254
+fifteen feet.
+
+164
+00:11:06,400 --> 00:11:11,008
+In a rectangle, the diagonals are
+congruent, so both should be fifteen feet.
+
+165
+00:11:12,133 --> 00:11:17,050
+The real diagonals are fifteen feet and
+fourteen feet eight inches. They're not
+
+166
+00:11:17,050 --> 00:11:17,424
+equal.
+
+167
+00:11:18,566 --> 00:11:22,236
+A parallelogram with unequal diagonals
+isn't a rectangle.
+
+168
+00:11:22,686 --> 00:11:27,464
+The frame is skewed, and she should push
+the long corner in until the diagonals
+
+169
+00:11:27,464 --> 00:11:27,827
+match.
+
+170
+00:11:28,966 --> 00:11:33,855
+Both diagonals should be fifteen feet.
+Since they aren't equal, the frame is not
+
+171
+00:11:33,855 --> 00:11:34,833
+a rectangle yet.
+
+172
+00:11:35,966 --> 00:11:37,289
+Here's what to remember.
+
+173
+00:11:37,739 --> 00:11:39,958
+Rectangles have congruent diagonals.
+
+174
+00:11:40,408 --> 00:11:43,672
+The Pythagorean theorem gives the expected
+diagonal.
+
+175
+00:11:44,122 --> 00:11:48,924
+And equal opposite sides alone only
+guarantee a parallelogram, not right
+
+176
+00:11:48,924 --> 00:11:49,391
+angles.
+
+177
+00:11:50,533 --> 00:11:55,513
+Your turn. A six foot by eight foot frame
+should have what diagonal? Pause the video
+
+178
+00:11:55,513 --> 00:11:56,165
+and try it.
+
+179
+00:12:00,700 --> 00:12:04,198
+The square root of thirty six plus sixty
+four is ten feet.
+
+180
+00:12:05,333 --> 00:12:06,784
+That completes this unit.
+
+181
+00:12:07,234 --> 00:12:09,175
+Next up: Unit 8: Similarity.
+
+182
+00:12:09,625 --> 00:12:14,495
+If this helped, subscribe to School STEM,
+Explained, and turn on notifications so
+
+183
+00:12:14,495 --> 00:12:15,577
+you don't miss it.
+

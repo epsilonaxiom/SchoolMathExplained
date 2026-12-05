@@ -1,0 +1,841 @@
+1
+00:00:00,000 --> 00:00:00,960
+Quick challenge.
+
+2
+00:00:01,410 --> 00:00:06,761
+Rotate four, negative one by two hundred
+seventy degrees counterclockwise about the
+
+3
+00:00:06,761 --> 00:00:07,213
+origin.
+
+4
+00:00:08,333 --> 00:00:12,813
+The rule is y, negative x, which gives
+negative one, negative four.
+
+5
+00:00:13,263 --> 00:00:17,274
+By the end of this video, you'll solve
+problems like this on your own.
+
+6
+00:00:18,400 --> 00:00:19,360
+Here's the plan.
+
+7
+00:00:19,810 --> 00:00:25,015
+We'll cover Translations, Reflections,
+Rotations, and Dilations and Compositions.
+
+8
+00:00:25,465 --> 00:00:30,636
+Every topic gets a step-by-step worked
+example, and we finish with a real-world
+
+9
+00:00:30,636 --> 00:00:33,188
+problem: a sequence of transformations.
+
+10
+00:00:33,638 --> 00:00:34,747
+Let's get started.
+
+11
+00:00:36,266 --> 00:00:40,884
+A transformation moves or changes a
+figure. The original is called the
+
+12
+00:00:40,884 --> 00:00:43,391
+preimage, and the result is the image.
+
+13
+00:00:43,841 --> 00:00:47,404
+The simplest transformation is a
+translation: a slide.
+
+14
+00:00:49,033 --> 00:00:53,470
+A translation slides every point the same
+distance in the same direction.
+
+15
+00:00:53,920 --> 00:01:00,123
+Here, triangle A B C slides five units
+left and three units down. Its image is A
+
+16
+00:01:00,123 --> 00:01:01,984
+prime, B prime, C prime.
+
+17
+00:01:02,434 --> 00:01:06,381
+The image is the same size and shape, and
+it faces the same way.
+
+18
+00:01:07,499 --> 00:01:13,492
+A translation can be written as a rule.
+Left five and down three is x, y maps to x
+
+19
+00:01:13,492 --> 00:01:15,393
+minus five, y minus three.
+
+20
+00:01:15,843 --> 00:01:19,384
+So A at one, one moves to negative four,
+negative two.
+
+21
+00:01:19,834 --> 00:01:25,023
+A translation can also be described by a
+vector, written with angle brackets:
+
+22
+00:01:25,023 --> 00:01:27,045
+negative five, negative three.
+
+23
+00:01:28,166 --> 00:01:33,354
+Translations are rigid motions, also
+called isometries. They keep lengths and
+
+24
+00:01:33,354 --> 00:01:34,971
+angle measures the same.
+
+25
+00:01:35,421 --> 00:01:38,280
+So the image is always congruent to the
+preimage.
+
+26
+00:01:39,400 --> 00:01:41,960
+Let's find a translation rule and apply
+it.
+
+27
+00:01:44,500 --> 00:01:49,257
+A translation maps P at negative two, five
+to P prime at three, one.
+
+28
+00:01:49,707 --> 00:01:54,845
+Find the rule, then find the images of Q
+at four, negative two, and R at the
+
+29
+00:01:54,845 --> 00:01:55,318
+origin.
+
+30
+00:01:56,467 --> 00:02:00,819
+The change in x is three minus negative
+two, five. So right five.
+
+31
+00:02:01,967 --> 00:02:06,255
+The change in y is one minus five,
+negative four. So down four.
+
+32
+00:02:07,400 --> 00:02:11,283
+The rule is x, y maps to x plus five, y
+minus four.
+
+33
+00:02:12,400 --> 00:02:17,895
+Q at four, negative two goes to nine,
+negative six. The origin goes to five,
+
+34
+00:02:17,895 --> 00:02:18,907
+negative four.
+
+35
+00:02:20,033 --> 00:02:26,281
+The rule is x plus five, y minus four. Q
+prime is nine, negative six, and R prime
+
+36
+00:02:26,281 --> 00:02:28,055
+is five, negative four.
+
+37
+00:02:29,200 --> 00:02:30,267
+Here are the tips.
+
+38
+00:02:30,717 --> 00:02:33,255
+The change is the image minus the
+preimage.
+
+39
+00:02:33,705 --> 00:02:35,668
+Every point gets the same change.
+
+40
+00:02:36,118 --> 00:02:39,830
+And the vector form is five, negative four
+in angle brackets.
+
+41
+00:02:40,967 --> 00:02:46,208
+Your turn. Translate negative one, six by
+the vector negative three, two. Pause the
+
+42
+00:02:46,208 --> 00:02:47,281
+video and try it.
+
+43
+00:02:51,800 --> 00:02:57,133
+Negative one minus three is negative four,
+and six plus two is eight. The image is
+
+44
+00:02:57,133 --> 00:02:58,499
+negative four, eight.
+
+45
+00:02:59,633 --> 00:03:03,345
+A reflection flips a figure over a line,
+like a mirror image.
+
+46
+00:03:03,795 --> 00:03:07,720
+Each point and its image are the same
+distance from the mirror line.
+
+47
+00:03:09,366 --> 00:03:15,135
+Reflect triangle A B C across the y axis.
+Each point flips to the other side at the
+
+48
+00:03:15,135 --> 00:03:16,108
+same distance.
+
+49
+00:03:16,558 --> 00:03:20,014
+The x coordinate changes sign, and y stays
+the same.
+
+50
+00:03:20,464 --> 00:03:25,648
+Notice that the image faces the opposite
+way. Reflections reverse orientation.
+
+51
+00:03:26,766 --> 00:03:30,222
+Across the x axis, the y coordinate
+changes sign.
+
+52
+00:03:30,672 --> 00:03:33,915
+Across the line y equals x, the
+coordinates swap.
+
+53
+00:03:34,365 --> 00:03:38,354
+Across y equals negative x, they swap and
+both change sign.
+
+54
+00:03:39,500 --> 00:03:43,717
+The line of reflection is the
+perpendicular bisector of each segment
+
+55
+00:03:43,717 --> 00:03:45,516
+joining a point to its image.
+
+56
+00:03:45,966 --> 00:03:50,424
+That means it crosses the segment at a
+right angle, right at its midpoint.
+
+57
+00:03:50,874 --> 00:03:55,312
+Reflections are rigid motions too, so
+lengths and angles are preserved.
+
+58
+00:03:56,433 --> 00:04:01,950
+A figure has line symmetry if a reflection
+maps it onto itself. That line is a line
+
+59
+00:04:01,950 --> 00:04:02,748
+of symmetry.
+
+60
+00:04:03,198 --> 00:04:08,518
+A rectangle has two lines of symmetry. A
+square has four. A regular hexagon has
+
+61
+00:04:08,518 --> 00:04:08,787
+six.
+
+62
+00:04:09,933 --> 00:04:14,925
+Here's a worked example of reflections,
+including across the line y equals x.
+
+63
+00:04:16,366 --> 00:04:21,636
+A triangle has vertices A at one, four, B
+at three, one, and C at five, three.
+
+64
+00:04:22,086 --> 00:04:27,848
+Find its image after a reflection across
+the x axis, and after a reflection across
+
+65
+00:04:27,848 --> 00:04:29,254
+the line y equals x.
+
+66
+00:04:30,400 --> 00:04:32,896
+Across the x axis, y changes sign.
+
+67
+00:04:34,033 --> 00:04:38,833
+That gives one, negative four; three,
+negative one; and five, negative three.
+
+68
+00:04:39,966 --> 00:04:42,590
+Across y equals x, the coordinates swap.
+
+69
+00:04:43,733 --> 00:04:46,528
+That gives four, one; one, three; and
+three, five.
+
+70
+00:04:47,666 --> 00:04:53,070
+Across the x axis, the image is one,
+negative four; three, negative one; five,
+
+71
+00:04:53,070 --> 00:04:54,109
+negative three.
+
+72
+00:04:54,559 --> 00:04:58,442
+Across y equals x, it's four, one; one,
+three; and three, five.
+
+73
+00:04:59,566 --> 00:05:05,507
+Remember the three main rules. Across the
+x axis, negate y. Across the y axis,
+
+74
+00:05:05,507 --> 00:05:09,316
+negate x. Across y equals x, swap the
+coordinates.
+
+75
+00:05:10,433 --> 00:05:16,177
+Your turn. Reflect negative two, seven
+across the y axis, then across y equals x.
+
+76
+00:05:16,177 --> 00:05:18,092
+Pause the video and try it.
+
+77
+00:05:22,633 --> 00:05:26,900
+Across the y axis gives two, seven. Then
+swapping gives seven, two.
+
+78
+00:05:28,033 --> 00:05:32,812
+A rotation turns a figure around a fixed
+point, called the center of rotation.
+
+79
+00:05:33,262 --> 00:05:38,275
+We'll focus on rotations about the origin,
+which have simple coordinate rules.
+
+80
+00:05:39,900 --> 00:05:45,213
+A rotation is described by a center, an
+angle, and a direction. Counterclockwise
+
+81
+00:05:45,213 --> 00:05:46,940
+is the standard direction.
+
+82
+00:05:47,390 --> 00:05:51,742
+Rotate the triangle ninety degrees
+counterclockwise about the origin.
+
+83
+00:05:52,192 --> 00:05:56,831
+Every point stays the same distance from
+the center, and turns through the same
+
+84
+00:05:56,831 --> 00:05:57,184
+angle.
+
+85
+00:05:58,333 --> 00:06:02,856
+For ninety degrees counterclockwise, x, y
+goes to negative y, x.
+
+86
+00:06:03,306 --> 00:06:06,954
+For one hundred eighty degrees, both
+coordinates change sign.
+
+87
+00:06:07,404 --> 00:06:12,721
+For two hundred seventy degrees
+counterclockwise, x, y goes to y, negative
+
+88
+00:06:12,721 --> 00:06:12,865
+x.
+
+89
+00:06:13,315 --> 00:06:18,392
+Check with B at four, one. A ninety degree
+turn sends it to negative one, four.
+
+90
+00:06:19,533 --> 00:06:24,914
+A figure has rotational symmetry if a turn
+of less than three hundred sixty degrees
+
+91
+00:06:24,914 --> 00:06:26,210
+maps it onto itself.
+
+92
+00:06:26,660 --> 00:06:32,104
+A square maps onto itself every ninety
+degrees. A regular pentagon, every seventy
+
+93
+00:06:32,104 --> 00:06:32,911
+two degrees.
+
+94
+00:06:34,033 --> 00:06:38,172
+Let's rotate a figure about the origin
+using the coordinate rules.
+
+95
+00:06:39,600 --> 00:06:45,092
+Rotate the segment from M at two, negative
+three to N at five, one by ninety degrees
+
+96
+00:06:45,092 --> 00:06:49,669
+counterclockwise, and by one hundred
+eighty degrees, about the origin.
+
+97
+00:06:50,119 --> 00:06:52,359
+Then check that the length stays the same.
+
+98
+00:06:53,500 --> 00:06:57,937
+For ninety degrees counterclockwise, x, y
+becomes negative y, x.
+
+99
+00:06:59,066 --> 00:07:04,773
+M at two, negative three becomes three,
+two. N at five, one becomes negative one,
+
+100
+00:07:04,773 --> 00:07:05,125
+five.
+
+101
+00:07:06,266 --> 00:07:09,637
+For one hundred eighty degrees, negate
+both coordinates.
+
+102
+00:07:10,766 --> 00:07:15,566
+The original length is the square root of
+three squared plus four squared, five.
+
+103
+00:07:16,700 --> 00:07:21,606
+The rotated segment has changes negative
+four and three, also length five.
+
+104
+00:07:22,733 --> 00:07:26,402
+The ninety degree image is three, two to
+negative one, five.
+
+105
+00:07:26,852 --> 00:07:32,013
+The one eighty image is negative two,
+three to negative five, negative one. The
+
+106
+00:07:32,013 --> 00:07:33,188
+length stays five.
+
+107
+00:07:34,333 --> 00:07:35,442
+Here are the rules.
+
+108
+00:07:35,892 --> 00:07:38,794
+Ninety counterclockwise gives negative y,
+x.
+
+109
+00:07:39,244 --> 00:07:41,889
+One eighty gives negative x, negative y.
+
+110
+00:07:42,339 --> 00:07:44,515
+And rotations always preserve length.
+
+111
+00:07:45,633 --> 00:07:49,965
+Your turn. Rotate four, negative one by
+two hundred seventy degrees
+
+112
+00:07:49,965 --> 00:07:53,974
+counterclockwise about the origin. Pause
+the video and try it.
+
+113
+00:07:58,500 --> 00:08:02,980
+The rule is y, negative x, which gives
+negative one, negative four.
+
+114
+00:08:04,100 --> 00:08:09,763
+A dilation stretches or shrinks a figure.
+It's the only transformation in this unit
+
+115
+00:08:09,763 --> 00:08:10,991
+that changes size.
+
+116
+00:08:11,441 --> 00:08:16,475
+We'll also combine transformations, and
+connect them to congruence and similarity.
+
+117
+00:08:18,100 --> 00:08:22,931
+A dilation centered at the origin
+multiplies every coordinate by the scale
+
+118
+00:08:22,931 --> 00:08:23,519
+factor k.
+
+119
+00:08:23,969 --> 00:08:27,190
+With k equal to two, the triangle doubles
+in size.
+
+120
+00:08:27,640 --> 00:08:32,579
+If k is bigger than one, it's an
+enlargement. If k is between zero and one,
+
+121
+00:08:32,579 --> 00:08:33,699
+it's a reduction.
+
+122
+00:08:34,833 --> 00:08:39,719
+A dilation keeps angle measures the same,
+but multiplies every length by k.
+
+123
+00:08:40,169 --> 00:08:44,947
+So the image is similar to the preimage,
+but not congruent unless k is one.
+
+124
+00:08:45,397 --> 00:08:51,008
+Areas multiply by k squared. Double the
+sides, and the area becomes four times as
+
+125
+00:08:51,008 --> 00:08:51,285
+big.
+
+126
+00:08:52,433 --> 00:08:57,148
+A composition is one transformation
+followed by another. Order can matter.
+
+127
+00:08:57,598 --> 00:09:02,781
+For example, reflect A at two, three
+across the x axis to get two, negative
+
+128
+00:09:02,781 --> 00:09:05,961
+three. Then translate up five to get two,
+two.
+
+129
+00:09:06,411 --> 00:09:11,162
+A glide reflection is a translation
+followed by a reflection across a line
+
+130
+00:09:11,162 --> 00:09:12,960
+parallel to the translation.
+
+131
+00:09:14,100 --> 00:09:19,369
+Two figures are congruent if a sequence of
+rigid motions maps one onto the other.
+
+132
+00:09:19,819 --> 00:09:25,131
+Two figures are similar if rigid motions
+plus dilations map one onto the other.
+
+133
+00:09:25,581 --> 00:09:30,960
+This is the modern definition used in
+geometry: congruence and similarity come
+
+134
+00:09:30,960 --> 00:09:32,408
+from transformations.
+
+135
+00:09:33,533 --> 00:09:38,162
+Here's a worked example on dilations and
+how they change perimeter and area.
+
+136
+00:09:39,600 --> 00:09:45,652
+A rectangle with vertices at zero, zero;
+four, zero; four, two; and zero, two is
+
+137
+00:09:45,652 --> 00:09:50,266
+dilated by a scale factor of one point
+five about the origin.
+
+138
+00:09:50,716 --> 00:09:54,364
+Find the image vertices, and compare the
+perimeters and areas.
+
+139
+00:09:55,500 --> 00:09:58,294
+Multiply every coordinate by one point
+five.
+
+140
+00:09:59,433 --> 00:10:03,742
+The image is zero, zero; six, zero; six,
+three; and zero, three.
+
+141
+00:10:04,866 --> 00:10:09,548
+The perimeter goes from twelve to
+eighteen, which is one point five times as
+
+142
+00:10:09,548 --> 00:10:09,794
+big.
+
+143
+00:10:10,933 --> 00:10:15,831
+The area goes from eight to eighteen.
+That's two point two five times as big,
+
+144
+00:10:15,831 --> 00:10:17,866
+which is one point five squared.
+
+145
+00:10:19,000 --> 00:10:24,641
+The perimeter is multiplied by one point
+five, but the area is multiplied by two
+
+146
+00:10:24,641 --> 00:10:25,698
+point two five.
+
+147
+00:10:26,833 --> 00:10:32,408
+Here's what to remember. Multiply both
+coordinates by k. Lengths scale by k. And
+
+148
+00:10:32,408 --> 00:10:34,150
+areas scale by k squared.
+
+149
+00:10:35,300 --> 00:10:40,845
+Your turn. Dilate six, negative nine by a
+scale factor of one third. Pause the video
+
+150
+00:10:40,845 --> 00:10:41,572
+and try it.
+
+151
+00:10:46,100 --> 00:10:51,626
+One third of six is two, and one third of
+negative nine is negative three. The image
+
+152
+00:10:51,626 --> 00:10:53,140
+is two, negative three.
+
+153
+00:10:54,266 --> 00:10:58,810
+Let's put the whole unit together by
+designing a logo with transformations.
+
+154
+00:11:00,233 --> 00:11:05,459
+A logo starts with triangle A at one, one,
+B at three, one, and C at one, four.
+
+155
+00:11:05,909 --> 00:11:10,658
+It's rotated ninety degrees
+counterclockwise about the origin, then
+
+156
+00:11:10,658 --> 00:11:16,045
+reflected across the x axis, then dilated
+by a factor of two. Find the final
+
+157
+00:11:16,045 --> 00:11:16,683
+vertices.
+
+158
+00:11:17,133 --> 00:11:20,183
+Is the result congruent or similar to the
+original?
+
+159
+00:11:21,333 --> 00:11:26,474
+Rotating ninety degrees counterclockwise
+sends x, y to negative y, x.
+
+160
+00:11:27,599 --> 00:11:32,774
+The vertices become negative one, one;
+negative one, three; and negative four,
+
+161
+00:11:32,774 --> 00:11:33,039
+one.
+
+162
+00:11:34,166 --> 00:11:36,854
+Reflecting across the x axis negates y.
+
+163
+00:11:37,999 --> 00:11:40,538
+Dilating by two doubles every coordinate.
+
+164
+00:11:41,666 --> 00:11:46,714
+The rotation and reflection keep it
+congruent, but the dilation doubles the
+
+165
+00:11:46,714 --> 00:11:50,349
+size. So the final triangle is similar,
+not congruent.
+
+166
+00:11:51,466 --> 00:11:56,563
+The final vertices are negative two,
+negative two; negative two, negative six;
+
+167
+00:11:56,563 --> 00:11:58,719
+and negative eight, negative two.
+
+168
+00:11:59,169 --> 00:12:03,244
+The final triangle is similar to the
+original, but not congruent.
+
+169
+00:12:04,366 --> 00:12:05,689
+Here's what to remember.
+
+170
+00:12:06,139 --> 00:12:09,168
+Apply the transformations in order, one at
+a time.
+
+171
+00:12:09,618 --> 00:12:13,714
+Rotations, reflections, and translations
+keep the figure congruent.
+
+172
+00:12:14,164 --> 00:12:18,964
+A dilation with k not equal to one makes
+it similar, but not congruent.
+
+173
+00:12:20,099 --> 00:12:25,632
+Your turn. Translate two, five by negative
+four, one, then rotate one hundred eighty
+
+174
+00:12:25,632 --> 00:12:29,123
+degrees about the origin. Pause the video
+and try it.
+
+175
+00:12:33,666 --> 00:12:39,131
+The translation gives negative two, six.
+Rotating one eighty gives two, negative
+
+176
+00:12:39,131 --> 00:12:39,405
+six.
+
+177
+00:12:40,533 --> 00:12:41,983
+That completes this unit.
+
+178
+00:12:42,433 --> 00:12:45,057
+Next up: Unit 5: Congruent Triangles.
+
+179
+00:12:45,507 --> 00:12:50,377
+If this helped, subscribe to School STEM,
+Explained, and turn on notifications so
+
+180
+00:12:50,377 --> 00:12:51,459
+you don't miss it.
+

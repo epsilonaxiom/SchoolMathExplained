@@ -1,0 +1,918 @@
+1
+00:00:00,000 --> 00:00:00,960
+Quick challenge.
+
+2
+00:00:01,410 --> 00:00:07,170
+P is two, seven and Q is negative four,
+negative one. Find P Q and the midpoint.
+
+3
+00:00:08,300 --> 00:00:13,867
+The changes are negative six and negative
+eight, so P Q is the square root of one
+
+4
+00:00:13,867 --> 00:00:17,303
+hundred, ten. The midpoint is negative
+one, three.
+
+5
+00:00:17,753 --> 00:00:21,763
+By the end of this video, you'll solve
+problems like this on your own.
+
+6
+00:00:22,900 --> 00:00:23,860
+Here's the plan.
+
+7
+00:00:24,310 --> 00:00:29,200
+We'll cover Points, Lines and Planes,
+Segments, Distance and Midpoint, Measuring
+
+8
+00:00:29,200 --> 00:00:30,667
+Angles, and Angle Pairs.
+
+9
+00:00:31,117 --> 00:00:36,142
+Every topic gets a step-by-step worked
+example, and we finish with a real-world
+
+10
+00:00:36,142 --> 00:00:38,051
+problem: planning a park path.
+
+11
+00:00:38,501 --> 00:00:39,610
+Let's get started.
+
+12
+00:00:41,133 --> 00:00:46,429
+Welcome to Geometry. Every shape we'll
+study is built from three simple ideas:
+
+13
+00:00:46,429 --> 00:00:48,194
+points, lines, and planes.
+
+14
+00:00:48,644 --> 00:00:53,672
+These are called undefined terms, because
+we describe them instead of defining them
+
+15
+00:00:53,672 --> 00:00:55,066
+from something simpler.
+
+16
+00:00:56,700 --> 00:01:01,939
+A point is an exact location. It has no
+size. We name it with a capital letter,
+
+17
+00:01:01,939 --> 00:01:02,801
+like point A.
+
+18
+00:01:03,251 --> 00:01:08,482
+A line is straight, has no thickness, and
+goes on forever in both directions. Two
+
+19
+00:01:08,482 --> 00:01:10,419
+points name it, like line A B.
+
+20
+00:01:10,869 --> 00:01:13,728
+Through any two points there is exactly
+one line.
+
+21
+00:01:14,866 --> 00:01:19,423
+A plane is a flat surface that goes on
+forever in every direction, like an
+
+22
+00:01:19,423 --> 00:01:20,840
+endless sheet of paper.
+
+23
+00:01:21,290 --> 00:01:25,642
+Three points that are not on the same line
+determine exactly one plane.
+
+24
+00:01:26,092 --> 00:01:30,956
+Points on the same line are collinear.
+Points on the same plane are coplanar.
+
+25
+00:01:32,100 --> 00:01:37,512
+A segment is part of a line with two
+endpoints. Segment A B includes A, B, and
+
+26
+00:01:37,512 --> 00:01:39,246
+every point between them.
+
+27
+00:01:39,696 --> 00:01:45,605
+A ray has one endpoint and goes on forever
+in one direction. Ray A B starts at A and
+
+28
+00:01:45,605 --> 00:01:46,800
+passes through B.
+
+29
+00:01:47,250 --> 00:01:52,050
+Order matters for rays. Ray A B and ray B
+A point in opposite directions.
+
+30
+00:01:53,200 --> 00:01:56,912
+The intersection of two figures is the set
+of points they share.
+
+31
+00:01:57,362 --> 00:02:00,519
+Two different lines can intersect in at
+most one point.
+
+32
+00:02:00,969 --> 00:02:05,577
+Two different planes intersect in a line,
+like two walls meeting at a corner.
+
+33
+00:02:06,700 --> 00:02:11,607
+Let's practice the vocabulary of points,
+lines, and planes with a worked example.
+
+34
+00:02:13,033 --> 00:02:15,231
+Points A, B, and C lie on line l.
+
+35
+00:02:15,681 --> 00:02:17,238
+Point D is not on line l.
+
+36
+00:02:17,688 --> 00:02:19,800
+How many lines do A and D determine?
+
+37
+00:02:20,250 --> 00:02:22,575
+How many planes contain A, B, and D?
+
+38
+00:02:23,025 --> 00:02:24,945
+And are A, B, and C coplanar?
+
+39
+00:02:26,067 --> 00:02:31,208
+Through any two points there is exactly
+one line. So A and D determine one line.
+
+40
+00:02:32,333 --> 00:02:37,176
+A and B are on line l, but D is not, so A,
+B, and D are not collinear.
+
+41
+00:02:38,300 --> 00:02:41,692
+Three noncollinear points determine
+exactly one plane.
+
+42
+00:02:42,833 --> 00:02:48,396
+A, B, and C are on one line, and every
+line lies in a plane. So yes, they are
+
+43
+00:02:48,396 --> 00:02:52,369
+coplanar. In fact, infinitely many planes
+contain them.
+
+44
+00:02:53,500 --> 00:02:59,776
+A and D determine one line. A, B, and D
+determine exactly one plane. And A, B, and
+
+45
+00:02:59,776 --> 00:03:00,924
+C are coplanar.
+
+46
+00:03:02,067 --> 00:03:03,325
+Remember these facts.
+
+47
+00:03:03,775 --> 00:03:05,567
+Two points determine one line.
+
+48
+00:03:06,017 --> 00:03:08,833
+Three noncollinear points determine one
+plane.
+
+49
+00:03:09,283 --> 00:03:11,779
+And collinear points are always coplanar.
+
+50
+00:03:12,900 --> 00:03:17,946
+Your turn. Two different planes intersect.
+What is their intersection? Could it be a
+
+51
+00:03:17,946 --> 00:03:20,409
+single point? Pause the video and try it.
+
+52
+00:03:24,933 --> 00:03:29,435
+Two planes that intersect always meet in a
+line, never in just one point.
+
+53
+00:03:30,566 --> 00:03:35,110
+Now let's measure segments, both on a
+number line and on the coordinate plane.
+
+54
+00:03:35,560 --> 00:03:39,852
+We'll learn the segment addition
+postulate, and the distance and midpoint
+
+55
+00:03:39,852 --> 00:03:40,381
+formulas.
+
+56
+00:03:41,999 --> 00:03:47,162
+If point B is between A and C on a
+segment, then A B plus B C equals A C.
+
+57
+00:03:47,612 --> 00:03:50,983
+If A B is five and B C is eight, then A C
+is thirteen.
+
+58
+00:03:51,433 --> 00:03:55,955
+Congruent segments have equal lengths. We
+mark them with matching tick marks.
+
+59
+00:03:57,099 --> 00:04:01,807
+On a number line, the distance between two
+points is the absolute value of their
+
+60
+00:04:01,807 --> 00:04:02,454
+difference.
+
+61
+00:04:02,904 --> 00:04:07,880
+If A is at negative three and B is at
+five, the distance is the absolute value
+
+62
+00:04:07,880 --> 00:04:09,475
+of eight, which is eight.
+
+63
+00:04:10,599 --> 00:04:15,754
+On the coordinate plane, draw a right
+triangle between the two points. The legs
+
+64
+00:04:15,754 --> 00:04:18,365
+are the change in x and the change in y.
+
+65
+00:04:18,815 --> 00:04:24,323
+By the Pythagorean theorem, the distance
+is the square root of delta x squared plus
+
+66
+00:04:24,323 --> 00:04:25,385
+delta y squared.
+
+67
+00:04:25,835 --> 00:04:31,040
+From one, one to four, five: the changes
+are three and four, so the distance is the
+
+68
+00:04:31,040 --> 00:04:33,110
+square root of twenty five, five.
+
+69
+00:04:34,233 --> 00:04:39,073
+The midpoint of a segment is the point
+halfway between the endpoints. It splits
+
+70
+00:04:39,073 --> 00:04:41,401
+the segment into two congruent halves.
+
+71
+00:04:41,851 --> 00:04:46,139
+Its coordinates are the averages of the x
+values and of the y values.
+
+72
+00:04:46,589 --> 00:04:50,791
+The midpoint of negative two, three and
+six, negative one is two, one.
+
+73
+00:04:51,933 --> 00:04:57,159
+If you know the midpoint and one endpoint,
+you can work backwards. M is three, four
+
+74
+00:04:57,159 --> 00:04:58,418
+and A is one, seven.
+
+75
+00:04:58,868 --> 00:05:04,180
+To get from A to M, x goes up two and y
+goes down three. Do it again to reach B.
+
+76
+00:05:04,630 --> 00:05:05,910
+So B is five, one.
+
+77
+00:05:07,033 --> 00:05:11,406
+Here's a worked example using the distance
+and midpoint formulas together.
+
+78
+00:05:12,833 --> 00:05:18,118
+A is at negative three, two and B is at
+five, negative four. Find the length of A
+
+79
+00:05:18,118 --> 00:05:19,553
+B, and the midpoint M.
+
+80
+00:05:20,700 --> 00:05:23,878
+The change in x is five minus negative
+three, eight.
+
+81
+00:05:25,000 --> 00:05:28,840
+The change in y is negative four minus
+two, negative six.
+
+82
+00:05:29,966 --> 00:05:34,853
+The distance is the square root of sixty
+four plus thirty six, the square root of
+
+83
+00:05:34,853 --> 00:05:35,577
+one hundred.
+
+84
+00:05:36,700 --> 00:05:37,788
+So A B is ten.
+
+85
+00:05:38,933 --> 00:05:44,025
+For the midpoint, average the x's, two
+over two is one, and average the y's,
+
+86
+00:05:44,025 --> 00:05:46,570
+negative two over two is negative one.
+
+87
+00:05:47,700 --> 00:05:51,646
+A B is ten units long, and the midpoint is
+one, negative one.
+
+88
+00:05:52,766 --> 00:05:53,598
+Watch out.
+
+89
+00:05:54,048 --> 00:05:56,587
+Squaring makes a negative change positive.
+
+90
+00:05:57,037 --> 00:06:00,322
+For the midpoint, add and divide by two;
+don't subtract.
+
+91
+00:06:00,772 --> 00:06:04,228
+And check that M is the same distance from
+both endpoints.
+
+92
+00:06:05,366 --> 00:06:10,823
+Your turn. P is two, seven and Q is
+negative four, negative one. Find P Q and
+
+93
+00:06:10,823 --> 00:06:13,729
+the midpoint. Pause the video and try it.
+
+94
+00:06:18,266 --> 00:06:23,833
+The changes are negative six and negative
+eight, so P Q is the square root of one
+
+95
+00:06:23,833 --> 00:06:27,269
+hundred, ten. The midpoint is negative
+one, three.
+
+96
+00:06:28,400 --> 00:06:32,709
+An angle is formed by two rays with a
+common endpoint, called the vertex.
+
+97
+00:06:33,159 --> 00:06:36,807
+Let's name and measure angles, and see how
+angle measures add.
+
+98
+00:06:38,433 --> 00:06:42,359
+This angle has vertex B and sides ray B A
+and ray B C.
+
+99
+00:06:42,809 --> 00:06:49,296
+We can name it angle A B C, angle C B A,
+or just angle B. The vertex is always the
+
+100
+00:06:49,296 --> 00:06:50,403
+middle letter.
+
+101
+00:06:50,853 --> 00:06:53,883
+Its measure, in degrees, is written m
+angle A B C.
+
+102
+00:06:55,000 --> 00:07:00,291
+If point D is inside angle A B C, the two
+smaller angles add to the whole angle.
+
+103
+00:07:00,741 --> 00:07:06,979
+If angle A B D is thirty five degrees and
+angle D B C is forty degrees, angle A B C
+
+104
+00:07:06,979 --> 00:07:08,783
+is seventy five degrees.
+
+105
+00:07:09,900 --> 00:07:14,700
+An angle bisector is a ray that splits an
+angle into two congruent angles.
+
+106
+00:07:15,150 --> 00:07:19,843
+If ray B D bisects an eighty degree angle,
+each half is forty degrees.
+
+107
+00:07:20,967 --> 00:07:27,216
+Angle measures often come as expressions.
+Ray B D bisects angle A B C, with halves
+
+108
+00:07:27,216 --> 00:07:30,951
+of two x plus ten and three x minus five
+degrees.
+
+109
+00:07:31,401 --> 00:07:35,731
+Bisected means the halves are equal.
+Solving gives x equals fifteen.
+
+110
+00:07:36,181 --> 00:07:39,509
+Each half is forty degrees, so the whole
+angle is eighty.
+
+111
+00:07:40,633 --> 00:07:43,769
+Let's use the angle addition postulate
+with algebra.
+
+112
+00:07:45,733 --> 00:07:47,845
+Point D is inside angle A B C.
+
+113
+00:07:48,295 --> 00:07:54,021
+Angle A B D measures four x minus two
+degrees, angle D B C measures three x plus
+
+114
+00:07:54,021 --> 00:07:58,172
+seven degrees, and angle A B C is one
+hundred ten degrees.
+
+115
+00:07:58,622 --> 00:08:00,990
+Find x and the measure of angle A B D.
+
+116
+00:08:02,133 --> 00:08:05,482
+By angle addition, the two parts add to
+the whole angle.
+
+117
+00:08:06,600 --> 00:08:09,160
+Combine like terms: seven x plus five.
+
+118
+00:08:10,300 --> 00:08:14,097
+Subtract five and divide by seven. x
+equals fifteen.
+
+119
+00:08:15,233 --> 00:08:19,457
+Angle A B D is four times fifteen minus
+two, fifty eight degrees.
+
+120
+00:08:20,600 --> 00:08:23,970
+x is fifteen, and angle A B D is fifty
+eight degrees.
+
+121
+00:08:25,100 --> 00:08:29,773
+Remember, the parts add to the whole.
+Solve for x, then substitute to get the
+
+122
+00:08:29,773 --> 00:08:32,140
+angle. And check that the parts add up.
+
+123
+00:08:33,266 --> 00:08:34,056
+Your turn.
+
+124
+00:08:34,506 --> 00:08:36,767
+Ray B D bisects angle A B C.
+
+125
+00:08:37,217 --> 00:08:42,956
+Angle A B D is five x plus three, and
+angle D B C is seven x minus nine.
+
+126
+00:08:43,406 --> 00:08:45,326
+Find the measure of angle A B C.
+
+127
+00:08:45,776 --> 00:08:47,312
+Pause the video and try it.
+
+128
+00:08:51,833 --> 00:08:56,974
+Set them equal: five x plus three equals
+seven x minus nine, so x is six.
+
+129
+00:08:57,424 --> 00:09:01,435
+Each half is thirty three degrees, and the
+whole angle is sixty six.
+
+130
+00:09:02,566 --> 00:09:05,382
+Some pairs of angles have special
+relationships.
+
+131
+00:09:05,832 --> 00:09:09,821
+Knowing them lets you find one angle from
+another without measuring.
+
+132
+00:09:11,466 --> 00:09:15,263
+Adjacent angles share a vertex and a side,
+but don't overlap.
+
+133
+00:09:15,713 --> 00:09:21,059
+A linear pair is two adjacent angles whose
+outer sides form a straight line. They add
+
+134
+00:09:21,059 --> 00:09:22,945
+to one hundred eighty degrees.
+
+135
+00:09:24,066 --> 00:09:28,937
+Complementary angles add to ninety
+degrees. Supplementary angles add to one
+
+136
+00:09:28,937 --> 00:09:29,911
+hundred eighty.
+
+137
+00:09:30,361 --> 00:09:34,946
+They don't have to be next to each other.
+Any two angles whose measures add up
+
+138
+00:09:34,946 --> 00:09:35,887
+correctly count.
+
+139
+00:09:36,337 --> 00:09:40,825
+The complement of a thirty two degree
+angle is fifty eight degrees, and its
+
+140
+00:09:40,825 --> 00:09:43,099
+supplement is one hundred forty eight.
+
+141
+00:09:44,233 --> 00:09:48,872
+When two lines intersect, they form two
+pairs of vertical angles, opposite each
+
+142
+00:09:48,872 --> 00:09:49,225
+other.
+
+143
+00:09:49,675 --> 00:09:55,179
+Vertical angles are congruent. Here's why:
+angles one and two form a linear pair, and
+
+144
+00:09:55,179 --> 00:09:56,928
+so do angles two and three.
+
+145
+00:09:57,378 --> 00:10:01,410
+Subtract angle two from both, and angle
+one equals angle three.
+
+146
+00:10:02,533 --> 00:10:07,686
+Perpendicular lines meet at a right angle.
+All four angles they form are ninety
+
+147
+00:10:07,686 --> 00:10:08,207
+degrees.
+
+148
+00:10:08,657 --> 00:10:11,537
+A small square at the corner marks a right
+angle.
+
+149
+00:10:12,666 --> 00:10:16,975
+Here's a worked example that combines
+vertical angles and a linear pair.
+
+150
+00:10:18,399 --> 00:10:19,637
+Two lines intersect.
+
+151
+00:10:20,087 --> 00:10:25,090
+One angle measures five x plus ten
+degrees, and the angle vertical to it
+
+152
+00:10:25,090 --> 00:10:29,260
+measures seven x minus twenty degrees.
+Find all four angles.
+
+153
+00:10:30,399 --> 00:10:33,343
+Vertical angles are congruent, so set them
+equal.
+
+154
+00:10:34,466 --> 00:10:39,266
+Subtract five x and add twenty: thirty
+equals two x, so x is fifteen.
+
+155
+00:10:40,399 --> 00:10:45,029
+Each of those angles is five times fifteen
+plus ten, eighty five degrees.
+
+156
+00:10:46,166 --> 00:10:51,022
+The other two angles form linear pairs
+with them, so each is one hundred eighty
+
+157
+00:10:51,022 --> 00:10:53,419
+minus eighty five, ninety five degrees.
+
+158
+00:10:54,566 --> 00:10:59,090
+The four angles are eighty five, ninety
+five, eighty five, and ninety five
+
+159
+00:10:59,090 --> 00:10:59,579
+degrees.
+
+160
+00:11:00,699 --> 00:11:01,766
+Here are the tips.
+
+161
+00:11:02,216 --> 00:11:04,989
+For vertical angles, set the expressions
+equal.
+
+162
+00:11:05,439 --> 00:11:08,085
+For a linear pair, they add to one hundred
+eighty.
+
+163
+00:11:08,535 --> 00:11:12,673
+And the four angles around a point always
+add to three hundred sixty.
+
+164
+00:11:13,799 --> 00:11:14,589
+Your turn.
+
+165
+00:11:15,039 --> 00:11:17,279
+Angles one and two form a linear pair.
+
+166
+00:11:17,729 --> 00:11:22,507
+Angle one is two x, and angle two is three
+x plus thirty. Find both.
+
+167
+00:11:22,957 --> 00:11:24,493
+Pause the video and try it.
+
+168
+00:11:29,033 --> 00:11:34,227
+They add to one hundred eighty: five x
+plus thirty equals one hundred eighty, so
+
+169
+00:11:34,227 --> 00:11:35,006
+x is thirty.
+
+170
+00:11:35,456 --> 00:11:38,592
+The angles are sixty and one hundred
+twenty degrees.
+
+171
+00:11:39,733 --> 00:11:44,640
+Let's put the whole unit together with a
+real design problem on a coordinate map.
+
+172
+00:11:46,066 --> 00:11:51,420
+On a park map measured in meters, the gate
+is at negative forty, ten and the fountain
+
+173
+00:11:51,420 --> 00:11:52,680
+is at eighty, sixty.
+
+174
+00:11:53,130 --> 00:11:57,005
+A bench goes at the midpoint of the
+straight path from the gate to the
+
+175
+00:11:57,005 --> 00:11:57,503
+fountain.
+
+176
+00:11:57,953 --> 00:12:02,454
+How long is the path, where is the bench,
+and how far is the bench from the gate?
+
+177
+00:12:03,600 --> 00:12:09,431
+The change in x is eighty minus negative
+forty, one hundred twenty. The change in y
+
+178
+00:12:09,431 --> 00:12:10,064
+is fifty.
+
+179
+00:12:11,200 --> 00:12:16,128
+The path length is the square root of one
+hundred twenty squared plus fifty squared.
+
+180
+00:12:17,266 --> 00:12:22,229
+That's the square root of sixteen thousand
+nine hundred, which is one hundred thirty
+
+181
+00:12:22,229 --> 00:12:22,642
+meters.
+
+182
+00:12:23,766 --> 00:12:26,604
+The bench is at the midpoint: twenty,
+thirty five.
+
+183
+00:12:27,733 --> 00:12:32,021
+The midpoint is halfway, so the bench is
+sixty five meters from the gate.
+
+184
+00:12:33,166 --> 00:12:38,164
+The path is one hundred thirty meters
+long. The bench is at twenty, thirty five,
+
+185
+00:12:38,164 --> 00:12:40,164
+sixty five meters from the gate.
+
+186
+00:12:41,300 --> 00:12:42,622
+Here's what to remember.
+
+187
+00:12:43,072 --> 00:12:48,412
+Watch for Pythagorean triples: fifty, one
+hundred twenty, one hundred thirty is
+
+188
+00:12:48,412 --> 00:12:50,710
+five, twelve, thirteen, times ten.
+
+189
+00:12:51,160 --> 00:12:53,848
+The midpoint is half the distance from
+each end.
+
+190
+00:12:54,298 --> 00:12:56,026
+And keep the units in your answer.
+
+191
+00:12:57,166 --> 00:13:02,880
+Your turn. A is at zero, zero and B is at
+nine, twelve. Find A B and its midpoint.
+
+192
+00:13:02,880 --> 00:13:04,761
+Pause the video and try it.
+
+193
+00:13:09,300 --> 00:13:14,070
+The square root of eighty one plus one
+hundred forty four is the square root of
+
+194
+00:13:14,070 --> 00:13:16,062
+two hundred twenty five, fifteen.
+
+195
+00:13:16,512 --> 00:13:18,688
+The midpoint is four point five, six.
+
+196
+00:13:19,833 --> 00:13:21,284
+That completes this unit.
+
+197
+00:13:21,734 --> 00:13:23,974
+Next up: Unit 2: Reasoning and Proof.
+
+198
+00:13:24,424 --> 00:13:29,293
+If this helped, subscribe to School STEM,
+Explained, and turn on notifications so
+
+199
+00:13:29,293 --> 00:13:30,376
+you don't miss it.
+

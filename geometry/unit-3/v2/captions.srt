@@ -1,0 +1,884 @@
+1
+00:00:00,000 --> 00:00:00,960
+Quick challenge.
+
+2
+00:00:01,410 --> 00:00:07,254
+Alternate interior angles measure four x
+minus ten and two x plus thirty. Find the
+
+3
+00:00:07,254 --> 00:00:07,682
+angle.
+
+4
+00:00:08,800 --> 00:00:14,432
+Set them equal: two x equals forty, so x
+is twenty. The angle is seventy degrees.
+
+5
+00:00:14,882 --> 00:00:18,893
+By the end of this video, you'll solve
+problems like this on your own.
+
+6
+00:00:20,033 --> 00:00:20,993
+Here's the plan.
+
+7
+00:00:21,443 --> 00:00:26,709
+We'll cover Lines, Transversals and Angle
+Pairs, Parallel Lines and Angle Theorems,
+
+8
+00:00:26,709 --> 00:00:31,214
+Proving Lines Parallel, and Slopes of
+Parallel and Perpendicular Lines.
+
+9
+00:00:31,664 --> 00:00:36,952
+Every topic gets a step-by-step worked
+example, and we finish with a real-world
+
+10
+00:00:36,952 --> 00:00:38,960
+problem: parking lot geometry.
+
+11
+00:00:39,410 --> 00:00:40,519
+Let's get started.
+
+12
+00:00:42,066 --> 00:00:46,998
+Parallel lines are everywhere: railroad
+tracks, notebook paper, the edges of a
+
+13
+00:00:46,998 --> 00:00:47,314
+road.
+
+14
+00:00:47,764 --> 00:00:52,286
+In this unit we'll find out what happens
+to the angles when another line cuts
+
+15
+00:00:52,286 --> 00:00:52,991
+across them.
+
+16
+00:00:54,633 --> 00:00:59,826
+Parallel lines are in the same plane and
+never meet. Perpendicular lines meet at
+
+17
+00:00:59,826 --> 00:01:00,670
+right angles.
+
+18
+00:01:01,120 --> 00:01:06,019
+Skew lines are not in the same plane and
+never meet, like a road and an overpass
+
+19
+00:01:06,019 --> 00:01:07,733
+going a different direction.
+
+20
+00:01:08,866 --> 00:01:13,927
+A transversal is a line that crosses two
+or more other lines. Here it creates eight
+
+21
+00:01:13,927 --> 00:01:15,757
+angles, numbered one to eight.
+
+22
+00:01:16,207 --> 00:01:22,194
+Angles between the two lines are interior:
+three, four, five, and six. Angles outside
+
+23
+00:01:22,194 --> 00:01:25,081
+are exterior: one, two, seven, and eight.
+
+24
+00:01:26,199 --> 00:01:31,219
+Corresponding angles are in the same
+position at each intersection, like angles
+
+25
+00:01:31,219 --> 00:01:32,045
+one and five.
+
+26
+00:01:32,495 --> 00:01:37,287
+Alternate interior angles are inside the
+lines on opposite sides of the
+
+27
+00:01:37,287 --> 00:01:39,919
+transversal, like angles four and five.
+
+28
+00:01:40,369 --> 00:01:45,999
+Alternate exterior angles are outside on
+opposite sides, like one and eight. Same
+
+29
+00:01:45,999 --> 00:01:48,987
+side interior angles are like four and
+six.
+
+30
+00:01:50,133 --> 00:01:53,653
+Let's practice naming angle pairs formed
+by a transversal.
+
+31
+00:01:55,233 --> 00:02:00,209
+Using the figure, classify each pair:
+angles two and six, angles three and six,
+
+32
+00:02:00,209 --> 00:02:03,233
+angles two and seven, and angles three and
+five.
+
+33
+00:02:04,366 --> 00:02:09,511
+Angles two and six are both upper right at
+their intersections. They're corresponding
+
+34
+00:02:09,511 --> 00:02:09,934
+angles.
+
+35
+00:02:11,066 --> 00:02:15,491
+Angles three and six are between the
+lines, on opposite sides of the
+
+36
+00:02:15,491 --> 00:02:17,573
+transversal. Alternate interior.
+
+37
+00:02:18,700 --> 00:02:23,573
+Angles two and seven are outside the
+lines, on opposite sides. Alternate
+
+38
+00:02:23,573 --> 00:02:24,182
+exterior.
+
+39
+00:02:25,300 --> 00:02:29,886
+Angles three and five are inside, on the
+same side. Same side interior.
+
+40
+00:02:31,033 --> 00:02:35,691
+They are corresponding, alternate
+interior, alternate exterior, and same
+
+41
+00:02:35,691 --> 00:02:37,049
+side interior angles.
+
+42
+00:02:38,166 --> 00:02:39,297
+Here's how to tell.
+
+43
+00:02:39,747 --> 00:02:41,880
+Interior means between the two lines.
+
+44
+00:02:42,330 --> 00:02:45,594
+Alternate means on opposite sides of the
+transversal.
+
+45
+00:02:46,044 --> 00:02:49,628
+And corresponding means the same corner at
+each intersection.
+
+46
+00:02:50,766 --> 00:02:55,878
+Your turn. Classify angles four and eight,
+and angles one and eight. Pause the video
+
+47
+00:02:55,878 --> 00:02:56,548
+and try it.
+
+48
+00:03:01,066 --> 00:03:05,269
+Four and eight are corresponding. One and
+eight are alternate exterior.
+
+49
+00:03:06,400 --> 00:03:10,837
+When the two lines are parallel, the angle
+pairs have special relationships.
+
+50
+00:03:11,287 --> 00:03:14,935
+These theorems are some of the most useful
+tools in geometry.
+
+51
+00:03:16,567 --> 00:03:21,443
+If two parallel lines are cut by a
+transversal, corresponding angles are
+
+52
+00:03:21,443 --> 00:03:23,543
+congruent. This is a postulate.
+
+53
+00:03:23,993 --> 00:03:29,073
+So if angle one is one hundred ten
+degrees, angle five is also one hundred
+
+54
+00:03:29,073 --> 00:03:29,347
+ten.
+
+55
+00:03:30,467 --> 00:03:35,579
+Alternate interior angles are also
+congruent, and so are alternate exterior
+
+56
+00:03:35,579 --> 00:03:36,056
+angles.
+
+57
+00:03:36,506 --> 00:03:38,319
+Here's why for the interior pair.
+
+58
+00:03:38,769 --> 00:03:42,204
+Angle four equals angle one, because they
+are vertical.
+
+59
+00:03:42,654 --> 00:03:46,003
+Angle one equals angle five, because they
+correspond.
+
+60
+00:03:47,133 --> 00:03:51,415
+Same side interior angles are
+supplementary. They add to one hundred
+
+61
+00:03:51,415 --> 00:03:52,360
+eighty degrees.
+
+62
+00:03:52,810 --> 00:03:56,863
+If angle four is one hundred ten degrees,
+angle six is seventy.
+
+63
+00:03:58,000 --> 00:04:03,502
+With parallel lines, all eight angles come
+in just two sizes. Four are big and four
+
+64
+00:04:03,502 --> 00:04:04,165
+are small.
+
+65
+00:04:04,615 --> 00:04:08,626
+Any big angle plus any small angle is one
+hundred eighty degrees.
+
+66
+00:04:09,766 --> 00:04:14,331
+Here's a worked example that uses the
+parallel line theorems with algebra.
+
+67
+00:04:15,766 --> 00:04:18,411
+Two parallel lines are cut by a
+transversal.
+
+68
+00:04:18,861 --> 00:04:24,127
+One angle measures three x plus fifteen
+degrees, and its same side interior
+
+69
+00:04:24,127 --> 00:04:28,760
+partner measures two x plus forty degrees.
+Find x and both angles.
+
+70
+00:04:29,899 --> 00:04:34,913
+Same side interior angles of parallel
+lines are supplementary, so they add to
+
+71
+00:04:34,913 --> 00:04:36,150
+one hundred eighty.
+
+72
+00:04:37,299 --> 00:04:38,537
+Combine like terms.
+
+73
+00:04:39,666 --> 00:04:43,655
+Subtract fifty five and divide by five. x
+is twenty five.
+
+74
+00:04:44,799 --> 00:04:50,069
+The angles are ninety and ninety degrees.
+So the transversal is perpendicular to
+
+75
+00:04:50,069 --> 00:04:50,794
+both lines!
+
+76
+00:04:51,933 --> 00:04:55,218
+x is twenty five, and both angles are
+ninety degrees.
+
+77
+00:04:56,366 --> 00:04:57,774
+Here's the rule of thumb.
+
+78
+00:04:58,224 --> 00:05:02,085
+For corresponding and alternate pairs, set
+the expressions equal.
+
+79
+00:05:02,535 --> 00:05:05,757
+For same side interior, add them to one
+hundred eighty.
+
+80
+00:05:06,207 --> 00:05:08,724
+And check the result makes sense in the
+picture.
+
+81
+00:05:09,866 --> 00:05:15,202
+Your turn. Alternate interior angles
+measure four x minus ten and two x plus
+
+82
+00:05:15,202 --> 00:05:18,783
+thirty. Find the angle. Pause the video
+and try it.
+
+83
+00:05:23,333 --> 00:05:28,965
+Set them equal: two x equals forty, so x
+is twenty. The angle is seventy degrees.
+
+84
+00:05:30,100 --> 00:05:33,385
+We've seen that parallel lines create
+congruent angles.
+
+85
+00:05:33,835 --> 00:05:38,678
+The converses let us go the other way: use
+angles to prove lines are parallel.
+
+86
+00:05:40,300 --> 00:05:44,311
+If corresponding angles are congruent,
+then the lines are parallel.
+
+87
+00:05:44,761 --> 00:05:50,115
+The same is true if alternate interior or
+alternate exterior angles are congruent.
+
+88
+00:05:50,565 --> 00:05:55,131
+And if same side interior angles are
+supplementary, the lines are parallel.
+
+89
+00:05:56,267 --> 00:06:01,742
+Angle three is two x plus twenty, and
+angle six is three x minus fifteen. For
+
+90
+00:06:01,742 --> 00:06:03,947
+which x are the lines parallel?
+
+91
+00:06:04,397 --> 00:06:08,976
+Angles three and six are alternate
+interior angles, so they must be
+
+92
+00:06:08,976 --> 00:06:12,119
+congruent. Solving gives x equals thirty
+five.
+
+93
+00:06:13,267 --> 00:06:17,640
+If two lines are parallel to the same
+line, they're parallel to each other.
+
+94
+00:06:18,090 --> 00:06:23,191
+In a plane, if two lines are perpendicular
+to the same line, they're parallel to each
+
+95
+00:06:23,191 --> 00:06:23,551
+other.
+
+96
+00:06:24,001 --> 00:06:28,525
+That's why the rungs of a ladder are
+parallel: each is perpendicular to the
+
+97
+00:06:28,525 --> 00:06:28,887
+rails.
+
+98
+00:06:30,033 --> 00:06:34,967
+Parallel lines prove a familiar fact. Draw
+a line through the top of a triangle,
+
+99
+00:06:34,967 --> 00:06:36,263
+parallel to the base.
+
+100
+00:06:36,713 --> 00:06:41,428
+The alternate interior angles match the
+triangle's base angles, and the three
+
+101
+00:06:41,428 --> 00:06:43,817
+angles at the top form a straight line.
+
+102
+00:06:44,267 --> 00:06:48,277
+So the angles of every triangle add to one
+hundred eighty degrees.
+
+103
+00:06:49,400 --> 00:06:53,048
+Let's decide which lines are parallel from
+the angle measures.
+
+104
+00:06:54,500 --> 00:06:56,377
+Line t crosses lines a and b.
+
+105
+00:06:56,827 --> 00:06:59,494
+At line a, one angle is seventy two
+degrees.
+
+106
+00:06:59,944 --> 00:07:03,741
+At line b, the corresponding angle
+measures six x degrees.
+
+107
+00:07:04,191 --> 00:07:06,495
+For what x are lines a and b parallel?
+
+108
+00:07:06,945 --> 00:07:09,313
+And if x is thirteen, are they parallel?
+
+109
+00:07:10,433 --> 00:07:15,117
+By the converse of the corresponding
+angles postulate, the lines are parallel
+
+110
+00:07:15,117 --> 00:07:17,793
+when the corresponding angles are
+congruent.
+
+111
+00:07:18,933 --> 00:07:21,216
+Divide by six. x equals twelve.
+
+112
+00:07:22,333 --> 00:07:25,533
+If x is thirteen, the angle is seventy
+eight degrees.
+
+113
+00:07:26,667 --> 00:07:31,735
+Seventy eight is not seventy two, so the
+corresponding angles aren't congruent, and
+
+114
+00:07:31,735 --> 00:07:33,323
+the lines aren't parallel.
+
+115
+00:07:34,467 --> 00:07:39,785
+The lines are parallel exactly when x is
+twelve. When x is thirteen, they are not
+
+116
+00:07:39,785 --> 00:07:40,376
+parallel.
+
+117
+00:07:41,500 --> 00:07:42,823
+Here's what to remember.
+
+118
+00:07:43,273 --> 00:07:45,705
+To prove lines parallel, use a converse.
+
+119
+00:07:46,155 --> 00:07:49,760
+A congruent corresponding or alternate
+pair proves parallel.
+
+120
+00:07:50,210 --> 00:07:53,474
+And if they're not congruent, the lines
+are not parallel.
+
+121
+00:07:54,600 --> 00:07:59,865
+Your turn. Same side interior angles are
+ninety five and eighty five degrees. Are
+
+122
+00:07:59,865 --> 00:08:02,920
+the lines parallel? Pause the video and
+try it.
+
+123
+00:08:07,467 --> 00:08:12,088
+Yes. They add to one hundred eighty, so
+they're supplementary, and the lines are
+
+124
+00:08:12,088 --> 00:08:12,608
+parallel.
+
+125
+00:08:13,733 --> 00:08:18,771
+On the coordinate plane, slope tells us
+immediately whether lines are parallel or
+
+126
+00:08:18,771 --> 00:08:19,642
+perpendicular.
+
+127
+00:08:20,092 --> 00:08:23,122
+Let's see the rules, and use them to write
+equations.
+
+128
+00:08:24,766 --> 00:08:28,628
+Parallel lines rise at the same rate, so
+they have the same slope.
+
+129
+00:08:29,078 --> 00:08:35,018
+y equals two x plus one and y equals two x
+minus three are parallel, because both
+
+130
+00:08:35,018 --> 00:08:36,118
+slopes are two.
+
+131
+00:08:37,266 --> 00:08:42,383
+Perpendicular slopes multiply to negative
+one. Flip the fraction and change the
+
+132
+00:08:42,383 --> 00:08:42,706
+sign.
+
+133
+00:08:43,156 --> 00:08:47,300
+A line with slope two thirds is
+perpendicular to a line with slope
+
+134
+00:08:47,300 --> 00:08:48,682
+negative three halves.
+
+135
+00:08:49,132 --> 00:08:54,060
+Horizontal and vertical lines are the
+exception: they're perpendicular, but a
+
+136
+00:08:54,060 --> 00:08:55,788
+vertical line has no slope.
+
+137
+00:08:56,933 --> 00:09:02,426
+Write the line through two, one that is
+parallel to y equals three x minus one.
+
+138
+00:09:02,426 --> 00:09:04,442
+The slope must also be three.
+
+139
+00:09:04,892 --> 00:09:10,503
+Use point slope form: y minus one equals
+three times the quantity x minus two.
+
+140
+00:09:10,953 --> 00:09:15,888
+Distribute and add one: y equals three x
+minus five. Same slope, different
+
+141
+00:09:15,888 --> 00:09:18,356
+intercept, so the lines are parallel.
+
+142
+00:09:19,500 --> 00:09:24,033
+Write the line through four, one
+perpendicular to y equals two x plus
+
+143
+00:09:24,033 --> 00:09:24,428
+seven.
+
+144
+00:09:24,878 --> 00:09:30,658
+The perpendicular slope is negative one
+half. Point slope form gives y minus one
+
+145
+00:09:30,658 --> 00:09:33,838
+equals negative one half times x minus
+four.
+
+146
+00:09:34,288 --> 00:09:37,786
+Simplify: y equals negative one half x
+plus three.
+
+147
+00:09:38,933 --> 00:09:43,328
+Here's a worked example on writing the
+equation of a perpendicular line.
+
+148
+00:09:44,766 --> 00:09:50,072
+Write the equation of the line through
+negative six, two that is perpendicular to
+
+149
+00:09:50,072 --> 00:09:52,233
+three x minus two y equals eight.
+
+150
+00:09:53,366 --> 00:09:59,247
+First find the given line's slope. Solve
+for y: y equals three halves x minus four.
+
+151
+00:09:59,247 --> 00:10:01,089
+The slope is three halves.
+
+152
+00:10:02,233 --> 00:10:06,756
+The perpendicular slope is the opposite
+reciprocal: negative two thirds.
+
+153
+00:10:07,900 --> 00:10:10,566
+Use point slope form with negative six,
+two.
+
+154
+00:10:11,700 --> 00:10:17,383
+Distribute: negative two thirds x minus
+four. Add two: y equals negative two
+
+155
+00:10:17,383 --> 00:10:18,804
+thirds x minus two.
+
+156
+00:10:19,933 --> 00:10:24,541
+The perpendicular line is y equals
+negative two thirds x minus two.
+
+157
+00:10:25,666 --> 00:10:26,498
+Watch out.
+
+158
+00:10:26,948 --> 00:10:31,678
+Solve for y before reading the slope,
+because the three in three x is not the
+
+159
+00:10:31,678 --> 00:10:32,047
+slope.
+
+160
+00:10:32,497 --> 00:10:35,100
+For perpendicular, flip and change the
+sign.
+
+161
+00:10:35,550 --> 00:10:38,558
+And check that the slopes multiply to
+negative one.
+
+162
+00:10:39,700 --> 00:10:45,082
+Your turn. Write the line through one,
+four parallel to y equals negative five x
+
+163
+00:10:45,082 --> 00:10:47,572
+plus two. Pause the video and try it.
+
+164
+00:10:52,100 --> 00:10:58,254
+The slope is negative five. Y minus four
+equals negative five times x minus one,
+
+165
+00:10:58,254 --> 00:11:01,870
+which gives y equals negative five x plus
+nine.
+
+166
+00:11:03,000 --> 00:11:06,563
+Let's put the whole unit together with a
+parking lot design.
+
+167
+00:11:08,100 --> 00:11:13,220
+Parking lines are painted parallel to each
+other, crossing the curb at sixty degrees.
+
+168
+00:11:13,670 --> 00:11:18,986
+On a map, the curb is y equals one half x
+plus one, and one parking line passes
+
+169
+00:11:18,986 --> 00:11:21,073
+through two, two and four, six.
+
+170
+00:11:21,523 --> 00:11:25,064
+What angle does each line make on the
+other side of the curb?
+
+171
+00:11:25,514 --> 00:11:28,458
+And is the parking line perpendicular to
+the curb?
+
+172
+00:11:29,600 --> 00:11:34,359
+The angle on the other side forms a linear
+pair with sixty degrees, so it's one
+
+173
+00:11:34,359 --> 00:11:35,744
+hundred twenty degrees.
+
+174
+00:11:36,867 --> 00:11:41,684
+Since the parking lines are parallel,
+corresponding angles match. Every line
+
+175
+00:11:41,684 --> 00:11:45,677
+makes sixty and one hundred twenty degree
+angles with the curb.
+
+176
+00:11:46,800 --> 00:11:51,664
+The parking line's slope is six minus two
+over four minus two, which is two.
+
+177
+00:11:52,800 --> 00:11:57,493
+The curb's slope is one half. Two times
+one half is one, not negative one.
+
+178
+00:11:58,633 --> 00:12:03,631
+The angle on the other side is one hundred
+twenty degrees, and the parking line is
+
+179
+00:12:03,631 --> 00:12:05,460
+not perpendicular to the curb.
+
+180
+00:12:06,600 --> 00:12:07,923
+Here's what to remember.
+
+181
+00:12:08,373 --> 00:12:13,173
+Parallel lines cut by a transversal repeat
+the same two angle sizes.
+
+182
+00:12:13,623 --> 00:12:15,820
+Linear pairs add to one hundred eighty.
+
+183
+00:12:16,270 --> 00:12:21,070
+And lines are perpendicular only when
+their slopes multiply to negative one.
+
+184
+00:12:22,200 --> 00:12:27,853
+Your turn. Are y equals four x minus one
+and y equals negative one fourth x plus
+
+185
+00:12:27,853 --> 00:12:31,245
+three perpendicular? Pause the video and
+try it.
+
+186
+00:12:35,767 --> 00:12:40,865
+Four times negative one fourth is negative
+one, so yes, they're perpendicular.
+
+187
+00:12:42,000 --> 00:12:43,451
+That completes this unit.
+
+188
+00:12:43,901 --> 00:12:46,226
+Next up: Unit 4: Transformations.
+
+189
+00:12:46,676 --> 00:12:51,546
+If this helped, subscribe to School STEM,
+Explained, and turn on notifications so
+
+190
+00:12:51,546 --> 00:12:52,628
+you don't miss it.
+

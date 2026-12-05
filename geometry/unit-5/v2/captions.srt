@@ -1,0 +1,852 @@
+1
+00:00:00,000 --> 00:00:00,960
+Quick challenge.
+
+2
+00:00:01,410 --> 00:00:07,807
+In two triangles P Q R and S R Q, P Q
+matches S R, P R matches S Q, and they
+
+3
+00:00:07,807 --> 00:00:12,269
+share side Q R. Which shortcut proves them
+congruent?
+
+4
+00:00:13,400 --> 00:00:15,832
+Three pairs of sides match, so it's SSS.
+
+5
+00:00:16,282 --> 00:00:20,293
+By the end of this video, you'll solve
+problems like this on your own.
+
+6
+00:00:21,433 --> 00:00:22,393
+Here's the plan.
+
+7
+00:00:22,843 --> 00:00:29,484
+We'll cover Triangle Angle Theorems,
+Congruence, SSS and SAS, ASA, AAS and HL,
+
+8
+00:00:29,484 --> 00:00:32,379
+and CPCTC and Isosceles Triangles.
+
+9
+00:00:32,829 --> 00:00:37,930
+Every topic gets a step-by-step worked
+example, and we finish with a real-world
+
+10
+00:00:37,930 --> 00:00:40,125
+problem: measuring across a river.
+
+11
+00:00:40,575 --> 00:00:41,685
+Let's get started.
+
+12
+00:00:43,233 --> 00:00:48,850
+Triangles are the most important shape in
+geometry. Every polygon can be split into
+
+13
+00:00:48,850 --> 00:00:49,526
+triangles.
+
+14
+00:00:49,976 --> 00:00:53,624
+Let's classify triangles and learn two key
+angle theorems.
+
+15
+00:00:55,266 --> 00:01:00,893
+By sides, a triangle is scalene if no
+sides are equal, isosceles if at least two
+
+16
+00:01:00,893 --> 00:01:03,565
+are, and equilateral if all three are.
+
+17
+00:01:04,015 --> 00:01:09,321
+By angles, it's acute if all angles are
+less than ninety degrees, right if one is
+
+18
+00:01:09,321 --> 00:01:12,335
+ninety, and obtuse if one is more than
+ninety.
+
+19
+00:01:13,466 --> 00:01:18,458
+The three interior angles of a triangle
+always add to one hundred eighty degrees.
+
+20
+00:01:18,908 --> 00:01:23,780
+So in a right triangle, the two acute
+angles add to ninety degrees. They're
+
+21
+00:01:23,780 --> 00:01:24,690
+complementary.
+
+22
+00:01:25,833 --> 00:01:29,545
+Extend one side of a triangle, and you get
+an exterior angle.
+
+23
+00:01:29,995 --> 00:01:35,066
+The exterior angle equals the sum of the
+two remote interior angles, the ones not
+
+24
+00:01:35,066 --> 00:01:35,755
+next to it.
+
+25
+00:01:36,205 --> 00:01:41,378
+If the remote angles are fifty and sixty
+five degrees, the exterior angle is one
+
+26
+00:01:41,378 --> 00:01:42,413
+hundred fifteen.
+
+27
+00:01:43,533 --> 00:01:46,562
+Let's use the exterior angle theorem with
+algebra.
+
+28
+00:01:48,633 --> 00:01:53,028
+An exterior angle of a triangle measures
+five x minus ten degrees.
+
+29
+00:01:53,478 --> 00:01:58,869
+The two remote interior angles measure two
+x plus fifteen and x plus twenty five
+
+30
+00:01:58,869 --> 00:01:59,408
+degrees.
+
+31
+00:01:59,858 --> 00:02:02,226
+Find x and all three interior angles.
+
+32
+00:02:03,366 --> 00:02:07,505
+The exterior angle equals the sum of the
+remote interior angles.
+
+33
+00:02:08,633 --> 00:02:11,278
+Combine the right side: three x plus
+forty.
+
+34
+00:02:12,400 --> 00:02:16,986
+Subtract three x and add ten: two x is
+fifty, so x is twenty five.
+
+35
+00:02:18,133 --> 00:02:21,248
+The remote angles are sixty five and fifty
+degrees.
+
+36
+00:02:22,366 --> 00:02:27,817
+The exterior angle is one hundred fifteen,
+so the adjacent interior angle is sixty
+
+37
+00:02:27,817 --> 00:02:28,681
+five degrees.
+
+38
+00:02:29,800 --> 00:02:35,515
+x is twenty five, and the interior angles
+are sixty five, fifty, and sixty five
+
+39
+00:02:35,515 --> 00:02:38,120
+degrees. It's an isosceles triangle!
+
+40
+00:02:39,266 --> 00:02:40,098
+Watch out.
+
+41
+00:02:40,548 --> 00:02:45,558
+The exterior angle equals the sum of the
+two remote interior angles, not the
+
+42
+00:02:45,558 --> 00:02:46,415
+adjacent one.
+
+43
+00:02:46,865 --> 00:02:48,977
+The adjacent angle is its supplement.
+
+44
+00:02:49,427 --> 00:02:52,926
+And check that the interior angles add to
+one hundred eighty.
+
+45
+00:02:54,066 --> 00:02:59,414
+Your turn. A right triangle has one acute
+angle of thirty seven degrees. Find the
+
+46
+00:02:59,414 --> 00:03:02,450
+other acute angle. Pause the video and try
+it.
+
+47
+00:03:07,000 --> 00:03:12,312
+The acute angles of a right triangle are
+complementary, so it's ninety minus thirty
+
+48
+00:03:12,312 --> 00:03:14,040
+seven, fifty three degrees.
+
+49
+00:03:15,166 --> 00:03:18,686
+Congruent triangles have exactly the same
+size and shape.
+
+50
+00:03:19,136 --> 00:03:24,000
+The good news is you don't have to check
+all six parts. A few shortcuts are enough.
+
+51
+00:03:25,633 --> 00:03:31,533
+If triangle A B C is congruent to triangle
+D E F, all three pairs of sides and all
+
+52
+00:03:31,533 --> 00:03:33,547
+three pairs of angles match.
+
+53
+00:03:33,997 --> 00:03:39,626
+The order of the letters tells you which
+parts match. A matches D, B matches E, and
+
+54
+00:03:39,626 --> 00:03:40,440
+C matches F.
+
+55
+00:03:40,890 --> 00:03:44,901
+So side A B matches D E, and angle C
+matches angle F.
+
+56
+00:03:46,033 --> 00:03:51,190
+If three sides of one triangle are
+congruent to three sides of another, the
+
+57
+00:03:51,190 --> 00:03:53,734
+triangles are congruent. This is SSS.
+
+58
+00:03:54,184 --> 00:03:58,974
+That's why triangles are used in bridges
+and roofs. Once the side lengths are
+
+59
+00:03:58,974 --> 00:04:00,840
+fixed, the shape can't change.
+
+60
+00:04:01,966 --> 00:04:07,321
+If two sides and the angle between them
+match, the triangles are congruent. This
+
+61
+00:04:07,321 --> 00:04:07,790
+is SAS.
+
+62
+00:04:08,240 --> 00:04:12,485
+The angle must be the included angle, the
+one formed by the two sides.
+
+63
+00:04:13,633 --> 00:04:18,404
+Two sides and an angle that is not between
+them is not enough. It can make two
+
+64
+00:04:18,404 --> 00:04:19,627
+different triangles.
+
+65
+00:04:20,077 --> 00:04:25,347
+And AAA, three matching angles, only
+proves the triangles have the same shape,
+
+66
+00:04:25,347 --> 00:04:26,563
+not the same size.
+
+67
+00:04:27,700 --> 00:04:31,988
+Here's a worked example on deciding which
+congruence shortcut applies.
+
+68
+00:04:33,433 --> 00:04:39,535
+Given that A B is congruent to C B, and
+ray B D bisects angle A B C, with D on
+
+69
+00:04:39,535 --> 00:04:40,473
+segment A C.
+
+70
+00:04:40,923 --> 00:04:45,318
+Prove that triangle A B D is congruent to
+triangle C B D.
+
+71
+00:04:46,467 --> 00:04:48,984
+A B is congruent to C B. That's given.
+
+72
+00:04:50,133 --> 00:04:53,867
+B D bisects angle A B C, so the two halves
+are congruent.
+
+73
+00:04:55,000 --> 00:05:00,088
+B D is shared by both triangles, and it's
+congruent to itself by the reflexive
+
+74
+00:05:00,088 --> 00:05:00,675
+property.
+
+75
+00:05:01,800 --> 00:05:07,370
+We have a side, the included angle, and a
+side. So the triangles are congruent by
+
+76
+00:05:07,370 --> 00:05:07,645
+SAS.
+
+77
+00:05:08,767 --> 00:05:11,177
+The triangles are congruent by SAS.
+
+78
+00:05:12,300 --> 00:05:13,367
+Here are the tips.
+
+79
+00:05:13,817 --> 00:05:16,846
+A shared side counts, using the reflexive
+property.
+
+80
+00:05:17,296 --> 00:05:20,560
+Check that the angle is between the two
+sides for SAS.
+
+81
+00:05:21,010 --> 00:05:24,594
+And keep the vertex order matching in your
+congruence statement.
+
+82
+00:05:25,733 --> 00:05:26,523
+Your turn.
+
+83
+00:05:26,973 --> 00:05:34,064
+In two triangles P Q R and S R Q, P Q
+matches S R, P R matches S Q, and they
+
+84
+00:05:34,064 --> 00:05:35,463
+share side Q R.
+
+85
+00:05:35,913 --> 00:05:37,897
+Which shortcut proves them congruent?
+
+86
+00:05:38,347 --> 00:05:39,883
+Pause the video and try it.
+
+87
+00:05:44,433 --> 00:05:46,865
+Three pairs of sides match, so it's SSS.
+
+88
+00:05:48,000 --> 00:05:50,368
+Here are the remaining congruence
+shortcuts.
+
+89
+00:05:50,818 --> 00:05:54,082
+Two use angles, and one is special for
+right triangles.
+
+90
+00:05:55,700 --> 00:06:00,938
+If two angles and the side between them
+match, the triangles are congruent. This
+
+91
+00:06:00,938 --> 00:06:01,396
+is ASA.
+
+92
+00:06:02,533 --> 00:06:08,068
+If two angles and a side that is not
+between them match, the triangles are also
+
+93
+00:06:08,068 --> 00:06:09,680
+congruent. This is AAS.
+
+94
+00:06:10,130 --> 00:06:16,033
+AAS works because if two angles match, the
+third angle must match too, which turns it
+
+95
+00:06:16,033 --> 00:06:16,658
+into ASA.
+
+96
+00:06:17,800 --> 00:06:22,383
+For right triangles only, if the
+hypotenuse and one leg match, the
+
+97
+00:06:22,383 --> 00:06:24,883
+triangles are congruent. This is HL.
+
+98
+00:06:25,333 --> 00:06:30,277
+It works because of the Pythagorean
+theorem. Knowing the hypotenuse and a leg
+
+99
+00:06:30,277 --> 00:06:31,626
+fixes the third side.
+
+100
+00:06:32,767 --> 00:06:38,569
+The five ways to prove triangles congruent
+are SSS, SAS, ASA, AAS, and HL.
+
+101
+00:06:39,019 --> 00:06:41,857
+And the two that don't work are SSA and
+AAA.
+
+102
+00:06:43,000 --> 00:06:46,605
+Let's decide which shortcut fits three
+different situations.
+
+103
+00:06:48,100 --> 00:06:51,385
+Which shortcut, if any, proves the
+triangles congruent?
+
+104
+00:06:51,835 --> 00:06:58,257
+First: angle A matches angle D, angle B
+matches angle E, and side B C matches E F.
+
+105
+00:06:58,707 --> 00:07:03,507
+Second: two right triangles each have
+hypotenuse thirteen and a leg of five.
+
+106
+00:07:03,957 --> 00:07:09,247
+Third: A B matches D E, B C matches E F,
+and angle A matches angle D.
+
+107
+00:07:10,367 --> 00:07:16,207
+In the first case, side B C is not between
+angles A and B. So it's angle, angle,
+
+108
+00:07:16,207 --> 00:07:16,937
+side: AAS.
+
+109
+00:07:18,067 --> 00:07:20,797
+AAS works, so the triangles are congruent.
+
+110
+00:07:21,933 --> 00:07:26,710
+In the second case, they're right
+triangles with matching hypotenuses and
+
+111
+00:07:26,710 --> 00:07:27,757
+legs. That's HL.
+
+112
+00:07:28,900 --> 00:07:33,935
+In the third case, angle A is not between
+sides A B and B C. That's SSA.
+
+113
+00:07:35,067 --> 00:07:39,056
+SSA isn't a valid shortcut, so we can't
+conclude congruence.
+
+114
+00:07:40,200 --> 00:07:45,576
+The first is AAS, the second is HL, and
+the third is SSA, which isn't enough.
+
+115
+00:07:46,700 --> 00:07:47,767
+Here's the method.
+
+116
+00:07:48,217 --> 00:07:51,950
+Write the matching parts in order as you
+go around the triangle.
+
+117
+00:07:52,400 --> 00:07:55,579
+Check whether a side or angle is between
+the other two.
+
+118
+00:07:56,029 --> 00:07:59,698
+And remember that SSA and AAA never prove
+congruence.
+
+119
+00:08:00,833 --> 00:08:07,216
+Your turn. Angle P matches angle X, side P
+Q matches X Y, and angle Q matches angle
+
+120
+00:08:07,216 --> 00:08:10,753
+Y. Which shortcut? Pause the video and try
+it.
+
+121
+00:08:15,300 --> 00:08:19,204
+Side P Q is between angles P and Q, so
+it's ASA.
+
+122
+00:08:20,333 --> 00:08:25,133
+Once you prove two triangles congruent,
+every matching part is congruent too.
+
+123
+00:08:25,583 --> 00:08:30,234
+We'll use that idea, and then study
+isosceles and equilateral triangles.
+
+124
+00:08:31,866 --> 00:08:37,306
+CPCTC stands for corresponding parts of
+congruent triangles are congruent.
+
+125
+00:08:37,756 --> 00:08:43,099
+It's used after a congruence proof. First
+prove the triangles congruent with a
+
+126
+00:08:43,099 --> 00:08:46,866
+shortcut. Then CPCTC gives you any other
+matching part.
+
+127
+00:08:48,000 --> 00:08:53,072
+In an isosceles triangle, the two equal
+sides are called legs, and the third side
+
+128
+00:08:53,072 --> 00:08:53,824
+is the base.
+
+129
+00:08:54,274 --> 00:08:59,010
+The base angles theorem says the angles
+opposite the equal sides are congruent.
+
+130
+00:08:59,460 --> 00:09:04,575
+The converse is also true: if two angles
+are equal, the sides opposite them are
+
+131
+00:09:04,575 --> 00:09:04,964
+equal.
+
+132
+00:09:06,100 --> 00:09:11,585
+An equilateral triangle has all three
+sides equal, so all three angles are equal
+
+133
+00:09:11,585 --> 00:09:11,860
+too.
+
+134
+00:09:12,310 --> 00:09:16,448
+Since the angles add to one hundred
+eighty, each one is sixty degrees.
+
+135
+00:09:17,566 --> 00:09:23,134
+An isosceles triangle has a vertex angle
+of forty degrees. Find the base angles.
+
+136
+00:09:23,584 --> 00:09:29,077
+The base angles are equal, so forty plus
+two x equals one hundred eighty. Each base
+
+137
+00:09:29,077 --> 00:09:30,731
+angle is seventy degrees.
+
+138
+00:09:31,866 --> 00:09:35,834
+Here's a worked example on isosceles
+triangles with algebra.
+
+139
+00:09:37,266 --> 00:09:39,869
+In triangle A B C, A B equals A C.
+
+140
+00:09:40,319 --> 00:09:45,711
+Angle B measures three x plus four
+degrees, and angle C measures five x minus
+
+141
+00:09:45,711 --> 00:09:46,761
+twenty degrees.
+
+142
+00:09:47,211 --> 00:09:49,281
+Find x and the measure of angle A.
+
+143
+00:09:50,399 --> 00:09:55,071
+A B equals A C, so the angles opposite
+them, B and C, are congruent.
+
+144
+00:09:56,199 --> 00:09:57,778
+Set the expressions equal.
+
+145
+00:09:58,899 --> 00:10:04,105
+Subtract three x and add twenty: twenty
+four equals two x, so x is twelve.
+
+146
+00:10:05,233 --> 00:10:09,222
+Each base angle is three times twelve plus
+four, forty degrees.
+
+147
+00:10:10,366 --> 00:10:14,227
+Angle A is one hundred eighty minus
+eighty, one hundred degrees.
+
+148
+00:10:15,366 --> 00:10:18,267
+x is twelve, and angle A is one hundred
+degrees.
+
+149
+00:10:19,399 --> 00:10:20,231
+Watch out.
+
+150
+00:10:20,681 --> 00:10:24,521
+The equal angles are opposite the equal
+sides, not next to them.
+
+151
+00:10:24,971 --> 00:10:27,830
+The vertex angle sits between the equal
+sides.
+
+152
+00:10:28,280 --> 00:10:30,563
+And finish with the triangle sum theorem.
+
+153
+00:10:31,699 --> 00:10:37,181
+Your turn. An isosceles triangle has base
+angles of fifty two degrees. What's the
+
+154
+00:10:37,181 --> 00:10:39,955
+vertex angle? Pause the video and try it.
+
+155
+00:10:44,499 --> 00:10:48,574
+One hundred eighty minus one hundred four
+is seventy six degrees.
+
+156
+00:10:49,700 --> 00:10:54,134
+Let's put the whole unit together with a
+classic surveying trick that uses
+
+157
+00:10:54,134 --> 00:10:55,332
+congruent triangles.
+
+158
+00:10:56,767 --> 00:11:02,201
+To measure the width of a river from A to
+B, a surveyor walks from B along the bank
+
+159
+00:11:02,201 --> 00:11:05,279
+forty meters to C, then forty more meters
+to D.
+
+160
+00:11:05,729 --> 00:11:11,043
+At D she turns ninety degrees away from
+the river and walks until A, C, and her
+
+161
+00:11:11,043 --> 00:11:12,321
+position E line up.
+
+162
+00:11:12,771 --> 00:11:14,413
+D E is thirty five meters.
+
+163
+00:11:14,863 --> 00:11:17,253
+Why is the river thirty five meters wide?
+
+164
+00:11:18,400 --> 00:11:22,197
+B C and D C are both forty meters, so
+they're congruent.
+
+165
+00:11:23,333 --> 00:11:26,000
+The angles at B and D are both right
+angles.
+
+166
+00:11:27,133 --> 00:11:30,675
+The angles at C are vertical angles, so
+they're congruent.
+
+167
+00:11:31,800 --> 00:11:36,536
+That's an angle, the side between, and an
+angle: ASA. So the triangles are
+
+168
+00:11:36,536 --> 00:11:37,176
+congruent.
+
+169
+00:11:38,300 --> 00:11:42,353
+By CPCTC, A B equals E D, thirty five
+meters.
+
+170
+00:11:43,500 --> 00:11:49,740
+The triangles are congruent by ASA, so by
+CPCTC the river is thirty five meters
+
+171
+00:11:49,740 --> 00:11:50,135
+wide.
+
+172
+00:11:51,267 --> 00:11:52,589
+Here's what to remember.
+
+173
+00:11:53,039 --> 00:11:56,581
+Look for hidden facts like vertical angles
+and shared sides.
+
+174
+00:11:57,031 --> 00:12:02,001
+Prove the triangles congruent first, then
+use CPCTC for the part you want.
+
+175
+00:12:02,451 --> 00:12:05,907
+And this is how surveyors measure
+distances they can't reach.
+
+176
+00:12:07,033 --> 00:12:07,823
+Your turn.
+
+177
+00:12:08,273 --> 00:12:12,283
+Triangle P Q R is congruent to triangle X
+Y Z.
+
+178
+00:12:12,733 --> 00:12:19,368
+P Q is nine, Y Z is twelve, and angle R is
+forty degrees. Find X Y and angle Z.
+
+179
+00:12:19,818 --> 00:12:21,354
+Pause the video and try it.
+
+180
+00:12:25,900 --> 00:12:32,172
+X Y matches P Q, so it's nine. Angle Z
+matches angle R, so it's forty degrees.
+
+181
+00:12:33,300 --> 00:12:34,751
+That completes this unit.
+
+182
+00:12:35,201 --> 00:12:38,486
+Next up: Unit 6: Relationships Within
+Triangles.
+
+183
+00:12:38,936 --> 00:12:43,806
+If this helped, subscribe to School STEM,
+Explained, and turn on notifications so
+
+184
+00:12:43,806 --> 00:12:44,888
+you don't miss it.
+

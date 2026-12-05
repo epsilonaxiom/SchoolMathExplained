@@ -1,0 +1,796 @@
+1
+00:00:00,000 --> 00:00:00,960
+Quick challenge.
+
+2
+00:00:01,410 --> 00:00:09,384
+Triangle P Q R is similar to triangle S T
+U. P Q is five, S T is fifteen, and Q R is
+
+3
+00:00:09,384 --> 00:00:10,903
+seven. Find T U.
+
+4
+00:00:12,033 --> 00:00:16,364
+The scale factor is three, so T U is seven
+times three, twenty one.
+
+5
+00:00:16,814 --> 00:00:20,825
+By the end of this video, you'll solve
+problems like this on your own.
+
+6
+00:00:21,967 --> 00:00:22,927
+Here's the plan.
+
+7
+00:00:23,377 --> 00:00:28,073
+We'll cover Dilations and Similar
+Polygons, Proving Triangles Similar,
+
+8
+00:00:28,073 --> 00:00:31,697
+Proportions in Triangles, and Using
+Similar Triangles.
+
+9
+00:00:32,147 --> 00:00:37,397
+Every topic gets a step-by-step worked
+example, and we finish with a real-world
+
+10
+00:00:37,397 --> 00:00:39,059
+problem: scaling a mural.
+
+11
+00:00:39,509 --> 00:00:40,618
+Let's get started.
+
+12
+00:00:42,166 --> 00:00:46,881
+Two figures are similar when they have the
+same shape but maybe a different size.
+
+13
+00:00:47,331 --> 00:00:51,960
+A photo and its enlargement are similar.
+Let's make that idea precise.
+
+14
+00:00:53,599 --> 00:00:58,698
+A dilation stretches or shrinks a figure
+from a center point by a scale factor k.
+
+15
+00:00:59,148 --> 00:01:04,705
+With the center at the origin, multiply
+every coordinate by k. Here, k is two, so
+
+16
+00:01:04,705 --> 00:01:06,145
+the triangle doubles.
+
+17
+00:01:06,595 --> 00:01:11,621
+If k is greater than one it's an
+enlargement. If k is between zero and one,
+
+18
+00:01:11,621 --> 00:01:12,761
+it's a reduction.
+
+19
+00:01:13,899 --> 00:01:18,964
+Similar polygons have corresponding angles
+congruent and corresponding sides
+
+20
+00:01:18,964 --> 00:01:19,830
+proportional.
+
+21
+00:01:20,280 --> 00:01:25,493
+The ratio of corresponding sides is the
+scale factor. We write the similarity with
+
+22
+00:01:25,493 --> 00:01:26,637
+a squiggle symbol.
+
+23
+00:01:27,087 --> 00:01:31,013
+Order matters. A matches D, B matches E,
+and C matches F.
+
+24
+00:01:32,133 --> 00:01:37,230
+Two similar rectangles: one is four by
+six, the other is ten by x. Set up a
+
+25
+00:01:37,230 --> 00:01:37,978
+proportion.
+
+26
+00:01:38,428 --> 00:01:43,845
+Cross multiply: four x is sixty, so x is
+fifteen. The scale factor is two and a
+
+27
+00:01:43,845 --> 00:01:44,188
+half.
+
+28
+00:01:45,333 --> 00:01:48,917
+If the scale factor is k, perimeters also
+scale by k.
+
+29
+00:01:49,367 --> 00:01:54,798
+But areas scale by k squared. Double the
+sides, and the area becomes four times as
+
+30
+00:01:54,798 --> 00:01:55,063
+big.
+
+31
+00:01:56,200 --> 00:01:59,848
+Let's see how a scale factor affects
+sides, perimeter and area.
+
+32
+00:02:01,300 --> 00:02:04,799
+Triangle A B C is similar to triangle D E
+F.
+
+33
+00:02:05,249 --> 00:02:09,003
+A B is six, B C is eight, C A is ten, and
+D E is nine.
+
+34
+00:02:09,453 --> 00:02:15,552
+Find E F, F D, the perimeter ratio, and
+the area of D E F, if A B C has area
+
+35
+00:02:15,552 --> 00:02:16,515
+twenty four.
+
+36
+00:02:17,633 --> 00:02:22,455
+The scale factor from A B C to D E F is
+nine over six, one and a half.
+
+37
+00:02:23,600 --> 00:02:28,443
+Multiply each side by one and a half: E F
+is twelve and F D is fifteen.
+
+38
+00:02:29,567 --> 00:02:33,812
+The perimeters are twenty four and thirty
+six, a ratio of two to three.
+
+39
+00:02:34,933 --> 00:02:40,362
+Areas scale by k squared, two point two
+five. Twenty four times that is fifty
+
+40
+00:02:40,362 --> 00:02:40,715
+four.
+
+41
+00:02:41,833 --> 00:02:47,410
+E F is twelve, F D is fifteen, the
+perimeter ratio is two to three, and the
+
+42
+00:02:47,410 --> 00:02:49,492
+area of D E F is fifty four.
+
+43
+00:02:50,633 --> 00:02:55,690
+Here are the tips. Match the vertices in
+the order they're written. Perimeters
+
+44
+00:02:55,690 --> 00:02:58,996
+scale by k. And areas scale by k squared,
+not by k.
+
+45
+00:03:00,133 --> 00:03:00,923
+Your turn.
+
+46
+00:03:01,373 --> 00:03:04,253
+Two similar squares have a scale factor of
+three.
+
+47
+00:03:04,703 --> 00:03:06,345
+The small one has area five.
+
+48
+00:03:06,795 --> 00:03:08,438
+What's the area of the big one?
+
+49
+00:03:08,888 --> 00:03:10,424
+Pause the video and try it.
+
+50
+00:03:14,967 --> 00:03:19,361
+Areas scale by three squared, nine. Five
+times nine is forty five.
+
+51
+00:03:20,500 --> 00:03:25,065
+You don't need to check every angle and
+side to know two triangles are similar.
+
+52
+00:03:25,515 --> 00:03:27,094
+Three shortcuts do the job.
+
+53
+00:03:28,733 --> 00:03:33,539
+If two angles of one triangle match two
+angles of another, the triangles are
+
+54
+00:03:33,539 --> 00:03:34,045
+similar.
+
+55
+00:03:34,495 --> 00:03:39,047
+Why only two? The third angle is forced,
+because all three always add to one
+
+56
+00:03:39,047 --> 00:03:39,466
+eighty.
+
+57
+00:03:39,916 --> 00:03:44,492
+This is the most common test. Look for
+vertical angles, shared angles, and
+
+58
+00:03:44,492 --> 00:03:45,420
+parallel lines.
+
+59
+00:03:46,567 --> 00:03:50,855
+S S S similarity: all three pairs of sides
+are in the same ratio.
+
+60
+00:03:51,305 --> 00:03:56,709
+S A S similarity: two pairs of sides are
+in the same ratio, and the angles between
+
+61
+00:03:56,709 --> 00:03:57,961
+them are congruent.
+
+62
+00:03:59,100 --> 00:04:04,168
+When a line inside a triangle is parallel
+to one side, it cuts off a smaller,
+
+63
+00:04:04,168 --> 00:04:05,287
+similar triangle.
+
+64
+00:04:05,737 --> 00:04:10,941
+They share the top angle, and the parallel
+line makes matching corresponding angles.
+
+65
+00:04:10,941 --> 00:04:11,561
+That's AA.
+
+66
+00:04:12,700 --> 00:04:17,201
+Here's a worked example that proves two
+triangles similar and then uses it.
+
+67
+00:04:18,633 --> 00:04:23,433
+Segments A E and B D cross at point C, and
+A B is parallel to D E.
+
+68
+00:04:23,883 --> 00:04:26,635
+A B is eight, D E is twelve, and A C is
+six.
+
+69
+00:04:27,085 --> 00:04:32,845
+Explain why triangle A B C is similar to
+triangle E D C, then find C E.
+
+70
+00:04:33,967 --> 00:04:38,532
+Angles A C B and E C D are vertical
+angles, so they're congruent.
+
+71
+00:04:39,667 --> 00:04:45,021
+Because A B is parallel to D E, angles A
+and E are alternate interior angles.
+
+72
+00:04:46,167 --> 00:04:50,369
+Two pairs of congruent angles, so the
+triangles are similar by A A.
+
+73
+00:04:51,500 --> 00:04:53,761
+Set corresponding sides in proportion.
+
+74
+00:04:54,900 --> 00:04:59,273
+Cross multiply: eight C E equals seventy
+two, so C E is nine.
+
+75
+00:05:00,400 --> 00:05:03,685
+The triangles are similar by A A, and C E
+is nine.
+
+76
+00:05:04,833 --> 00:05:06,156
+Here's what to remember.
+
+77
+00:05:06,606 --> 00:05:09,038
+Vertical angles are always a free match.
+
+78
+00:05:09,488 --> 00:05:12,261
+Parallel lines give alternate interior
+angles.
+
+79
+00:05:12,711 --> 00:05:16,882
+And write the similarity statement in
+matching order before setting up
+
+80
+00:05:16,882 --> 00:05:17,597
+proportions.
+
+81
+00:05:18,733 --> 00:05:25,099
+Your turn. Triangle P Q R is similar to
+triangle S T U. P Q is five, S T is
+
+82
+00:05:25,099 --> 00:05:30,531
+fifteen, and Q R is seven. Find T U. Pause
+the video and try it.
+
+83
+00:05:35,067 --> 00:05:39,397
+The scale factor is three, so T U is seven
+times three, twenty one.
+
+84
+00:05:40,533 --> 00:05:45,354
+Parallel lines inside triangles create
+proportions you can use right away.
+
+85
+00:05:45,804 --> 00:05:47,639
+Let's look at the two big theorems.
+
+86
+00:05:49,266 --> 00:05:54,193
+If a line parallel to one side of a
+triangle crosses the other two sides, it
+
+87
+00:05:54,193 --> 00:05:56,008
+divides them proportionally.
+
+88
+00:05:56,458 --> 00:06:00,191
+The top piece over the bottom piece is the
+same on both sides.
+
+89
+00:06:00,641 --> 00:06:03,990
+If a is three, b is six, and c is four,
+then d is eight.
+
+90
+00:06:05,133 --> 00:06:09,873
+A special case: the segment joining two
+midpoints is parallel to the third side
+
+91
+00:06:09,873 --> 00:06:10,893
+and half as long.
+
+92
+00:06:12,033 --> 00:06:17,216
+An angle bisector divides the opposite
+side in the same ratio as the two sides
+
+93
+00:06:17,216 --> 00:06:18,412
+next to the angle.
+
+94
+00:06:18,862 --> 00:06:23,666
+If the sides are six and nine, the
+opposite side splits in a ratio of two to
+
+95
+00:06:23,666 --> 00:06:24,046
+three.
+
+96
+00:06:25,166 --> 00:06:28,131
+Let's use the side splitter theorem with
+an unknown.
+
+97
+00:06:30,266 --> 00:06:35,898
+In triangle A B C, D E is parallel to B C,
+with D on A B and E on A C.
+
+98
+00:06:36,348 --> 00:06:42,833
+A D is four, D B is x plus one, A E is
+six, and E C is two x minus three. Find x.
+
+99
+00:06:43,966 --> 00:06:47,102
+The parallel line divides the sides
+proportionally.
+
+100
+00:06:48,233 --> 00:06:49,875
+Substitute the expressions.
+
+101
+00:06:50,999 --> 00:06:52,087
+Cross multiply.
+
+102
+00:06:53,233 --> 00:06:58,950
+Eight x minus twelve equals six x plus
+six, so two x is eighteen and x is nine.
+
+103
+00:07:00,099 --> 00:07:06,012
+Check: D B is ten and E C is fifteen. Four
+tenths equals six fifteenths, both are two
+
+104
+00:07:06,012 --> 00:07:06,499
+fifths.
+
+105
+00:07:07,633 --> 00:07:08,593
+x is nine.
+
+106
+00:07:09,733 --> 00:07:14,622
+Watch out. Use top over bottom on both
+sides, or whole over top on both, but
+
+107
+00:07:14,622 --> 00:07:18,031
+never mix them. And always check by
+plugging back in.
+
+108
+00:07:19,166 --> 00:07:24,206
+Your turn. A midsegment of a triangle
+measures two x plus one, and the third
+
+109
+00:07:24,206 --> 00:07:27,721
+side is eighteen. Find x. Pause the video
+and try it.
+
+110
+00:07:32,266 --> 00:07:37,621
+The midsegment is half of eighteen, nine.
+So two x plus one is nine, and x is four.
+
+111
+00:07:38,766 --> 00:07:43,676
+Similar triangles let you measure things
+you can't reach, like the height of a tree
+
+112
+00:07:43,676 --> 00:07:44,505
+or a building.
+
+113
+00:07:44,955 --> 00:07:47,643
+This is one of the oldest tricks in
+mathematics.
+
+114
+00:07:49,266 --> 00:07:54,135
+At the same moment, the sun hits a person
+and a tree at the same angle. So their
+
+115
+00:07:54,135 --> 00:07:55,474
+triangles are similar.
+
+116
+00:07:55,924 --> 00:08:01,234
+A person one point eight meters tall casts
+a two point four meter shadow. The tree's
+
+117
+00:08:01,234 --> 00:08:02,751
+shadow is twenty meters.
+
+118
+00:08:03,201 --> 00:08:07,870
+Set up the proportion: height over shadow
+is the same for both, so the tree is
+
+119
+00:08:07,870 --> 00:08:09,067
+fifteen meters tall.
+
+120
+00:08:10,199 --> 00:08:14,708
+Another way: put a mirror on the ground
+and step back until you see the top of the
+
+121
+00:08:14,708 --> 00:08:15,533
+building in it.
+
+122
+00:08:15,983 --> 00:08:21,316
+The angles of reflection are equal, so the
+two right triangles are similar by AA.
+
+123
+00:08:22,466 --> 00:08:25,986
+Here's an indirect measurement problem
+with the mirror method.
+
+124
+00:08:27,566 --> 00:08:31,342
+Sam places a mirror on the ground twelve
+meters from a flagpole.
+
+125
+00:08:31,792 --> 00:08:36,336
+He stands one and a half meters from the
+mirror and sees the top of the pole in it.
+
+126
+00:08:36,786 --> 00:08:41,330
+His eyes are one point six meters above
+the ground. How tall is the pole?
+
+127
+00:08:42,466 --> 00:08:45,709
+The pole and Sam both make right angles
+with the ground.
+
+128
+00:08:46,833 --> 00:08:51,918
+Light reflects at equal angles, so the
+angles at the mirror match. The triangles
+
+129
+00:08:51,918 --> 00:08:53,126
+are similar by A A.
+
+130
+00:08:54,266 --> 00:08:58,170
+Height over distance to the mirror is the
+same for both triangles.
+
+131
+00:08:59,299 --> 00:09:04,529
+Twelve times one point six is nineteen
+point two. Divided by one point five,
+
+132
+00:09:04,529 --> 00:09:06,318
+that's twelve point eight.
+
+133
+00:09:07,466 --> 00:09:10,133
+The flagpole is twelve point eight meters
+tall.
+
+134
+00:09:11,266 --> 00:09:12,589
+Here's what to remember.
+
+135
+00:09:13,039 --> 00:09:14,809
+Look for the two right triangles.
+
+136
+00:09:15,259 --> 00:09:17,542
+Equal angles give similarity by A A.
+
+137
+00:09:17,992 --> 00:09:21,128
+And always pair each height with its own
+ground distance.
+
+138
+00:09:22,266 --> 00:09:23,055
+Your turn.
+
+139
+00:09:23,505 --> 00:09:26,087
+A two meter post casts a three meter
+shadow.
+
+140
+00:09:26,537 --> 00:09:30,206
+At the same time, a building casts a forty
+five meter shadow.
+
+141
+00:09:30,656 --> 00:09:32,043
+How tall is the building?
+
+142
+00:09:32,493 --> 00:09:34,029
+Pause the video and try it.
+
+143
+00:09:38,566 --> 00:09:43,494
+Two over three equals h over forty five,
+so the building is thirty meters tall.
+
+144
+00:09:44,633 --> 00:09:48,217
+Let's put the whole unit together with a
+real design problem.
+
+145
+00:09:49,733 --> 00:09:53,829
+An artist sketches a mural on a thirty by
+twenty centimeter sheet.
+
+146
+00:09:54,279 --> 00:09:57,458
+The wall is six meters wide. What's the
+scale factor?
+
+147
+00:09:57,908 --> 00:09:59,465
+How tall will the mural be?
+
+148
+00:09:59,915 --> 00:10:04,295
+And if the sketch would need fifty
+milliliters of paint per hundred square
+
+149
+00:10:04,295 --> 00:10:08,320
+centimeters, how much paint does the wall
+need at the same coverage?
+
+150
+00:10:09,466 --> 00:10:14,517
+First use the same units. Six meters is
+six hundred centimeters, so the scale
+
+151
+00:10:14,517 --> 00:10:15,632
+factor is twenty.
+
+152
+00:10:16,766 --> 00:10:20,222
+The height is twenty times twenty
+centimeters, four meters.
+
+153
+00:10:21,366 --> 00:10:26,007
+The wall area is two hundred forty
+thousand square centimeters, which is the
+
+154
+00:10:26,007 --> 00:10:28,022
+sketch area times twenty squared.
+
+155
+00:10:29,166 --> 00:10:33,740
+That's twenty four hundred patches of a
+hundred square centimeters, at fifty
+
+156
+00:10:33,740 --> 00:10:37,230
+milliliters each, one hundred twenty
+thousand milliliters.
+
+157
+00:10:38,366 --> 00:10:40,649
+That's one hundred twenty liters of paint.
+
+158
+00:10:41,766 --> 00:10:46,657
+The scale factor is twenty, the mural is
+four meters tall, and it needs about one
+
+159
+00:10:46,657 --> 00:10:48,529
+hundred twenty liters of paint.
+
+160
+00:10:49,666 --> 00:10:50,989
+Here's what to remember.
+
+161
+00:10:51,439 --> 00:10:54,746
+Convert to the same units first. Lengths
+scale by k.
+
+162
+00:10:55,196 --> 00:10:59,270
+And anything that depends on area, like
+paint, scales by k squared.
+
+163
+00:11:00,400 --> 00:11:01,189
+Your turn.
+
+164
+00:11:01,639 --> 00:11:04,434
+A model car is built at one to eighteen
+scale.
+
+165
+00:11:04,884 --> 00:11:07,358
+The model is twenty five centimeters long.
+
+166
+00:11:07,808 --> 00:11:09,387
+How long is the real car?
+
+167
+00:11:09,837 --> 00:11:11,373
+Pause the video and try it.
+
+168
+00:11:15,900 --> 00:11:21,084
+Twenty five times eighteen is four hundred
+fifty centimeters, four and a half meters.
+
+169
+00:11:22,233 --> 00:11:23,684
+That completes this unit.
+
+170
+00:11:24,134 --> 00:11:27,547
+Next up: Unit 9: Right Triangles and
+Trigonometry.
+
+171
+00:11:27,997 --> 00:11:32,867
+If this helped, subscribe to School STEM,
+Explained, and turn on notifications so
+
+172
+00:11:32,867 --> 00:11:33,949
+you don't miss it.
+

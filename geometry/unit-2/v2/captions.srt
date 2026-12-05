@@ -1,0 +1,897 @@
+1
+00:00:00,000 --> 00:00:00,960
+Quick challenge.
+
+2
+00:00:01,410 --> 00:00:06,485
+If x equals three, then x squared equals
+nine. Write the converse and decide if
+
+3
+00:00:06,485 --> 00:00:07,127
+it's true.
+
+4
+00:00:08,267 --> 00:00:13,740
+The converse is: if x squared equals nine,
+then x equals three. It's false, because x
+
+5
+00:00:13,740 --> 00:00:15,285
+could be negative three.
+
+6
+00:00:15,735 --> 00:00:19,746
+By the end of this video, you'll solve
+problems like this on your own.
+
+7
+00:00:20,867 --> 00:00:21,827
+Here's the plan.
+
+8
+00:00:22,277 --> 00:00:26,861
+We'll cover Inductive Reasoning and
+Counterexamples, Conditional Statements,
+
+9
+00:00:26,861 --> 00:00:30,661
+Deductive Reasoning and Algebraic Proof,
+and Two-Column Proofs.
+
+10
+00:00:31,111 --> 00:00:36,199
+Every topic gets a step-by-step worked
+example, and we finish with a real-world
+
+11
+00:00:36,199 --> 00:00:37,809
+problem: a segment proof.
+
+12
+00:00:38,259 --> 00:00:39,369
+Let's get started.
+
+13
+00:00:40,900 --> 00:00:45,947
+Geometry isn't just about shapes. It's
+about reasoning: explaining why something
+
+14
+00:00:45,947 --> 00:00:46,767
+must be true.
+
+15
+00:00:47,217 --> 00:00:51,737
+We'll start with inductive reasoning,
+which is how we make good guesses from
+
+16
+00:00:51,737 --> 00:00:52,273
+patterns.
+
+17
+00:00:53,900 --> 00:00:58,557
+Look at this pattern: three, seven,
+eleven, fifteen. Each number is four more
+
+18
+00:00:58,557 --> 00:00:59,404
+than the last.
+
+19
+00:00:59,854 --> 00:01:05,485
+Inductive reasoning uses examples to make
+a conjecture, an educated guess. The next
+
+20
+00:01:05,485 --> 00:01:07,385
+number is probably nineteen.
+
+21
+00:01:07,835 --> 00:01:12,826
+Here's another. The sum of two odd
+numbers: one plus three is four, five plus
+
+22
+00:01:12,826 --> 00:01:16,197
+seven is twelve. Conjecture: the sum is
+always even.
+
+23
+00:01:17,333 --> 00:01:22,515
+A conjecture is only a guess until it's
+proven. One example that breaks it, a
+
+24
+00:01:22,515 --> 00:01:24,736
+counterexample, shows it's false.
+
+25
+00:01:25,186 --> 00:01:29,715
+Conjecture: the square of any number is
+bigger than the number. But one half
+
+26
+00:01:29,715 --> 00:01:32,098
+squared is one fourth, which is smaller.
+
+27
+00:01:32,548 --> 00:01:34,233
+So that conjecture is false.
+
+28
+00:01:35,367 --> 00:01:40,403
+Many examples can support a conjecture but
+never prove it. There might be a case you
+
+29
+00:01:40,403 --> 00:01:41,063
+didn't try.
+
+30
+00:01:41,513 --> 00:01:46,529
+To be sure something is always true, we
+need deductive reasoning, which uses facts
+
+31
+00:01:46,529 --> 00:01:49,833
+and logic. That's what the rest of this
+unit is about.
+
+32
+00:01:50,966 --> 00:01:54,187
+Let's test a conjecture and look for a
+counterexample.
+
+33
+00:01:56,066 --> 00:02:01,137
+Here's a conjecture: for every whole
+number n, n squared plus n plus eleven is
+
+34
+00:02:01,137 --> 00:02:01,527
+prime.
+
+35
+00:02:01,977 --> 00:02:04,388
+Test n equals zero, one, two, and three.
+
+36
+00:02:04,838 --> 00:02:06,587
+Then look for a counterexample.
+
+37
+00:02:07,733 --> 00:02:13,087
+For n equals zero, one, two, three, we get
+eleven, thirteen, seventeen, and twenty
+
+38
+00:02:13,087 --> 00:02:14,197
+three. All prime.
+
+39
+00:02:15,333 --> 00:02:20,164
+The pattern looks good, but let's keep
+going. When n is ten, we get one hundred
+
+40
+00:02:20,164 --> 00:02:20,837
+twenty one.
+
+41
+00:02:21,966 --> 00:02:26,190
+But one hundred twenty one is eleven times
+eleven, so it's not prime.
+
+42
+00:02:27,333 --> 00:02:31,237
+The conjecture is false. n equals ten is a
+counterexample.
+
+43
+00:02:32,366 --> 00:02:33,433
+Here's the lesson.
+
+44
+00:02:33,883 --> 00:02:36,912
+Patterns can fool you, even after many
+examples.
+
+45
+00:02:37,362 --> 00:02:40,818
+One counterexample is enough to prove a
+conjecture false.
+
+46
+00:02:41,268 --> 00:02:46,527
+And a good strategy is to try values that
+make the terms share a factor, like making
+
+47
+00:02:46,527 --> 00:02:47,967
+n a multiple of eleven.
+
+48
+00:02:49,099 --> 00:02:54,517
+Your turn. Conjecture: if x squared equals
+twenty five, then x equals five. True or
+
+49
+00:02:54,517 --> 00:02:56,737
+false? Pause the video and try it.
+
+50
+00:03:01,266 --> 00:03:06,713
+False. Negative five squared is also
+twenty five, so x equals negative five is
+
+51
+00:03:06,713 --> 00:03:07,901
+a counterexample.
+
+52
+00:03:09,033 --> 00:03:12,446
+Most facts in geometry are written as
+if-then statements.
+
+53
+00:03:12,896 --> 00:03:17,671
+Let's learn their parts, and the related
+statements you can make by switching or
+
+54
+00:03:17,671 --> 00:03:18,507
+negating them.
+
+55
+00:03:20,133 --> 00:03:26,127
+A conditional statement has the form if p,
+then q. The p part is the hypothesis, and
+
+56
+00:03:26,127 --> 00:03:28,197
+the q part is the conclusion.
+
+57
+00:03:28,647 --> 00:03:33,212
+For example: if an angle measures ninety
+degrees, then it is a right angle.
+
+58
+00:03:33,662 --> 00:03:38,551
+A conditional is false only when the
+hypothesis is true and the conclusion is
+
+59
+00:03:38,551 --> 00:03:38,932
+false.
+
+60
+00:03:40,066 --> 00:03:42,840
+The converse switches the parts: if q,
+then p.
+
+61
+00:03:43,290 --> 00:03:46,618
+The inverse negates both parts: if not p,
+then not q.
+
+62
+00:03:47,068 --> 00:03:51,078
+The contrapositive switches and negates:
+if not q, then not p.
+
+63
+00:03:52,200 --> 00:03:56,125
+Take: if a figure is a square, then it has
+four sides. That's true.
+
+64
+00:03:56,575 --> 00:04:01,823
+The converse, if it has four sides, then
+it's a square, is false. A rectangle is a
+
+65
+00:04:01,823 --> 00:04:02,783
+counterexample.
+
+66
+00:04:03,233 --> 00:04:08,326
+The contrapositive, if it doesn't have
+four sides, it isn't a square, is true. A
+
+67
+00:04:08,326 --> 00:04:11,382
+conditional and its contrapositive always
+match.
+
+68
+00:04:12,500 --> 00:04:17,270
+When a conditional and its converse are
+both true, combine them with if and only
+
+69
+00:04:17,270 --> 00:04:17,449
+if.
+
+70
+00:04:17,899 --> 00:04:22,102
+An angle is a right angle if and only if
+it measures ninety degrees.
+
+71
+00:04:22,552 --> 00:04:25,922
+Every good definition can be written as a
+biconditional.
+
+72
+00:04:27,066 --> 00:04:31,503
+Here's a worked example that writes and
+tests all four related statements.
+
+73
+00:04:32,933 --> 00:04:37,071
+Statement: if two angles are vertical
+angles, then they are congruent.
+
+74
+00:04:37,521 --> 00:04:42,141
+Write the converse, inverse, and
+contrapositive, and decide whether each is
+
+75
+00:04:42,141 --> 00:04:42,449
+true.
+
+76
+00:04:43,599 --> 00:04:47,482
+The original statement is true. It's the
+vertical angles theorem.
+
+77
+00:04:48,599 --> 00:04:53,122
+The converse switches the parts: if two
+angles are congruent, then they are
+
+78
+00:04:53,122 --> 00:04:54,509
+vertical. That's false.
+
+79
+00:04:54,959 --> 00:04:58,905
+Two separate thirty degree angles are
+congruent but not vertical.
+
+80
+00:05:00,033 --> 00:05:05,281
+The inverse negates both: if not vertical,
+then not congruent. Also false, for the
+
+81
+00:05:05,281 --> 00:05:06,049
+same reason.
+
+82
+00:05:07,166 --> 00:05:12,271
+The contrapositive: if two angles are not
+congruent, then they are not vertical.
+
+83
+00:05:12,271 --> 00:05:14,505
+That's true, matching the original.
+
+84
+00:05:15,633 --> 00:05:20,454
+The conditional and contrapositive are
+true. The converse and inverse are false.
+
+85
+00:05:21,599 --> 00:05:22,709
+Here's a shortcut.
+
+86
+00:05:23,159 --> 00:05:27,511
+The conditional and its contrapositive
+always have the same truth value.
+
+87
+00:05:27,961 --> 00:05:31,502
+The converse and inverse also always agree
+with each other.
+
+88
+00:05:31,952 --> 00:05:35,899
+And a single counterexample is enough to
+show a statement is false.
+
+89
+00:05:37,033 --> 00:05:41,897
+Your turn. If x equals three, then x
+squared equals nine. Write the converse
+
+90
+00:05:41,897 --> 00:05:45,225
+and decide if it's true. Pause the video
+and try it.
+
+91
+00:05:49,766 --> 00:05:55,239
+The converse is: if x squared equals nine,
+then x equals three. It's false, because x
+
+92
+00:05:55,239 --> 00:05:56,785
+could be negative three.
+
+93
+00:05:57,933 --> 00:06:02,559
+Deductive reasoning starts with facts we
+accept and uses logic to reach a
+
+94
+00:06:02,559 --> 00:06:04,397
+conclusion that must be true.
+
+95
+00:06:04,847 --> 00:06:07,151
+It's how every proof in geometry works.
+
+96
+00:06:08,800 --> 00:06:14,296
+If p implies q is true, and p is true,
+then q must be true. This is the law of
+
+97
+00:06:14,296 --> 00:06:15,072
+detachment.
+
+98
+00:06:15,522 --> 00:06:19,938
+If it rains, the game is canceled. It is
+raining. So the game is canceled.
+
+99
+00:06:21,066 --> 00:06:27,133
+If p implies q, and q implies r, then p
+implies r. This is the law of syllogism.
+
+100
+00:06:27,133 --> 00:06:29,408
+It chains statements together.
+
+101
+00:06:29,858 --> 00:06:34,700
+If you study, you pass. If you pass, you
+graduate. So if you study, you graduate.
+
+102
+00:06:35,833 --> 00:06:39,972
+These properties let you justify every
+step of solving an equation.
+
+103
+00:06:40,422 --> 00:06:45,568
+The addition, subtraction, multiplication
+and division properties say you can do the
+
+104
+00:06:45,568 --> 00:06:47,099
+same thing to both sides.
+
+105
+00:06:47,549 --> 00:06:52,605
+The reflexive, symmetric and transitive
+properties describe how equality itself
+
+106
+00:06:52,605 --> 00:06:52,989
+works.
+
+107
+00:06:53,439 --> 00:06:57,300
+And substitution lets you replace a
+quantity with an equal one.
+
+108
+00:06:58,433 --> 00:07:03,041
+Solve two x plus five equals seventeen,
+giving a reason for each step.
+
+109
+00:07:03,491 --> 00:07:08,824
+Subtract five from both sides. The reason
+is the subtraction property of equality.
+
+110
+00:07:09,274 --> 00:07:14,245
+Divide both sides by two. The reason is
+the division property of equality.
+
+111
+00:07:14,695 --> 00:07:17,660
+Every step has a reason. That's what makes
+it a proof.
+
+112
+00:07:18,800 --> 00:07:22,683
+Let's solve an equation as a proof, with a
+reason for every step.
+
+113
+00:07:24,100 --> 00:07:29,698
+Prove that if three times the quantity x
+minus two equals two x plus four, then x
+
+114
+00:07:29,698 --> 00:07:32,463
+equals ten. Give a reason for each step.
+
+115
+00:07:33,600 --> 00:07:35,307
+Start with the given equation.
+
+116
+00:07:36,433 --> 00:07:40,209
+Distribute the three. The reason is the
+distributive property.
+
+117
+00:07:41,333 --> 00:07:45,749
+Subtract two x from both sides: the
+subtraction property of equality.
+
+118
+00:07:46,867 --> 00:07:50,408
+Add six to both sides: the addition
+property of equality.
+
+119
+00:07:51,533 --> 00:07:54,264
+So x equals ten, and each step has a
+reason.
+
+120
+00:07:55,400 --> 00:07:56,467
+Here are the tips.
+
+121
+00:07:56,917 --> 00:07:58,901
+The first reason is always given.
+
+122
+00:07:59,351 --> 00:08:04,158
+Name the property, like the subtraction
+property of equality, not just the word
+
+123
+00:08:04,158 --> 00:08:04,705
+subtract.
+
+124
+00:08:05,155 --> 00:08:06,841
+And make one change per line.
+
+125
+00:08:07,967 --> 00:08:08,756
+Your turn.
+
+126
+00:08:09,206 --> 00:08:14,748
+Give the reasons: x over four plus one
+equals six, then x over four equals five,
+
+127
+00:08:14,748 --> 00:08:16,203
+then x equals twenty.
+
+128
+00:08:16,653 --> 00:08:18,189
+Pause the video and try it.
+
+129
+00:08:22,733 --> 00:08:27,739
+Given, then the subtraction property of
+equality, then the multiplication property
+
+130
+00:08:27,739 --> 00:08:28,472
+of equality.
+
+131
+00:08:29,600 --> 00:08:34,741
+A two-column proof lists statements on the
+left and the reason for each on the right.
+
+132
+00:08:35,191 --> 00:08:37,794
+Let's write proofs about segments and
+angles.
+
+133
+00:08:39,433 --> 00:08:42,996
+Start with what you're given, and end with
+what you want to prove.
+
+134
+00:08:43,446 --> 00:08:48,505
+Every statement needs a reason: given
+information, a definition, a property, a
+
+135
+00:08:48,505 --> 00:08:51,489
+postulate, or a theorem you've already
+proved.
+
+136
+00:08:52,633 --> 00:08:59,316
+Given: A B equals C D. Prove: A C equals B
+D, where the points are in order A, B, C,
+
+137
+00:08:59,316 --> 00:09:00,271
+D on a line.
+
+138
+00:09:00,721 --> 00:09:05,969
+A B equals C D is given. Add B C to both
+sides, by the addition property.
+
+139
+00:09:06,419 --> 00:09:11,837
+By segment addition, A B plus B C is A C,
+and B C plus C D is B D.
+
+140
+00:09:12,287 --> 00:09:15,765
+Substitute, and A C equals B D. That's
+what we wanted.
+
+141
+00:09:16,900 --> 00:09:22,098
+Here's a famous theorem: vertical angles
+are congruent. Angles one and two form a
+
+142
+00:09:22,098 --> 00:09:25,113
+linear pair, so they add to one hundred
+eighty.
+
+143
+00:09:25,563 --> 00:09:28,273
+Angles two and three also form a linear
+pair.
+
+144
+00:09:28,723 --> 00:09:34,326
+By substitution, angle one plus angle two
+equals angle two plus angle three.
+
+145
+00:09:34,326 --> 00:09:37,939
+Subtract angle two: angle one equals angle
+three.
+
+146
+00:09:39,067 --> 00:09:41,563
+Mark the diagram with everything you're
+given.
+
+147
+00:09:42,013 --> 00:09:46,453
+Work backwards from what you need to
+prove. Ask, what would let me conclude
+
+148
+00:09:46,453 --> 00:09:46,749
+that?
+
+149
+00:09:47,199 --> 00:09:51,188
+And every line must follow from earlier
+lines. No skipping steps.
+
+150
+00:09:52,333 --> 00:09:56,429
+Here's a worked example of a complete
+two-column proof about angles.
+
+151
+00:09:57,866 --> 00:10:02,282
+Given: angles one and two are
+complementary, and angles three and two
+
+152
+00:10:02,282 --> 00:10:06,634
+are complementary. Prove that angle one is
+congruent to angle three.
+
+153
+00:10:07,766 --> 00:10:09,473
+Start with the given statements.
+
+154
+00:10:10,600 --> 00:10:15,762
+By the definition of complementary angles,
+angle one plus angle two is ninety.
+
+155
+00:10:16,900 --> 00:10:19,758
+Likewise, angle three plus angle two is
+ninety.
+
+156
+00:10:20,900 --> 00:10:26,718
+Both equal ninety, so substitute: angle
+one plus angle two equals angle three plus
+
+157
+00:10:26,718 --> 00:10:27,428
+angle two.
+
+158
+00:10:28,566 --> 00:10:30,700
+Subtract angle two from both sides.
+
+159
+00:10:31,833 --> 00:10:34,628
+Equal measures means the angles are
+congruent.
+
+160
+00:10:35,766 --> 00:10:41,228
+So angle one is congruent to angle three.
+This is the congruent complements theorem.
+
+161
+00:10:42,366 --> 00:10:43,689
+Here's what to remember.
+
+162
+00:10:44,139 --> 00:10:47,019
+Use definitions to turn words into
+equations.
+
+163
+00:10:47,469 --> 00:10:50,584
+Substitute when two things equal the same
+quantity.
+
+164
+00:10:51,034 --> 00:10:54,362
+And end with exactly the statement you
+were asked to prove.
+
+165
+00:10:55,500 --> 00:10:56,289
+Your turn.
+
+166
+00:10:56,739 --> 00:11:00,920
+Angles A and B are supplementary, and
+angle A is seventy degrees.
+
+167
+00:11:01,370 --> 00:11:04,293
+What is angle B, and what reason starts
+the work?
+
+168
+00:11:04,743 --> 00:11:06,279
+Pause the video and try it.
+
+169
+00:11:10,800 --> 00:11:16,280
+By the definition of supplementary angles,
+seventy plus angle B equals one hundred
+
+170
+00:11:16,280 --> 00:11:19,354
+eighty, so angle B is one hundred ten
+degrees.
+
+171
+00:11:20,500 --> 00:11:23,849
+Let's put the whole unit together with a
+full segment proof.
+
+172
+00:11:25,600 --> 00:11:31,778
+Given that M is the midpoint of segment A
+B, with A M equal to two x plus one, and M
+
+173
+00:11:31,778 --> 00:11:33,984
+B equal to five x minus eight.
+
+174
+00:11:34,434 --> 00:11:38,253
+Prove that A B equals fourteen, giving a
+reason for every step.
+
+175
+00:11:39,400 --> 00:11:41,619
+M is the midpoint of A B. Given.
+
+176
+00:11:42,767 --> 00:11:45,753
+By the definition of midpoint, A M equals
+M B.
+
+177
+00:11:46,900 --> 00:11:48,543
+Substitute the expressions.
+
+178
+00:11:49,667 --> 00:11:55,597
+Subtract two x and add eight: nine equals
+three x. Divide by three: x equals three.
+
+179
+00:11:56,733 --> 00:11:59,037
+So A M is seven, and M B is seven.
+
+180
+00:12:00,167 --> 00:12:03,665
+By segment addition, A B is seven plus
+seven, fourteen.
+
+181
+00:12:04,800 --> 00:12:07,424
+A B equals fourteen, proven step by step.
+
+182
+00:12:08,567 --> 00:12:09,889
+Here's what to remember.
+
+183
+00:12:10,339 --> 00:12:13,561
+Translate definitions like midpoint into
+equations.
+
+184
+00:12:14,011 --> 00:12:17,360
+Solve using the properties of equality,
+naming each one.
+
+185
+00:12:17,810 --> 00:12:20,007
+And segment addition finishes the proof.
+
+186
+00:12:21,133 --> 00:12:27,031
+Your turn. B is between A and C. A B is x
+plus four, B C is two x, and A C is
+
+187
+00:12:27,031 --> 00:12:30,477
+nineteen. Find x. Pause the video and try
+it.
+
+188
+00:12:35,000 --> 00:12:41,207
+By segment addition, x plus four plus two
+x equals nineteen. Three x is fifteen, so
+
+189
+00:12:41,207 --> 00:12:41,955
+x is five.
+
+190
+00:12:43,100 --> 00:12:44,551
+That completes this unit.
+
+191
+00:12:45,001 --> 00:12:48,350
+Next up: Unit 3: Parallel and
+Perpendicular Lines.
+
+192
+00:12:48,800 --> 00:12:53,670
+If this helped, subscribe to School STEM,
+Explained, and turn on notifications so
+
+193
+00:12:53,670 --> 00:12:54,752
+you don't miss it.
+
