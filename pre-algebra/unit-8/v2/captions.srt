@@ -1,0 +1,844 @@
+1
+00:00:00,000 --> 00:00:00,960
+Quick challenge.
+
+2
+00:00:01,410 --> 00:00:04,823
+Find the slope through one, negative three
+and five, five.
+
+3
+00:00:05,967 --> 00:00:11,471
+Five minus negative three is eight. Five
+minus one is four. Eight over four is two.
+
+4
+00:00:11,921 --> 00:00:15,931
+By the end of this video, you'll solve
+problems like this on your own.
+
+5
+00:00:17,067 --> 00:00:18,027
+Here's the plan.
+
+6
+00:00:18,477 --> 00:00:24,504
+We'll cover The Coordinate Plane, Tables,
+Graphs and Functions, Slope, and Graphing
+
+7
+00:00:24,504 --> 00:00:25,303
+y = mx + b.
+
+8
+00:00:25,753 --> 00:00:30,867
+Every topic gets a step-by-step worked
+example, and we finish with a real-world
+
+9
+00:00:30,867 --> 00:00:33,263
+problem: comparing plans with graphs.
+
+10
+00:00:33,713 --> 00:00:34,822
+Let's get started.
+
+11
+00:00:36,366 --> 00:00:40,698
+Graphs turn numbers into pictures.
+Everything starts with the coordinate
+
+12
+00:00:40,698 --> 00:00:41,059
+plane.
+
+13
+00:00:41,509 --> 00:00:43,899
+Let's learn how to plot points and read
+them.
+
+14
+00:00:45,533 --> 00:00:50,584
+The coordinate plane has a horizontal
+number line, the x axis, and a vertical
+
+15
+00:00:50,584 --> 00:00:51,634
+one, the y axis.
+
+16
+00:00:52,084 --> 00:00:54,900
+They cross at the origin, the point zero,
+zero.
+
+17
+00:00:56,033 --> 00:01:01,357
+Every point has an ordered pair, x comma
+y. The x tells you how far to go left or
+
+18
+00:01:01,357 --> 00:01:04,118
+right, and y tells you how far up or down.
+
+19
+00:01:04,568 --> 00:01:09,027
+To plot three comma two, start at the
+origin, go right three, then up two.
+
+20
+00:01:09,477 --> 00:01:13,999
+To plot negative four comma negative one,
+go left four, then down one.
+
+21
+00:01:14,449 --> 00:01:18,609
+Order matters. Three comma two and two
+comma three are different points.
+
+22
+00:01:19,733 --> 00:01:23,992
+The axes split the plane into four
+quadrants, numbered counterclockwise
+
+23
+00:01:23,992 --> 00:01:25,791
+starting from the upper right.
+
+24
+00:01:26,241 --> 00:01:31,041
+In quadrant one, both coordinates are
+positive. In quadrant three, both are
+
+25
+00:01:31,041 --> 00:01:31,617
+negative.
+
+26
+00:01:32,067 --> 00:01:34,457
+Points on an axis aren't in any quadrant.
+
+27
+00:01:35,599 --> 00:01:39,914
+When two points share an x or a y
+coordinate, find the distance by
+
+28
+00:01:39,914 --> 00:01:40,698
+subtracting.
+
+29
+00:01:41,148 --> 00:01:46,273
+These both have x equals two, so they're
+on a vertical line. The distance is five
+
+30
+00:01:46,273 --> 00:01:48,615
+minus negative three, which is eight.
+
+31
+00:01:49,733 --> 00:01:54,320
+Let's plot points and find lengths on the
+coordinate plane in a worked example.
+
+32
+00:01:55,766 --> 00:02:01,477
+Plot A at negative three, two; B at four,
+two; C at four, negative three; and D at
+
+33
+00:02:01,477 --> 00:02:05,238
+negative three, negative three. What shape
+is A B C D?
+
+34
+00:02:05,688 --> 00:02:07,352
+Find its perimeter and area.
+
+35
+00:02:08,500 --> 00:02:13,972
+A and B have the same y, so subtract the x
+values: four minus negative three is
+
+36
+00:02:13,972 --> 00:02:14,388
+seven.
+
+37
+00:02:15,533 --> 00:02:21,592
+B and C have the same x, so subtract the y
+values: two minus negative three is five.
+
+38
+00:02:22,733 --> 00:02:27,790
+The sides are horizontal and vertical, so
+the corners are right angles. It's a
+
+39
+00:02:27,790 --> 00:02:29,410
+rectangle, seven by five.
+
+40
+00:02:30,533 --> 00:02:35,034
+The perimeter is two times seven plus two
+times five, twenty four units.
+
+41
+00:02:36,166 --> 00:02:39,601
+The area is seven times five, thirty five
+square units.
+
+42
+00:02:40,733 --> 00:02:45,443
+It's a rectangle with perimeter twenty
+four units and area thirty five square
+
+43
+00:02:45,443 --> 00:02:45,810
+units.
+
+44
+00:02:46,933 --> 00:02:48,000
+Here are the tips.
+
+45
+00:02:48,450 --> 00:02:53,164
+Points with the same y are on a horizontal
+line, so subtract the x's.
+
+46
+00:02:53,614 --> 00:02:57,732
+Points with the same x are on a vertical
+line, so subtract the y's.
+
+47
+00:02:58,182 --> 00:03:01,339
+And remember that subtracting a negative
+means adding.
+
+48
+00:03:02,466 --> 00:03:07,608
+Your turn. How far apart are the points
+negative six, one and five, one? Pause the
+
+49
+00:03:07,608 --> 00:03:08,674
+video and try it.
+
+50
+00:03:13,200 --> 00:03:19,213
+They share y equals one, so subtract the x
+values: five minus negative six is eleven
+
+51
+00:03:19,213 --> 00:03:19,642
+units.
+
+52
+00:03:20,766 --> 00:03:25,502
+A rule that turns each input into exactly
+one output is called a function.
+
+53
+00:03:25,952 --> 00:03:29,643
+We can show the same function as a rule, a
+table, or a graph.
+
+54
+00:03:31,266 --> 00:03:35,703
+Think of a function as a machine. You put
+in x, and the rule gives you y.
+
+55
+00:03:36,153 --> 00:03:40,399
+The rule y equals two x plus one doubles
+the input and adds one.
+
+56
+00:03:40,849 --> 00:03:45,542
+Put in three, and you get seven. Put in
+negative one, and you get negative one.
+
+57
+00:03:46,666 --> 00:03:51,871
+A table lists inputs and their outputs.
+Let's use y equals two x plus one.
+
+58
+00:03:52,321 --> 00:03:58,124
+When x is zero, y is one. When x is one, y
+is three. When x is two, y is five.
+
+59
+00:03:58,574 --> 00:04:04,067
+Each time x goes up by one, y goes up by
+two. That steady change is the key to the
+
+60
+00:04:04,067 --> 00:04:04,803
+whole unit.
+
+61
+00:04:05,933 --> 00:04:08,983
+Each column of the table is a point. Plot
+them all.
+
+62
+00:04:09,433 --> 00:04:13,997
+The points line up perfectly, so we
+connect them with a straight line. Every
+
+63
+00:04:13,997 --> 00:04:15,919
+point on the line fits the rule.
+
+64
+00:04:16,369 --> 00:04:20,550
+A function whose graph is a straight line
+is called a linear function.
+
+65
+00:04:21,699 --> 00:04:24,942
+For a function, each input has exactly one
+output.
+
+66
+00:04:25,392 --> 00:04:30,468
+On a graph, use the vertical line test. If
+any vertical line hits the graph twice,
+
+67
+00:04:30,468 --> 00:04:31,707
+it's not a function.
+
+68
+00:04:32,157 --> 00:04:37,496
+A line that's not vertical always passes.
+A circle fails, because a vertical line
+
+69
+00:04:37,496 --> 00:04:38,749
+can cross it twice.
+
+70
+00:04:39,866 --> 00:04:43,045
+Here's a worked example that finds a rule
+from a table.
+
+71
+00:04:44,966 --> 00:04:50,219
+A table shows x values one, two, three,
+and ten, with y values seven, eleven,
+
+72
+00:04:50,219 --> 00:04:52,198
+fifteen, and a missing value.
+
+73
+00:04:52,648 --> 00:04:54,653
+Find the rule, then the missing value.
+
+74
+00:04:55,799 --> 00:05:01,282
+Each time x goes up by one, y goes up by
+four. So the rule starts with four x.
+
+75
+00:05:02,399 --> 00:05:05,770
+Four times one is four, but y is seven. So
+we add three.
+
+76
+00:05:06,899 --> 00:05:09,438
+The rule is y equals four x plus three.
+
+77
+00:05:10,566 --> 00:05:13,723
+Check: four times two plus three is
+eleven. It works.
+
+78
+00:05:14,866 --> 00:05:18,343
+For x equals ten, y is forty plus three,
+forty three.
+
+79
+00:05:19,466 --> 00:05:24,501
+The rule is y equals four x plus three,
+and the missing value is forty three.
+
+80
+00:05:25,633 --> 00:05:26,699
+Here's the method.
+
+81
+00:05:27,149 --> 00:05:30,925
+Find the constant change in y; that's the
+number in front of x.
+
+82
+00:05:31,375 --> 00:05:32,933
+Then figure out what to add.
+
+83
+00:05:33,383 --> 00:05:35,089
+And check with a different column.
+
+84
+00:05:36,233 --> 00:05:41,326
+Your turn. When x is zero, one, two,
+three, y is ten, seven, four, one. What's
+
+85
+00:05:41,326 --> 00:05:43,742
+the rule? Pause the video and try it.
+
+86
+00:05:48,266 --> 00:05:54,339
+y goes down by three each time, so the
+slope is negative three. At x equals zero,
+
+87
+00:05:54,339 --> 00:05:58,613
+y is ten. The rule is y equals negative
+three x plus ten.
+
+88
+00:05:59,733 --> 00:06:03,253
+Some lines are steep, some are gentle, and
+some go downhill.
+
+89
+00:06:03,703 --> 00:06:07,415
+Slope is the number that measures exactly
+how steep a line is.
+
+90
+00:06:09,033 --> 00:06:14,580
+Slope is the vertical change divided by
+the horizontal change. We call it rise
+
+91
+00:06:14,580 --> 00:06:15,220
+over run.
+
+92
+00:06:15,670 --> 00:06:19,787
+From one point to another on this line, we
+go right two, then up three.
+
+93
+00:06:20,237 --> 00:06:25,101
+So the slope is three over two. For every
+two steps right, the line rises three.
+
+94
+00:06:26,233 --> 00:06:30,414
+For any two points, slope is the change in
+y over the change in x.
+
+95
+00:06:30,864 --> 00:06:36,186
+For the points one, two and four, eleven:
+eleven minus two is nine, and four minus
+
+96
+00:06:36,186 --> 00:06:37,030
+one is three.
+
+97
+00:06:37,480 --> 00:06:40,317
+Just keep the same order on the top and
+the bottom.
+
+98
+00:06:41,466 --> 00:06:46,537
+A line going up from left to right has a
+positive slope. Going down, it has a
+
+99
+00:06:46,537 --> 00:06:47,525
+negative slope.
+
+100
+00:06:47,975 --> 00:06:51,858
+A horizontal line has zero slope, because
+the rise is zero.
+
+101
+00:06:52,308 --> 00:06:57,450
+A vertical line has an undefined slope,
+because the run is zero, and we can't
+
+102
+00:06:57,450 --> 00:06:58,452
+divide by zero.
+
+103
+00:06:59,600 --> 00:07:04,928
+In real life, slope is a rate of change. A
+plant grows from four centimeters to ten
+
+104
+00:07:04,928 --> 00:07:06,661
+centimeters in three weeks.
+
+105
+00:07:07,111 --> 00:07:09,287
+Its slope is two centimeters per week.
+
+106
+00:07:09,737 --> 00:07:13,214
+The units of slope are always the y units
+per x unit.
+
+107
+00:07:14,333 --> 00:07:17,704
+Let's find a slope from two points,
+including negatives.
+
+108
+00:07:19,433 --> 00:07:24,226
+Find the slope of the line through
+negative two, five and four, negative
+
+109
+00:07:24,226 --> 00:07:26,622
+four. Is the line rising or falling?
+
+110
+00:07:27,766 --> 00:07:29,132
+Use the slope formula.
+
+111
+00:07:30,300 --> 00:07:33,734
+Take the second point minus the first, on
+top and bottom.
+
+112
+00:07:34,866 --> 00:07:40,157
+Negative four minus five is negative nine.
+Four minus negative two is six.
+
+113
+00:07:41,300 --> 00:07:43,262
+Simplify: negative three halves.
+
+114
+00:07:44,400 --> 00:07:49,286
+The slope is negative three halves. It's
+negative, so the line falls from left to
+
+115
+00:07:49,286 --> 00:07:49,648
+right.
+
+116
+00:07:50,766 --> 00:07:51,598
+Watch out.
+
+117
+00:07:52,048 --> 00:07:54,694
+Keep the same point order on top and
+bottom.
+
+118
+00:07:55,144 --> 00:07:57,405
+Subtracting a negative x means adding.
+
+119
+00:07:57,855 --> 00:08:01,396
+And a negative slope means the line falls
+from left to right.
+
+120
+00:08:02,533 --> 00:08:07,326
+Your turn. Find the slope through one,
+negative three and five, five. Pause the
+
+121
+00:08:07,326 --> 00:08:08,357
+video and try it.
+
+122
+00:08:12,900 --> 00:08:18,404
+Five minus negative three is eight. Five
+minus one is four. Eight over four is two.
+
+123
+00:08:19,533 --> 00:08:25,400
+Every non-vertical line can be written in
+one simple form: y equals m x plus b.
+
+124
+00:08:25,850 --> 00:08:29,434
+Once you can read m and b, you can graph a
+line in seconds.
+
+125
+00:08:31,066 --> 00:08:37,171
+In y equals m x plus b, m is the slope and
+b is the y-intercept, where the line
+
+126
+00:08:37,171 --> 00:08:38,640
+crosses the y axis.
+
+127
+00:08:39,090 --> 00:08:44,954
+For y equals two x minus three, the slope
+is two, and the line crosses the y axis at
+
+128
+00:08:44,954 --> 00:08:46,002
+negative three.
+
+129
+00:08:47,133 --> 00:08:50,930
+Start by plotting the y-intercept, zero
+comma negative three.
+
+130
+00:08:51,380 --> 00:08:56,212
+Then use the slope. Two means rise two,
+run one. Go up two and right one to the
+
+131
+00:08:56,212 --> 00:08:56,884
+next point.
+
+132
+00:08:57,334 --> 00:09:00,044
+Repeat, and connect the points with a
+straight line.
+
+133
+00:09:01,166 --> 00:09:06,052
+For y equals negative one half x plus
+four, start at zero comma four.
+
+134
+00:09:06,502 --> 00:09:09,830
+A slope of negative one half means down
+one, right two.
+
+135
+00:09:10,280 --> 00:09:13,821
+Connect the points. The line falls gently
+from left to right.
+
+136
+00:09:14,966 --> 00:09:20,339
+A taxi charges three dollars plus two
+dollars per mile. The starting fee is b,
+
+137
+00:09:20,339 --> 00:09:22,198
+and the rate per mile is m.
+
+138
+00:09:22,648 --> 00:09:27,929
+The y-intercept, three, is the cost before
+you go anywhere. The slope, two, is the
+
+139
+00:09:27,929 --> 00:09:29,475
+cost of each extra mile.
+
+140
+00:09:29,925 --> 00:09:34,341
+A ten mile ride costs two times ten plus
+three, twenty three dollars.
+
+141
+00:09:35,466 --> 00:09:39,605
+Here's a worked example that writes a
+line's equation from two points.
+
+142
+00:09:41,033 --> 00:09:46,104
+Write the equation of the line through
+two, one and six, nine, in the form y
+
+143
+00:09:46,104 --> 00:09:47,305
+equals m x plus b.
+
+144
+00:09:48,433 --> 00:09:53,659
+First the slope: nine minus one is eight,
+six minus two is four. The slope is two.
+
+145
+00:09:54,799 --> 00:09:56,805
+So y equals two x plus b.
+
+146
+00:09:57,933 --> 00:10:00,322
+Substitute the point two, one to find b.
+
+147
+00:10:01,466 --> 00:10:04,687
+One equals four plus b, so b is negative
+three.
+
+148
+00:10:05,833 --> 00:10:08,713
+The equation is y equals two x minus
+three.
+
+149
+00:10:09,833 --> 00:10:14,650
+Here's the method. Find the slope first.
+Substitute either point to find b. Then
+
+150
+00:10:14,650 --> 00:10:16,275
+check with the other point.
+
+151
+00:10:17,399 --> 00:10:22,169
+Your turn. Write the equation through
+zero, four and three, negative two. Pause
+
+152
+00:10:22,169 --> 00:10:23,437
+the video and try it.
+
+153
+00:10:27,966 --> 00:10:33,782
+The slope is negative six over three,
+negative two. The point zero, four gives b
+
+154
+00:10:33,782 --> 00:10:37,417
+equals four. So y equals negative two x
+plus four.
+
+155
+00:10:38,566 --> 00:10:42,555
+Let's put the whole unit together by
+comparing two plans with lines.
+
+156
+00:10:43,999 --> 00:10:47,967
+Plan A costs twenty dollars a month plus
+five dollars per gigabyte.
+
+157
+00:10:48,417 --> 00:10:51,959
+Plan B costs ten dollars per gigabyte with
+no monthly fee.
+
+158
+00:10:52,409 --> 00:10:56,844
+Write an equation for each, find where
+they cost the same, and say which is
+
+159
+00:10:56,844 --> 00:10:58,382
+cheaper for six gigabytes.
+
+160
+00:10:59,499 --> 00:11:04,460
+For Plan A, the slope is five per gigabyte
+and the intercept is the twenty dollar
+
+161
+00:11:04,460 --> 00:11:04,705
+fee.
+
+162
+00:11:05,833 --> 00:11:08,265
+Plan B has slope ten and intercept zero.
+
+163
+00:11:09,399 --> 00:11:12,322
+They cost the same when the two
+expressions are equal.
+
+164
+00:11:13,466 --> 00:11:19,135
+Subtract five x: twenty equals five x, so
+x is four gigabytes. Both cost forty
+
+165
+00:11:19,135 --> 00:11:19,717
+dollars.
+
+166
+00:11:20,866 --> 00:11:25,175
+At six gigabytes, Plan A costs fifty
+dollars and Plan B costs sixty.
+
+167
+00:11:26,299 --> 00:11:31,773
+The plans cost the same, forty dollars, at
+four gigabytes. For six gigabytes, Plan A
+
+168
+00:11:31,773 --> 00:11:33,467
+is cheaper by ten dollars.
+
+169
+00:11:34,599 --> 00:11:35,922
+Here's what to remember.
+
+170
+00:11:36,372 --> 00:11:39,977
+The slope is the rate, and the intercept
+is the starting amount.
+
+171
+00:11:40,427 --> 00:11:42,731
+Where the lines cross, the costs are
+equal.
+
+172
+00:11:43,181 --> 00:11:46,659
+After the crossing, the plan with the
+smaller slope is cheaper.
+
+173
+00:11:47,799 --> 00:11:48,589
+Your turn.
+
+174
+00:11:49,039 --> 00:11:52,111
+Pool A costs forty dollars plus two
+dollars a visit.
+
+175
+00:11:52,561 --> 00:11:54,545
+Pool B costs six dollars a visit.
+
+176
+00:11:54,995 --> 00:11:57,555
+After how many visits do they cost the
+same?
+
+177
+00:11:58,005 --> 00:11:59,541
+Pause the video and try it.
+
+178
+00:12:04,066 --> 00:12:10,082
+Set forty plus two x equal to six x. Forty
+equals four x, so x is ten visits.
+
+179
+00:12:11,199 --> 00:12:12,650
+That completes this unit.
+
+180
+00:12:13,100 --> 00:12:15,639
+Next up: Unit 9: Geometry Basics.
+
+181
+00:12:16,089 --> 00:12:20,958
+If this helped, subscribe to School STEM,
+Explained, and turn on notifications so
+
+182
+00:12:20,958 --> 00:12:22,041
+you don't miss it.
+

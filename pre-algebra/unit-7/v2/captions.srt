@@ -1,0 +1,907 @@
+1
+00:00:00,000 --> 00:00:00,960
+Quick challenge.
+
+2
+00:00:01,410 --> 00:00:05,933
+Simplify three a to the fourth times a
+squared, over a squared to the fourth.
+
+3
+00:00:07,067 --> 00:00:12,236
+The top is three a to the sixth. The
+bottom is a to the eighth. Six minus eight
+
+4
+00:00:12,236 --> 00:00:15,835
+is negative two, so the answer is three
+over a squared.
+
+5
+00:00:16,285 --> 00:00:20,295
+By the end of this video, you'll solve
+problems like this on your own.
+
+6
+00:00:21,433 --> 00:00:22,393
+Here's the plan.
+
+7
+00:00:22,843 --> 00:00:28,006
+We'll cover Powers and Exponents, Exponent
+Rules, Square Roots and Cube Roots, and
+
+8
+00:00:28,006 --> 00:00:29,265
+Scientific Notation.
+
+9
+00:00:29,715 --> 00:00:34,887
+Every topic gets a step-by-step worked
+example, and we finish with a real-world
+
+10
+00:00:34,887 --> 00:00:37,309
+problem: data storage with exponents.
+
+11
+00:00:37,759 --> 00:00:38,869
+Let's get started.
+
+12
+00:00:40,400 --> 00:00:43,664
+Exponents are a shorthand for repeated
+multiplication.
+
+13
+00:00:44,114 --> 00:00:49,042
+They show up in area, volume, computer
+memory, and money that grows over time.
+
+14
+00:00:50,667 --> 00:00:54,144
+Two to the fifth power means five twos
+multiplied together.
+
+15
+00:00:54,594 --> 00:00:58,157
+The two is called the base, and the five
+is called the exponent.
+
+16
+00:00:58,607 --> 00:01:03,428
+Be careful: two to the fifth is not two
+times five. It's thirty two, not ten.
+
+17
+00:01:04,567 --> 00:01:09,348
+A number to the second power is called
+squared, because it's the area of a square
+
+18
+00:01:09,348 --> 00:01:10,647
+with that side length.
+
+19
+00:01:11,097 --> 00:01:15,790
+A number to the third power is called
+cubed, because it's the volume of a cube.
+
+20
+00:01:16,933 --> 00:01:20,816
+Powers of ten are easy: the exponent tells
+you how many zeros.
+
+21
+00:01:21,266 --> 00:01:25,405
+Ten to the first is ten, and any number to
+the first power is itself.
+
+22
+00:01:26,533 --> 00:01:31,023
+Negative two to the fourth, in
+parentheses, is positive sixteen, because
+
+23
+00:01:31,023 --> 00:01:33,019
+there are four negative factors.
+
+24
+00:01:33,469 --> 00:01:38,265
+But negative two to the fourth without
+parentheses means the negative of two to
+
+25
+00:01:38,265 --> 00:01:40,573
+the fourth, which is negative sixteen.
+
+26
+00:01:41,023 --> 00:01:46,014
+Exponents come before multiplication.
+Three times two squared is three times
+
+27
+00:01:46,014 --> 00:01:46,868
+four, twelve.
+
+28
+00:01:48,000 --> 00:01:52,672
+Here's a worked example on evaluating an
+expression with powers and negatives.
+
+29
+00:01:54,100 --> 00:01:59,438
+Evaluate negative three squared, plus
+negative two in parentheses cubed, minus
+
+30
+00:01:59,438 --> 00:02:01,012
+four times two squared.
+
+31
+00:02:02,133 --> 00:02:06,819
+Without parentheses, only the three is
+squared. Three squared is nine, so
+
+32
+00:02:06,819 --> 00:02:09,387
+negative three squared is negative nine.
+
+33
+00:02:10,533 --> 00:02:14,800
+Negative two cubed has three negative
+factors, so it's negative eight.
+
+34
+00:02:15,933 --> 00:02:20,413
+Four times two squared: exponent first, so
+four times four is sixteen.
+
+35
+00:02:21,533 --> 00:02:26,876
+Now negative nine plus negative eight is
+negative seventeen, minus sixteen is
+
+36
+00:02:26,876 --> 00:02:28,403
+negative thirty three.
+
+37
+00:02:29,533 --> 00:02:31,667
+The answer is negative thirty three.
+
+38
+00:02:32,800 --> 00:02:34,357
+Watch out for three things.
+
+39
+00:02:34,807 --> 00:02:38,242
+Negative three squared means the negative
+of three squared.
+
+40
+00:02:38,692 --> 00:02:42,297
+An odd number of negative factors gives a
+negative result.
+
+41
+00:02:42,747 --> 00:02:44,945
+And do exponents before multiplying.
+
+42
+00:02:46,067 --> 00:02:51,039
+Your turn. Evaluate negative one to the
+tenth, minus five squared, plus three
+
+43
+00:02:51,039 --> 00:02:53,235
+cubed. Pause the video and try it.
+
+44
+00:02:57,767 --> 00:03:00,135
+Negative one to an even power is one.
+
+45
+00:03:00,585 --> 00:03:04,233
+Five squared is twenty five, and three
+cubed is twenty seven.
+
+46
+00:03:04,683 --> 00:03:07,669
+One minus twenty five plus twenty seven is
+three.
+
+47
+00:03:08,800 --> 00:03:13,575
+Instead of writing out long products, a
+few rules let you work with exponents
+
+48
+00:03:13,575 --> 00:03:14,133
+directly.
+
+49
+00:03:14,583 --> 00:03:19,213
+Each rule comes from counting factors, so
+you never have to just memorize them.
+
+50
+00:03:20,833 --> 00:03:25,719
+Two cubed times two squared is three twos
+times two twos. That's five twos.
+
+51
+00:03:26,169 --> 00:03:30,094
+So when you multiply powers with the same
+base, add the exponents.
+
+52
+00:03:30,544 --> 00:03:33,893
+x to the fourth times x to the sixth is x
+to the tenth.
+
+53
+00:03:35,033 --> 00:03:40,083
+Five to the sixth over five squared: two
+of the fives on top cancel with the two on
+
+54
+00:03:40,083 --> 00:03:41,604
+the bottom, leaving four.
+
+55
+00:03:42,054 --> 00:03:46,086
+So when you divide powers with the same
+base, subtract the exponents.
+
+56
+00:03:47,233 --> 00:03:52,165
+Three squared, cubed, means three squared
+times itself three times. That's three to
+
+57
+00:03:52,165 --> 00:03:52,759
+the sixth.
+
+58
+00:03:53,209 --> 00:03:56,238
+So for a power of a power, multiply the
+exponents.
+
+59
+00:03:56,688 --> 00:04:01,829
+And a power of a product applies to every
+factor: two x, cubed, is eight x cubed.
+
+60
+00:04:02,967 --> 00:04:07,959
+What does five to the zero mean? Use the
+quotient rule on five cubed over five
+
+61
+00:04:07,959 --> 00:04:08,343
+cubed.
+
+62
+00:04:08,793 --> 00:04:13,422
+Anything divided by itself is one, so five
+to the zero must be one.
+
+63
+00:04:14,567 --> 00:04:19,280
+Now try two squared over two to the fifth.
+The quotient rule gives two to the
+
+64
+00:04:19,280 --> 00:04:20,199
+negative three.
+
+65
+00:04:20,649 --> 00:04:26,121
+But canceling gives one over two cubed. So
+a negative exponent means one over the
+
+66
+00:04:26,121 --> 00:04:27,134
+positive power.
+
+67
+00:04:27,584 --> 00:04:32,927
+For example, ten to the negative two is
+one over a hundred, which is zero point
+
+68
+00:04:32,927 --> 00:04:33,536
+zero one.
+
+69
+00:04:34,666 --> 00:04:38,015
+Let's use several exponent rules in one
+worked example.
+
+70
+00:04:39,766 --> 00:04:45,729
+Simplify: two x cubed, squared, times x to
+the negative four, all over four x to the
+
+71
+00:04:45,729 --> 00:04:48,214
+fifth. Use only positive exponents.
+
+72
+00:04:49,333 --> 00:04:54,087
+Square everything inside: two squared is
+four, and x cubed squared is x to the
+
+73
+00:04:54,087 --> 00:04:54,453
+sixth.
+
+74
+00:04:55,599 --> 00:05:01,274
+Multiply by x to the negative four: add
+exponents, six plus negative four is two.
+
+75
+00:05:02,399 --> 00:05:05,450
+Now we have four x squared over four x to
+the fifth.
+
+76
+00:05:06,599 --> 00:05:11,335
+The fours cancel. Subtract exponents: two
+minus five is negative three.
+
+77
+00:05:12,466 --> 00:05:15,901
+A negative exponent means one over the
+positive power.
+
+78
+00:05:17,033 --> 00:05:19,955
+The expression simplifies to one over x
+cubed.
+
+79
+00:05:21,099 --> 00:05:21,931
+Watch out.
+
+80
+00:05:22,381 --> 00:05:26,797
+An outside power applies to the
+coefficient too, so two squared is four.
+
+81
+00:05:27,247 --> 00:05:30,746
+Add exponents when multiplying and
+subtract when dividing.
+
+82
+00:05:31,196 --> 00:05:34,439
+And rewrite negative exponents as
+fractions at the end.
+
+83
+00:05:35,566 --> 00:05:40,463
+Your turn. Simplify three a to the fourth
+times a squared, over a squared to the
+
+84
+00:05:40,463 --> 00:05:42,606
+fourth. Pause the video and try it.
+
+85
+00:05:47,133 --> 00:05:52,302
+The top is three a to the sixth. The
+bottom is a to the eighth. Six minus eight
+
+86
+00:05:52,302 --> 00:05:55,901
+is negative two, so the answer is three
+over a squared.
+
+87
+00:05:57,033 --> 00:06:00,126
+Squaring a number has an undo button: the
+square root.
+
+88
+00:06:00,576 --> 00:06:05,071
+Let's find square roots and cube roots,
+and estimate the ones that aren't whole
+
+89
+00:06:05,071 --> 00:06:05,526
+numbers.
+
+90
+00:06:07,166 --> 00:06:11,575
+The square root of forty nine is the
+number that, when squared, gives forty
+
+91
+00:06:11,575 --> 00:06:12,692
+nine. That's seven.
+
+92
+00:06:13,142 --> 00:06:17,067
+Think of a square with area forty nine.
+Its side length is seven.
+
+93
+00:06:17,517 --> 00:06:22,667
+Numbers like one, four, nine, sixteen, and
+twenty five are perfect squares, because
+
+94
+00:06:22,667 --> 00:06:24,962
+their square roots are whole numbers.
+
+95
+00:06:26,100 --> 00:06:29,342
+Both seven and negative seven square to
+forty nine.
+
+96
+00:06:29,792 --> 00:06:34,315
+The square root symbol means just the
+positive root, called the principal root.
+
+97
+00:06:34,765 --> 00:06:39,352
+So if x squared equals forty nine, x can
+be seven or negative seven.
+
+98
+00:06:40,500 --> 00:06:45,364
+The square root of thirty isn't a whole
+number. Thirty is between twenty five and
+
+99
+00:06:45,364 --> 00:06:46,025
+thirty six.
+
+100
+00:06:46,475 --> 00:06:50,955
+So the square root of thirty is between
+five and six, a bit closer to five.
+
+101
+00:06:51,405 --> 00:06:56,064
+In fact, it's about five point four eight.
+It never ends or repeats, so it's
+
+102
+00:06:56,064 --> 00:06:56,738
+irrational.
+
+103
+00:06:57,866 --> 00:07:03,315
+The cube root undoes cubing. The cube root
+of sixty four is four, because four cubed
+
+104
+00:07:03,315 --> 00:07:04,224
+is sixty four.
+
+105
+00:07:04,674 --> 00:07:09,556
+Cube roots of negative numbers work fine.
+The cube root of negative eight is
+
+106
+00:07:09,556 --> 00:07:10,391
+negative two.
+
+107
+00:07:10,841 --> 00:07:15,627
+That's different from square roots: the
+square root of a negative number isn't a
+
+108
+00:07:15,627 --> 00:07:16,345
+real number.
+
+109
+00:07:17,466 --> 00:07:21,818
+Here's a worked example on estimating a
+square root without a calculator.
+
+110
+00:07:23,266 --> 00:07:28,117
+A square patio has an area of ninety
+square feet. Estimate its side length, to
+
+111
+00:07:28,117 --> 00:07:29,858
+the nearest tenth of a foot.
+
+112
+00:07:30,999 --> 00:07:33,922
+The side of a square is the square root of
+its area.
+
+113
+00:07:35,066 --> 00:07:38,970
+Ninety is between the perfect squares
+eighty one and one hundred.
+
+114
+00:07:40,099 --> 00:07:43,257
+So the square root of ninety is between
+nine and ten.
+
+115
+00:07:44,399 --> 00:07:49,751
+Try nine point five. Nine point five
+squared is ninety point two five, just
+
+116
+00:07:49,751 --> 00:07:50,607
+over ninety.
+
+117
+00:07:51,733 --> 00:07:57,042
+Nine point four squared is eighty eight
+point three six, under ninety. Ninety is
+
+118
+00:07:57,042 --> 00:07:59,498
+much closer to ninety point two five.
+
+119
+00:08:00,633 --> 00:08:02,915
+The side is about nine point five feet.
+
+120
+00:08:04,033 --> 00:08:08,943
+Here's the method. Trap the number between
+two perfect squares. Test decimals by
+
+121
+00:08:08,943 --> 00:08:11,521
+squaring them. Then choose the closer one.
+
+122
+00:08:12,666 --> 00:08:17,458
+Your turn. Between which two whole numbers
+is the square root of fifty five, and
+
+123
+00:08:17,458 --> 00:08:20,453
+which is it closer to? Pause the video and
+try it.
+
+124
+00:08:24,999 --> 00:08:29,985
+Fifty five is between forty nine and sixty
+four, so the root is between seven and
+
+125
+00:08:29,985 --> 00:08:30,354
+eight.
+
+126
+00:08:30,804 --> 00:08:35,836
+Fifty five is closer to forty nine, so
+it's closer to seven, about seven point
+
+127
+00:08:35,836 --> 00:08:36,159
+four.
+
+128
+00:08:37,300 --> 00:08:42,253
+Scientists deal with enormous and tiny
+numbers, like the distance to the sun or
+
+129
+00:08:42,253 --> 00:08:43,444
+the size of a cell.
+
+130
+00:08:43,894 --> 00:08:47,137
+Scientific notation writes them in a
+short, clear way.
+
+131
+00:08:48,767 --> 00:08:53,773
+A number in scientific notation is a
+number from one up to ten, times a power
+
+132
+00:08:53,773 --> 00:08:54,228
+of ten.
+
+133
+00:08:54,678 --> 00:08:58,781
+The distance from Earth to the sun is
+about one hundred fifty million
+
+134
+00:08:58,781 --> 00:08:59,435
+kilometers.
+
+135
+00:08:59,885 --> 00:09:03,768
+The exponent eight tells you the decimal
+point moved eight places.
+
+136
+00:09:04,900 --> 00:09:10,323
+To write a large number, move the decimal
+point left until one non zero digit is in
+
+137
+00:09:10,323 --> 00:09:12,217
+front of it. Count the moves.
+
+138
+00:09:12,667 --> 00:09:17,083
+The decimal moved six places left, so the
+exponent is positive six.
+
+139
+00:09:18,200 --> 00:09:22,659
+For small numbers, move the decimal point
+right. The exponent is negative.
+
+140
+00:09:23,109 --> 00:09:27,333
+The decimal moved four places right, so
+the exponent is negative four.
+
+141
+00:09:27,783 --> 00:09:31,793
+A negative exponent means a small number,
+not a negative number.
+
+142
+00:09:32,933 --> 00:09:36,731
+To multiply, multiply the front numbers
+and add the exponents.
+
+143
+00:09:37,181 --> 00:09:40,978
+To divide, divide the front numbers and
+subtract the exponents.
+
+144
+00:09:41,428 --> 00:09:46,914
+If the front number ends up ten or more,
+adjust it. Twelve times ten to the fifth
+
+145
+00:09:46,914 --> 00:09:49,961
+becomes one point two times ten to the
+sixth.
+
+146
+00:09:51,100 --> 00:09:54,833
+Let's use scientific notation to compare
+two huge numbers.
+
+147
+00:09:56,267 --> 00:10:00,256
+Light travels about three times ten to the
+eighth meters per second.
+
+148
+00:10:00,706 --> 00:10:05,079
+The sun is about one point five times ten
+to the eleventh meters away.
+
+149
+00:10:05,529 --> 00:10:10,311
+How many seconds does sunlight take to
+reach Earth, and about how many minutes is
+
+150
+00:10:10,311 --> 00:10:10,607
+that?
+
+151
+00:10:11,733 --> 00:10:14,229
+Time equals distance divided by speed.
+
+152
+00:10:15,367 --> 00:10:20,917
+Divide the front numbers: one point five
+over three is zero point five. Subtract
+
+153
+00:10:20,917 --> 00:10:23,623
+exponents: eleven minus eight is three.
+
+154
+00:10:24,767 --> 00:10:30,605
+Zero point five isn't between one and ten,
+so rewrite it as five times ten squared.
+
+155
+00:10:30,605 --> 00:10:32,575
+That's five hundred seconds.
+
+156
+00:10:33,700 --> 00:10:37,433
+Divide by sixty to get minutes: about
+eight point three minutes.
+
+157
+00:10:38,567 --> 00:10:43,310
+Sunlight takes about five hundred seconds,
+a little over eight minutes, to reach
+
+158
+00:10:43,310 --> 00:10:43,665
+Earth.
+
+159
+00:10:44,800 --> 00:10:45,867
+Here are the tips.
+
+160
+00:10:46,317 --> 00:10:49,453
+Divide the front numbers and subtract the
+exponents.
+
+161
+00:10:49,903 --> 00:10:53,572
+Adjust the answer so the front number is
+between one and ten.
+
+162
+00:10:54,022 --> 00:10:55,537
+And keep track of the units.
+
+163
+00:10:56,667 --> 00:11:01,971
+Your turn. Multiply four times ten to the
+negative three, by six times ten to the
+
+164
+00:11:01,971 --> 00:11:04,197
+fifth. Pause the video and try it.
+
+165
+00:11:08,733 --> 00:11:14,802
+Four times six is twenty four. Negative
+three plus five is two. Twenty four times
+
+166
+00:11:14,802 --> 00:11:18,248
+ten squared is two point four times ten
+cubed.
+
+167
+00:11:19,366 --> 00:11:23,398
+Let's put the whole unit together with a
+problem about phone storage.
+
+168
+00:11:24,833 --> 00:11:28,139
+A photo uses about four times ten to the
+sixth bytes.
+
+169
+00:11:28,589 --> 00:11:33,631
+A phone has one hundred twenty eight
+gigabytes free, and one gigabyte is ten to
+
+170
+00:11:33,631 --> 00:11:35,992
+the ninth bytes. How many photos fit?
+
+171
+00:11:36,442 --> 00:11:38,831
+Write the answer in scientific notation.
+
+172
+00:11:39,966 --> 00:11:42,206
+First, convert the free space to bytes.
+
+173
+00:11:42,656 --> 00:11:47,708
+One hundred twenty eight times ten to the
+ninth is one point two eight times ten to
+
+174
+00:11:47,708 --> 00:11:48,864
+the eleventh bytes.
+
+175
+00:11:49,999 --> 00:11:54,693
+The number of photos is the free space
+divided by the size of one photo.
+
+176
+00:11:55,833 --> 00:12:01,776
+One point two eight divided by four is
+zero point three two. Eleven minus six is
+
+177
+00:12:01,776 --> 00:12:02,147
+five.
+
+178
+00:12:03,266 --> 00:12:08,559
+Adjust: zero point three two times ten to
+the fifth is three point two times ten to
+
+179
+00:12:08,559 --> 00:12:09,261
+the fourth.
+
+180
+00:12:10,399 --> 00:12:15,199
+About three point two times ten to the
+fourth photos fit. That's thirty two
+
+181
+00:12:15,199 --> 00:12:16,223
+thousand photos.
+
+182
+00:12:17,366 --> 00:12:18,689
+Here's what to remember.
+
+183
+00:12:19,139 --> 00:12:21,613
+Convert everything to the same unit first.
+
+184
+00:12:22,063 --> 00:12:24,773
+Use the exponent rules on the powers of
+ten.
+
+185
+00:12:25,223 --> 00:12:28,743
+And make sure the final front number is
+between one and ten.
+
+186
+00:12:29,866 --> 00:12:30,655
+Your turn.
+
+187
+00:12:31,105 --> 00:12:34,753
+A video uses two point five times ten to
+the ninth bytes.
+
+188
+00:12:35,203 --> 00:12:38,211
+How many fit in one times ten to the
+twelfth bytes?
+
+189
+00:12:38,661 --> 00:12:40,197
+Pause the video and try it.
+
+190
+00:12:44,733 --> 00:12:50,223
+One divided by two point five is zero
+point four, and twelve minus nine is
+
+191
+00:12:50,223 --> 00:12:54,823
+three. Zero point four times ten cubed is
+four hundred videos.
+
+192
+00:12:55,966 --> 00:12:57,417
+That completes this unit.
+
+193
+00:12:57,867 --> 00:13:01,045
+Next up: Unit 8: Graphing and Linear
+Relationships.
+
+194
+00:13:01,495 --> 00:13:06,365
+If this helped, subscribe to School STEM,
+Explained, and turn on notifications so
+
+195
+00:13:06,365 --> 00:13:07,447
+you don't miss it.
+
