@@ -1,0 +1,1028 @@
+1
+00:00:00,000 --> 00:00:00,960
+Quick challenge.
+
+2
+00:00:01,410 --> 00:00:05,613
+A right triangle has legs nine and twelve.
+Find the hypotenuse.
+
+3
+00:00:06,733 --> 00:00:11,668
+Eighty one plus one hundred forty four is
+two hundred twenty five, and its square
+
+4
+00:00:11,668 --> 00:00:12,643
+root is fifteen.
+
+5
+00:00:13,093 --> 00:00:17,103
+By the end of this video, you'll solve
+problems like this on your own.
+
+6
+00:00:18,233 --> 00:00:19,193
+Here's the plan.
+
+7
+00:00:19,643 --> 00:00:24,934
+We'll cover Angle Relationships, Area and
+Perimeter of Polygons, Circles, and more.
+
+8
+00:00:25,384 --> 00:00:30,424
+Every topic gets a step-by-step worked
+example, and we finish with a real-world
+
+9
+00:00:30,424 --> 00:00:32,019
+problem: painting a room.
+
+10
+00:00:32,469 --> 00:00:33,578
+Let's get started.
+
+11
+00:00:35,100 --> 00:00:40,396
+Angles are everywhere in geometry, and a
+few simple relationships let you find
+
+12
+00:00:40,396 --> 00:00:41,415
+unknown angles.
+
+13
+00:00:41,865 --> 00:00:45,065
+Let's learn the angle types and the rules
+that connect them.
+
+14
+00:00:46,700 --> 00:00:52,007
+Angles are measured in degrees. A right
+angle is exactly ninety degrees, like the
+
+15
+00:00:52,007 --> 00:00:53,121
+corner of a page.
+
+16
+00:00:53,571 --> 00:00:58,049
+An acute angle is less than ninety
+degrees, and an obtuse angle is between
+
+17
+00:00:58,049 --> 00:00:59,865
+ninety and one hundred eighty.
+
+18
+00:01:00,315 --> 00:01:05,174
+A straight angle is exactly one hundred
+eighty degrees. It looks like a straight
+
+19
+00:01:05,174 --> 00:01:05,477
+line.
+
+20
+00:01:06,600 --> 00:01:10,397
+Two angles are complementary if they add
+up to ninety degrees.
+
+21
+00:01:10,847 --> 00:01:15,675
+They're supplementary if they add up to
+one hundred eighty degrees. Angles that
+
+22
+00:01:15,675 --> 00:01:18,058
+form a straight line are supplementary.
+
+23
+00:01:18,508 --> 00:01:23,393
+If one angle on a straight line is one
+hundred ten degrees, the other is seventy.
+
+24
+00:01:24,533 --> 00:01:29,369
+When two lines cross, the angles opposite
+each other are called vertical angles.
+
+25
+00:01:29,369 --> 00:01:30,699
+They are always equal.
+
+26
+00:01:31,149 --> 00:01:35,709
+Next to each other, the angles are
+supplementary. So if one angle is forty
+
+27
+00:01:35,709 --> 00:01:38,359
+degrees, its neighbor is one hundred
+forty.
+
+28
+00:01:38,809 --> 00:01:41,924
+And the angle across from the forty is
+also forty.
+
+29
+00:01:43,067 --> 00:01:47,205
+The three angles of any triangle add up to
+one hundred eighty degrees.
+
+30
+00:01:47,655 --> 00:01:52,327
+Tear off the three corners and line them
+up, and they always form a straight line.
+
+31
+00:01:52,777 --> 00:01:57,835
+If two angles are fifty and seventy five
+degrees, the third is one hundred eighty
+
+32
+00:01:57,835 --> 00:02:00,457
+minus one hundred twenty five, fifty five.
+
+33
+00:02:01,600 --> 00:02:05,888
+Let's use angle relationships to find an
+unknown angle with algebra.
+
+34
+00:02:07,333 --> 00:02:09,061
+Two angles are supplementary.
+
+35
+00:02:09,511 --> 00:02:14,942
+One measures three x plus ten degrees, and
+the other measures two x minus five
+
+36
+00:02:14,942 --> 00:02:17,170
+degrees. Find x and both angles.
+
+37
+00:02:18,300 --> 00:02:21,735
+Supplementary angles add up to one hundred
+eighty degrees.
+
+38
+00:02:22,867 --> 00:02:25,384
+Combine like terms: five x plus five.
+
+39
+00:02:26,533 --> 00:02:30,395
+Subtract five, then divide by five. x
+equals thirty five.
+
+40
+00:02:31,533 --> 00:02:36,461
+The first angle is three times thirty five
+plus ten, one hundred fifteen degrees.
+
+41
+00:02:37,600 --> 00:02:41,888
+The second is two times thirty five minus
+five, sixty five degrees.
+
+42
+00:02:43,033 --> 00:02:48,025
+x is thirty five, and the angles are one
+hundred fifteen and sixty five degrees.
+
+43
+00:02:49,167 --> 00:02:50,233
+Here are the tips.
+
+44
+00:02:50,683 --> 00:02:55,142
+Complementary angles add to ninety,
+supplementary to one hundred eighty.
+
+45
+00:02:55,592 --> 00:02:58,664
+Solve for x, but don't stop there: find
+each angle.
+
+46
+00:02:59,114 --> 00:03:01,034
+And check that they add up correctly.
+
+47
+00:03:02,167 --> 00:03:07,821
+Your turn. A triangle has angles x, two x,
+and three x. Find each angle. Pause the
+
+48
+00:03:07,821 --> 00:03:08,993
+video and try it.
+
+49
+00:03:13,533 --> 00:03:18,970
+They add to one hundred eighty, so six x
+is one hundred eighty and x is thirty. The
+
+50
+00:03:18,970 --> 00:03:21,917
+angles are thirty, sixty, and ninety
+degrees.
+
+51
+00:03:23,066 --> 00:03:27,354
+Perimeter is the distance around a shape.
+Area is the space inside it.
+
+52
+00:03:27,804 --> 00:03:32,024
+Let's find both for the most common
+shapes, and see where the formulas come
+
+53
+00:03:32,024 --> 00:03:32,305
+from.
+
+54
+00:03:33,933 --> 00:03:38,583
+The perimeter of a rectangle adds all four
+sides: two lengths and two widths.
+
+55
+00:03:39,033 --> 00:03:42,809
+Its area counts the unit squares inside:
+length times width.
+
+56
+00:03:43,259 --> 00:03:48,342
+A six by four rectangle has a perimeter of
+twenty units and an area of twenty four
+
+57
+00:03:48,342 --> 00:03:49,147
+square units.
+
+58
+00:03:50,266 --> 00:03:55,336
+Slide the triangle from one side of a
+parallelogram to the other, and you get a
+
+59
+00:03:55,336 --> 00:03:58,159
+rectangle. So its area is base times
+height.
+
+60
+00:03:58,609 --> 00:04:03,644
+A triangle is half of a parallelogram, so
+its area is one half base times height.
+
+61
+00:04:04,094 --> 00:04:08,339
+The height must be perpendicular to the
+base. It's not the slanted side.
+
+62
+00:04:09,466 --> 00:04:14,832
+A trapezoid has two parallel bases. Its
+area is the average of the bases times the
+
+63
+00:04:14,832 --> 00:04:15,290
+height.
+
+64
+00:04:15,740 --> 00:04:20,872
+With bases of six and ten and a height of
+four, the area is half of sixteen, times
+
+65
+00:04:20,872 --> 00:04:22,375
+four. That's thirty two.
+
+66
+00:04:23,499 --> 00:04:27,830
+For an L shaped room, split it into
+rectangles, find each area, and add.
+
+67
+00:04:28,280 --> 00:04:33,499
+Here, an eight by three rectangle plus a
+three by four rectangle gives twenty four
+
+68
+00:04:33,499 --> 00:04:35,917
+plus twelve, thirty six square meters.
+
+69
+00:04:37,066 --> 00:04:41,759
+Here's a worked example that finds the
+area of a shape made of simpler pieces.
+
+70
+00:04:43,199 --> 00:04:47,317
+A yard is a twelve by eight meter
+rectangle with a triangle on top.
+
+71
+00:04:47,767 --> 00:04:52,801
+The triangle has a base of twelve meters
+and a height of five. Find the total area.
+
+72
+00:04:53,251 --> 00:04:56,921
+Sod costs four fifty per square meter. How
+much does it cost?
+
+73
+00:04:58,066 --> 00:05:02,226
+The rectangle's area is twelve times
+eight, ninety six square meters.
+
+74
+00:05:03,366 --> 00:05:08,379
+The triangle's area is one half times
+twelve times five, thirty square meters.
+
+75
+00:05:09,499 --> 00:05:12,827
+The total area is one hundred twenty six
+square meters.
+
+76
+00:05:13,966 --> 00:05:19,003
+The sod costs one hundred twenty six times
+four fifty, five hundred sixty seven
+
+77
+00:05:19,003 --> 00:05:19,513
+dollars.
+
+78
+00:05:20,633 --> 00:05:25,599
+The yard is one hundred twenty six square
+meters, and the sod costs five hundred
+
+79
+00:05:25,599 --> 00:05:26,841
+sixty seven dollars.
+
+80
+00:05:27,966 --> 00:05:29,289
+Here's what to remember.
+
+81
+00:05:29,739 --> 00:05:32,683
+Split the shape into pieces you have
+formulas for.
+
+82
+00:05:33,133 --> 00:05:35,351
+Don't forget the one half for triangles.
+
+83
+00:05:35,801 --> 00:05:37,508
+And area is in square units.
+
+84
+00:05:38,633 --> 00:05:43,866
+Your turn. Find the area of a trapezoid
+with bases seven and thirteen and a height
+
+85
+00:05:43,866 --> 00:05:46,099
+of six. Pause the video and try it.
+
+86
+00:05:50,633 --> 00:05:55,561
+Half of seven plus thirteen is ten. Ten
+times six is sixty square units.
+
+87
+00:05:56,700 --> 00:06:01,455
+Circles are perfectly round, and one
+special number connects every part of
+
+88
+00:06:01,455 --> 00:06:02,033
+them: pi.
+
+89
+00:06:02,483 --> 00:06:05,470
+Let's find the circumference and the area
+of a circle.
+
+90
+00:06:07,100 --> 00:06:11,537
+The center is the middle point. The radius
+goes from the center to the edge.
+
+91
+00:06:11,987 --> 00:06:16,659
+The diameter goes all the way across
+through the center. It's twice the radius.
+
+92
+00:06:17,800 --> 00:06:22,298
+Measure any circle, and the distance
+around it is a little more than three
+
+93
+00:06:22,298 --> 00:06:23,453
+times its diameter.
+
+94
+00:06:23,903 --> 00:06:29,215
+That ratio is called pi, about three point
+one four. It's the same for every circle.
+
+95
+00:06:29,665 --> 00:06:33,612
+So the circumference is pi times the
+diameter, or two pi r.
+
+96
+00:06:34,062 --> 00:06:38,616
+A wheel with a diameter of sixty
+centimeters goes about one hundred eighty
+
+97
+00:06:38,616 --> 00:06:40,462
+eight centimeters in one turn.
+
+98
+00:06:41,600 --> 00:06:46,575
+Cut a circle into thin slices and
+rearrange them. They form a shape close to
+
+99
+00:06:46,575 --> 00:06:47,360
+a rectangle.
+
+100
+00:06:47,810 --> 00:06:53,268
+Its height is the radius, and its length
+is half the circumference, pi r. So the
+
+101
+00:06:53,268 --> 00:06:54,701
+area is pi r times r.
+
+102
+00:06:55,151 --> 00:07:00,244
+A pizza with a radius of seven inches has
+an area of about one hundred fifty four
+
+103
+00:07:00,244 --> 00:07:01,124
+square inches.
+
+104
+00:07:01,574 --> 00:07:05,819
+Watch out: if you're given the diameter,
+halve it first to get the radius.
+
+105
+00:07:06,966 --> 00:07:10,955
+Let's work through a circle problem with
+both circumference and area.
+
+106
+00:07:12,399 --> 00:07:17,465
+A circular garden has a diameter of
+fourteen feet. How much edging goes around
+
+107
+00:07:17,465 --> 00:07:21,231
+it, and what is its area? Use three point
+one four for pi.
+
+108
+00:07:22,366 --> 00:07:27,017
+The edging goes around, so we need the
+circumference: pi times the diameter.
+
+109
+00:07:28,166 --> 00:07:32,646
+Three point one four times fourteen is
+forty three point nine six feet.
+
+110
+00:07:33,766 --> 00:07:37,414
+For area we need the radius, half of
+fourteen, which is seven.
+
+111
+00:07:38,533 --> 00:07:42,629
+Area is pi r squared: three point one four
+times forty nine.
+
+112
+00:07:43,766 --> 00:07:47,371
+That's about one hundred fifty three point
+eight six square feet.
+
+113
+00:07:48,499 --> 00:07:53,557
+You need about forty four feet of edging,
+and the garden's area is about one hundred
+
+114
+00:07:53,557 --> 00:07:54,942
+fifty four square feet.
+
+115
+00:07:56,066 --> 00:07:56,898
+Watch out.
+
+116
+00:07:57,348 --> 00:08:00,804
+Around the edge means circumference, and
+inside means area.
+
+117
+00:08:01,254 --> 00:08:04,070
+Area uses the radius, so halve the
+diameter.
+
+118
+00:08:04,520 --> 00:08:07,379
+And square the radius before multiplying
+by pi.
+
+119
+00:08:08,499 --> 00:08:13,976
+Your turn. A circle has a circumference of
+thirty one point four centimeters. Find
+
+120
+00:08:13,976 --> 00:08:17,182
+its radius and area. Pause the video and
+try it.
+
+121
+00:08:21,699 --> 00:08:27,223
+Thirty one point four divided by three
+point one four is a diameter of ten, so
+
+122
+00:08:27,223 --> 00:08:28,569
+the radius is five.
+
+123
+00:08:29,019 --> 00:08:34,061
+The area is three point one four times
+twenty five, about seventy eight point
+
+124
+00:08:34,061 --> 00:08:35,632
+five square centimeters.
+
+125
+00:08:36,766 --> 00:08:41,011
+The Pythagorean theorem is one of the most
+famous facts in all of math.
+
+126
+00:08:41,461 --> 00:08:44,533
+It connects the three sides of every right
+triangle.
+
+127
+00:08:46,166 --> 00:08:51,116
+In a right triangle, the longest side is
+across from the right angle. It's called
+
+128
+00:08:51,116 --> 00:08:52,033
+the hypotenuse.
+
+129
+00:08:52,483 --> 00:08:57,894
+The two shorter sides, a and b, are called
+legs. The theorem says a squared plus b
+
+130
+00:08:57,894 --> 00:08:59,544
+squared equals c squared.
+
+131
+00:09:00,666 --> 00:09:04,207
+Build a square on each side of a three,
+four, five triangle.
+
+132
+00:09:04,657 --> 00:09:09,979
+The areas are nine and sixteen on the
+legs, and twenty five on the hypotenuse.
+
+133
+00:09:09,979 --> 00:09:12,231
+Nine plus sixteen is twenty five.
+
+134
+00:09:13,366 --> 00:09:17,569
+The legs of a right triangle are six and
+eight. Find the hypotenuse.
+
+135
+00:09:18,019 --> 00:09:23,693
+Thirty six plus sixty four is one hundred.
+So c squared is one hundred, and c is ten.
+
+136
+00:09:24,833 --> 00:09:29,559
+A ladder thirteen feet long leans on a
+wall, with its base five feet from the
+
+137
+00:09:29,559 --> 00:09:31,339
+wall. How high does it reach?
+
+138
+00:09:31,789 --> 00:09:37,358
+Twenty five plus h squared is one hundred
+sixty nine. Subtract: h squared is one
+
+139
+00:09:37,358 --> 00:09:38,680
+hundred forty four.
+
+140
+00:09:39,130 --> 00:09:40,517
+So h is twelve feet.
+
+141
+00:09:40,967 --> 00:09:46,215
+When you need a leg, subtract the squares.
+Only the hypotenuse is alone on its side.
+
+142
+00:09:47,333 --> 00:09:51,962
+Here's a worked example using the
+Pythagorean theorem on a real object.
+
+143
+00:09:53,400 --> 00:09:59,199
+A TV is advertised as fifty inches, which
+is the length of its diagonal. The screen
+
+144
+00:09:59,199 --> 00:10:01,784
+is forty inches wide. How tall is it?
+
+145
+00:10:02,933 --> 00:10:07,925
+The width, height, and diagonal form a
+right triangle, and the diagonal is the
+
+146
+00:10:07,925 --> 00:10:08,629
+hypotenuse.
+
+147
+00:10:09,766 --> 00:10:14,268
+Forty squared is sixteen hundred, and
+fifty squared is twenty five hundred.
+
+148
+00:10:15,400 --> 00:10:17,832
+Subtract sixteen hundred from both sides.
+
+149
+00:10:18,966 --> 00:10:21,313
+The square root of nine hundred is thirty.
+
+150
+00:10:22,433 --> 00:10:24,289
+The screen is thirty inches tall.
+
+151
+00:10:25,433 --> 00:10:26,500
+Here are the tips.
+
+152
+00:10:26,950 --> 00:10:31,259
+The hypotenuse is across from the right
+angle, and it's the longest side.
+
+153
+00:10:31,709 --> 00:10:33,906
+To find a leg, subtract the squares.
+
+154
+00:10:34,356 --> 00:10:37,663
+And watch for three, four, five patterns
+that save time.
+
+155
+00:10:38,800 --> 00:10:44,495
+Your turn. A right triangle has legs nine
+and twelve. Find the hypotenuse. Pause the
+
+156
+00:10:44,495 --> 00:10:45,648
+video and try it.
+
+157
+00:10:50,166 --> 00:10:55,101
+Eighty one plus one hundred forty four is
+two hundred twenty five, and its square
+
+158
+00:10:55,101 --> 00:10:56,076
+root is fifteen.
+
+159
+00:10:57,200 --> 00:10:59,184
+Now we move into three dimensions.
+
+160
+00:10:59,634 --> 00:11:04,303
+Volume measures how much a solid holds,
+and surface area measures how much it
+
+161
+00:11:04,303 --> 00:11:05,394
+takes to cover it.
+
+162
+00:11:07,033 --> 00:11:11,108
+The volume of a rectangular box is length
+times width times height.
+
+163
+00:11:11,558 --> 00:11:16,251
+More generally, any prism's volume is the
+area of its base times its height.
+
+164
+00:11:16,701 --> 00:11:22,684
+A box five by three by two holds thirty
+cubic units. Volume is always in cubic
+
+165
+00:11:22,684 --> 00:11:23,144
+units.
+
+166
+00:11:24,267 --> 00:11:30,260
+A cylinder is like a prism with a circle
+as its base. So its volume is pi r squared
+
+167
+00:11:30,260 --> 00:11:30,837
+times h.
+
+168
+00:11:31,287 --> 00:11:36,754
+A can with a radius of four centimeters
+and a height of ten holds pi times sixteen
+
+169
+00:11:36,754 --> 00:11:40,354
+times ten, about five hundred three cubic
+centimeters.
+
+170
+00:11:41,500 --> 00:11:47,068
+Surface area adds up the areas of all the
+faces. A box has three pairs of matching
+
+171
+00:11:47,068 --> 00:11:47,815
+rectangles.
+
+172
+00:11:48,265 --> 00:11:53,637
+For the five by three by two box: two
+times fifteen, plus two times ten, plus
+
+173
+00:11:53,637 --> 00:11:56,777
+two times six. That's sixty two square
+units.
+
+174
+00:11:57,900 --> 00:12:03,012
+Unroll a cylinder and you get two circles
+and a rectangle. The rectangle's length is
+
+175
+00:12:03,012 --> 00:12:04,108
+the circumference.
+
+176
+00:12:04,558 --> 00:12:09,649
+For the can: two pi times sixteen, plus
+two pi times four times ten, is one
+
+177
+00:12:09,649 --> 00:12:14,265
+hundred twelve pi, about three hundred
+fifty two square centimeters.
+
+178
+00:12:15,400 --> 00:12:18,323
+Let's use volume to solve a practical
+problem.
+
+179
+00:12:20,500 --> 00:12:24,553
+A fish tank is sixty centimeters long,
+thirty wide, and forty tall.
+
+180
+00:12:25,003 --> 00:12:27,563
+It's filled to five centimeters below the
+top.
+
+181
+00:12:28,013 --> 00:12:30,168
+How many liters of water does it hold?
+
+182
+00:12:30,618 --> 00:12:33,285
+One liter is a thousand cubic centimeters.
+
+183
+00:12:34,433 --> 00:12:39,297
+The water is five centimeters below the
+top, so it's thirty five centimeters deep.
+
+184
+00:12:40,433 --> 00:12:43,804
+The water forms a box sixty by thirty by
+thirty five.
+
+185
+00:12:44,933 --> 00:12:50,327
+Sixty times thirty is eighteen hundred,
+times thirty five is sixty three thousand
+
+186
+00:12:50,327 --> 00:12:51,525
+cubic centimeters.
+
+187
+00:12:52,667 --> 00:12:55,205
+Divide by a thousand: sixty three liters.
+
+188
+00:12:56,333 --> 00:12:58,851
+The tank holds sixty three liters of
+water.
+
+189
+00:13:00,000 --> 00:13:00,832
+Watch out.
+
+190
+00:13:01,282 --> 00:13:04,162
+Use the depth of the water, not the height
+of the tank.
+
+191
+00:13:04,612 --> 00:13:06,297
+Volume is in cubic units.
+
+192
+00:13:06,747 --> 00:13:10,289
+And remember, one liter is a thousand
+cubic centimeters.
+
+193
+00:13:11,433 --> 00:13:16,479
+Your turn. Find the volume of a cylinder
+with radius three inches and height ten
+
+194
+00:13:16,479 --> 00:13:18,687
+inches. Pause the video and try it.
+
+195
+00:13:23,233 --> 00:13:29,191
+Pi times three squared times ten is ninety
+pi, about two hundred eighty two point six
+
+196
+00:13:29,191 --> 00:13:30,103
+cubic inches.
+
+197
+00:13:31,233 --> 00:13:34,518
+Let's put the whole unit together and plan
+a paint job.
+
+198
+00:13:36,333 --> 00:13:39,682
+A room is twelve feet by ten feet, with
+eight foot walls.
+
+199
+00:13:40,132 --> 00:13:44,676
+It has one door, three by seven feet, and
+one window, four by three feet.
+
+200
+00:13:45,126 --> 00:13:48,454
+A gallon of paint covers three hundred
+fifty square feet.
+
+201
+00:13:48,904 --> 00:13:52,168
+How many gallons do you need for two coats
+on the walls?
+
+202
+00:13:53,300 --> 00:13:58,388
+Two walls are twelve by eight and two are
+ten by eight. That's one hundred ninety
+
+203
+00:13:58,388 --> 00:14:00,084
+two plus one hundred sixty.
+
+204
+00:14:01,233 --> 00:14:04,305
+The walls total three hundred fifty two
+square feet.
+
+205
+00:14:05,433 --> 00:14:10,454
+Subtract the door, twenty one square feet,
+and the window, twelve. That leaves three
+
+206
+00:14:10,454 --> 00:14:11,470
+hundred nineteen.
+
+207
+00:14:12,600 --> 00:14:15,629
+Two coats means six hundred thirty eight
+square feet.
+
+208
+00:14:16,766 --> 00:14:20,777
+Divide by three hundred fifty: about one
+point eight two gallons.
+
+209
+00:14:21,900 --> 00:14:26,209
+You need about one point eight two
+gallons, so buy two gallons of paint.
+
+210
+00:14:27,333 --> 00:14:28,656
+Here's what to remember.
+
+211
+00:14:29,106 --> 00:14:33,074
+The total wall area is the room's
+perimeter times the wall height.
+
+212
+00:14:33,524 --> 00:14:35,188
+Subtract doors and windows.
+
+213
+00:14:35,638 --> 00:14:39,264
+And round up when you buy, because you
+can't buy part of a can.
+
+214
+00:14:40,400 --> 00:14:45,936
+Your turn. A box is five by four by three.
+How much paper covers it exactly? Pause
+
+215
+00:14:45,936 --> 00:14:47,354
+the video and try it.
+
+216
+00:14:51,900 --> 00:14:57,084
+Two times twenty, plus two times fifteen,
+plus two times twelve, is ninety four
+
+217
+00:14:57,084 --> 00:14:57,937
+square units.
+
+218
+00:14:59,066 --> 00:15:00,517
+That completes this unit.
+
+219
+00:15:00,967 --> 00:15:03,676
+Next up: Unit 10: Data and Probability.
+
+220
+00:15:04,126 --> 00:15:08,996
+If this helped, subscribe to School STEM,
+Explained, and turn on notifications so
+
+221
+00:15:08,996 --> 00:15:10,078
+you don't miss it.
+
