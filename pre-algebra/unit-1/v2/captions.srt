@@ -1,0 +1,1163 @@
+1
+00:00:00,000 --> 00:00:00,960
+Quick challenge.
+
+2
+00:00:01,410 --> 00:00:06,658
+Simplify negative three minus eight, minus
+negative fifteen, plus negative two.
+
+3
+00:00:07,800 --> 00:00:12,877
+Rewrite it as negative three plus negative
+eight plus fifteen plus negative two.
+
+4
+00:00:13,327 --> 00:00:18,362
+The negatives add to negative thirteen,
+and negative thirteen plus fifteen is two.
+
+5
+00:00:18,812 --> 00:00:22,823
+By the end of this video, you'll solve
+problems like this on your own.
+
+6
+00:00:23,967 --> 00:00:24,927
+Here's the plan.
+
+7
+00:00:25,377 --> 00:00:30,179
+We'll cover Integers, Opposites and
+Absolute Value, Adding and Subtracting
+
+8
+00:00:30,179 --> 00:00:34,657
+Integers, Multiplying and Dividing
+Integers, and Order of Operations.
+
+9
+00:00:35,107 --> 00:00:40,012
+Every topic gets a step-by-step worked
+example, and we finish with a real-world
+
+10
+00:00:40,012 --> 00:00:42,061
+problem: tracking a bank balance.
+
+11
+00:00:42,511 --> 00:00:43,621
+Let's get started.
+
+12
+00:00:45,166 --> 00:00:50,495
+Welcome to Pre-Algebra. This course builds
+every skill you need before Algebra One,
+
+13
+00:00:50,495 --> 00:00:51,715
+one step at a time.
+
+14
+00:00:52,165 --> 00:00:56,219
+We start with integers: the whole numbers,
+their negatives, and zero.
+
+15
+00:00:57,866 --> 00:01:01,407
+Integers are the counting numbers, their
+negatives, and zero.
+
+16
+00:01:01,857 --> 00:01:07,052
+You use negative numbers every day, for
+temperatures below zero, debts, and depths
+
+17
+00:01:07,052 --> 00:01:08,065
+below sea level.
+
+18
+00:01:08,515 --> 00:01:13,749
+Numbers like one half or zero point seven
+five are not integers, because they sit
+
+19
+00:01:13,749 --> 00:01:15,299
+between the whole steps.
+
+20
+00:01:16,433 --> 00:01:18,865
+On a number line, zero sits in the middle.
+
+21
+00:01:19,315 --> 00:01:24,093
+Positive numbers go to the right of zero,
+and negative numbers go to the left.
+
+22
+00:01:24,543 --> 00:01:29,525
+The farther right a number is, the greater
+it is. So negative two is greater than
+
+23
+00:01:29,525 --> 00:01:30,325
+negative six.
+
+24
+00:01:30,775 --> 00:01:36,004
+That surprises people at first, but think
+of temperature. Negative two degrees is
+
+25
+00:01:36,004 --> 00:01:38,135
+warmer than negative six degrees.
+
+26
+00:01:39,266 --> 00:01:44,179
+Two numbers are opposites if they are the
+same distance from zero, on opposite
+
+27
+00:01:44,179 --> 00:01:44,557
+sides.
+
+28
+00:01:45,007 --> 00:01:49,913
+The opposite of four is negative four, and
+the opposite of negative four is four.
+
+29
+00:01:50,363 --> 00:01:53,158
+A number plus its opposite always equals
+zero.
+
+30
+00:01:53,608 --> 00:01:55,400
+And zero is its own opposite.
+
+31
+00:01:56,533 --> 00:02:00,053
+The absolute value of a number is its
+distance from zero.
+
+32
+00:02:00,503 --> 00:02:04,620
+Distance is never negative, so absolute
+value is never negative.
+
+33
+00:02:05,070 --> 00:02:10,702
+For example, negative five is five units
+from zero, so its absolute value is five.
+
+34
+00:02:11,152 --> 00:02:16,483
+Be careful with a negative sign outside
+the bars. Negative, absolute value of
+
+35
+00:02:16,483 --> 00:02:18,213
+three, is negative three.
+
+36
+00:02:19,333 --> 00:02:24,026
+To order integers, picture them on the
+number line and read from left to right.
+
+37
+00:02:24,476 --> 00:02:28,444
+Let's order three, negative seven, zero,
+negative one, and five.
+
+38
+00:02:28,894 --> 00:02:33,662
+From least to greatest, that's negative
+seven, negative one, zero, three, and
+
+39
+00:02:33,662 --> 00:02:33,971
+five.
+
+40
+00:02:34,421 --> 00:02:39,076
+Among negative numbers, the one with the
+bigger absolute value is the smaller
+
+41
+00:02:39,076 --> 00:02:39,499
+number.
+
+42
+00:02:40,633 --> 00:02:44,729
+Let's put integers and absolute value
+together in a worked example.
+
+43
+00:02:46,166 --> 00:02:51,410
+Order these from least to greatest: the
+absolute value of negative six, negative
+
+44
+00:02:51,410 --> 00:02:56,589
+four, negative of the absolute value of
+two, zero, and the opposite of negative
+
+45
+00:02:56,589 --> 00:02:56,982
+three.
+
+46
+00:02:58,100 --> 00:03:03,968
+First, simplify each one. Negative six is
+six units from zero, so its absolute value
+
+47
+00:03:03,968 --> 00:03:04,457
+is six.
+
+48
+00:03:05,600 --> 00:03:10,824
+The absolute value of two is two, and the
+negative sign outside makes it negative
+
+49
+00:03:10,824 --> 00:03:11,082
+two.
+
+50
+00:03:12,200 --> 00:03:15,122
+The opposite of negative three is positive
+three.
+
+51
+00:03:16,266 --> 00:03:21,530
+Now we have six, negative four, negative
+two, zero, and three. Order them from left
+
+52
+00:03:21,530 --> 00:03:23,306
+to right on the number line.
+
+53
+00:03:24,433 --> 00:03:29,263
+So the order is negative four, then
+negative of the absolute value of two,
+
+54
+00:03:29,263 --> 00:03:34,550
+then zero, then the opposite of negative
+three, and finally the absolute value of
+
+55
+00:03:34,550 --> 00:03:35,398
+negative six.
+
+56
+00:03:36,533 --> 00:03:38,090
+Watch out for three things.
+
+57
+00:03:38,540 --> 00:03:40,951
+Simplify each number before you compare.
+
+58
+00:03:41,401 --> 00:03:46,552
+Absolute value is never negative, but a
+minus sign in front of the bars makes the
+
+59
+00:03:46,552 --> 00:03:48,078
+result negative or zero.
+
+60
+00:03:48,528 --> 00:03:52,347
+And among negative numbers, the one
+farther from zero is smaller.
+
+61
+00:03:53,466 --> 00:03:54,256
+Your turn.
+
+62
+00:03:54,706 --> 00:03:59,698
+Order negative of the absolute value of
+negative five, one, the opposite of
+
+63
+00:03:59,698 --> 00:04:01,895
+negative two, and negative three.
+
+64
+00:04:02,345 --> 00:04:03,881
+Pause the video and try it.
+
+65
+00:04:08,400 --> 00:04:13,605
+Negative of the absolute value of negative
+five is negative five, the smallest.
+
+66
+00:04:14,055 --> 00:04:18,997
+Then negative three, then one, and the
+opposite of negative two, which is two, is
+
+67
+00:04:18,997 --> 00:04:19,730
+the largest.
+
+68
+00:04:20,866 --> 00:04:24,898
+Now let's add and subtract integers,
+including negative numbers.
+
+69
+00:04:25,348 --> 00:04:30,169
+A number line makes the rules easy to see,
+and then we'll turn them into shortcuts.
+
+70
+00:04:31,799 --> 00:04:36,732
+To add, start at the first number. Then
+move right for a positive number, or left
+
+71
+00:04:36,732 --> 00:04:38,071
+for a negative number.
+
+72
+00:04:38,521 --> 00:04:43,257
+For two plus five, start at two and move
+five to the right. You land on seven.
+
+73
+00:04:43,707 --> 00:04:48,889
+For two plus negative five, start at two
+and move five to the left. You land on
+
+74
+00:04:48,889 --> 00:04:49,873
+negative three.
+
+75
+00:04:50,999 --> 00:04:55,863
+When both numbers have the same sign, add
+their absolute values and keep the sign.
+
+76
+00:04:56,313 --> 00:05:01,556
+Negative three plus negative six: three
+plus six is nine, and both are negative,
+
+77
+00:05:01,556 --> 00:05:03,588
+so the answer is negative nine.
+
+78
+00:05:04,038 --> 00:05:08,390
+This is like owing three dollars, then
+owing six more. Now you owe nine.
+
+79
+00:05:09,533 --> 00:05:14,391
+When the signs are different, subtract the
+smaller absolute value from the larger
+
+80
+00:05:14,391 --> 00:05:14,631
+one.
+
+81
+00:05:15,081 --> 00:05:18,900
+Then keep the sign of the number with the
+larger absolute value.
+
+82
+00:05:19,350 --> 00:05:24,273
+For negative eight plus three, eight minus
+three is five, and eight wins, so the
+
+83
+00:05:24,273 --> 00:05:25,750
+answer is negative five.
+
+84
+00:05:26,200 --> 00:05:31,458
+For negative four plus ten, ten minus four
+is six, and ten wins, so the answer is
+
+85
+00:05:31,458 --> 00:05:32,301
+positive six.
+
+86
+00:05:33,433 --> 00:05:38,233
+Subtraction has one simple rule.
+Subtracting a number is the same as adding
+
+87
+00:05:38,233 --> 00:05:39,065
+its opposite.
+
+88
+00:05:39,515 --> 00:05:44,379
+So five minus eight becomes five plus
+negative eight, which is negative three.
+
+89
+00:05:44,829 --> 00:05:48,221
+And subtracting a negative turns into
+adding a positive.
+
+90
+00:05:48,671 --> 00:05:54,068
+Negative two minus negative seven becomes
+negative two plus seven, which is five.
+
+91
+00:05:54,518 --> 00:05:59,088
+People call this rule keep, change,
+change. Keep the first number, change
+
+92
+00:05:59,088 --> 00:06:02,155
+minus to plus, and change the sign of the
+second.
+
+93
+00:06:03,299 --> 00:06:08,270
+Here's a real situation. At six in the
+morning it was negative four degrees.
+
+94
+00:06:08,720 --> 00:06:12,603
+By noon it was eleven degrees. How much
+did the temperature rise?
+
+95
+00:06:13,053 --> 00:06:18,173
+The change is the final value minus the
+start: eleven minus negative four.
+
+96
+00:06:18,623 --> 00:06:20,905
+So the temperature rose fifteen degrees.
+
+97
+00:06:22,033 --> 00:06:26,513
+Here's a worked example that mixes adding
+and subtracting negative numbers.
+
+98
+00:06:27,933 --> 00:06:33,480
+Simplify negative seven, minus negative
+twelve, plus negative nine, minus four.
+
+99
+00:06:34,600 --> 00:06:37,821
+First, turn every subtraction into adding
+the opposite.
+
+100
+00:06:38,271 --> 00:06:43,839
+Minus negative twelve becomes plus twelve,
+and minus four becomes plus negative four.
+
+101
+00:06:44,966 --> 00:06:46,545
+Now add from left to right.
+
+102
+00:06:46,995 --> 00:06:52,026
+Negative seven plus twelve: the signs
+differ, twelve minus seven is five, and
+
+103
+00:06:52,026 --> 00:06:54,312
+twelve wins, so it's positive five.
+
+104
+00:06:55,433 --> 00:07:00,798
+Five plus negative nine: nine minus five
+is four, and nine wins, so it's negative
+
+105
+00:07:00,798 --> 00:07:01,129
+four.
+
+106
+00:07:02,266 --> 00:07:05,573
+Negative four plus negative four is
+negative eight.
+
+107
+00:07:06,700 --> 00:07:08,342
+The answer is negative eight.
+
+108
+00:07:09,500 --> 00:07:10,332
+Watch out.
+
+109
+00:07:10,782 --> 00:07:15,112
+Rewrite every subtraction first, so you
+only have to think about addition.
+
+110
+00:07:15,562 --> 00:07:19,804
+Only the sign of the number being
+subtracted changes, never the first
+
+111
+00:07:19,804 --> 00:07:20,234
+number.
+
+112
+00:07:20,684 --> 00:07:25,228
+And a quick check: add all the positives,
+add all the negatives, then combine.
+
+113
+00:07:26,366 --> 00:07:31,397
+Your turn. Simplify negative three minus
+eight, minus negative fifteen, plus
+
+114
+00:07:31,397 --> 00:07:34,110
+negative two. Pause the video and try it.
+
+115
+00:07:38,633 --> 00:07:43,710
+Rewrite it as negative three plus negative
+eight plus fifteen plus negative two.
+
+116
+00:07:44,160 --> 00:07:49,195
+The negatives add to negative thirteen,
+and negative thirteen plus fifteen is two.
+
+117
+00:07:50,333 --> 00:07:55,528
+Multiplying and dividing integers comes
+down to one question: what sign does the
+
+118
+00:07:55,528 --> 00:07:56,242
+answer get?
+
+119
+00:07:56,692 --> 00:07:59,594
+Let's see why the sign rules work, and
+then use them.
+
+120
+00:08:01,233 --> 00:08:05,009
+Three times negative four means three
+groups of negative four.
+
+121
+00:08:05,459 --> 00:08:10,558
+Adding them gives negative twelve. So a
+positive times a negative is negative.
+
+122
+00:08:11,008 --> 00:08:14,293
+On the number line, that's three jumps of
+four to the left.
+
+123
+00:08:15,433 --> 00:08:20,324
+Now look at this pattern. Each time we
+multiply negative three by a number one
+
+124
+00:08:20,324 --> 00:08:22,644
+smaller, the answer goes up by three.
+
+125
+00:08:23,094 --> 00:08:29,174
+Negative three times two is negative six.
+Times one is negative three. Times zero is
+
+126
+00:08:29,174 --> 00:08:29,536
+zero.
+
+127
+00:08:29,986 --> 00:08:34,509
+Keep the pattern going, and negative three
+times negative one must be three.
+
+128
+00:08:34,959 --> 00:08:40,578
+Then negative three times negative two is
+six. So a negative times a negative is
+
+129
+00:08:40,578 --> 00:08:41,210
+positive.
+
+130
+00:08:42,333 --> 00:08:46,536
+Here are the rules. If the signs are the
+same, the answer is positive.
+
+131
+00:08:46,986 --> 00:08:49,823
+If the signs are different, the answer is
+negative.
+
+132
+00:08:50,273 --> 00:08:55,542
+Division follows exactly the same rules,
+because division undoes multiplication.
+
+133
+00:08:56,666 --> 00:08:59,440
+With several factors, count the negative
+signs.
+
+134
+00:08:59,890 --> 00:09:04,669
+An even number of negatives gives a
+positive answer, and an odd number gives a
+
+135
+00:09:04,669 --> 00:09:05,650
+negative answer.
+
+136
+00:09:06,100 --> 00:09:11,662
+Negative two, times negative three, times
+negative one, has three negatives, so the
+
+137
+00:09:11,662 --> 00:09:13,204
+answer is negative six.
+
+138
+00:09:13,654 --> 00:09:19,207
+This also explains powers. Negative two to
+the fourth power is positive sixteen, but
+
+139
+00:09:19,207 --> 00:09:21,654
+negative two cubed is negative eight.
+
+140
+00:09:22,800 --> 00:09:28,098
+Here's division in a real setting. A stock
+lost twenty four dollars in value over
+
+141
+00:09:28,098 --> 00:09:28,752
+four days.
+
+142
+00:09:29,202 --> 00:09:34,248
+The average change per day is negative
+twenty four divided by four, which is
+
+143
+00:09:34,248 --> 00:09:35,111
+negative six.
+
+144
+00:09:35,561 --> 00:09:38,014
+So on average, it lost six dollars a day.
+
+145
+00:09:39,133 --> 00:09:43,912
+Now a worked example that uses the sign
+rules for multiplying and dividing.
+
+146
+00:09:45,333 --> 00:09:50,914
+Simplify negative six times four times
+negative five, all divided by negative
+
+147
+00:09:50,914 --> 00:09:51,349
+eight.
+
+148
+00:09:52,466 --> 00:09:57,515
+Multiply from left to right. Negative six
+times four: different signs, so the
+
+149
+00:09:57,515 --> 00:09:59,613
+product is negative twenty four.
+
+150
+00:10:00,733 --> 00:10:06,217
+Negative twenty four times negative five:
+same signs, so it's positive one hundred
+
+151
+00:10:06,217 --> 00:10:06,685
+twenty.
+
+152
+00:10:07,833 --> 00:10:09,774
+Now divide the top by the bottom.
+
+153
+00:10:10,900 --> 00:10:15,850
+One hundred twenty divided by negative
+eight: different signs, so the answer is
+
+154
+00:10:15,850 --> 00:10:16,916
+negative fifteen.
+
+155
+00:10:18,033 --> 00:10:19,910
+The answer is negative fifteen.
+
+156
+00:10:21,033 --> 00:10:22,142
+Here's a shortcut.
+
+157
+00:10:22,592 --> 00:10:24,662
+Count all the negative signs first.
+
+158
+00:10:25,112 --> 00:10:28,653
+Three negatives is an odd count, so the
+answer is negative.
+
+159
+00:10:29,103 --> 00:10:34,320
+Then just work with the plain numbers: six
+times four times five is one hundred
+
+160
+00:10:34,320 --> 00:10:36,698
+twenty, divided by eight is fifteen.
+
+161
+00:10:37,833 --> 00:10:43,537
+Your turn. Simplify negative nine times
+negative four, divided by negative three,
+
+162
+00:10:43,537 --> 00:10:47,198
+then times negative two. Pause the video
+and try it.
+
+163
+00:10:51,733 --> 00:10:54,848
+Negative nine times negative four is
+thirty six.
+
+164
+00:10:55,298 --> 00:10:59,052
+Thirty six divided by negative three is
+negative twelve.
+
+165
+00:10:59,502 --> 00:11:02,638
+Negative twelve times negative two is
+twenty four.
+
+166
+00:11:03,766 --> 00:11:08,901
+When an expression has several operations,
+everyone has to do them in the same order,
+
+167
+00:11:08,901 --> 00:11:10,955
+or we'd all get different answers.
+
+168
+00:11:11,405 --> 00:11:14,520
+That agreed order is called the order of
+operations.
+
+169
+00:11:16,166 --> 00:11:20,911
+Look at three plus four times two. If you
+add first, you get fourteen. If you
+
+170
+00:11:20,911 --> 00:11:22,822
+multiply first, you get eleven.
+
+171
+00:11:23,272 --> 00:11:28,114
+Mathematicians agree that the correct
+answer is eleven, because multiplication
+
+172
+00:11:28,114 --> 00:11:29,480
+comes before addition.
+
+173
+00:11:30,599 --> 00:11:35,122
+First, do everything inside grouping
+symbols, like parentheses or brackets.
+
+174
+00:11:35,572 --> 00:11:37,279
+Second, evaluate exponents.
+
+175
+00:11:37,729 --> 00:11:41,014
+Third, multiply and divide, working from
+left to right.
+
+176
+00:11:41,464 --> 00:11:44,429
+Fourth, add and subtract, also from left
+to right.
+
+177
+00:11:44,879 --> 00:11:50,273
+Some people remember this as PEMDAS. Just
+remember that M and D share a level, and
+
+178
+00:11:50,273 --> 00:11:51,194
+so do A and S.
+
+179
+00:11:52,333 --> 00:11:56,301
+Here's where people slip. Twenty four
+divided by four times two.
+
+180
+00:11:56,751 --> 00:12:02,003
+Division and multiplication have the same
+rank, so go left to right. Twenty four
+
+181
+00:12:02,003 --> 00:12:03,513
+divided by four is six.
+
+182
+00:12:03,963 --> 00:12:06,310
+Then six times two is twelve, not three.
+
+183
+00:12:06,760 --> 00:12:11,568
+The same goes for subtraction and
+addition. Ten minus three plus two is
+
+184
+00:12:11,568 --> 00:12:12,584
+nine, not five.
+
+185
+00:12:13,733 --> 00:12:18,895
+Exponents only apply to what they touch.
+Negative three squared means the negative
+
+186
+00:12:18,895 --> 00:12:21,477
+of three squared, which is negative nine.
+
+187
+00:12:21,927 --> 00:12:26,364
+If you want negative three times negative
+three, write it in parentheses.
+
+188
+00:12:26,814 --> 00:12:31,230
+Let's try a full one: eight minus two
+times the quantity one minus four,
+
+189
+00:12:31,230 --> 00:12:31,721
+squared.
+
+190
+00:12:32,171 --> 00:12:37,510
+Parentheses give negative three, squaring
+gives nine, two times nine is eighteen,
+
+191
+00:12:37,510 --> 00:12:40,213
+and eight minus eighteen is negative ten.
+
+192
+00:12:41,333 --> 00:12:46,237
+A fraction bar is a grouping symbol. Work
+out the top and the bottom first, then
+
+193
+00:12:46,237 --> 00:12:46,666
+divide.
+
+194
+00:12:47,116 --> 00:12:51,639
+The top is six plus twelve, which is
+eighteen. The bottom is negative three.
+
+195
+00:12:52,089 --> 00:12:55,481
+Eighteen divided by negative three is
+negative six.
+
+196
+00:12:56,600 --> 00:13:01,695
+Let's work through an order of operations
+problem that has negatives, exponents and
+
+197
+00:13:01,695 --> 00:13:02,616
+a fraction bar.
+
+198
+00:13:04,033 --> 00:13:09,099
+Evaluate: four squared minus two times the
+quantity five minus eight, all over
+
+199
+00:13:09,099 --> 00:13:12,865
+negative two, plus negative three in
+parentheses, squared.
+
+200
+00:13:14,000 --> 00:13:18,117
+Start inside the parentheses. Five minus
+eight is negative three.
+
+201
+00:13:19,267 --> 00:13:24,738
+Next, exponents. Four squared is sixteen,
+and negative three in parentheses squared
+
+202
+00:13:24,738 --> 00:13:25,859
+is positive nine.
+
+203
+00:13:27,000 --> 00:13:31,395
+Then multiply on top. Minus two times
+negative three is plus six.
+
+204
+00:13:32,533 --> 00:13:34,539
+Sixteen plus six is twenty two.
+
+205
+00:13:35,667 --> 00:13:41,093
+Twenty two divided by negative two is
+negative eleven, and negative eleven plus
+
+206
+00:13:41,093 --> 00:13:42,536
+nine is negative two.
+
+207
+00:13:43,667 --> 00:13:45,288
+The answer is negative two.
+
+208
+00:13:46,467 --> 00:13:47,299
+Watch out.
+
+209
+00:13:47,749 --> 00:13:51,077
+A fraction bar groups the whole top and
+the whole bottom.
+
+210
+00:13:51,527 --> 00:13:54,705
+Parentheses decide whether the negative
+gets squared.
+
+211
+00:13:55,155 --> 00:13:58,227
+And writing one step per line keeps the
+signs straight.
+
+212
+00:13:59,367 --> 00:14:05,016
+Your turn. Evaluate negative two squared,
+plus three times the quantity one minus
+
+213
+00:14:05,016 --> 00:14:08,433
+five, divided by six. Pause the video and
+try it.
+
+214
+00:14:12,967 --> 00:14:16,807
+Negative two squared, with no parentheses,
+is negative four.
+
+215
+00:14:17,257 --> 00:14:22,814
+One minus five is negative four, three
+times negative four is negative twelve,
+
+216
+00:14:22,814 --> 00:14:25,022
+divided by six is negative two.
+
+217
+00:14:25,472 --> 00:14:28,779
+Negative four plus negative two is
+negative six.
+
+218
+00:14:29,900 --> 00:14:34,582
+Let's put the whole unit together with a
+real problem: keeping track of a bank
+
+219
+00:14:34,582 --> 00:14:35,063
+account.
+
+220
+00:14:36,500 --> 00:14:39,188
+Maya's account starts with thirty five
+dollars.
+
+221
+00:14:39,638 --> 00:14:42,731
+She buys three games that cost eighteen
+dollars each.
+
+222
+00:14:43,181 --> 00:14:46,061
+Then she gets twenty five dollars for her
+birthday.
+
+223
+00:14:46,511 --> 00:14:51,546
+Her bank charges a ten dollar fee if her
+balance went below zero after the games.
+
+224
+00:14:51,996 --> 00:14:53,511
+What is her final balance?
+
+225
+00:14:54,633 --> 00:14:59,307
+Write spending as negative numbers. The
+three games are three times negative
+
+226
+00:14:59,307 --> 00:14:59,860
+eighteen.
+
+227
+00:15:01,000 --> 00:15:06,329
+Three times negative eighteen is negative
+fifty four. Thirty five plus negative
+
+228
+00:15:06,329 --> 00:15:08,488
+fifty four is negative nineteen.
+
+229
+00:15:09,633 --> 00:15:14,604
+Her balance is negative nineteen dollars,
+which is below zero, so the fee applies.
+
+230
+00:15:15,733 --> 00:15:19,829
+Now add the twenty five dollar gift and
+the negative ten dollar fee.
+
+231
+00:15:20,967 --> 00:15:26,348
+Negative nineteen plus twenty five is six,
+and six plus negative ten is negative
+
+232
+00:15:26,348 --> 00:15:26,684
+four.
+
+233
+00:15:27,833 --> 00:15:32,569
+Her final balance is negative four
+dollars. She owes the bank four dollars.
+
+234
+00:15:33,700 --> 00:15:35,257
+Watch out for three things.
+
+235
+00:15:35,707 --> 00:15:39,889
+Model money going out as negative and
+money coming in as positive.
+
+236
+00:15:40,339 --> 00:15:43,560
+Do the multiplication for the three games
+before adding.
+
+237
+00:15:44,010 --> 00:15:48,692
+And check the condition, whether the
+balance went below zero, before you apply
+
+238
+00:15:48,692 --> 00:15:49,173
+the fee.
+
+239
+00:15:50,300 --> 00:15:51,089
+Your turn.
+
+240
+00:15:51,539 --> 00:15:54,078
+A diver is twelve meters below the
+surface.
+
+241
+00:15:54,528 --> 00:15:59,881
+She dives down five meters, three times,
+and then rises twenty meters. Where is she
+
+242
+00:15:59,881 --> 00:16:00,139
+now?
+
+243
+00:16:00,589 --> 00:16:02,125
+Pause the video and try it.
+
+244
+00:16:06,667 --> 00:16:08,139
+Start at negative twelve.
+
+245
+00:16:08,589 --> 00:16:13,616
+Three times negative five is negative
+fifteen, so she reaches negative twenty
+
+246
+00:16:13,616 --> 00:16:14,007
+seven.
+
+247
+00:16:14,457 --> 00:16:17,017
+Rising twenty meters gives negative seven.
+
+248
+00:16:17,467 --> 00:16:19,707
+She is seven meters below the surface.
+
+249
+00:16:20,833 --> 00:16:22,284
+That completes this unit.
+
+250
+00:16:22,734 --> 00:16:25,294
+Next up: Unit 2: Factors and Fractions.
+
+251
+00:16:25,744 --> 00:16:30,614
+If this helped, subscribe to School STEM,
+Explained, and turn on notifications so
+
+252
+00:16:30,614 --> 00:16:31,696
+you don't miss it.
+

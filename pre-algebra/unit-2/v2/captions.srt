@@ -1,0 +1,1347 @@
+1
+00:00:00,000 --> 00:00:00,960
+Quick challenge.
+
+2
+00:00:01,410 --> 00:00:05,762
+Simplify two and one half, plus three
+eighths, minus one and one fourth.
+
+3
+00:00:06,900 --> 00:00:11,844
+Using eighths, that's twenty eighths plus
+three eighths minus ten eighths, which is
+
+4
+00:00:11,844 --> 00:00:14,345
+thirteen eighths, or one and five eighths.
+
+5
+00:00:14,795 --> 00:00:18,806
+By the end of this video, you'll solve
+problems like this on your own.
+
+6
+00:00:19,933 --> 00:00:20,893
+Here's the plan.
+
+7
+00:00:21,343 --> 00:00:26,650
+We'll cover Divisibility, Primes and Prime
+Factorization, Greatest Common Factor and
+
+8
+00:00:26,650 --> 00:00:31,071
+Least Common Multiple, Equivalent
+Fractions and Simplifying, and more.
+
+9
+00:00:31,521 --> 00:00:36,834
+Every topic gets a step-by-step worked
+example, and we finish with a real-world
+
+10
+00:00:36,834 --> 00:00:38,583
+problem: scaling a recipe.
+
+11
+00:00:39,033 --> 00:00:40,142
+Let's get started.
+
+12
+00:00:41,666 --> 00:00:46,338
+Fractions are much easier once you can
+break numbers into their building blocks.
+
+13
+00:00:46,788 --> 00:00:51,815
+In this lesson, we'll find factors, spot
+prime numbers, and write any number as a
+
+14
+00:00:51,815 --> 00:00:52,932
+product of primes.
+
+15
+00:00:54,566 --> 00:00:59,780
+A factor of a number divides it with no
+remainder. The factors of twelve are one,
+
+16
+00:00:59,780 --> 00:01:01,969
+two, three, four, six, and twelve.
+
+17
+00:01:02,419 --> 00:01:07,133
+A multiple of a number is what you get
+when you multiply it by a whole number.
+
+18
+00:01:07,583 --> 00:01:11,317
+Multiples of four are four, eight, twelve,
+sixteen, and so on.
+
+19
+00:01:11,767 --> 00:01:16,868
+So four is a factor of twelve, and twelve
+is a multiple of four. They describe the
+
+20
+00:01:16,868 --> 00:01:18,423
+same fact from two sides.
+
+21
+00:01:19,566 --> 00:01:24,004
+These shortcuts tell you whether a number
+divides evenly, without doing the
+
+22
+00:01:24,004 --> 00:01:24,537
+division.
+
+23
+00:01:24,987 --> 00:01:30,704
+A number is divisible by two if its last
+digit is even, and by five if it ends in
+
+24
+00:01:30,704 --> 00:01:31,621
+zero or five.
+
+25
+00:01:32,071 --> 00:01:34,631
+It's divisible by ten if it ends in zero.
+
+26
+00:01:35,081 --> 00:01:39,135
+It's divisible by three if its digits add
+up to a multiple of three.
+
+27
+00:01:39,585 --> 00:01:44,363
+For example, two hundred thirty four: two
+plus three plus four is nine, so yes.
+
+28
+00:01:44,813 --> 00:01:49,016
+And it's divisible by nine if the digit
+sum is a multiple of nine.
+
+29
+00:01:50,166 --> 00:01:53,579
+A prime number has exactly two factors:
+one and itself.
+
+30
+00:01:54,029 --> 00:01:58,907
+The first primes are two, three, five,
+seven, eleven, thirteen, seventeen, and
+
+31
+00:01:58,907 --> 00:01:59,469
+nineteen.
+
+32
+00:01:59,919 --> 00:02:04,783
+A composite number has more than two
+factors, like four, six, nine, or fifteen.
+
+33
+00:02:05,233 --> 00:02:10,332
+The number one is neither prime nor
+composite. And two is the only even prime.
+
+34
+00:02:11,466 --> 00:02:16,629
+Every composite number can be written as a
+product of primes. A factor tree finds it.
+
+35
+00:02:17,079 --> 00:02:21,729
+Start with seventy two. Split it into any
+two factors, like eight times nine.
+
+36
+00:02:22,179 --> 00:02:27,602
+Keep splitting until every branch ends in
+a prime. Eight is two times two times two,
+
+37
+00:02:27,602 --> 00:02:29,539
+and nine is three times three.
+
+38
+00:02:29,989 --> 00:02:34,820
+Collect the primes at the ends of the
+branches. Seventy two equals two cubed
+
+39
+00:02:34,820 --> 00:02:36,091
+times three squared.
+
+40
+00:02:37,233 --> 00:02:42,189
+Here's the amazing part. You could have
+started seventy two as six times twelve,
+
+41
+00:02:42,189 --> 00:02:43,675
+or two times thirty six.
+
+42
+00:02:44,125 --> 00:02:48,392
+You will always end up with the same
+primes: three twos and two threes.
+
+43
+00:02:48,842 --> 00:02:53,732
+Every whole number greater than one has
+exactly one prime factorization. That's
+
+44
+00:02:53,732 --> 00:02:57,013
+why primes are called the building blocks
+of numbers.
+
+45
+00:02:58,133 --> 00:03:02,208
+Let's find a prime factorization step by
+step with a worked example.
+
+46
+00:03:03,633 --> 00:03:07,942
+Write one hundred eighty as a product of
+prime numbers, using exponents.
+
+47
+00:03:09,066 --> 00:03:14,260
+One hundred eighty is even, so two is a
+factor. One hundred eighty is two times
+
+48
+00:03:14,260 --> 00:03:14,720
+ninety.
+
+49
+00:03:15,866 --> 00:03:19,194
+Ninety is even too. Ninety is two times
+forty five.
+
+50
+00:03:20,333 --> 00:03:25,692
+Forty five isn't even, but its digits add
+to nine, so three works. Forty five is
+
+51
+00:03:25,692 --> 00:03:27,032
+three times fifteen.
+
+52
+00:03:28,166 --> 00:03:32,796
+Fifteen is three times five, and both of
+those are prime. We're done splitting.
+
+53
+00:03:33,933 --> 00:03:37,261
+Collect all the primes: two, two, three,
+three, and five.
+
+54
+00:03:38,400 --> 00:03:42,901
+So one hundred eighty equals two squared,
+times three squared, times five.
+
+55
+00:03:44,033 --> 00:03:45,100
+Here are the tips.
+
+56
+00:03:45,550 --> 00:03:49,752
+Try the small primes in order, two, then
+three, then five, then seven.
+
+57
+00:03:50,202 --> 00:03:52,506
+Keep going until every factor is prime.
+
+58
+00:03:52,956 --> 00:03:55,538
+And multiply your answer back out to check
+it.
+
+59
+00:03:56,666 --> 00:04:01,742
+Your turn. Write one hundred twenty six as
+a product of primes. Pause the video and
+
+60
+00:04:01,742 --> 00:04:02,170
+try it.
+
+61
+00:04:06,700 --> 00:04:09,516
+One hundred twenty six is two times sixty
+three.
+
+62
+00:04:09,966 --> 00:04:13,912
+Sixty three is nine times seven, and nine
+is three times three.
+
+63
+00:04:14,362 --> 00:04:16,922
+So it's two times three squared times
+seven.
+
+64
+00:04:18,066 --> 00:04:22,977
+Two ideas come up again and again with
+fractions: the greatest common factor and
+
+65
+00:04:22,977 --> 00:04:24,573
+the least common multiple.
+
+66
+00:04:25,023 --> 00:04:28,799
+Let's see what each one means and the
+fastest ways to find them.
+
+67
+00:04:30,433 --> 00:04:36,172
+The greatest common factor, or GCF, is the
+largest number that divides two numbers
+
+68
+00:04:36,172 --> 00:04:36,662
+evenly.
+
+69
+00:04:37,112 --> 00:04:40,163
+For eighteen and twenty four, list the
+factors of each.
+
+70
+00:04:40,613 --> 00:04:44,815
+The common factors are one, two, three,
+and six. The greatest is six.
+
+71
+00:04:45,933 --> 00:04:50,057
+For bigger numbers, use prime
+factorization. Write both numbers as
+
+72
+00:04:50,057 --> 00:04:51,245
+products of primes.
+
+73
+00:04:51,695 --> 00:04:56,132
+The GCF uses only the primes they share,
+each with the smaller power.
+
+74
+00:04:56,582 --> 00:05:01,659
+They share two squared and three, so the
+GCF is four times three, which is twelve.
+
+75
+00:05:02,799 --> 00:05:08,550
+The least common multiple, or LCM, is the
+smallest number that both numbers divide
+
+76
+00:05:08,550 --> 00:05:08,901
+into.
+
+77
+00:05:09,351 --> 00:05:12,316
+For six and eight, list multiples until
+they match.
+
+78
+00:05:12,766 --> 00:05:14,899
+The first one they share is twenty four.
+
+79
+00:05:16,033 --> 00:05:21,307
+With prime factors, the LCM uses every
+prime that appears, each with the larger
+
+80
+00:05:21,307 --> 00:05:21,707
+power.
+
+81
+00:05:22,157 --> 00:05:26,616
+Twelve is two squared times three, and
+eighteen is two times three squared.
+
+82
+00:05:27,066 --> 00:05:31,269
+So the LCM is two squared times three
+squared, which is thirty six.
+
+83
+00:05:31,719 --> 00:05:36,898
+A handy check: the GCF times the LCM
+equals the two numbers multiplied
+
+84
+00:05:36,898 --> 00:05:37,564
+together.
+
+85
+00:05:38,014 --> 00:05:43,027
+Six times thirty six is two hundred
+sixteen, and so is twelve times eighteen.
+
+86
+00:05:44,166 --> 00:05:49,094
+Use the GCF when you split things into
+equal groups, as large as possible.
+
+87
+00:05:49,544 --> 00:05:54,865
+For example, eighteen pencils and twenty
+four erasers make at most six identical
+
+88
+00:05:54,865 --> 00:05:55,197
+kits.
+
+89
+00:05:55,647 --> 00:05:59,125
+Use the LCM when two repeating events line
+up again.
+
+90
+00:05:59,575 --> 00:06:04,902
+Hot dogs come in packs of six and buns in
+packs of eight. The smallest equal amount
+
+91
+00:06:04,902 --> 00:06:07,148
+you can buy is twenty four of each.
+
+92
+00:06:08,266 --> 00:06:13,151
+Here's a worked example where you have to
+decide between the GCF and the LCM.
+
+93
+00:06:14,599 --> 00:06:19,186
+One light blinks every twelve seconds, and
+another blinks every twenty seconds.
+
+94
+00:06:19,636 --> 00:06:21,449
+They just blinked at the same time.
+
+95
+00:06:21,899 --> 00:06:24,673
+How many seconds until they blink together
+again?
+
+96
+00:06:25,799 --> 00:06:31,023
+First, decide which tool fits. We want the
+first time two repeating events line up,
+
+97
+00:06:31,023 --> 00:06:33,351
+so we need the least common multiple.
+
+98
+00:06:34,499 --> 00:06:36,505
+Twelve is two squared times three.
+
+99
+00:06:37,633 --> 00:06:39,617
+Twenty is two squared times five.
+
+100
+00:06:40,766 --> 00:06:45,993
+The LCM takes every prime with its larger
+power: two squared, three, and five.
+
+101
+00:06:47,133 --> 00:06:49,351
+Four times three times five is sixty.
+
+102
+00:06:50,499 --> 00:06:54,425
+They blink together again after sixty
+seconds, which is one minute.
+
+103
+00:06:55,566 --> 00:06:56,782
+Here's how to choose.
+
+104
+00:06:57,232 --> 00:06:59,963
+When repeating events line up, use the
+LCM.
+
+105
+00:07:00,413 --> 00:07:04,637
+When you split things into the largest
+equal groups, use the GCF.
+
+106
+00:07:05,087 --> 00:07:08,799
+And remember, the LCM can't be smaller
+than the bigger number.
+
+107
+00:07:09,933 --> 00:07:10,722
+Your turn.
+
+108
+00:07:11,172 --> 00:07:15,161
+A teacher has thirty six red markers and
+forty eight blue markers.
+
+109
+00:07:15,611 --> 00:07:18,705
+She wants to make identical sets that use
+all of them.
+
+110
+00:07:19,155 --> 00:07:20,968
+What is the greatest number of sets?
+
+111
+00:07:21,418 --> 00:07:22,954
+Pause the video and try it.
+
+112
+00:07:27,499 --> 00:07:30,827
+This is splitting into equal groups, so
+use the GCF.
+
+113
+00:07:31,277 --> 00:07:35,749
+Thirty six is two squared times three
+squared, and forty eight is two to the
+
+114
+00:07:35,749 --> 00:07:36,867
+fourth times three.
+
+115
+00:07:37,317 --> 00:07:40,559
+The GCF is four times three, which is
+twelve sets.
+
+116
+00:07:41,700 --> 00:07:46,197
+A fraction names part of a whole.
+Different fractions can name exactly the
+
+117
+00:07:46,197 --> 00:07:46,927
+same amount.
+
+118
+00:07:47,377 --> 00:07:51,913
+In this lesson, we'll make equivalent
+fractions, simplify them, and compare
+
+119
+00:07:51,913 --> 00:07:52,518
+fractions.
+
+120
+00:07:54,167 --> 00:07:59,042
+The bottom number, the denominator, tells
+how many equal parts the whole is cut
+
+121
+00:07:59,042 --> 00:07:59,351
+into.
+
+122
+00:07:59,801 --> 00:08:03,939
+The top number, the numerator, tells how
+many of those parts you have.
+
+123
+00:08:04,389 --> 00:08:08,357
+So three fourths means four equal parts,
+and three of them shaded.
+
+124
+00:08:09,500 --> 00:08:14,199
+Cut each fourth in half, and you get
+eighths. The shaded amount doesn't change,
+
+125
+00:08:14,199 --> 00:08:15,687
+but now it's six eighths.
+
+126
+00:08:16,137 --> 00:08:20,083
+So three fourths equals six eighths. They
+are equivalent fractions.
+
+127
+00:08:20,533 --> 00:08:25,312
+To make an equivalent fraction, multiply
+the top and bottom by the same number.
+
+128
+00:08:26,433 --> 00:08:31,994
+To simplify, divide the top and bottom by
+the same number. A fraction is in simplest
+
+129
+00:08:31,994 --> 00:08:34,775
+form when they share no factor except one.
+
+130
+00:08:35,225 --> 00:08:41,266
+The fastest way is to divide by the GCF.
+For eighteen over twenty four, the GCF is
+
+131
+00:08:41,266 --> 00:08:41,561
+six.
+
+132
+00:08:42,011 --> 00:08:47,174
+You can also divide in smaller steps, like
+by two and then by three. You'll get the
+
+133
+00:08:47,174 --> 00:08:47,920
+same answer.
+
+134
+00:08:49,067 --> 00:08:53,793
+A fraction with a top bigger than its
+bottom, like eleven fourths, is called an
+
+135
+00:08:53,793 --> 00:08:54,869
+improper fraction.
+
+136
+00:08:55,319 --> 00:09:00,367
+Eleven fourths is two whole ones and three
+fourths left over, so it equals two and
+
+137
+00:09:00,367 --> 00:09:01,229
+three fourths.
+
+138
+00:09:01,679 --> 00:09:07,005
+To go back, multiply the whole number by
+the denominator, and add the numerator.
+
+139
+00:09:07,005 --> 00:09:09,401
+Two times four plus three is eleven.
+
+140
+00:09:10,533 --> 00:09:15,746
+To compare fractions, give them a common
+denominator. Which is bigger, five sixths
+
+141
+00:09:15,746 --> 00:09:16,763
+or seven ninths?
+
+142
+00:09:17,213 --> 00:09:22,832
+The LCM of six and nine is eighteen. Five
+sixths is fifteen eighteenths, and seven
+
+143
+00:09:22,832 --> 00:09:24,957
+ninths is fourteen eighteenths.
+
+144
+00:09:25,407 --> 00:09:28,799
+Fifteen is more than fourteen, so five
+sixths is bigger.
+
+145
+00:09:29,249 --> 00:09:34,734
+A quick shortcut is cross multiplying:
+five times nine is forty five, and seven
+
+146
+00:09:34,734 --> 00:09:36,331
+times six is forty two.
+
+147
+00:09:37,466 --> 00:09:41,007
+Let's simplify and compare fractions in
+one worked example.
+
+148
+00:09:42,566 --> 00:09:47,663
+Simplify fourteen twenty-firsts, thirty
+fortieths, and twenty thirty-seconds. Then
+
+149
+00:09:47,663 --> 00:09:49,777
+order them from least to greatest.
+
+150
+00:09:50,899 --> 00:09:55,529
+Fourteen and twenty one share a factor of
+seven. Dividing gives two thirds.
+
+151
+00:09:56,666 --> 00:09:59,674
+Thirty and forty share ten. That gives
+three fourths.
+
+152
+00:10:00,799 --> 00:10:04,170
+Twenty and thirty two share four. That
+gives five eighths.
+
+153
+00:10:05,299 --> 00:10:10,409
+To compare, use the LCM of three, four,
+and eight, which is twenty four. We get
+
+154
+00:10:10,409 --> 00:10:13,385
+sixteen, eighteen, and fifteen
+twenty-fourths.
+
+155
+00:10:14,533 --> 00:10:18,373
+So five eighths is smallest, then two
+thirds, then three fourths.
+
+156
+00:10:19,499 --> 00:10:20,566
+Here are the tips.
+
+157
+00:10:21,016 --> 00:10:24,152
+Dividing by the GCF simplifies in one
+step.
+
+158
+00:10:24,602 --> 00:10:29,338
+To compare, use a common denominator, or
+change each fraction to a decimal.
+
+159
+00:10:29,788 --> 00:10:34,198
+And when the numerators match, the
+fraction with the smaller denominator is
+
+160
+00:10:34,198 --> 00:10:34,609
+bigger.
+
+161
+00:10:35,733 --> 00:10:40,649
+Your turn. Simplify twelve twenty-sevenths
+and ten eighteenths, then say which is
+
+162
+00:10:40,649 --> 00:10:42,773
+bigger. Pause the video and try it.
+
+163
+00:10:47,299 --> 00:10:52,506
+Twelve twenty-sevenths simplifies to four
+ninths, and ten eighteenths simplifies to
+
+164
+00:10:52,506 --> 00:10:54,702
+five ninths. Five ninths is bigger.
+
+165
+00:10:55,833 --> 00:11:00,313
+Adding fractions has one key rule, and
+once you see why it works, you won't
+
+166
+00:11:00,313 --> 00:11:00,910
+forget it.
+
+167
+00:11:01,360 --> 00:11:04,347
+Let's add and subtract fractions and mixed
+numbers.
+
+168
+00:11:05,966 --> 00:11:10,400
+When the denominators match, the pieces
+are the same size. Just add the
+
+169
+00:11:10,400 --> 00:11:11,086
+numerators.
+
+170
+00:11:11,536 --> 00:11:16,592
+Two sevenths plus three sevenths is five
+sevenths. The denominator stays seven,
+
+171
+00:11:16,592 --> 00:11:19,024
+because the pieces are still sevenths.
+
+172
+00:11:19,474 --> 00:11:24,119
+Never add the denominators. Two sevenths
+plus three sevenths is not five
+
+173
+00:11:24,119 --> 00:11:24,893
+fourteenths.
+
+174
+00:11:26,033 --> 00:11:30,757
+When the denominators are different, the
+pieces are different sizes, so you can't
+
+175
+00:11:30,757 --> 00:11:31,516
+add them yet.
+
+176
+00:11:31,966 --> 00:11:37,637
+First rewrite both fractions with a common
+denominator. The LCM of three and four is
+
+177
+00:11:37,637 --> 00:11:38,110
+twelve.
+
+178
+00:11:38,560 --> 00:11:42,997
+Now the pieces match. Four twelfths plus
+three twelfths is seven twelfths.
+
+179
+00:11:44,133 --> 00:11:48,250
+Subtraction works the same way. Five
+sixths minus one fourth.
+
+180
+00:11:48,700 --> 00:11:54,119
+The LCM of six and four is twelve. That
+gives ten twelfths minus three twelfths.
+
+181
+00:11:54,569 --> 00:11:59,277
+Always check whether your answer
+simplifies. Seven twelfths is already in
+
+182
+00:11:59,277 --> 00:12:00,180
+simplest form.
+
+183
+00:12:01,300 --> 00:12:05,460
+To add mixed numbers, add the whole
+numbers and the fractions separately.
+
+184
+00:12:05,910 --> 00:12:11,127
+Two plus one is three. Two thirds plus one
+half is four sixths plus three sixths,
+
+185
+00:12:11,127 --> 00:12:12,544
+which is seven sixths.
+
+186
+00:12:12,994 --> 00:12:17,432
+Seven sixths is one and one sixth, so the
+total is four and one sixth.
+
+187
+00:12:18,566 --> 00:12:23,814
+Subtracting can need borrowing. Try four
+and one fifth minus one and three fifths.
+
+188
+00:12:24,264 --> 00:12:29,456
+One fifth is less than three fifths, so
+borrow one whole from the four. Four and
+
+189
+00:12:29,456 --> 00:12:31,987
+one fifth becomes three and six fifths.
+
+190
+00:12:32,437 --> 00:12:37,400
+Now subtract: three minus one is two, and
+six fifths minus three fifths is three
+
+191
+00:12:37,400 --> 00:12:37,834
+fifths.
+
+192
+00:12:38,284 --> 00:12:43,517
+Or skip the borrowing by turning both into
+improper fractions first: twenty one
+
+193
+00:12:43,517 --> 00:12:46,498
+fifths minus eight fifths is thirteen
+fifths.
+
+194
+00:12:47,633 --> 00:12:51,952
+Here's a worked example that adds and
+subtracts fractions with different
+
+195
+00:12:51,952 --> 00:12:52,732
+denominators.
+
+196
+00:12:54,166 --> 00:12:59,244
+Simplify three and three fourths, plus one
+and five sixths, minus two and one third.
+
+197
+00:13:00,366 --> 00:13:03,332
+Change each mixed number to an improper
+fraction.
+
+198
+00:13:03,782 --> 00:13:08,218
+Three and three fourths is fifteen
+fourths, one and five sixths is eleven
+
+199
+00:13:08,218 --> 00:13:11,014
+sixths, and two and one third is seven
+thirds.
+
+200
+00:13:12,133 --> 00:13:15,952
+The least common denominator of four, six,
+and three is twelve.
+
+201
+00:13:17,100 --> 00:13:21,582
+Rewrite each one: forty five twelfths,
+twenty two twelfths, and twenty eight
+
+202
+00:13:21,582 --> 00:13:22,113
+twelfths.
+
+203
+00:13:23,233 --> 00:13:28,140
+Forty five plus twenty two is sixty seven,
+minus twenty eight is thirty nine.
+
+204
+00:13:29,266 --> 00:13:34,218
+Thirty nine twelfths simplifies by three
+to thirteen fourths, which is three and
+
+205
+00:13:34,218 --> 00:13:34,898
+one fourth.
+
+206
+00:13:36,033 --> 00:13:38,060
+The answer is three and one fourth.
+
+207
+00:13:39,200 --> 00:13:44,404
+Watch out. Never add or subtract the
+denominators. Improper fractions let you
+
+208
+00:13:44,404 --> 00:13:47,648
+avoid borrowing. And always simplify at
+the end.
+
+209
+00:13:48,766 --> 00:13:53,933
+Your turn. Simplify two and one half, plus
+three eighths, minus one and one fourth.
+
+210
+00:13:53,933 --> 00:13:55,614
+Pause the video and try it.
+
+211
+00:14:00,133 --> 00:14:05,077
+Using eighths, that's twenty eighths plus
+three eighths minus ten eighths, which is
+
+212
+00:14:05,077 --> 00:14:07,578
+thirteen eighths, or one and five eighths.
+
+213
+00:14:08,700 --> 00:14:13,159
+Good news: multiplying fractions is the
+easiest fraction operation of all.
+
+214
+00:14:13,609 --> 00:14:16,937
+And dividing turns into multiplying with
+one quick flip.
+
+215
+00:14:18,567 --> 00:14:23,974
+To multiply fractions, multiply the tops,
+and multiply the bottoms. No common
+
+216
+00:14:23,974 --> 00:14:25,308
+denominator needed.
+
+217
+00:14:25,758 --> 00:14:30,494
+Two thirds times three fourths is six
+twelfths, which simplifies to one half.
+
+218
+00:14:30,944 --> 00:14:36,044
+Multiplying by a fraction means taking
+part of something. Half of a third is one
+
+219
+00:14:36,044 --> 00:14:36,427
+sixth.
+
+220
+00:14:37,567 --> 00:14:42,281
+You can simplify before you multiply. Any
+top can cancel with any bottom.
+
+221
+00:14:42,731 --> 00:14:47,683
+Four and eight share a four, leaving one
+and two. Nine and fifteen share a three,
+
+222
+00:14:47,683 --> 00:14:49,089
+leaving three and five.
+
+223
+00:14:49,539 --> 00:14:54,241
+That leaves one times five over three
+times two, which is five sixths. The
+
+224
+00:14:54,241 --> 00:14:55,448
+numbers stay small.
+
+225
+00:14:56,567 --> 00:15:00,129
+With mixed numbers, first change them to
+improper fractions.
+
+226
+00:15:00,579 --> 00:15:05,017
+Two and one fourth is nine fourths, and
+one and one third is four thirds.
+
+227
+00:15:05,467 --> 00:15:08,219
+The fours cancel, and nine over three is
+three.
+
+228
+00:15:08,669 --> 00:15:13,661
+Don't multiply the whole numbers and
+fractions separately. Two times one plus
+
+229
+00:15:13,661 --> 00:15:16,903
+one fourth times one third gives the wrong
+answer.
+
+230
+00:15:18,033 --> 00:15:22,859
+The reciprocal of a fraction flips it
+upside down. The reciprocal of two thirds
+
+231
+00:15:22,859 --> 00:15:23,836
+is three halves.
+
+232
+00:15:24,286 --> 00:15:27,593
+To divide by a fraction, multiply by its
+reciprocal.
+
+233
+00:15:28,043 --> 00:15:32,692
+Three fourths divided by one eighth
+becomes three fourths times eight, which
+
+234
+00:15:32,692 --> 00:15:33,120
+is six.
+
+235
+00:15:34,267 --> 00:15:39,280
+Three fourths divided by one eighth asks:
+how many eighths fit into three fourths?
+
+236
+00:15:39,730 --> 00:15:43,399
+Three fourths is the same as six eighths,
+so six of them fit.
+
+237
+00:15:43,849 --> 00:15:48,875
+That's exactly what multiplying by eight
+gave us. Dividing by a small fraction
+
+238
+00:15:48,875 --> 00:15:50,292
+gives a bigger answer.
+
+239
+00:15:51,433 --> 00:15:55,508
+Now a worked example on dividing mixed
+numbers, in a real setting.
+
+240
+00:15:56,933 --> 00:16:01,886
+A ribbon is seven and a half feet long.
+How many pieces, each one and one quarter
+
+241
+00:16:01,886 --> 00:16:03,781
+feet long, can you cut from it?
+
+242
+00:16:04,900 --> 00:16:09,682
+How many pieces fit is a division
+question: seven and a half divided by one
+
+243
+00:16:09,682 --> 00:16:10,574
+and a quarter.
+
+244
+00:16:11,700 --> 00:16:16,244
+Change to improper fractions: fifteen
+halves divided by five fourths.
+
+245
+00:16:17,366 --> 00:16:22,219
+Dividing means multiplying by the
+reciprocal, so flip five fourths to four
+
+246
+00:16:22,219 --> 00:16:22,678
+fifths.
+
+247
+00:16:23,800 --> 00:16:28,641
+Cancel before multiplying. Fifteen and
+five leave three and one. Four and two
+
+248
+00:16:28,641 --> 00:16:29,773
+leave two and one.
+
+249
+00:16:30,900 --> 00:16:32,286
+Three times two is six.
+
+250
+00:16:33,433 --> 00:16:35,353
+You can cut exactly six pieces.
+
+251
+00:16:36,500 --> 00:16:37,332
+Watch out.
+
+252
+00:16:37,782 --> 00:16:41,259
+Flip only the second fraction, the one
+you're dividing by.
+
+253
+00:16:41,709 --> 00:16:44,632
+Change mixed numbers to improper fractions
+first.
+
+254
+00:16:45,082 --> 00:16:48,474
+And cancel before you multiply to keep the
+numbers small.
+
+255
+00:16:49,600 --> 00:16:54,613
+Your turn. Divide three and one third by
+five sixths. Pause the video and try it.
+
+256
+00:16:59,133 --> 00:17:02,824
+Three and one third is ten thirds.
+Multiply by six fifths.
+
+257
+00:17:03,274 --> 00:17:08,500
+Ten and five cancel to two, six and three
+cancel to two, and two times two is four.
+
+258
+00:17:09,633 --> 00:17:13,793
+Let's put the whole unit together with a
+real problem from the kitchen.
+
+259
+00:17:15,233 --> 00:17:20,008
+A recipe for twelve cookies uses two and
+one quarter cups of flour and three
+
+260
+00:17:20,008 --> 00:17:23,276
+quarters of a cup of sugar. You want
+thirty cookies.
+
+261
+00:17:23,726 --> 00:17:28,312
+How much flour and sugar do you need, and
+are your five cups of flour enough?
+
+262
+00:17:29,433 --> 00:17:33,875
+First find the scale factor. Thirty
+cookies over twelve cookies is thirty
+
+263
+00:17:33,875 --> 00:17:36,430
+twelfths, which simplifies to five halves.
+
+264
+00:17:37,566 --> 00:17:42,174
+Multiply the flour by five halves. Two and
+one quarter is nine fourths.
+
+265
+00:17:43,300 --> 00:17:48,820
+Nine times five is forty five, and four
+times two is eight. Forty five eighths is
+
+266
+00:17:48,820 --> 00:17:50,660
+five and five eighths cups.
+
+267
+00:17:51,800 --> 00:17:56,672
+For sugar, three fourths times five halves
+is fifteen eighths, or one and seven
+
+268
+00:17:56,672 --> 00:17:57,474
+eighths cups.
+
+269
+00:17:58,600 --> 00:18:03,452
+You need five and five eighths cups of
+flour, but you have five. You're short by
+
+270
+00:18:03,452 --> 00:18:04,786
+five eighths of a cup.
+
+271
+00:18:05,933 --> 00:18:10,707
+You need five and five eighths cups of
+flour and one and seven eighths cups of
+
+272
+00:18:10,707 --> 00:18:11,074
+sugar.
+
+273
+00:18:11,524 --> 00:18:13,530
+Five cups of flour is not enough.
+
+274
+00:18:13,980 --> 00:18:15,942
+You are five eighths of a cup short.
+
+275
+00:18:17,066 --> 00:18:18,389
+Here's what to remember.
+
+276
+00:18:18,839 --> 00:18:22,636
+The scale factor is the new amount divided
+by the old amount.
+
+277
+00:18:23,086 --> 00:18:25,092
+Simplify it before you multiply.
+
+278
+00:18:25,542 --> 00:18:29,755
+And make sure you answer every part of the
+question, including whether you have
+
+279
+00:18:29,755 --> 00:18:30,128
+enough.
+
+280
+00:18:31,266 --> 00:18:32,056
+Your turn.
+
+281
+00:18:32,506 --> 00:18:36,730
+A recipe for eight servings uses one and
+one third cups of rice.
+
+282
+00:18:37,180 --> 00:18:39,676
+How much rice do you need for six
+servings?
+
+283
+00:18:40,126 --> 00:18:41,662
+Pause the video and try it.
+
+284
+00:18:46,200 --> 00:18:49,400
+The scale factor is six eighths, which is
+three fourths.
+
+285
+00:18:49,850 --> 00:18:55,348
+One and one third is four thirds, and four
+thirds times three fourths is exactly one
+
+286
+00:18:55,348 --> 00:18:55,610
+cup.
+
+287
+00:18:56,733 --> 00:18:58,184
+That completes this unit.
+
+288
+00:18:58,634 --> 00:19:01,194
+Next up: Unit 3: Decimals and Percents.
+
+289
+00:19:01,644 --> 00:19:06,513
+If this helped, subscribe to School STEM,
+Explained, and turn on notifications so
+
+290
+00:19:06,513 --> 00:19:07,596
+you don't miss it.
+
