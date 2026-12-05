@@ -1,0 +1,713 @@
+1
+00:00:00,000 --> 00:00:00,960
+Quick challenge.
+
+2
+00:00:01,410 --> 00:00:03,501
+What's cosine of three pi over two?
+
+3
+00:00:04,633 --> 00:00:07,983
+The point is zero, negative one, so cosine
+is zero.
+
+4
+00:00:08,433 --> 00:00:12,443
+By the end of this video, you'll solve
+problems like this on your own.
+
+5
+00:00:13,567 --> 00:00:14,527
+Here's the plan.
+
+6
+00:00:14,977 --> 00:00:19,659
+We'll cover Periodic Phenomena and
+Radians, Sine and Cosine on the Unit
+
+7
+00:00:19,659 --> 00:00:24,408
+Circle, Sinusoidal Graphs and
+Transformations, and Sinusoidal Models and
+
+8
+00:00:24,408 --> 00:00:25,793
+the Tangent Function.
+
+9
+00:00:26,243 --> 00:00:31,377
+Every topic gets a step-by-step worked
+example, and we finish with a real-world
+
+10
+00:00:31,377 --> 00:00:33,197
+problem: Ferris wheel model.
+
+11
+00:00:33,647 --> 00:00:34,757
+Let's get started.
+
+12
+00:00:36,300 --> 00:00:41,271
+Tides, Ferris wheels, sound waves, and
+seasons all repeat in regular cycles.
+
+13
+00:00:41,721 --> 00:00:44,323
+Functions that repeat are called periodic.
+
+14
+00:00:45,967 --> 00:00:50,974
+A function is periodic if its outputs
+repeat every fixed input interval. The
+
+15
+00:00:50,974 --> 00:00:53,412
+smallest such interval is the period.
+
+16
+00:00:54,533 --> 00:01:00,532
+A radian is the angle that cuts off an arc
+equal to the radius. A full circle is two
+
+17
+00:01:00,532 --> 00:01:01,317
+pi radians.
+
+18
+00:01:01,767 --> 00:01:06,333
+So one hundred eighty degrees is pi, and
+ninety degrees is pi over two.
+
+19
+00:01:06,783 --> 00:01:11,135
+To convert degrees to radians, multiply by
+pi over one eighty.
+
+20
+00:01:12,266 --> 00:01:15,509
+Let's convert angles and use radians to
+measure arcs.
+
+21
+00:01:17,366 --> 00:01:22,507
+Convert one hundred fifty degrees to
+radians, and five pi over four to degrees.
+
+22
+00:01:22,957 --> 00:01:26,435
+Then a bicycle wheel has radius thirty
+five centimeters.
+
+23
+00:01:26,885 --> 00:01:30,938
+How far does it roll when it turns three
+radians? And one full turn?
+
+24
+00:01:32,066 --> 00:01:35,650
+Multiply by pi over one eighty: five pi
+over six.
+
+25
+00:01:36,799 --> 00:01:40,938
+Multiply by one eighty over pi: two
+hundred twenty five degrees.
+
+26
+00:01:42,066 --> 00:01:47,143
+In radians, arc length is just r times
+theta: one hundred five centimeters.
+
+27
+00:01:48,266 --> 00:01:52,789
+One full turn is two pi radians: about two
+hundred twenty centimeters.
+
+28
+00:01:53,933 --> 00:01:58,969
+One fifty degrees is five pi over six,
+five pi over four is two twenty five
+
+29
+00:01:58,969 --> 00:02:04,476
+degrees, and the wheel rolls one hundred
+five centimeters, or about two twenty for
+
+30
+00:02:04,476 --> 00:02:05,282
+a full turn.
+
+31
+00:02:06,399 --> 00:02:12,168
+Here are the tips. Multiply by pi over one
+eighty to get radians. Arc length is r
+
+32
+00:02:12,168 --> 00:02:15,658
+theta only in radians. And a full turn is
+two pi.
+
+33
+00:02:16,799 --> 00:02:21,109
+Your turn. Convert two radians to degrees.
+Pause the video and try it.
+
+34
+00:02:25,633 --> 00:02:30,433
+Two times one eighty over pi, about one
+hundred fourteen point six degrees.
+
+35
+00:02:31,566 --> 00:02:35,321
+The unit circle has radius one and its
+center at the origin.
+
+36
+00:02:35,771 --> 00:02:38,437
+It turns any angle into a pair of
+coordinates.
+
+37
+00:02:40,066 --> 00:02:46,294
+Rotate counterclockwise from the positive
+x axis by angle theta. The point you land
+
+38
+00:02:46,294 --> 00:02:48,621
+on is cosine theta, sine theta.
+
+39
+00:02:49,071 --> 00:02:54,276
+So cosine is the horizontal coordinate,
+and sine is the vertical coordinate.
+
+40
+00:02:55,399 --> 00:03:00,919
+At pi over six, the point is root three
+over two, one half. At pi over four, both
+
+41
+00:03:00,919 --> 00:03:02,418
+are root two over two.
+
+42
+00:03:02,868 --> 00:03:07,028
+In other quadrants, use the reference
+angle and the signs of x and y.
+
+43
+00:03:08,166 --> 00:03:12,219
+Tangent is sine over cosine. It's the
+slope of the terminal ray.
+
+44
+00:03:13,366 --> 00:03:18,273
+Here's a worked example that finds exact
+trig values anywhere on the unit circle.
+
+45
+00:03:19,699 --> 00:03:25,600
+Find exact values: sine of five pi over
+six, cosine of four pi over three, and
+
+46
+00:03:25,600 --> 00:03:27,870
+tangent of seven pi over four.
+
+47
+00:03:28,320 --> 00:03:33,685
+Then if sine theta is negative three
+fifths in quadrant four, find cosine and
+
+48
+00:03:33,685 --> 00:03:34,869
+tangent of theta.
+
+49
+00:03:35,999 --> 00:03:41,636
+Five pi over six is in quadrant two with
+reference angle pi over six. Sine is
+
+50
+00:03:41,636 --> 00:03:43,466
+positive there: one half.
+
+51
+00:03:44,599 --> 00:03:50,005
+Four pi over three is in quadrant three,
+reference pi over three. Cosine is
+
+52
+00:03:50,005 --> 00:03:52,023
+negative: negative one half.
+
+53
+00:03:53,166 --> 00:03:58,455
+Seven pi over four is in quadrant four,
+reference pi over four. Tangent is
+
+54
+00:03:58,455 --> 00:04:00,099
+negative: negative one.
+
+55
+00:04:01,233 --> 00:04:06,354
+Use sine squared plus cosine squared
+equals one. Cosine is four fifths,
+
+56
+00:04:06,354 --> 00:04:08,230
+positive in quadrant four.
+
+57
+00:04:09,366 --> 00:04:12,779
+Tangent is sine over cosine: negative
+three quarters.
+
+58
+00:04:13,899 --> 00:04:19,149
+The values are one half, negative one
+half, negative one, and then cosine theta
+
+59
+00:04:19,149 --> 00:04:23,137
+is four fifths and tangent theta is
+negative three quarters.
+
+60
+00:04:24,266 --> 00:04:25,589
+Here's what to remember.
+
+61
+00:04:26,039 --> 00:04:27,895
+Find the reference angle first.
+
+62
+00:04:28,345 --> 00:04:30,030
+Get the signs from the quadrant.
+
+63
+00:04:30,480 --> 00:04:35,216
+And use sine squared plus cosine squared
+equals one to find a missing value.
+
+64
+00:04:36,366 --> 00:04:40,825
+Your turn. What's cosine of three pi over
+two? Pause the video and try it.
+
+65
+00:04:45,366 --> 00:04:48,715
+The point is zero, negative one, so cosine
+is zero.
+
+66
+00:04:49,833 --> 00:04:53,545
+Unwrap the unit circle and you get the
+sine and cosine graphs.
+
+67
+00:04:53,995 --> 00:04:57,387
+Transformations turn them into models of
+real cycles.
+
+68
+00:04:59,033 --> 00:05:04,698
+Sine starts at zero and rises. Cosine
+starts at one, its maximum. Both have
+
+69
+00:05:04,698 --> 00:05:08,398
+period two pi and range from negative one
+to one.
+
+70
+00:05:08,848 --> 00:05:12,027
+Cosine is just sine shifted left by pi
+over two.
+
+71
+00:05:13,166 --> 00:05:15,598
+The general sinusoid has four parameters.
+
+72
+00:05:16,048 --> 00:05:21,522
+The amplitude is the absolute value of a.
+The period is two pi over b. c is the
+
+73
+00:05:21,522 --> 00:05:23,878
+phase shift, and d is the midline.
+
+74
+00:05:25,000 --> 00:05:30,176
+The midline is halfway between the max and
+min. The amplitude is half the distance
+
+75
+00:05:30,176 --> 00:05:31,186
+from max to min.
+
+76
+00:05:32,333 --> 00:05:35,490
+Let's read every feature from a sinusoidal
+equation.
+
+77
+00:05:37,433 --> 00:05:42,724
+f of x equals three sine of two times x
+minus pi over four, plus one.
+
+78
+00:05:43,174 --> 00:05:48,674
+Find the amplitude, period, phase shift,
+midline, maximum, minimum, and the first
+
+79
+00:05:48,674 --> 00:05:51,323
+positive x where f reaches its maximum.
+
+80
+00:05:52,466 --> 00:05:56,712
+The amplitude is three. The period is two
+pi over two, which is pi.
+
+81
+00:05:57,833 --> 00:06:01,908
+It's shifted right pi over four, and the
+midline is y equals one.
+
+82
+00:06:03,033 --> 00:06:07,961
+The max is one plus three, four. The min
+is one minus three, negative two.
+
+83
+00:06:09,100 --> 00:06:14,753
+Sine is largest when its input is pi over
+two. Solve: x equals pi over two.
+
+84
+00:06:15,900 --> 00:06:22,011
+Amplitude three, period pi, phase shift pi
+over four right, midline y equals one, max
+
+85
+00:06:22,011 --> 00:06:26,972
+four, min negative two, and the first max
+is at x equals pi over two.
+
+86
+00:06:28,100 --> 00:06:28,932
+Watch out.
+
+87
+00:06:29,382 --> 00:06:33,136
+Factor b out of the parentheses before
+reading the phase shift.
+
+88
+00:06:33,586 --> 00:06:35,336
+The period is two pi over b.
+
+89
+00:06:35,786 --> 00:06:39,711
+And the max and min are the midline plus
+or minus the amplitude.
+
+90
+00:06:40,833 --> 00:06:46,273
+Your turn. What's the period of cosine of
+pi x over six? Pause the video and try it.
+
+91
+00:06:50,800 --> 00:06:53,488
+Two pi divided by pi over six is twelve.
+
+92
+00:06:54,633 --> 00:06:58,644
+Now let's build models of real cycles, and
+meet the tangent graph.
+
+93
+00:06:59,094 --> 00:07:01,312
+Then we'll look at inverse trig functions.
+
+94
+00:07:02,933 --> 00:07:08,159
+Find the max, min, and period from the
+data. Then the midline, the amplitude, and
+
+95
+00:07:08,159 --> 00:07:08,288
+b.
+
+96
+00:07:08,738 --> 00:07:13,775
+Choose cosine if the cycle starts at a
+max, or sine if it starts at the midline
+
+97
+00:07:13,775 --> 00:07:14,348
+going up.
+
+98
+00:07:15,466 --> 00:07:20,936
+Tangent has period pi, and vertical
+asymptotes wherever cosine is zero, like
+
+99
+00:07:20,936 --> 00:07:22,016
+at pi over two.
+
+100
+00:07:22,466 --> 00:07:24,834
+Between asymptotes it always increases.
+
+101
+00:07:25,966 --> 00:07:31,504
+To undo sine, restrict its domain to
+negative pi over two through pi over two.
+
+102
+00:07:31,504 --> 00:07:34,628
+Then arcsine returns an angle in that
+range.
+
+103
+00:07:35,078 --> 00:07:41,137
+Arccosine returns angles from zero to pi,
+and arctangent from negative pi over two
+
+104
+00:07:41,137 --> 00:07:42,246
+to pi over two.
+
+105
+00:07:43,366 --> 00:07:47,739
+Here's a worked example that builds a
+sinusoidal model from real data.
+
+106
+00:07:49,166 --> 00:07:54,015
+In a northern city, daylight peaks at
+sixteen hours on day one seventy two, and
+
+107
+00:07:54,015 --> 00:07:56,654
+is lowest at eight hours half a year
+later.
+
+108
+00:07:57,104 --> 00:08:02,399
+Build a model for daylight on day t, with
+period three sixty five, and estimate the
+
+109
+00:08:02,399 --> 00:08:03,867
+daylight on day eighty.
+
+110
+00:08:04,999 --> 00:08:08,285
+The midline is twelve hours, and the
+amplitude is four.
+
+111
+00:08:09,433 --> 00:08:14,403
+The period is three sixty five days, so b
+is two pi over three sixty five.
+
+112
+00:08:15,533 --> 00:08:20,269
+Since we know when the max happens, use
+cosine, shifted right one seventy two.
+
+113
+00:08:21,399 --> 00:08:25,986
+On day eighty, the input is about negative
+one point five eight radians.
+
+114
+00:08:26,436 --> 00:08:29,700
+Cosine of that is nearly zero, so about
+twelve hours.
+
+115
+00:08:30,150 --> 00:08:31,665
+That's the spring equinox!
+
+116
+00:08:32,799 --> 00:08:38,467
+The model is four cosine of two pi over
+three sixty five times t minus one seventy
+
+117
+00:08:38,467 --> 00:08:43,167
+two, plus twelve, and day eighty has about
+twelve hours of daylight.
+
+118
+00:08:44,299 --> 00:08:45,622
+Here's what to remember.
+
+119
+00:08:46,072 --> 00:08:48,739
+The midline is the average of the max and
+min.
+
+120
+00:08:49,189 --> 00:08:53,114
+If you know when the max happens, use
+cosine shifted to that time.
+
+121
+00:08:53,564 --> 00:08:55,420
+And check that the answer makes sense.
+
+122
+00:08:56,566 --> 00:09:01,260
+Your turn. About how much daylight is
+there on day three fifty four? Pause the
+
+123
+00:09:01,260 --> 00:09:02,283
+video and try it.
+
+124
+00:09:06,833 --> 00:09:10,822
+That's half a period after the max, so
+about eight hours, the minimum.
+
+125
+00:09:11,966 --> 00:09:14,803
+Let's put the whole unit together with a
+Ferris wheel.
+
+126
+00:09:17,066 --> 00:09:21,953
+A Ferris wheel has diameter fifty meters,
+with its center thirty meters above the
+
+127
+00:09:21,953 --> 00:09:24,426
+ground, and turns once every ten minutes.
+
+128
+00:09:24,876 --> 00:09:28,204
+You board at the bottom at time zero.
+Model your height.
+
+129
+00:09:28,654 --> 00:09:30,937
+When are you first forty three meters
+high?
+
+130
+00:09:31,387 --> 00:09:35,440
+And for how many minutes per turn are you
+above forty three meters?
+
+131
+00:09:36,566 --> 00:09:42,233
+The amplitude is the radius, twenty five.
+The midline is thirty. And b is two pi
+
+132
+00:09:42,233 --> 00:09:43,862
+over ten, pi over five.
+
+133
+00:09:44,999 --> 00:09:48,647
+You start at the bottom, the minimum, so
+use negative cosine.
+
+134
+00:09:49,766 --> 00:09:55,837
+Set h equal to forty three: cosine of pi
+over five t equals negative point five
+
+135
+00:09:55,837 --> 00:09:56,145
+two.
+
+136
+00:09:57,266 --> 00:10:02,563
+Inverse cosine gives about two point one
+one eight radians, so t is about three
+
+137
+00:10:02,563 --> 00:10:04,306
+point three seven minutes.
+
+138
+00:10:05,433 --> 00:10:10,426
+By symmetry, you're above forty three
+meters from three point three seven to six
+
+139
+00:10:10,426 --> 00:10:14,670
+point six three minutes: about three point
+two six minutes per turn.
+
+140
+00:10:15,799 --> 00:10:20,877
+Your height is negative twenty five cosine
+of pi t over five, plus thirty.
+
+141
+00:10:21,327 --> 00:10:26,247
+You first reach forty three meters after
+about three point three seven minutes, and
+
+142
+00:10:26,247 --> 00:10:30,159
+you stay above it for about three and a
+quarter minutes each turn.
+
+143
+00:10:31,299 --> 00:10:32,622
+Here's what to remember.
+
+144
+00:10:33,072 --> 00:10:36,933
+The radius is the amplitude and the center
+height is the midline.
+
+145
+00:10:37,383 --> 00:10:40,050
+Starting at the bottom means negative
+cosine.
+
+146
+00:10:40,500 --> 00:10:42,804
+And symmetry gives you the time intervals.
+
+147
+00:10:43,933 --> 00:10:48,349
+Your turn. What's your height at two and a
+half minutes? Pause the video and try it.
+
+148
+00:10:52,866 --> 00:10:57,922
+Cosine of pi over two is zero, so you're
+at thirty meters, level with the center.
+
+149
+00:10:59,066 --> 00:11:00,517
+That completes this unit.
+
+150
+00:11:00,967 --> 00:11:05,319
+Next up: Unit 6: Trig Equations,
+Identities and Polar Functions.
+
+151
+00:11:05,769 --> 00:11:10,638
+If this helped, subscribe to School STEM,
+Explained, and turn on notifications so
+
+152
+00:11:10,638 --> 00:11:11,721
+you don't miss it.
+
