@@ -1,0 +1,755 @@
+1
+00:00:00,000 --> 00:00:00,960
+Quick challenge.
+
+2
+00:00:01,410 --> 00:00:03,821
+When does the ball reach its maximum
+height?
+
+3
+00:00:04,967 --> 00:00:08,913
+At the vertex of y: sixteen over ten, one
+point six seconds.
+
+4
+00:00:09,363 --> 00:00:13,374
+By the end of this video, you'll solve
+problems like this on your own.
+
+5
+00:00:14,500 --> 00:00:15,460
+Here's the plan.
+
+6
+00:00:15,910 --> 00:00:21,128
+We'll cover Parametric Functions, Conic
+Sections and Parametrization, Vectors, and
+
+7
+00:00:21,128 --> 00:00:23,355
+Vector-Valued Functions and Motion.
+
+8
+00:00:23,805 --> 00:00:28,982
+Every topic gets a step-by-step worked
+example, and we finish with a real-world
+
+9
+00:00:28,982 --> 00:00:31,144
+problem: vectors and parametrics.
+
+10
+00:00:31,594 --> 00:00:32,703
+Let's get started.
+
+11
+00:00:34,233 --> 00:00:39,955
+A parametric function describes x and y
+separately, each as a function of a third
+
+12
+00:00:39,955 --> 00:00:41,721
+variable, usually time t.
+
+13
+00:00:42,171 --> 00:00:46,160
+It tells you not just the path, but where
+you are on it at each moment.
+
+14
+00:00:47,800 --> 00:00:53,758
+x of t and y of t together give a point at
+each time t. As t increases, the point
+
+15
+00:00:53,758 --> 00:00:54,861
+traces a curve.
+
+16
+00:00:55,311 --> 00:01:00,645
+For x equals t and y equals t squared, the
+point traces a parabola from left to
+
+17
+00:01:00,645 --> 00:01:01,050
+right.
+
+18
+00:01:02,166 --> 00:01:07,269
+The direction of motion matters. We often
+add arrows to show which way the point
+
+19
+00:01:07,269 --> 00:01:08,609
+moves as t increases.
+
+20
+00:01:09,059 --> 00:01:14,191
+The rate of change of x and of y can be
+studied separately. Their ratio gives the
+
+21
+00:01:14,191 --> 00:01:15,331
+slope of the path.
+
+22
+00:01:16,466 --> 00:01:21,224
+The line from point A to point B: start at
+A and add t times the change.
+
+23
+00:01:21,674 --> 00:01:25,386
+At t equals zero you're at A, and at t
+equals one you're at B.
+
+24
+00:01:26,533 --> 00:01:29,861
+Let's use parametric equations to track a
+ball's flight.
+
+25
+00:01:31,633 --> 00:01:37,909
+A ball's position is x of t equals twelve
+t, and y of t equals one point five plus
+
+26
+00:01:37,909 --> 00:01:42,577
+sixteen t minus five t squared, in meters,
+with t in seconds.
+
+27
+00:01:43,027 --> 00:01:45,864
+Where is it at t equals one? When does it
+land?
+
+28
+00:01:46,314 --> 00:01:48,426
+How far does it travel horizontally?
+
+29
+00:01:48,876 --> 00:01:52,482
+And what's the average rate of change of y
+from zero to one?
+
+30
+00:01:53,600 --> 00:01:59,506
+At one second, x is twelve and y is one
+point five plus sixteen minus five, twelve
+
+31
+00:01:59,506 --> 00:02:00,298
+point five.
+
+32
+00:02:01,433 --> 00:02:02,948
+It lands when y is zero.
+
+33
+00:02:04,066 --> 00:02:09,147
+The quadratic formula gives about three
+point two nine seconds. The negative root
+
+34
+00:02:09,147 --> 00:02:10,338
+doesn't make sense.
+
+35
+00:02:11,466 --> 00:02:16,373
+Then x is twelve times three point two
+nine, about thirty nine and a half meters.
+
+36
+00:02:17,500 --> 00:02:22,318
+The height rose eleven meters in the first
+second: eleven meters per second on
+
+37
+00:02:22,318 --> 00:02:22,812
+average.
+
+38
+00:02:23,933 --> 00:02:27,069
+At one second the ball is at twelve,
+twelve point five.
+
+39
+00:02:27,519 --> 00:02:32,397
+It lands after about three point two nine
+seconds, about thirty nine and a half
+
+40
+00:02:32,397 --> 00:02:37,460
+meters away, and rises at eleven meters
+per second on average in the first second.
+
+41
+00:02:38,600 --> 00:02:44,085
+Here are the tips. x and y run on the same
+clock, t. Find the time first, then the
+
+42
+00:02:44,085 --> 00:02:46,493
+position. And reject negative times.
+
+43
+00:02:47,633 --> 00:02:52,298
+Your turn. When does the ball reach its
+maximum height? Pause the video and try
+
+44
+00:02:52,298 --> 00:02:52,476
+it.
+
+45
+00:02:57,000 --> 00:03:00,946
+At the vertex of y: sixteen over ten, one
+point six seconds.
+
+46
+00:03:02,066 --> 00:03:07,229
+Some curves are defined by an equation in
+x and y together, not as a function.
+
+47
+00:03:07,679 --> 00:03:12,756
+The conic sections, parabolas, ellipses
+and hyperbolas, are the classic examples.
+
+48
+00:03:14,399 --> 00:03:19,522
+x squared plus y squared equals twenty
+five is a circle. It fails the vertical
+
+49
+00:03:19,522 --> 00:03:22,741
+line test, but it's still a perfectly good
+curve.
+
+50
+00:03:23,191 --> 00:03:29,228
+Parametric equations can trace it: x
+equals five cos t, y equals five sin t.
+
+51
+00:03:30,366 --> 00:03:35,422
+An ellipse centered at the origin: x
+squared over a squared plus y squared over
+
+52
+00:03:35,422 --> 00:03:36,766
+b squared equals one.
+
+53
+00:03:37,216 --> 00:03:41,781
+It's parametrized by x equals a cos t, y
+equals b sin t.
+
+54
+00:03:42,899 --> 00:03:48,272
+A hyperbola has a minus sign: x squared
+over a squared minus y squared over b
+
+55
+00:03:48,272 --> 00:03:49,598
+squared equals one.
+
+56
+00:03:50,048 --> 00:03:55,433
+It has two branches and slanted
+asymptotes, y equals plus or minus b over
+
+57
+00:03:55,433 --> 00:03:56,171
+a times x.
+
+58
+00:03:57,300 --> 00:04:00,372
+Here's a worked example with an ellipse in
+both forms.
+
+59
+00:04:02,400 --> 00:04:07,537
+A running track is the ellipse x squared
+over one hundred plus y squared over
+
+60
+00:04:07,537 --> 00:04:09,739
+thirty six equals one, in meters.
+
+61
+00:04:10,189 --> 00:04:15,607
+Parametrize it counterclockwise from ten,
+zero, with one lap every sixty seconds.
+
+62
+00:04:16,057 --> 00:04:19,471
+Where is the runner at fifteen seconds,
+and at forty seconds?
+
+63
+00:04:20,600 --> 00:04:25,507
+a squared is one hundred and b squared is
+thirty six, so a is ten and b is six.
+
+64
+00:04:26,633 --> 00:04:31,583
+One lap is two pi in sixty seconds, so the
+angle is pi t over thirty.
+
+65
+00:04:32,700 --> 00:04:38,140
+At fifteen seconds, the angle is pi over
+two: the runner is at zero, six, the top.
+
+66
+00:04:39,267 --> 00:04:44,656
+At forty seconds, the angle is four pi
+over three: about negative five, negative
+
+67
+00:04:44,656 --> 00:04:45,667
+five point two.
+
+68
+00:04:46,800 --> 00:04:52,452
+The runner is at zero, six after fifteen
+seconds and about negative five, negative
+
+69
+00:04:52,452 --> 00:04:54,864
+five point two after forty seconds.
+
+70
+00:04:56,000 --> 00:04:57,323
+Here's what to remember.
+
+71
+00:04:57,773 --> 00:05:00,567
+x uses a cosine and y uses b sine.
+
+72
+00:05:01,017 --> 00:05:03,641
+The angle rate is two pi over the lap
+time.
+
+73
+00:05:04,091 --> 00:05:07,889
+And you can check a point by plugging it
+into the ellipse equation.
+
+74
+00:05:09,033 --> 00:05:14,389
+Your turn. Parametrize x squared plus y
+squared equals nine. Pause the video and
+
+75
+00:05:14,389 --> 00:05:14,857
+try it.
+
+76
+00:05:19,400 --> 00:05:22,856
+x equals three cos t, y equals three sin
+t.
+
+77
+00:05:24,000 --> 00:05:28,437
+A vector has both a size and a direction,
+like a velocity or a force.
+
+78
+00:05:28,887 --> 00:05:30,231
+We draw it as an arrow.
+
+79
+00:05:31,867 --> 00:05:36,091
+A vector from the origin to the point a, b
+has components a and b.
+
+80
+00:05:36,541 --> 00:05:40,146
+Its magnitude, or length, comes from the
+Pythagorean theorem.
+
+81
+00:05:41,267 --> 00:05:45,789
+Add vectors by adding components. Tip to
+tail, the arrows chain together.
+
+82
+00:05:46,239 --> 00:05:51,999
+Multiply by a scalar to stretch it. A unit
+vector has length one: divide a vector by
+
+83
+00:05:51,999 --> 00:05:52,959
+its magnitude.
+
+84
+00:05:54,100 --> 00:06:00,342
+A vector with magnitude r and direction
+theta has components r cos theta and r sin
+
+85
+00:06:00,342 --> 00:06:00,799
+theta.
+
+86
+00:06:01,249 --> 00:06:05,953
+The dot product multiplies matching
+components and adds. If it's zero, the
+
+87
+00:06:05,953 --> 00:06:07,606
+vectors are perpendicular.
+
+88
+00:06:08,733 --> 00:06:10,696
+Let's practice vector operations.
+
+89
+00:06:13,833 --> 00:06:17,268
+u is the vector three, negative four, and
+v is two, one.
+
+90
+00:06:17,718 --> 00:06:23,288
+Find the magnitude of u, two u minus v,
+the unit vector in the direction of u, u
+
+91
+00:06:23,288 --> 00:06:26,422
+dot v, and whether u and v are
+perpendicular.
+
+92
+00:06:27,566 --> 00:06:31,641
+The magnitude of u is the square root of
+nine plus sixteen, five.
+
+93
+00:06:32,766 --> 00:06:37,246
+Two u is six, negative eight. Subtract v:
+four, negative nine.
+
+94
+00:06:38,366 --> 00:06:42,398
+Divide u by its magnitude: three fifths,
+negative four fifths.
+
+95
+00:06:43,533 --> 00:06:47,931
+The dot product is six minus four, two.
+It's not zero, so they're not
+
+96
+00:06:47,931 --> 00:06:48,824
+perpendicular.
+
+97
+00:06:49,966 --> 00:06:55,042
+The magnitude is five, two u minus v is
+four, negative nine, the unit vector is
+
+98
+00:06:55,042 --> 00:07:00,054
+three fifths, negative four fifths, and
+the dot product is two, so they're not
+
+99
+00:07:00,054 --> 00:07:00,953
+perpendicular.
+
+100
+00:07:02,100 --> 00:07:06,972
+Watch out. Work component by component. To
+get a unit vector, divide by the
+
+101
+00:07:06,972 --> 00:07:10,676
+magnitude. And a dot product of zero means
+perpendicular.
+
+102
+00:07:11,800 --> 00:07:16,674
+Your turn. Find k so that k, two is
+perpendicular to three, negative six.
+
+103
+00:07:16,674 --> 00:07:18,477
+Pause the video and try it.
+
+104
+00:07:23,000 --> 00:07:27,629
+The dot product is three k minus twelve.
+Set it to zero: k is four.
+
+105
+00:07:28,766 --> 00:07:33,310
+Put vectors and parametric functions
+together, and you can describe motion.
+
+106
+00:07:33,760 --> 00:07:36,832
+Position, velocity, and speed all become
+vectors.
+
+107
+00:07:38,466 --> 00:07:42,498
+A vector valued function gives a position
+vector for each time t.
+
+108
+00:07:42,948 --> 00:07:46,084
+It's just another way to write a
+parametric function.
+
+109
+00:07:47,233 --> 00:07:53,029
+The average velocity from t one to t two
+is the change in position divided by the
+
+110
+00:07:53,029 --> 00:07:54,102
+change in time.
+
+111
+00:07:54,552 --> 00:07:58,157
+Its magnitude is the average speed along
+that straight line.
+
+112
+00:07:59,299 --> 00:08:04,225
+A plane's velocity relative to the ground
+is its air velocity plus the wind
+
+113
+00:08:04,225 --> 00:08:05,998
+velocity, added as vectors.
+
+114
+00:08:07,133 --> 00:08:10,226
+Here's a worked example that adds velocity
+vectors.
+
+115
+00:08:12,233 --> 00:08:17,268
+A plane flies due north at three hundred
+kilometers per hour relative to the air.
+
+116
+00:08:17,718 --> 00:08:21,174
+A wind blows from the west at sixty
+kilometers per hour.
+
+117
+00:08:21,624 --> 00:08:26,372
+Find the ground velocity vector, the
+ground speed, and the direction in degrees
+
+118
+00:08:26,372 --> 00:08:27,213
+east of north.
+
+119
+00:08:28,333 --> 00:08:34,481
+North is positive y, so the air velocity
+is zero, three hundred. Wind from the west
+
+120
+00:08:34,481 --> 00:08:36,333
+pushes east: sixty, zero.
+
+121
+00:08:37,466 --> 00:08:40,688
+Add them: the ground velocity is sixty,
+three hundred.
+
+122
+00:08:41,833 --> 00:08:46,702
+The ground speed is the square root of
+ninety three thousand six hundred, about
+
+123
+00:08:46,702 --> 00:08:49,044
+three hundred six kilometers per hour.
+
+124
+00:08:50,166 --> 00:08:55,432
+The angle east of north has tangent sixty
+over three hundred: about eleven point
+
+125
+00:08:55,432 --> 00:08:56,353
+three degrees.
+
+126
+00:08:57,500 --> 00:09:02,196
+The ground velocity is sixty, three
+hundred, a speed of about three hundred
+
+127
+00:09:02,196 --> 00:09:07,206
+six kilometers per hour, heading about
+eleven point three degrees east of north.
+
+128
+00:09:08,333 --> 00:09:09,656
+Here's what to remember.
+
+129
+00:09:10,106 --> 00:09:12,602
+A wind from the west blows toward the
+east.
+
+130
+00:09:13,052 --> 00:09:15,740
+Add velocity vectors component by
+component.
+
+131
+00:09:16,190 --> 00:09:20,264
+And measure the angle from the reference
+direction the question asks for.
+
+132
+00:09:21,400 --> 00:09:26,058
+Your turn. What heading should the pilot
+take to fly due north over the ground?
+
+133
+00:09:26,058 --> 00:09:27,650
+Pause the video and try it.
+
+134
+00:09:32,200 --> 00:09:37,232
+Aim west of north so the wind cancels:
+sine theta is sixty over three hundred,
+
+135
+00:09:37,232 --> 00:09:40,200
+about eleven and a half degrees west of
+north.
+
+136
+00:09:41,333 --> 00:09:44,917
+Let's put the whole unit together with a
+boat crossing a river.
+
+137
+00:09:46,433 --> 00:09:51,410
+A river is one hundred twenty meters wide
+and flows east at one and a half meters
+
+138
+00:09:51,410 --> 00:09:52,086
+per second.
+
+139
+00:09:52,536 --> 00:09:57,390
+A boat heads straight across, north, at
+four meters per second relative to the
+
+140
+00:09:57,390 --> 00:09:59,256
+water, starting at the origin.
+
+141
+00:09:59,706 --> 00:10:04,249
+Write its position as a parametric
+function, find when it reaches the other
+
+142
+00:10:04,249 --> 00:10:06,853
+bank, where it lands, and its actual
+speed.
+
+143
+00:10:08,000 --> 00:10:13,461
+The actual velocity is the boat's velocity
+plus the current: one point five, four.
+
+144
+00:10:14,600 --> 00:10:18,845
+Starting at the origin, position is one
+point five t, four t.
+
+145
+00:10:19,966 --> 00:10:24,212
+It reaches the far bank when y is one
+twenty, after thirty seconds.
+
+146
+00:10:25,333 --> 00:10:30,282
+By then, x is one point five times thirty,
+forty five meters downstream.
+
+147
+00:10:31,400 --> 00:10:36,662
+The actual speed is the square root of
+eighteen point two five, about four point
+
+148
+00:10:36,662 --> 00:10:38,504
+two seven meters per second.
+
+149
+00:10:39,633 --> 00:10:44,447
+The boat reaches the far bank in thirty
+seconds, landing forty five meters
+
+150
+00:10:44,447 --> 00:10:48,806
+downstream, moving at about four point two
+seven meters per second.
+
+151
+00:10:49,933 --> 00:10:51,256
+Here's what to remember.
+
+152
+00:10:51,706 --> 00:10:53,242
+Add the current as a vector.
+
+153
+00:10:53,692 --> 00:10:56,998
+The crossing time depends only on the
+across component.
+
+154
+00:10:57,448 --> 00:11:00,456
+And the current pushes the boat downstream
+the whole way.
+
+155
+00:11:01,600 --> 00:11:06,494
+Your turn. If the current doubled, would
+crossing take longer? Pause the video and
+
+156
+00:11:06,494 --> 00:11:06,912
+try it.
+
+157
+00:11:11,433 --> 00:11:16,148
+No. It still takes thirty seconds, but the
+boat lands ninety meters downstream.
+
+158
+00:11:17,266 --> 00:11:18,717
+That completes this unit.
+
+159
+00:11:19,167 --> 00:11:22,900
+Next up: Unit 8: Matrices and Linear
+Transformations.
+
+160
+00:11:23,350 --> 00:11:28,220
+If this helped, subscribe to School STEM,
+Explained, and turn on notifications so
+
+161
+00:11:28,220 --> 00:11:29,302
+you don't miss it.
+

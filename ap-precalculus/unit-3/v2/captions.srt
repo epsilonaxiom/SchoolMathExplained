@@ -1,0 +1,773 @@
+1
+00:00:00,000 --> 00:00:00,960
+Quick challenge.
+
+2
+00:00:01,410 --> 00:00:03,650
+Rewrite nine to the x with base three.
+
+3
+00:00:04,767 --> 00:00:07,583
+Nine is three squared, so it's three to
+the two x.
+
+4
+00:00:08,033 --> 00:00:12,043
+By the end of this video, you'll solve
+problems like this on your own.
+
+5
+00:00:13,167 --> 00:00:14,127
+Here's the plan.
+
+6
+00:00:14,577 --> 00:00:19,239
+We'll cover Arithmetic and Geometric
+Sequences, Linear Change versus
+
+7
+00:00:19,239 --> 00:00:24,518
+Exponential Change, Exponential Functions,
+and Exponential Models in Context.
+
+8
+00:00:24,968 --> 00:00:30,135
+Every topic gets a step-by-step worked
+example, and we finish with a real-world
+
+9
+00:00:30,135 --> 00:00:31,901
+problem: compound interest.
+
+10
+00:00:32,351 --> 00:00:33,461
+Let's get started.
+
+11
+00:00:35,000 --> 00:00:38,264
+A sequence is a list of numbers that
+follows a pattern.
+
+12
+00:00:38,714 --> 00:00:43,608
+The two most important patterns are adding
+the same amount, and multiplying by the
+
+13
+00:00:43,608 --> 00:00:44,325
+same amount.
+
+14
+00:00:45,967 --> 00:00:50,967
+An arithmetic sequence adds a common
+difference d each time. Five, eight,
+
+15
+00:00:50,967 --> 00:00:53,433
+eleven, fourteen has d equals three.
+
+16
+00:00:53,883 --> 00:00:56,849
+It's a linear function whose inputs are
+whole numbers.
+
+17
+00:00:57,967 --> 00:01:03,798
+A geometric sequence multiplies by a
+common ratio r each time. Three, six,
+
+18
+00:01:03,798 --> 00:01:06,713
+twelve, twenty four has r equals two.
+
+19
+00:01:07,163 --> 00:01:10,342
+It's an exponential function with whole
+number inputs.
+
+20
+00:01:11,467 --> 00:01:16,681
+If you know any two terms, you can find
+the rule. For arithmetic, d is the change
+
+21
+00:01:16,681 --> 00:01:18,869
+in value over the change in index.
+
+22
+00:01:19,319 --> 00:01:24,418
+For geometric, r to the power of the index
+gap equals the ratio of the terms.
+
+23
+00:01:25,566 --> 00:01:28,830
+Let's find a geometric sequence from two
+of its terms.
+
+24
+00:01:30,666 --> 00:01:36,022
+A geometric sequence has term two equal to
+eighteen and term five equal to four
+
+25
+00:01:36,022 --> 00:01:36,767
+eighty six.
+
+26
+00:01:37,217 --> 00:01:40,097
+Find the ratio, the starting term, and
+term eight.
+
+27
+00:01:40,547 --> 00:01:44,515
+Then compare with the arithmetic sequence
+through the same two terms.
+
+28
+00:01:45,633 --> 00:01:51,187
+Three steps apart, so r cubed is four
+eighty six over eighteen, twenty seven. r
+
+29
+00:01:51,187 --> 00:01:51,819
+is three.
+
+30
+00:01:52,966 --> 00:01:55,803
+Work back two steps: eighteen over nine is
+two.
+
+31
+00:01:56,933 --> 00:02:01,469
+So term eight is two times three to the
+eighth, thirteen thousand one hundred
+
+32
+00:02:01,469 --> 00:02:02,117
+twenty two.
+
+33
+00:02:03,266 --> 00:02:08,433
+The arithmetic sequence through the same
+terms has d equals four sixty eight over
+
+34
+00:02:08,433 --> 00:02:09,773
+three, one fifty six.
+
+35
+00:02:10,899 --> 00:02:16,297
+Its eighth term is only nine fifty four.
+Multiplying grows far faster than adding.
+
+36
+00:02:17,433 --> 00:02:22,339
+The ratio is three, the starting term is
+two, and term eight is thirteen thousand
+
+37
+00:02:22,339 --> 00:02:27,246
+one hundred twenty two, compared with nine
+fifty four for the arithmetic version.
+
+38
+00:02:28,366 --> 00:02:29,433
+Here are the tips.
+
+39
+00:02:29,883 --> 00:02:32,869
+For geometric, divide the terms and take a
+root.
+
+40
+00:02:33,319 --> 00:02:35,474
+For arithmetic, subtract and divide.
+
+41
+00:02:35,924 --> 00:02:38,463
+And always check the gap between the
+indexes.
+
+42
+00:02:39,599 --> 00:02:44,906
+Your turn. An arithmetic sequence starts
+at seven with d equal to negative two.
+
+43
+00:02:44,906 --> 00:02:47,727
+Find term ten. Pause the video and try it.
+
+44
+00:02:52,266 --> 00:02:55,935
+Seven plus ten times negative two is
+negative thirteen.
+
+45
+00:02:57,066 --> 00:03:00,458
+Linear functions add. Exponential
+functions multiply.
+
+46
+00:03:00,908 --> 00:03:04,151
+Over equal input steps, that difference
+grows enormous.
+
+47
+00:03:05,799 --> 00:03:10,507
+Over equal input intervals, a linear
+function's outputs change by a constant
+
+48
+00:03:10,507 --> 00:03:10,941
+amount.
+
+49
+00:03:11,391 --> 00:03:15,401
+An exponential function's outputs change
+by a constant ratio.
+
+50
+00:03:15,851 --> 00:03:20,633
+Look at a table: if consecutive outputs
+have the same ratio, the model is
+
+51
+00:03:20,633 --> 00:03:21,419
+exponential.
+
+52
+00:03:22,566 --> 00:03:27,784
+Any increasing exponential function will
+eventually pass any linear function, and
+
+53
+00:03:27,784 --> 00:03:29,073
+even any polynomial.
+
+54
+00:03:30,200 --> 00:03:33,720
+Here's a worked example that identifies a
+model from data.
+
+55
+00:03:35,300 --> 00:03:40,090
+A car is worth thirty thousand dollars
+new, twenty five thousand five hundred
+
+56
+00:03:40,090 --> 00:03:44,819
+after one year, twenty one thousand six
+seventy five after two, and eighteen
+
+57
+00:03:44,819 --> 00:03:47,183
+thousand four twenty four after three.
+
+58
+00:03:47,633 --> 00:03:51,281
+Is the depreciation linear or exponential?
+Write a model.
+
+59
+00:03:52,400 --> 00:03:57,501
+The differences are minus forty five
+hundred, minus thirty eight twenty five,
+
+60
+00:03:57,501 --> 00:04:01,211
+minus thirty two fifty one. Not constant,
+so not linear.
+
+61
+00:04:02,333 --> 00:04:07,496
+The ratios are point eight five each time.
+Constant ratio, so exponential.
+
+62
+00:04:08,633 --> 00:04:12,260
+The model is thirty thousand times point
+eight five to the t.
+
+63
+00:04:13,400 --> 00:04:16,515
+The car loses fifteen percent of its value
+each year.
+
+64
+00:04:17,633 --> 00:04:22,893
+It's exponential: V of t equals thirty
+thousand times point eight five to the t,
+
+65
+00:04:22,893 --> 00:04:24,865
+losing fifteen percent a year.
+
+66
+00:04:26,000 --> 00:04:31,014
+Here's what to remember. Check both
+differences and ratios. A decay factor is
+
+67
+00:04:31,014 --> 00:04:34,661
+one minus the rate. And interpret b as a
+percent change.
+
+68
+00:04:35,800 --> 00:04:40,491
+Your turn. In which year does the value
+first drop below ten thousand dollars?
+
+69
+00:04:40,491 --> 00:04:42,115
+Pause the video and try it.
+
+70
+00:04:46,633 --> 00:04:51,689
+Year six is about eleven thousand three
+hundred, and year seven is about ninety
+
+71
+00:04:51,689 --> 00:04:53,417
+six hundred. So year seven.
+
+72
+00:04:54,566 --> 00:04:59,430
+An exponential function has the form f of
+x equals a times b to the x.
+
+73
+00:04:59,880 --> 00:05:03,443
+a is the initial value, and b is the base,
+the growth factor.
+
+74
+00:05:05,066 --> 00:05:10,586
+If b is greater than one, it's exponential
+growth. If b is between zero and one, it's
+
+75
+00:05:10,586 --> 00:05:10,975
+decay.
+
+76
+00:05:11,425 --> 00:05:16,794
+The graph is always increasing or always
+decreasing, and it's always concave in one
+
+77
+00:05:16,794 --> 00:05:17,441
+direction.
+
+78
+00:05:18,566 --> 00:05:22,726
+There's a horizontal asymptote at y equals
+zero, on one side.
+
+79
+00:05:23,176 --> 00:05:25,480
+On the other side, it grows without bound.
+
+80
+00:05:26,599 --> 00:05:32,367
+Exponent rules let us rewrite. b to the x
+plus k equals b to the k, times b to the
+
+81
+00:05:32,367 --> 00:05:34,407
+x. That's a vertical stretch!
+
+82
+00:05:34,857 --> 00:05:39,593
+So a horizontal shift of an exponential is
+the same as a vertical stretch.
+
+83
+00:05:40,043 --> 00:05:45,078
+And b to the c x equals b to the c, all to
+the x. That changes the base.
+
+84
+00:05:46,200 --> 00:05:49,763
+Let's use exponent rules to rewrite
+exponential functions.
+
+85
+00:05:51,300 --> 00:05:56,677
+Show that f of x equals three times two to
+the x plus two is a vertical stretch of
+
+86
+00:05:56,677 --> 00:05:57,529
+two to the x.
+
+87
+00:05:57,979 --> 00:06:02,758
+Rewrite g of x equals five times eight to
+the x over three with base two.
+
+88
+00:06:03,208 --> 00:06:09,382
+And write h of t equals one hundred times
+one point five to the two t, in the form a
+
+89
+00:06:09,382 --> 00:06:10,632
+times b to the t.
+
+90
+00:06:11,767 --> 00:06:17,574
+Split the exponent: two to the x plus two
+is four times two to the x. So f is twelve
+
+91
+00:06:17,574 --> 00:06:20,961
+times two to the x, a vertical stretch by
+twelve.
+
+92
+00:06:22,100 --> 00:06:27,975
+Eight is two cubed, so eight to the x over
+three is two to the x. So g is five times
+
+93
+00:06:27,975 --> 00:06:28,884
+two to the x.
+
+94
+00:06:30,033 --> 00:06:35,942
+One point five to the two t is one point
+five squared, to the t: two point two five
+
+95
+00:06:35,942 --> 00:06:36,583
+to the t.
+
+96
+00:06:37,700 --> 00:06:41,817
+So h of t is one hundred times two point
+two five to the t.
+
+97
+00:06:42,967 --> 00:06:48,078
+The three forms are twelve times two to
+the x, five times two to the x, and one
+
+98
+00:06:48,078 --> 00:06:50,796
+hundred times two point two five to the t.
+
+99
+00:06:51,933 --> 00:06:52,765
+Watch out.
+
+100
+00:06:53,215 --> 00:06:56,799
+b to the x plus k is b to the k times b to
+the x.
+
+101
+00:06:57,249 --> 00:06:59,788
+b to the c x is b to the c, to the x.
+
+102
+00:07:00,238 --> 00:07:03,673
+And rewrite bases as powers of a common
+base when you can.
+
+103
+00:07:04,800 --> 00:07:09,387
+Your turn. Rewrite nine to the x with base
+three. Pause the video and try it.
+
+104
+00:07:13,933 --> 00:07:16,749
+Nine is three squared, so it's three to
+the two x.
+
+105
+00:07:17,866 --> 00:07:22,722
+Populations, money, medicine,
+radioactivity. Exponential models are
+
+106
+00:07:22,722 --> 00:07:23,519
+everywhere.
+
+107
+00:07:23,969 --> 00:07:27,212
+The key is to read the growth factor from
+the situation.
+
+108
+00:07:28,833 --> 00:07:33,931
+Growing r percent per period means
+multiplying by one plus r each period.
+
+109
+00:07:34,381 --> 00:07:39,359
+A town of twelve thousand growing three
+percent per year: twelve thousand times
+
+110
+00:07:39,359 --> 00:07:41,123
+one point oh three to the t.
+
+111
+00:07:42,266 --> 00:07:47,151
+If something doubles every T units, the
+model is a times two to the t over T.
+
+112
+00:07:47,601 --> 00:07:51,207
+If it halves every T units, use one half
+to the t over T.
+
+113
+00:07:52,333 --> 00:07:57,821
+Interest compounded n times a year
+multiplies by one plus r over n, n t
+
+114
+00:07:57,821 --> 00:07:58,285
+times.
+
+115
+00:07:58,735 --> 00:08:04,013
+As n grows without limit, this approaches
+continuous growth with the number e, about
+
+116
+00:08:04,013 --> 00:08:05,647
+two point seven one eight.
+
+117
+00:08:06,766 --> 00:08:09,369
+Here's a worked example with a half life
+model.
+
+118
+00:08:11,866 --> 00:08:16,877
+A patient takes four hundred milligrams of
+a drug with a half life of six hours.
+
+119
+00:08:16,877 --> 00:08:17,754
+Write a model.
+
+120
+00:08:18,204 --> 00:08:20,060
+How much remains after one day?
+
+121
+00:08:20,510 --> 00:08:23,155
+And what is the hourly decay factor and
+percent?
+
+122
+00:08:24,299 --> 00:08:29,334
+The amount halves every six hours: four
+hundred times one half to the t over six.
+
+123
+00:08:30,466 --> 00:08:34,864
+One day is four half lives, so four
+hundred over sixteen: twenty five
+
+124
+00:08:34,864 --> 00:08:35,565
+milligrams.
+
+125
+00:08:36,699 --> 00:08:41,201
+The hourly factor is one half to the one
+sixth, about point eight nine one.
+
+126
+00:08:42,333 --> 00:08:45,895
+So about ten point nine percent of the
+drug leaves each hour.
+
+127
+00:08:47,033 --> 00:08:50,574
+The model is four hundred times one half
+to the t over six.
+
+128
+00:08:51,024 --> 00:08:55,749
+After a day, twenty five milligrams
+remain, and about ten point nine percent
+
+129
+00:08:55,749 --> 00:08:56,805
+leaves each hour.
+
+130
+00:08:57,933 --> 00:08:59,255
+Here's what to remember.
+
+131
+00:08:59,705 --> 00:09:02,799
+With half life T, use one half to the t
+over T.
+
+132
+00:09:03,249 --> 00:09:05,126
+Count half lives for easy times.
+
+133
+00:09:05,576 --> 00:09:08,584
+And to get an hourly factor, take the T th
+root.
+
+134
+00:09:09,733 --> 00:09:14,616
+Your turn. Bacteria double every twenty
+minutes, starting with fifty. How many
+
+135
+00:09:14,616 --> 00:09:17,370
+after two hours? Pause the video and try
+it.
+
+136
+00:09:21,899 --> 00:09:26,550
+Two hours is six doublings: fifty times
+sixty four, thirty two hundred.
+
+137
+00:09:27,700 --> 00:09:30,964
+Let's put the whole unit together with a
+money decision.
+
+138
+00:09:32,800 --> 00:09:37,639
+Plan A: deposit five thousand dollars and
+add four hundred every year, with no
+
+139
+00:09:37,639 --> 00:09:38,197
+interest.
+
+140
+00:09:38,647 --> 00:09:43,661
+Plan B: deposit five thousand at six
+percent interest, compounded monthly.
+
+141
+00:09:44,111 --> 00:09:48,896
+Write both models, compare them after ten
+and thirty years, and say what kind of
+
+142
+00:09:48,896 --> 00:09:49,913
+function each is.
+
+143
+00:09:51,033 --> 00:09:56,022
+Plan A adds the same amount each year.
+It's linear: five thousand plus four
+
+144
+00:09:56,022 --> 00:09:56,687
+hundred t.
+
+145
+00:09:57,833 --> 00:10:03,027
+Plan B multiplies each month. It's
+exponential: five thousand times one plus
+
+146
+00:10:03,027 --> 00:10:05,897
+point oh six over twelve, to the twelve t.
+
+147
+00:10:07,033 --> 00:10:12,584
+After ten years, plan A has nine thousand.
+Plan B has about nine thousand ninety
+
+148
+00:10:12,584 --> 00:10:13,903
+seven. Almost tied.
+
+149
+00:10:15,033 --> 00:10:19,756
+After thirty years, plan A has seventeen
+thousand, but plan B has about thirty
+
+150
+00:10:19,756 --> 00:10:21,028
+thousand one hundred.
+
+151
+00:10:22,167 --> 00:10:27,066
+That's the big lesson: exponential growth
+starts slow but eventually beats linear
+
+152
+00:10:27,066 --> 00:10:28,033
+growth by a lot.
+
+153
+00:10:29,167 --> 00:10:33,483
+After ten years the plans are nearly
+equal, but after thirty years the
+
+154
+00:10:33,483 --> 00:10:38,724
+exponential plan has about thirty thousand
+dollars, compared with seventeen thousand.
+
+155
+00:10:39,867 --> 00:10:41,189
+Here's what to remember.
+
+156
+00:10:41,639 --> 00:10:44,647
+Adding gives linear, multiplying gives
+exponential.
+
+157
+00:10:45,097 --> 00:10:50,324
+For monthly compounding, divide the rate
+by twelve and multiply time by twelve.
+
+158
+00:10:50,774 --> 00:10:53,206
+And compare models over long time spans.
+
+159
+00:10:54,333 --> 00:10:59,151
+Your turn. What would plan B be after
+thirty years with continuous compounding?
+
+160
+00:10:59,151 --> 00:11:00,797
+Pause the video and try it.
+
+161
+00:11:05,333 --> 00:11:10,134
+Five thousand times e to the one point
+eight, about thirty thousand two hundred
+
+162
+00:11:10,134 --> 00:11:11,349
+forty eight dollars.
+
+163
+00:11:12,467 --> 00:11:13,917
+That completes this unit.
+
+164
+00:11:14,367 --> 00:11:17,866
+Next up: Unit 4: Logarithmic Functions and
+Modeling.
+
+165
+00:11:18,316 --> 00:11:23,186
+If this helped, subscribe to School STEM,
+Explained, and turn on notifications so
+
+166
+00:11:23,186 --> 00:11:24,268
+you don't miss it.
+
