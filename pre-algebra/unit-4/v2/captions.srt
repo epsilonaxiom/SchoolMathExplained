@@ -1,0 +1,1001 @@
+1
+00:00:00,000 --> 00:00:00,960
+Quick challenge.
+
+2
+00:00:01,410 --> 00:00:06,281
+Three cups of flour make twenty pancakes.
+How many cups do you need for fifty
+
+3
+00:00:06,281 --> 00:00:06,850
+pancakes?
+
+4
+00:00:08,000 --> 00:00:13,771
+Three over twenty equals c over fifty.
+Twenty c equals one hundred fifty, so c is
+
+5
+00:00:13,771 --> 00:00:15,339
+seven and a half cups.
+
+6
+00:00:15,789 --> 00:00:19,799
+By the end of this video, you'll solve
+problems like this on your own.
+
+7
+00:00:20,933 --> 00:00:21,893
+Here's the plan.
+
+8
+00:00:22,343 --> 00:00:27,460
+We'll cover Ratios, Rates and Unit Rates,
+Solving Proportions, and Scale Drawings
+
+9
+00:00:27,460 --> 00:00:28,786
+and Unit Conversions.
+
+10
+00:00:29,236 --> 00:00:34,246
+Every topic gets a step-by-step worked
+example, and we finish with a real-world
+
+11
+00:00:34,246 --> 00:00:36,148
+problem: planning a road trip.
+
+12
+00:00:36,598 --> 00:00:37,707
+Let's get started.
+
+13
+00:00:39,233 --> 00:00:44,579
+A ratio compares two amounts. Recipes,
+maps, and paint mixing all depend on
+
+14
+00:00:44,579 --> 00:00:45,078
+ratios.
+
+15
+00:00:45,528 --> 00:00:49,688
+Let's learn to write ratios, simplify
+them, and find equivalent ones.
+
+16
+00:00:51,333 --> 00:00:56,563
+Here are three red tiles and five blue
+tiles. The ratio of red to blue is three
+
+17
+00:00:56,563 --> 00:00:57,093
+to five.
+
+18
+00:00:57,543 --> 00:01:02,556
+You can write a ratio three ways: with the
+word to, with a colon, or as a fraction.
+
+19
+00:01:03,006 --> 00:01:06,441
+Order matters. The ratio of blue to red is
+five to three.
+
+20
+00:01:06,891 --> 00:01:11,478
+You can also compare a part to the whole.
+Red to all tiles is three to eight.
+
+21
+00:01:12,600 --> 00:01:17,716
+Simplify a ratio just like a fraction:
+divide both numbers by their greatest
+
+22
+00:01:17,716 --> 00:01:18,658
+common factor.
+
+23
+00:01:19,108 --> 00:01:24,210
+Twelve and eighteen share a factor of six,
+so twelve to eighteen simplifies to two to
+
+24
+00:01:24,210 --> 00:01:24,570
+three.
+
+25
+00:01:25,020 --> 00:01:30,099
+If the units differ, convert first. Thirty
+minutes to two hours is thirty minutes to
+
+26
+00:01:30,099 --> 00:01:33,062
+one hundred twenty minutes, which is one
+to four.
+
+27
+00:01:34,200 --> 00:01:39,462
+Equivalent ratios describe the same
+comparison. Multiply or divide both
+
+28
+00:01:39,462 --> 00:01:41,389
+numbers by the same value.
+
+29
+00:01:41,839 --> 00:01:47,292
+A ratio table makes this easy to see. Each
+column is the first column times some
+
+30
+00:01:47,292 --> 00:01:47,770
+number.
+
+31
+00:01:48,220 --> 00:01:53,491
+If a lemonade uses two cups of lemon juice
+for every three cups of water, eight cups
+
+32
+00:01:53,491 --> 00:01:55,750
+of juice needs twelve cups of water.
+
+33
+00:01:56,900 --> 00:02:01,910
+Sometimes you know the ratio and the
+total. A class has boys and girls in a
+
+34
+00:02:01,910 --> 00:02:05,049
+ratio of four to five, and thirty six
+students.
+
+35
+00:02:05,499 --> 00:02:10,567
+The ratio has four plus five, which is
+nine parts. Each part is thirty six
+
+36
+00:02:10,567 --> 00:02:13,307
+divided by nine, which is four students.
+
+37
+00:02:13,757 --> 00:02:18,621
+So there are four times four, sixteen
+boys, and five times four, twenty girls.
+
+38
+00:02:19,766 --> 00:02:23,585
+Here's a worked example on splitting an
+amount in a given ratio.
+
+39
+00:02:25,033 --> 00:02:29,705
+Three friends share two hundred ten
+dollars in the ratio two to three to nine.
+
+40
+00:02:30,155 --> 00:02:34,916
+How much does each one get, and how much
+more does the biggest share get than the
+
+41
+00:02:34,916 --> 00:02:35,445
+smallest?
+
+42
+00:02:36,566 --> 00:02:40,683
+First, count the parts. Two plus three
+plus nine is fourteen parts.
+
+43
+00:02:41,833 --> 00:02:46,931
+Each part is worth two hundred ten divided
+by fourteen, which is fifteen dollars.
+
+44
+00:02:48,066 --> 00:02:52,840
+The first friend gets two parts, thirty
+dollars. The second gets three parts,
+
+45
+00:02:52,840 --> 00:02:54,018
+forty five dollars.
+
+46
+00:02:55,166 --> 00:02:58,622
+The third gets nine parts, one hundred
+thirty five dollars.
+
+47
+00:02:59,766 --> 00:03:04,713
+The biggest share minus the smallest is
+one hundred thirty five minus thirty, one
+
+48
+00:03:04,713 --> 00:03:05,995
+hundred five dollars.
+
+49
+00:03:07,133 --> 00:03:11,854
+The shares are thirty, forty five, and one
+hundred thirty five dollars, and the
+
+50
+00:03:11,854 --> 00:03:15,858
+biggest share gets one hundred five
+dollars more than the smallest.
+
+51
+00:03:16,999 --> 00:03:18,066
+Here's the method.
+
+52
+00:03:18,516 --> 00:03:21,225
+Add the ratio numbers to get the total
+parts.
+
+53
+00:03:21,675 --> 00:03:23,275
+Find the value of one part.
+
+54
+00:03:23,725 --> 00:03:26,307
+Then check that the shares add back to the
+total.
+
+55
+00:03:27,433 --> 00:03:32,185
+Your turn. Green paint is mixed blue to
+yellow, three to five. You need twenty
+
+56
+00:03:32,185 --> 00:03:35,902
+four liters. How much blue paint? Pause
+the video and try it.
+
+57
+00:03:40,433 --> 00:03:45,633
+There are eight parts, so each is twenty
+four divided by eight, three liters. Blue
+
+58
+00:03:45,633 --> 00:03:47,409
+is three parts: nine liters.
+
+59
+00:03:48,533 --> 00:03:53,722
+A rate is a ratio of two different kinds
+of quantities, like miles and hours, or
+
+60
+00:03:53,722 --> 00:03:54,954
+dollars and ounces.
+
+61
+00:03:55,404 --> 00:03:58,007
+A unit rate tells you how much for just
+one.
+
+62
+00:03:59,633 --> 00:04:04,498
+A car goes one hundred fifty miles in
+three hours. That's a rate: one hundred
+
+63
+00:04:04,498 --> 00:04:06,268
+fifty miles per three hours.
+
+64
+00:04:06,718 --> 00:04:12,428
+A unit rate has one in the denominator.
+Divide: one hundred fifty divided by three
+
+65
+00:04:12,428 --> 00:04:14,099
+is fifty miles per hour.
+
+66
+00:04:14,549 --> 00:04:18,282
+Speed, price per item, and pay per hour
+are all unit rates.
+
+67
+00:04:19,400 --> 00:04:24,662
+Which is the better buy: twelve ounces of
+cereal for three dollars sixty, or twenty
+
+68
+00:04:24,662 --> 00:04:26,184
+ounces for five dollars?
+
+69
+00:04:26,634 --> 00:04:31,330
+Find the price per ounce. Three sixty
+divided by twelve is thirty cents an
+
+70
+00:04:31,330 --> 00:04:31,711
+ounce.
+
+71
+00:04:32,161 --> 00:04:36,172
+Five dollars divided by twenty is twenty
+five cents an ounce.
+
+72
+00:04:36,622 --> 00:04:40,291
+The bigger box is the better buy, because
+each ounce costs less.
+
+73
+00:04:41,433 --> 00:04:44,270
+Once you have a unit rate, multiply to
+scale up.
+
+74
+00:04:44,720 --> 00:04:49,479
+If you earn fifteen dollars an hour, eight
+hours earns fifteen times eight, one
+
+75
+00:04:49,479 --> 00:04:50,864
+hundred twenty dollars.
+
+76
+00:04:51,314 --> 00:04:57,166
+Or divide to find time. At fifty miles per
+hour, two hundred miles takes two hundred
+
+77
+00:04:57,166 --> 00:04:59,186
+divided by fifty, four hours.
+
+78
+00:05:00,333 --> 00:05:04,878
+A constant rate makes a straight line
+through the origin. Here's distance
+
+79
+00:05:04,878 --> 00:05:07,181
+against time at fifty miles per hour.
+
+80
+00:05:07,631 --> 00:05:12,964
+Every hour, the line rises fifty miles.
+The point one, fifty shows the unit rate.
+
+81
+00:05:13,414 --> 00:05:17,602
+In the next units, you'll see that the
+steepness of this line is called the
+
+82
+00:05:17,602 --> 00:05:17,937
+slope.
+
+83
+00:05:19,066 --> 00:05:22,095
+Let's work out a best buy with three
+package sizes.
+
+84
+00:05:24,166 --> 00:05:29,527
+Juice comes in three sizes: sixteen ounces
+for one dollar ninety two, forty eight
+
+85
+00:05:29,527 --> 00:05:34,954
+ounces for five twenty eight, and sixty
+four ounces for seven thirty six. Which is
+
+86
+00:05:34,954 --> 00:05:35,814
+the best buy?
+
+87
+00:05:36,933 --> 00:05:42,117
+Find each price per ounce. One ninety two
+divided by sixteen is twelve cents.
+
+88
+00:05:43,266 --> 00:05:46,807
+Five twenty eight divided by forty eight
+is eleven cents.
+
+89
+00:05:47,933 --> 00:05:52,370
+Seven thirty six divided by sixty four is
+eleven and a half cents.
+
+90
+00:05:53,499 --> 00:05:55,633
+Compare: eleven cents is the lowest.
+
+91
+00:05:56,766 --> 00:06:01,523
+The forty eight ounce bottle is the best
+buy, at eleven cents per ounce. The
+
+92
+00:06:01,523 --> 00:06:04,339
+biggest size isn't always cheapest per
+ounce.
+
+93
+00:06:05,466 --> 00:06:06,533
+Here are the tips.
+
+94
+00:06:06,983 --> 00:06:09,500
+Divide price by quantity for every option.
+
+95
+00:06:09,950 --> 00:06:12,318
+Compare the unit prices, not the totals.
+
+96
+00:06:12,768 --> 00:06:15,627
+And don't assume the biggest package is
+the best deal.
+
+97
+00:06:16,766 --> 00:06:17,555
+Your turn.
+
+98
+00:06:18,005 --> 00:06:22,685
+Which is faster: one hundred thirty five
+miles in two and a half hours, or two
+
+99
+00:06:22,685 --> 00:06:24,725
+hundred eight miles in four hours?
+
+100
+00:06:25,175 --> 00:06:26,711
+Pause the video and try it.
+
+101
+00:06:31,233 --> 00:06:36,182
+One hundred thirty five divided by two and
+a half is fifty four miles per hour.
+
+102
+00:06:36,632 --> 00:06:39,512
+Two hundred eight divided by four is fifty
+two.
+
+103
+00:06:39,962 --> 00:06:41,477
+The first trip is faster.
+
+104
+00:06:42,600 --> 00:06:45,245
+A proportion says that two ratios are
+equal.
+
+105
+00:06:45,695 --> 00:06:49,578
+If you know three of the four numbers, you
+can always find the fourth.
+
+106
+00:06:51,200 --> 00:06:56,313
+A proportion is an equation with two equal
+ratios, like two thirds equals eight
+
+107
+00:06:56,313 --> 00:06:56,896
+twelfths.
+
+108
+00:06:57,346 --> 00:07:02,104
+In a true proportion, the cross products
+are equal. Two times twelve is twenty
+
+109
+00:07:02,104 --> 00:07:04,727
+four, and three times eight is twenty
+four.
+
+110
+00:07:05,177 --> 00:07:10,339
+This works because both fractions are
+equal, so multiplying both sides by both
+
+111
+00:07:10,339 --> 00:07:12,324
+denominators keeps them equal.
+
+112
+00:07:13,467 --> 00:07:18,309
+To solve x over fifteen equals four over
+six, set the cross products equal.
+
+113
+00:07:18,759 --> 00:07:21,831
+Six x equals fifteen times four, which is
+sixty.
+
+114
+00:07:22,281 --> 00:07:25,268
+Divide both sides by six, and x equals
+ten.
+
+115
+00:07:26,400 --> 00:07:30,752
+If five pencils cost two dollars thirty,
+how much do eight pencils cost?
+
+116
+00:07:31,202 --> 00:07:36,780
+Keep the same units in the same places.
+Pencils on top, dollars on the bottom, on
+
+117
+00:07:36,780 --> 00:07:37,538
+both sides.
+
+118
+00:07:37,988 --> 00:07:43,108
+Cross multiply: five x equals eight times
+two thirty, which is eighteen forty.
+
+119
+00:07:43,558 --> 00:07:45,798
+So x equals three dollars sixty eight.
+
+120
+00:07:46,933 --> 00:07:52,550
+Not every relationship is proportional. A
+proportional relationship has a constant
+
+121
+00:07:52,550 --> 00:07:54,400
+ratio, and zero gives zero.
+
+122
+00:07:54,850 --> 00:07:59,739
+A taxi that charges three dollars to start
+plus two dollars a mile is not
+
+123
+00:07:59,739 --> 00:08:00,610
+proportional.
+
+124
+00:08:01,060 --> 00:08:04,345
+One mile costs five dollars, but two miles
+cost seven.
+
+125
+00:08:04,795 --> 00:08:08,998
+Before using a proportion, check that the
+ratio really stays the same.
+
+126
+00:08:10,133 --> 00:08:13,824
+Here's a worked example that sets up and
+solves a proportion.
+
+127
+00:08:15,266 --> 00:08:20,764
+A six foot tall person casts a four foot
+shadow. At the same moment, a tree casts a
+
+128
+00:08:20,764 --> 00:08:23,480
+thirty foot shadow. How tall is the tree?
+
+129
+00:08:24,600 --> 00:08:30,443
+At the same time of day, height to shadow
+is the same ratio for every object. So six
+
+130
+00:08:30,443 --> 00:08:32,600
+over four equals h over thirty.
+
+131
+00:08:33,733 --> 00:08:36,848
+Cross multiply: four h equals six times
+thirty.
+
+132
+00:08:37,966 --> 00:08:40,313
+Six times thirty is one hundred eighty.
+
+133
+00:08:41,433 --> 00:08:44,398
+Divide by four. The tree is forty five
+feet tall.
+
+134
+00:08:45,533 --> 00:08:47,453
+The tree is forty five feet tall.
+
+135
+00:08:48,600 --> 00:08:49,432
+Watch out.
+
+136
+00:08:49,882 --> 00:08:54,532
+Keep matching quantities in matching
+places, height over shadow on both sides.
+
+137
+00:08:54,982 --> 00:08:56,710
+Cross multiply, then divide.
+
+138
+00:08:57,160 --> 00:09:01,534
+And check the answer makes sense: a longer
+shadow means a taller object.
+
+139
+00:09:02,666 --> 00:09:07,900
+Your turn. Three cups of flour make twenty
+pancakes. How many cups do you need for
+
+140
+00:09:07,900 --> 00:09:10,645
+fifty pancakes? Pause the video and try
+it.
+
+141
+00:09:15,166 --> 00:09:20,938
+Three over twenty equals c over fifty.
+Twenty c equals one hundred fifty, so c is
+
+142
+00:09:20,938 --> 00:09:22,505
+seven and a half cups.
+
+143
+00:09:23,633 --> 00:09:27,004
+Maps, blueprints, and model cars are all
+scale drawings.
+
+144
+00:09:27,454 --> 00:09:32,296
+And converting units, like feet to inches,
+uses the same proportional thinking.
+
+145
+00:09:33,933 --> 00:09:39,278
+A scale compares a length in a drawing to
+the real length. On a map, one inch might
+
+146
+00:09:39,278 --> 00:09:40,760
+stand for twenty miles.
+
+147
+00:09:41,210 --> 00:09:45,994
+If two towns are three and a half inches
+apart on the map, they are three and a
+
+148
+00:09:45,994 --> 00:09:48,356
+half times twenty, seventy miles apart.
+
+149
+00:09:48,806 --> 00:09:53,832
+To go the other way, divide. A real
+distance of fifty miles is fifty divided
+
+150
+00:09:53,832 --> 00:09:56,742
+by twenty, two and a half inches on the
+map.
+
+151
+00:09:57,866 --> 00:10:02,874
+A floor plan uses a scale of one
+centimeter to two meters. The room is five
+
+152
+00:10:02,874 --> 00:10:05,077
+centimeters by three centimeters.
+
+153
+00:10:05,527 --> 00:10:10,355
+The real room is five times two, ten
+meters long, and three times two, six
+
+154
+00:10:10,355 --> 00:10:11,138
+meters wide.
+
+155
+00:10:11,588 --> 00:10:16,817
+Careful with area: the real area is sixty
+square meters, which is four times the
+
+156
+00:10:16,817 --> 00:10:19,758
+drawing's area in scale units, not two
+times.
+
+157
+00:10:20,900 --> 00:10:26,053
+To convert units, multiply by a conversion
+fraction that equals one, like twelve
+
+158
+00:10:26,053 --> 00:10:27,406
+inches over one foot.
+
+159
+00:10:27,856 --> 00:10:33,286
+Five feet is five feet times twelve inches
+per foot. The feet cancel, leaving sixty
+
+160
+00:10:33,286 --> 00:10:33,744
+inches.
+
+161
+00:10:34,194 --> 00:10:37,629
+Put the unit you want to cancel on the
+bottom of the fraction.
+
+162
+00:10:38,766 --> 00:10:43,941
+You can chain conversion fractions. Let's
+change sixty miles per hour into feet per
+
+163
+00:10:43,941 --> 00:10:44,377
+second.
+
+164
+00:10:44,827 --> 00:10:49,706
+Multiply by five thousand two hundred
+eighty feet per mile, and by one hour per
+
+165
+00:10:49,706 --> 00:10:51,867
+three thousand six hundred seconds.
+
+166
+00:10:52,317 --> 00:10:53,789
+Miles and hours cancel.
+
+167
+00:10:54,239 --> 00:10:58,832
+Sixty times five thousand two hundred
+eighty, divided by three thousand six
+
+168
+00:10:58,832 --> 00:11:01,343
+hundred, is eighty eight feet per second.
+
+169
+00:11:02,466 --> 00:11:06,775
+Let's convert units step by step, with a
+chain of conversion fractions.
+
+170
+00:11:08,199 --> 00:11:13,283
+A faucet leaks three cups of water every
+hour. How many gallons does it leak in one
+
+171
+00:11:13,283 --> 00:11:15,794
+week? There are sixteen cups in a gallon.
+
+172
+00:11:16,933 --> 00:11:22,126
+Start with three cups per hour. Multiply
+by twenty four hours per day, so hours
+
+173
+00:11:22,126 --> 00:11:22,586
+cancel.
+
+174
+00:11:23,733 --> 00:11:26,869
+Multiply by seven days per week, so days
+cancel.
+
+175
+00:11:27,999 --> 00:11:31,711
+Multiply by one gallon per sixteen cups,
+so cups cancel.
+
+176
+00:11:32,833 --> 00:11:37,803
+Three times twenty four times seven is
+five hundred four. Divide by sixteen.
+
+177
+00:11:38,933 --> 00:11:41,301
+That's thirty one and a half gallons per
+week.
+
+178
+00:11:42,433 --> 00:11:45,825
+The faucet leaks thirty one and a half
+gallons every week.
+
+179
+00:11:46,966 --> 00:11:48,033
+Here are the tips.
+
+180
+00:11:48,483 --> 00:11:52,408
+Put each unit you want to cancel on the
+bottom of the next fraction.
+
+181
+00:11:52,858 --> 00:11:54,927
+Chain as many fractions as you need.
+
+182
+00:11:55,377 --> 00:12:00,379
+And cross out units as they cancel, so you
+know you're done when only the units you
+
+183
+00:12:00,379 --> 00:12:01,223
+want are left.
+
+184
+00:12:02,366 --> 00:12:07,102
+Your turn. Convert two and a half hours to
+seconds. Pause the video and try it.
+
+185
+00:12:11,633 --> 00:12:16,810
+Two and a half hours times sixty minutes
+per hour times sixty seconds per minute is
+
+186
+00:12:16,810 --> 00:12:18,182
+nine thousand seconds.
+
+187
+00:12:19,300 --> 00:12:22,479
+Let's put the whole unit together and plan
+a road trip.
+
+188
+00:12:24,400 --> 00:12:29,254
+On a map with a scale of one inch to forty
+miles, two cities are six and a half
+
+189
+00:12:29,254 --> 00:12:30,053
+inches apart.
+
+190
+00:12:30,503 --> 00:12:35,723
+Your car gets thirty two miles per gallon,
+gas costs three dollars forty a gallon,
+
+191
+00:12:35,723 --> 00:12:38,397
+and you drive at fifty two miles per hour.
+
+192
+00:12:38,847 --> 00:12:42,175
+How long does the trip take, and how much
+does gas cost?
+
+193
+00:12:43,300 --> 00:12:48,706
+First, the real distance. Six and a half
+inches times forty miles per inch is two
+
+194
+00:12:48,706 --> 00:12:50,041
+hundred sixty miles.
+
+195
+00:12:51,167 --> 00:12:57,046
+Time is distance divided by speed: two
+hundred sixty divided by fifty two is five
+
+196
+00:12:57,046 --> 00:12:57,481
+hours.
+
+197
+00:12:58,600 --> 00:13:03,756
+Gas used is two hundred sixty miles
+divided by thirty two miles per gallon,
+
+198
+00:13:03,756 --> 00:13:06,643
+which is eight point one two five gallons.
+
+199
+00:13:07,767 --> 00:13:13,061
+Cost is eight point one two five times
+three forty, which is twenty seven point
+
+200
+00:13:13,061 --> 00:13:13,932
+six two five.
+
+201
+00:13:15,067 --> 00:13:18,992
+Rounded to the nearest cent, that's twenty
+seven dollars sixty three.
+
+202
+00:13:20,133 --> 00:13:25,327
+The trip takes five hours and uses about
+twenty seven dollars and sixty three cents
+
+203
+00:13:25,327 --> 00:13:25,765
+of gas.
+
+204
+00:13:26,900 --> 00:13:28,223
+Here's what to remember.
+
+205
+00:13:28,673 --> 00:13:30,955
+Use the scale to get real miles first.
+
+206
+00:13:31,405 --> 00:13:35,971
+Let the units guide you: miles divided by
+miles per gallon gives gallons.
+
+207
+00:13:36,421 --> 00:13:38,554
+And round money only at the very end.
+
+208
+00:13:39,700 --> 00:13:40,489
+Your turn.
+
+209
+00:13:40,939 --> 00:13:44,545
+A map's scale is one centimeter to twenty
+five kilometers.
+
+210
+00:13:44,995 --> 00:13:47,896
+Two towns are eight point four centimeters
+apart.
+
+211
+00:13:48,346 --> 00:13:49,818
+What's the real distance?
+
+212
+00:13:50,268 --> 00:13:51,804
+Pause the video and try it.
+
+213
+00:13:56,333 --> 00:14:00,323
+Eight point four times twenty five is two
+hundred ten kilometers.
+
+214
+00:14:01,467 --> 00:14:02,917
+That completes this unit.
+
+215
+00:14:03,367 --> 00:14:05,543
+Next up: Unit 5: Expressions.
+
+216
+00:14:05,993 --> 00:14:10,863
+If this helped, subscribe to School STEM,
+Explained, and turn on notifications so
+
+217
+00:14:10,863 --> 00:14:11,945
+you don't miss it.
+

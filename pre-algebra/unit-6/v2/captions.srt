@@ -1,0 +1,896 @@
+1
+00:00:00,000 --> 00:00:00,960
+Quick challenge.
+
+2
+00:00:01,410 --> 00:00:04,119
+Solve five minus two x equals seventeen.
+
+3
+00:00:05,267 --> 00:00:10,961
+Subtract five: negative two x equals
+twelve. Divide by negative two: x equals
+
+4
+00:00:10,961 --> 00:00:11,923
+negative six.
+
+5
+00:00:12,373 --> 00:00:16,383
+By the end of this video, you'll solve
+problems like this on your own.
+
+6
+00:00:17,533 --> 00:00:18,493
+Here's the plan.
+
+7
+00:00:18,943 --> 00:00:24,168
+We'll cover One-Step Equations, Two-Step
+Equations, Variables on Both Sides, and
+
+8
+00:00:24,168 --> 00:00:26,389
+Solving and Graphing Inequalities.
+
+9
+00:00:26,839 --> 00:00:31,990
+Every topic gets a step-by-step worked
+example, and we finish with a real-world
+
+10
+00:00:31,990 --> 00:00:33,751
+problem: saving for a goal.
+
+11
+00:00:34,201 --> 00:00:35,310
+Let's get started.
+
+12
+00:00:36,833 --> 00:00:41,608
+An equation says two things are equal.
+Solving it means finding the value that
+
+13
+00:00:41,608 --> 00:00:42,465
+makes it true.
+
+14
+00:00:42,915 --> 00:00:45,880
+We'll start with equations that take just
+one step.
+
+15
+00:00:47,500 --> 00:00:51,638
+Think of an equation as a balanced scale.
+Both sides weigh the same.
+
+16
+00:00:52,088 --> 00:00:56,206
+Whatever you do to one side, you must do
+to the other side, or it tips.
+
+17
+00:00:56,656 --> 00:01:00,496
+To solve, get the variable alone by
+undoing what was done to it.
+
+18
+00:01:01,633 --> 00:01:07,550
+In x plus four equals nine, four was added
+to x. Undo it by subtracting four from
+
+19
+00:01:07,550 --> 00:01:08,353
+both sides.
+
+20
+00:01:08,803 --> 00:01:10,382
+That leaves x equals five.
+
+21
+00:01:10,832 --> 00:01:16,698
+In y minus seven equals negative two, add
+seven to both sides. y equals five.
+
+22
+00:01:17,833 --> 00:01:23,492
+In six n equals forty two, n was
+multiplied by six. Divide both sides by
+
+23
+00:01:23,492 --> 00:01:23,806
+six.
+
+24
+00:01:24,256 --> 00:01:30,650
+In k over three equals negative five, k
+was divided by three. Multiply both sides
+
+25
+00:01:30,650 --> 00:01:31,360
+by three.
+
+26
+00:01:32,500 --> 00:01:37,854
+In two thirds x equals ten, multiply both
+sides by the reciprocal, three halves.
+
+27
+00:01:38,304 --> 00:01:39,990
+That gives x equals fifteen.
+
+28
+00:01:41,133 --> 00:01:44,930
+To check a solution, substitute it into
+the original equation.
+
+29
+00:01:45,380 --> 00:01:49,903
+For two thirds x equals ten, two thirds of
+fifteen is ten. It checks.
+
+30
+00:01:50,353 --> 00:01:53,638
+Checking takes a few seconds and catches
+most mistakes.
+
+31
+00:01:54,766 --> 00:01:58,777
+Here's a worked example with a one-step
+equation in a real setting.
+
+32
+00:02:00,199 --> 00:02:05,102
+After spending seventeen dollars eighty
+five, you have twenty four dollars thirty
+
+33
+00:02:05,102 --> 00:02:05,405
+left.
+
+34
+00:02:05,855 --> 00:02:07,711
+How much money did you start with?
+
+35
+00:02:08,161 --> 00:02:09,782
+Write and solve an equation.
+
+36
+00:02:10,899 --> 00:02:15,926
+Let m be the starting amount. The starting
+amount minus the spending equals what's
+
+37
+00:02:15,926 --> 00:02:16,233
+left.
+
+38
+00:02:17,366 --> 00:02:21,419
+Undo the subtraction by adding seventeen
+eighty five to both sides.
+
+39
+00:02:22,566 --> 00:02:24,870
+That gives m equals forty two fifteen.
+
+40
+00:02:25,999 --> 00:02:29,029
+You started with forty two dollars and
+fifteen cents.
+
+41
+00:02:30,166 --> 00:02:35,329
+Here are the tips. Say what your variable
+means. Use the inverse operation on both
+
+42
+00:02:35,329 --> 00:02:37,974
+sides. And check in the original equation.
+
+43
+00:02:39,099 --> 00:02:44,430
+Your turn. Solve negative three fourths y
+equals eighteen. Pause the video and try
+
+44
+00:02:44,430 --> 00:02:44,625
+it.
+
+45
+00:02:49,166 --> 00:02:54,362
+Multiply both sides by negative four
+thirds. Eighteen times negative four
+
+46
+00:02:54,362 --> 00:02:56,569
+thirds is negative twenty four.
+
+47
+00:02:57,700 --> 00:03:00,068
+Most equations need more than one step.
+
+48
+00:03:00,518 --> 00:03:03,761
+The trick is to undo the operations in
+reverse order.
+
+49
+00:03:05,400 --> 00:03:10,957
+In three x plus five equals twenty, x was
+multiplied by three, and then five was
+
+50
+00:03:10,957 --> 00:03:11,373
+added.
+
+51
+00:03:11,823 --> 00:03:15,962
+To undo, go backwards: first subtract
+five, then divide by three.
+
+52
+00:03:16,412 --> 00:03:20,981
+It's like taking off your shoes before
+your socks. The last thing done is the
+
+53
+00:03:20,981 --> 00:03:22,108
+first thing undone.
+
+54
+00:03:23,233 --> 00:03:26,817
+Subtract five from both sides. Three x
+equals fifteen.
+
+55
+00:03:27,267 --> 00:03:30,361
+Divide both sides by three. x equals five.
+
+56
+00:03:30,811 --> 00:03:33,413
+Check: three times five plus five is
+twenty.
+
+57
+00:03:34,533 --> 00:03:37,712
+Solve negative four x minus seven equals
+nine.
+
+58
+00:03:38,162 --> 00:03:41,981
+Add seven to both sides: negative four x
+equals sixteen.
+
+59
+00:03:42,431 --> 00:03:45,823
+Divide by negative four: x equals negative
+four.
+
+60
+00:03:46,967 --> 00:03:50,273
+Solve x over five plus two equals negative
+one.
+
+61
+00:03:50,723 --> 00:03:56,976
+Subtract two: x over five equals negative
+three. Multiply by five: x equals negative
+
+62
+00:03:56,976 --> 00:03:57,571
+fifteen.
+
+63
+00:03:58,700 --> 00:04:04,016
+A plumber charges a sixty dollar visit fee
+plus forty five dollars an hour. A bill
+
+64
+00:04:04,016 --> 00:04:06,999
+was two hundred forty dollars. How many
+hours?
+
+65
+00:04:07,449 --> 00:04:12,057
+Subtract sixty from both sides: forty five
+h equals one hundred eighty.
+
+66
+00:04:12,507 --> 00:04:16,816
+Divide by forty five: h equals four. The
+job took four hours.
+
+67
+00:04:17,933 --> 00:04:21,816
+Let's solve a two-step equation that has a
+fraction, step by step.
+
+68
+00:04:23,233 --> 00:04:27,457
+Solve: two x minus seven, all over three,
+equals negative five.
+
+69
+00:04:28,600 --> 00:04:34,628
+The whole left side is divided by three,
+so undo that first. Multiply both sides by
+
+70
+00:04:34,628 --> 00:04:35,064
+three.
+
+71
+00:04:36,200 --> 00:04:40,872
+Add seven to both sides. Negative fifteen
+plus seven is negative eight.
+
+72
+00:04:42,000 --> 00:04:43,664
+Divide both sides by two.
+
+73
+00:04:44,800 --> 00:04:47,317
+The solution is x equals negative four.
+
+74
+00:04:48,466 --> 00:04:49,298
+Watch out.
+
+75
+00:04:49,748 --> 00:04:51,562
+Undo the last operation first.
+
+76
+00:04:52,012 --> 00:04:56,812
+Here the fraction bar divides the whole
+top by three, so that comes off first.
+
+77
+00:04:57,262 --> 00:04:58,904
+Then check by substituting.
+
+78
+00:05:00,033 --> 00:05:05,260
+Your turn. Solve five minus two x equals
+seventeen. Pause the video and try it.
+
+79
+00:05:09,800 --> 00:05:15,494
+Subtract five: negative two x equals
+twelve. Divide by negative two: x equals
+
+80
+00:05:15,494 --> 00:05:16,456
+negative six.
+
+81
+00:05:17,600 --> 00:05:21,291
+Sometimes the variable shows up on both
+sides of the equation.
+
+82
+00:05:21,741 --> 00:05:25,666
+We'll gather the variables on one side
+first, then solve as usual.
+
+83
+00:05:27,300 --> 00:05:30,735
+Solve five x plus three equals two x plus
+eighteen.
+
+84
+00:05:31,185 --> 00:05:35,494
+Subtract two x from both sides, so the
+variable is only on the left.
+
+85
+00:05:35,944 --> 00:05:41,529
+Now it's a two step equation. Subtract
+three, then divide by three. x equals
+
+86
+00:05:41,529 --> 00:05:41,896
+five.
+
+87
+00:05:43,033 --> 00:05:46,980
+If there are parentheses or like terms,
+clean up each side first.
+
+88
+00:05:47,430 --> 00:05:53,399
+Distribute: four x minus eight plus x
+equals two x plus ten. Combine: five x
+
+89
+00:05:53,399 --> 00:05:56,070
+minus eight equals two x plus ten.
+
+90
+00:05:56,520 --> 00:06:02,829
+Subtract two x: three x minus eight equals
+ten. Add eight: three x equals eighteen. x
+
+91
+00:06:02,829 --> 00:06:03,645
+equals six.
+
+92
+00:06:04,767 --> 00:06:10,488
+Sometimes the variables cancel out
+completely. Try two x plus five equals two
+
+93
+00:06:10,488 --> 00:06:11,380
+x minus one.
+
+94
+00:06:11,830 --> 00:06:16,694
+Subtracting two x gives five equals
+negative one, which is never true. There
+
+95
+00:06:16,694 --> 00:06:17,654
+is no solution.
+
+96
+00:06:18,104 --> 00:06:23,702
+But three times x plus two equals three x
+plus six gives six equals six, always
+
+97
+00:06:23,702 --> 00:06:26,040
+true. Every number is a solution.
+
+98
+00:06:27,167 --> 00:06:32,287
+Gym A costs twenty dollars plus five a
+visit. Gym B costs eight dollars a visit.
+
+99
+00:06:32,287 --> 00:06:34,015
+When do they cost the same?
+
+100
+00:06:34,465 --> 00:06:40,165
+Subtract five v: twenty equals three v.
+Divide by three: v is about six point
+
+101
+00:06:40,165 --> 00:06:40,609
+seven.
+
+102
+00:06:41,059 --> 00:06:43,853
+So with seven or more visits, Gym A is
+cheaper.
+
+103
+00:06:45,000 --> 00:06:49,117
+Here's a worked example with parentheses
+and variables on both sides.
+
+104
+00:06:50,567 --> 00:06:56,312
+Solve three times the quantity two x minus
+four, equals four x minus the quantity x
+
+105
+00:06:56,312 --> 00:06:57,073
+minus nine.
+
+106
+00:06:58,200 --> 00:07:04,093
+Distribute on both sides. The left is six
+x minus twelve. On the right, the minus
+
+107
+00:07:04,093 --> 00:07:06,712
+flips both signs: minus x plus nine.
+
+108
+00:07:07,833 --> 00:07:10,329
+Combine: four x minus x is three x.
+
+109
+00:07:11,467 --> 00:07:13,429
+Subtract three x from both sides.
+
+110
+00:07:14,567 --> 00:07:16,103
+Add twelve to both sides.
+
+111
+00:07:17,233 --> 00:07:19,516
+Divide by three. x equals seven.
+
+112
+00:07:20,633 --> 00:07:22,553
+The solution is x equals seven.
+
+113
+00:07:23,700 --> 00:07:25,023
+Here's what to remember.
+
+114
+00:07:25,473 --> 00:07:28,737
+Simplify each side completely before
+moving anything.
+
+115
+00:07:29,187 --> 00:07:33,514
+Move the variables toward the side with
+the bigger coefficient, to avoid
+
+116
+00:07:33,514 --> 00:07:34,115
+negatives.
+
+117
+00:07:34,565 --> 00:07:38,063
+And a minus before parentheses flips every
+sign inside.
+
+118
+00:07:39,200 --> 00:07:45,139
+Your turn. Solve seven x minus five equals
+two times the quantity x plus five. Pause
+
+119
+00:07:45,139 --> 00:07:46,624
+the video and try it.
+
+120
+00:07:51,167 --> 00:07:58,021
+Distribute: two x plus ten. Subtract two
+x: five x minus five equals ten. Add five:
+
+121
+00:07:58,021 --> 00:08:01,407
+five x equals fifteen, so x equals three.
+
+122
+00:08:02,533 --> 00:08:06,053
+An inequality compares two amounts that
+might not be equal.
+
+123
+00:08:06,503 --> 00:08:10,364
+Instead of one answer, it usually has a
+whole range of answers.
+
+124
+00:08:12,000 --> 00:08:16,650
+Less than, greater than, less than or
+equal to, and greater than or equal to.
+
+125
+00:08:17,100 --> 00:08:21,907
+x greater than three means any number
+bigger than three, like three point one,
+
+126
+00:08:21,907 --> 00:08:23,202
+four, or one hundred.
+
+127
+00:08:23,652 --> 00:08:28,925
+Words help: at least means greater than or
+equal to, and at most means less than or
+
+128
+00:08:28,925 --> 00:08:29,497
+equal to.
+
+129
+00:08:30,633 --> 00:08:35,691
+To graph x greater than three, draw an
+open circle at three, because three itself
+
+130
+00:08:35,691 --> 00:08:36,628
+isn't included.
+
+131
+00:08:37,078 --> 00:08:38,934
+Then shade everything to the right.
+
+132
+00:08:39,384 --> 00:08:44,863
+For x less than or equal to negative one,
+use a closed circle, because negative one
+
+133
+00:08:44,863 --> 00:08:45,656
+is included.
+
+134
+00:08:46,800 --> 00:08:51,429
+Solve inequalities just like equations: do
+the same thing to both sides.
+
+135
+00:08:51,879 --> 00:08:56,828
+Subtract three: two x is less than eight.
+Divide by two: x is less than four.
+
+136
+00:08:57,966 --> 00:09:03,361
+There's one new rule. When you multiply or
+divide both sides by a negative number,
+
+137
+00:09:03,361 --> 00:09:05,006
+flip the inequality sign.
+
+138
+00:09:05,456 --> 00:09:10,022
+Why? Two is less than five, but negative
+two is greater than negative five.
+
+139
+00:09:10,472 --> 00:09:16,399
+Solve negative three x is at most twelve.
+Divide by negative three and flip: x is at
+
+140
+00:09:16,399 --> 00:09:17,810
+least negative four.
+
+141
+00:09:18,933 --> 00:09:24,117
+You have forty dollars. Snacks cost six
+dollars, and rides cost three fifty each.
+
+142
+00:09:24,117 --> 00:09:26,037
+How many rides can you afford?
+
+143
+00:09:26,487 --> 00:09:32,171
+Subtract six: three point five r is at
+most thirty four. Divide: r is at most
+
+144
+00:09:32,171 --> 00:09:33,868
+about nine point seven.
+
+145
+00:09:34,318 --> 00:09:38,393
+You can't take part of a ride, so the
+answer is at most nine rides.
+
+146
+00:09:39,533 --> 00:09:43,202
+Let's solve and graph an inequality where
+the sign has to flip.
+
+147
+00:09:44,633 --> 00:09:49,765
+Solve and graph: four minus three x is
+greater than or equal to two x minus
+
+148
+00:09:49,765 --> 00:09:50,244
+eleven.
+
+149
+00:09:51,366 --> 00:09:57,617
+Subtract two x from both sides. Negative
+three x minus two x is negative five x.
+
+150
+00:09:58,766 --> 00:10:00,601
+Subtract four from both sides.
+
+151
+00:10:01,733 --> 00:10:07,122
+Divide by negative five. Because it's
+negative, flip the sign. x is less than or
+
+152
+00:10:07,122 --> 00:10:08,133
+equal to three.
+
+153
+00:10:09,266 --> 00:10:14,735
+The solution is x less than or equal to
+three. On the number line, a closed circle
+
+154
+00:10:14,735 --> 00:10:16,669
+at three, shaded to the left.
+
+155
+00:10:17,800 --> 00:10:18,632
+Watch out.
+
+156
+00:10:19,082 --> 00:10:24,675
+Flip the sign only when you multiply or
+divide by a negative number, not when you
+
+157
+00:10:24,675 --> 00:10:25,780
+add or subtract.
+
+158
+00:10:26,230 --> 00:10:30,412
+Use a closed circle for less than or
+equal, or greater than or equal.
+
+159
+00:10:30,862 --> 00:10:33,400
+And test one point from each side to be
+sure.
+
+160
+00:10:34,533 --> 00:10:39,573
+Your turn. Solve negative two times the
+quantity x plus one is less than eight.
+
+161
+00:10:39,573 --> 00:10:41,296
+Pause the video and try it.
+
+162
+00:10:45,833 --> 00:10:49,417
+Distribute: negative two x minus two is
+less than eight.
+
+163
+00:10:49,867 --> 00:10:52,448
+Add two: negative two x is less than ten.
+
+164
+00:10:52,898 --> 00:10:57,293
+Divide by negative two and flip: x is
+greater than negative five.
+
+165
+00:10:58,433 --> 00:11:01,441
+Let's put the whole unit together with a
+savings plan.
+
+166
+00:11:03,533 --> 00:11:07,352
+Jordan has eighty five dollars and saves
+fifteen dollars a week.
+
+167
+00:11:07,802 --> 00:11:11,620
+Sam has one hundred sixty dollars and
+spends ten dollars a week.
+
+168
+00:11:12,070 --> 00:11:14,758
+After how many weeks do they have the same
+amount?
+
+169
+00:11:15,208 --> 00:11:19,496
+And how many weeks must Jordan save to
+have at least three hundred dollars?
+
+170
+00:11:20,633 --> 00:11:27,069
+Jordan has eighty five plus fifteen w
+after w weeks. Sam has one hundred sixty
+
+171
+00:11:27,069 --> 00:11:29,380
+minus ten w. Set them equal.
+
+172
+00:11:30,500 --> 00:11:36,835
+Add ten w to both sides and subtract
+eighty five. Twenty five w equals seventy
+
+173
+00:11:36,835 --> 00:11:37,241
+five.
+
+174
+00:11:38,366 --> 00:11:43,444
+Divide by twenty five. After three weeks
+they each have one hundred thirty dollars.
+
+175
+00:11:44,566 --> 00:11:48,513
+For the bike, at least three hundred means
+greater than or equal to.
+
+176
+00:11:49,633 --> 00:11:55,493
+Subtract eighty five: fifteen w is at
+least two hundred fifteen. Divide: w is at
+
+177
+00:11:55,493 --> 00:11:57,910
+least about fourteen point three.
+
+178
+00:11:59,033 --> 00:12:01,294
+They have the same amount after three
+weeks.
+
+179
+00:12:01,744 --> 00:12:06,078
+And since fourteen weeks isn't quite
+enough, Jordan needs fifteen weeks to
+
+180
+00:12:06,078 --> 00:12:07,718
+reach three hundred dollars.
+
+181
+00:12:08,866 --> 00:12:10,189
+Here's what to remember.
+
+182
+00:12:10,639 --> 00:12:13,370
+When two amounts are equal, write an
+equation.
+
+183
+00:12:13,820 --> 00:12:17,404
+When the problem says at least, use
+greater than or equal to.
+
+184
+00:12:17,854 --> 00:12:20,328
+And round up when a partial week doesn't
+count.
+
+185
+00:12:21,466 --> 00:12:22,256
+Your turn.
+
+186
+00:12:22,706 --> 00:12:25,756
+Plan A costs forty dollars plus five cents
+a text.
+
+187
+00:12:26,206 --> 00:12:29,748
+Plan B costs fifteen cents a text. When is
+Plan A cheaper?
+
+188
+00:12:30,198 --> 00:12:31,734
+Pause the video and try it.
+
+189
+00:12:36,266 --> 00:12:41,557
+Forty plus zero point zero five t is less
+than zero point one five t.
+
+190
+00:12:42,007 --> 00:12:47,291
+Subtract: forty is less than zero point
+one t, so t is more than four hundred
+
+191
+00:12:47,291 --> 00:12:47,703
+texts.
+
+192
+00:12:48,833 --> 00:12:50,284
+That completes this unit.
+
+193
+00:12:50,734 --> 00:12:54,915
+Next up: Unit 7: Exponents, Roots and
+Scientific Notation.
+
+194
+00:12:55,365 --> 00:13:00,235
+If this helped, subscribe to School STEM,
+Explained, and turn on notifications so
+
+195
+00:13:00,235 --> 00:13:01,317
+you don't miss it.
+

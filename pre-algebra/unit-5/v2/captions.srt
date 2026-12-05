@@ -1,0 +1,981 @@
+1
+00:00:00,000 --> 00:00:00,960
+Quick challenge.
+
+2
+00:00:01,410 --> 00:00:06,909
+Simplify two times the quantity y squared
+plus three y, minus four times the
+
+3
+00:00:06,909 --> 00:00:08,429
+quantity y minus two.
+
+4
+00:00:09,567 --> 00:00:15,703
+Distribute: two y squared plus six y minus
+four y plus eight. Combine: two y squared
+
+5
+00:00:15,703 --> 00:00:17,311
+plus two y plus eight.
+
+6
+00:00:17,761 --> 00:00:21,771
+By the end of this video, you'll solve
+problems like this on your own.
+
+7
+00:00:22,900 --> 00:00:23,860
+Here's the plan.
+
+8
+00:00:24,310 --> 00:00:28,515
+We'll cover Variables and Evaluating
+Expressions, Properties and the
+
+9
+00:00:28,515 --> 00:00:33,462
+Distributive Property, Combining Like
+Terms, and Writing Expressions from Words.
+
+10
+00:00:33,912 --> 00:00:38,924
+Every topic gets a step-by-step worked
+example, and we finish with a real-world
+
+11
+00:00:38,924 --> 00:00:41,208
+problem: perimeter with expressions.
+
+12
+00:00:41,658 --> 00:00:42,767
+Let's get started.
+
+13
+00:00:44,300 --> 00:00:48,865
+This is where algebra begins. We start
+using letters to stand for numbers.
+
+14
+00:00:49,315 --> 00:00:53,497
+Let's see what variables and expressions
+are, and how to evaluate them.
+
+15
+00:00:55,133 --> 00:01:00,106
+A variable is a letter that stands for a
+number we don't know yet, or a number that
+
+16
+00:01:00,106 --> 00:01:00,765
+can change.
+
+17
+00:01:01,215 --> 00:01:06,079
+If a movie ticket costs twelve dollars,
+the cost of n tickets is twelve times n.
+
+18
+00:01:06,529 --> 00:01:11,220
+When a number sits right next to a
+variable, it means multiply. Twelve n
+
+19
+00:01:11,220 --> 00:01:12,588
+means twelve times n.
+
+20
+00:01:13,733 --> 00:01:18,939
+An expression combines numbers, variables,
+and operations. It has no equals sign.
+
+21
+00:01:19,389 --> 00:01:24,821
+The parts separated by plus or minus signs
+are called terms. This one has three
+
+22
+00:01:24,821 --> 00:01:25,234
+terms.
+
+23
+00:01:25,684 --> 00:01:30,700
+The number in front of a variable is its
+coefficient. A term with no variable is
+
+24
+00:01:30,700 --> 00:01:31,828
+called a constant.
+
+25
+00:01:32,967 --> 00:01:38,053
+To evaluate an expression, replace each
+variable with its value, then follow the
+
+26
+00:01:38,053 --> 00:01:39,324
+order of operations.
+
+27
+00:01:39,774 --> 00:01:45,803
+Evaluate five x minus two when x is four.
+Five times four is twenty, minus two is
+
+28
+00:01:45,803 --> 00:01:46,473
+eighteen.
+
+29
+00:01:46,923 --> 00:01:51,851
+Always put the substituted number in
+parentheses. It keeps the multiplication
+
+30
+00:01:51,851 --> 00:01:53,131
+and the signs clear.
+
+31
+00:01:54,267 --> 00:01:58,107
+Evaluate x squared minus three x when x is
+negative two.
+
+32
+00:01:58,557 --> 00:02:03,847
+Substitute with parentheses: negative two
+squared, minus three times negative two.
+
+33
+00:02:04,297 --> 00:02:09,809
+Negative two squared is four, and minus
+three times negative two is plus six. The
+
+34
+00:02:09,809 --> 00:02:10,761
+answer is ten.
+
+35
+00:02:11,211 --> 00:02:15,358
+Without parentheses, many people get
+negative two squared wrong. The
+
+36
+00:02:15,358 --> 00:02:16,822
+parentheses protect you.
+
+37
+00:02:17,967 --> 00:02:23,965
+Formulas are expressions you already know.
+The perimeter of a rectangle is two l plus
+
+38
+00:02:23,965 --> 00:02:24,388
+two w.
+
+39
+00:02:24,838 --> 00:02:30,339
+For a rectangle nine meters long and four
+meters wide, P is two times nine plus two
+
+40
+00:02:30,339 --> 00:02:32,923
+times four, which is twenty six meters.
+
+41
+00:02:34,066 --> 00:02:38,354
+Here's a worked example on evaluating an
+expression with two variables.
+
+42
+00:02:39,799 --> 00:02:45,682
+Evaluate two a squared minus b, all over a
+plus b, plus five b, when a is negative
+
+43
+00:02:45,682 --> 00:02:47,117
+three and b is four.
+
+44
+00:02:48,266 --> 00:02:51,146
+Substitute, putting every value in
+parentheses.
+
+45
+00:02:52,266 --> 00:02:57,774
+Negative three squared is nine. The bottom
+is negative three plus four, one. And five
+
+46
+00:02:57,774 --> 00:02:59,135
+times four is twenty.
+
+47
+00:03:00,266 --> 00:03:01,909
+Two times nine is eighteen.
+
+48
+00:03:03,033 --> 00:03:08,462
+Eighteen minus four is fourteen, divided
+by one is fourteen, plus twenty is thirty
+
+49
+00:03:08,462 --> 00:03:08,793
+four.
+
+50
+00:03:09,933 --> 00:03:11,917
+The expression equals thirty four.
+
+51
+00:03:13,066 --> 00:03:13,898
+Watch out.
+
+52
+00:03:14,348 --> 00:03:16,161
+Put each value in parentheses.
+
+53
+00:03:16,611 --> 00:03:21,349
+Square before you multiply by the
+coefficient: two a squared is two times
+
+54
+00:03:21,349 --> 00:03:22,777
+nine, not six squared.
+
+55
+00:03:23,227 --> 00:03:26,597
+And simplify the top and bottom of a
+fraction separately.
+
+56
+00:03:27,733 --> 00:03:33,989
+Your turn. Evaluate four x squared plus x
+y minus y, when x is negative one and y is
+
+57
+00:03:33,989 --> 00:03:36,522
+three. Pause the video and try it.
+
+58
+00:03:41,066 --> 00:03:46,553
+Four times one is four. x times y is
+negative three. So four, minus three,
+
+59
+00:03:46,553 --> 00:03:48,703
+minus three, is negative two.
+
+60
+00:03:49,833 --> 00:03:54,788
+Some rules work for every number. Knowing
+them lets you rearrange and simplify
+
+61
+00:03:54,788 --> 00:03:55,550
+expressions.
+
+62
+00:03:56,000 --> 00:03:59,179
+The most important one is the distributive
+property.
+
+63
+00:04:00,800 --> 00:04:05,493
+The commutative property says order
+doesn't matter for adding or multiplying.
+
+64
+00:04:05,943 --> 00:04:10,892
+The associative property says grouping
+doesn't matter for adding or multiplying.
+
+65
+00:04:11,342 --> 00:04:16,612
+These let you do mental math. Twenty five
+times seven times four is twenty five
+
+66
+00:04:16,612 --> 00:04:19,748
+times four times seven, which is seven
+hundred.
+
+67
+00:04:20,198 --> 00:04:25,052
+But neither works for subtraction or
+division. Eight minus three is not three
+
+68
+00:04:25,052 --> 00:04:25,808
+minus eight.
+
+69
+00:04:26,933 --> 00:04:32,267
+Adding zero or multiplying by one doesn't
+change a number. These are the identity
+
+70
+00:04:32,267 --> 00:04:32,992
+properties.
+
+71
+00:04:33,442 --> 00:04:38,802
+A number plus its opposite is zero, and a
+number times its reciprocal is one. These
+
+72
+00:04:38,802 --> 00:04:40,546
+are the inverse properties.
+
+73
+00:04:40,996 --> 00:04:44,985
+You'll use the inverse properties every
+time you solve an equation.
+
+74
+00:04:46,133 --> 00:04:51,914
+The distributive property says a times the
+quantity b plus c equals a b plus a c.
+
+75
+00:04:52,364 --> 00:04:58,260
+Picture a rectangle three wide and x plus
+five long. Its area is three times x plus
+
+76
+00:04:58,260 --> 00:04:58,615
+five.
+
+77
+00:04:59,065 --> 00:05:04,842
+Split it into two pieces: three x, and
+fifteen. So three times x plus five equals
+
+78
+00:05:04,842 --> 00:05:06,340
+three x plus fifteen.
+
+79
+00:05:07,466 --> 00:05:12,096
+Multiply the outside number by every term
+inside, keeping track of signs.
+
+80
+00:05:12,546 --> 00:05:18,274
+Negative four times two x is negative
+eight x. Negative four times negative
+
+81
+00:05:18,274 --> 00:05:20,183
+three is positive twelve.
+
+82
+00:05:20,633 --> 00:05:26,541
+A minus sign in front of parentheses means
+multiply by negative one. It flips every
+
+83
+00:05:26,541 --> 00:05:27,396
+sign inside.
+
+84
+00:05:28,533 --> 00:05:34,025
+The distributive property also helps with
+mental math. Seven times ninety eight is
+
+85
+00:05:34,025 --> 00:05:37,173
+seven times the quantity one hundred minus
+two.
+
+86
+00:05:37,623 --> 00:05:41,762
+That's seven hundred minus fourteen, which
+is six hundred eighty six.
+
+87
+00:05:42,900 --> 00:05:47,660
+Let's use the distributive property, with
+negatives and fractions, in a worked
+
+88
+00:05:47,660 --> 00:05:48,148
+example.
+
+89
+00:05:49,567 --> 00:05:54,559
+Expand negative one half times the
+quantity six x minus eight y plus ten.
+
+90
+00:05:55,700 --> 00:06:01,862
+Multiply negative one half by each term.
+Negative one half times six x is negative
+
+91
+00:06:01,862 --> 00:06:02,463
+three x.
+
+92
+00:06:03,600 --> 00:06:08,037
+Negative one half times negative eight y
+is positive four y.
+
+93
+00:06:09,167 --> 00:06:12,111
+Negative one half times ten is negative
+five.
+
+94
+00:06:13,233 --> 00:06:14,897
+Put the three results together.
+
+95
+00:06:16,033 --> 00:06:20,471
+The expanded form is negative three x plus
+four y minus five.
+
+96
+00:06:21,600 --> 00:06:22,432
+Watch out.
+
+97
+00:06:22,882 --> 00:06:27,255
+Multiply the outside number by every term,
+including the last constant.
+
+98
+00:06:27,705 --> 00:06:29,412
+Carry each term's sign with it.
+
+99
+00:06:29,862 --> 00:06:32,785
+And a negative outside flips every sign
+inside.
+
+100
+00:06:33,933 --> 00:06:39,469
+Your turn. Expand negative three times the
+quantity two a minus five b minus one.
+
+101
+00:06:39,469 --> 00:06:41,315
+Pause the video and try it.
+
+102
+00:06:45,833 --> 00:06:52,343
+Negative three times two a is negative six
+a. Negative three times negative five b is
+
+103
+00:06:52,343 --> 00:06:56,479
+fifteen b. Negative three times negative
+one is three.
+
+104
+00:06:57,600 --> 00:07:00,416
+Long expressions can often be made much
+shorter.
+
+105
+00:07:00,866 --> 00:07:03,618
+The key is to find like terms and combine
+them.
+
+106
+00:07:05,267 --> 00:07:09,640
+Like terms have exactly the same variable
+part, with the same exponents.
+
+107
+00:07:10,090 --> 00:07:15,625
+Three x and negative seven x are like
+terms. Five y squared and two y squared
+
+108
+00:07:15,625 --> 00:07:16,703
+are like terms.
+
+109
+00:07:17,153 --> 00:07:22,017
+But three x and three x squared are not,
+and neither are four x and four y.
+
+110
+00:07:22,467 --> 00:07:25,902
+Constants, plain numbers, are all like
+terms with each other.
+
+111
+00:07:27,033 --> 00:07:31,414
+To combine like terms, add their
+coefficients and keep the variable part
+
+112
+00:07:31,414 --> 00:07:31,961
+the same.
+
+113
+00:07:32,411 --> 00:07:37,282
+Think of it as three apples plus five
+apples is eight apples. The x is like the
+
+114
+00:07:37,282 --> 00:07:38,022
+word apples.
+
+115
+00:07:38,472 --> 00:07:43,187
+Seven y minus y is six y, because y by
+itself means one y.
+
+116
+00:07:44,333 --> 00:07:48,600
+Simplify four x plus seven minus x plus
+two x minus ten.
+
+117
+00:07:49,050 --> 00:07:53,573
+Group the x terms and the constants,
+keeping the sign in front of each term.
+
+118
+00:07:54,023 --> 00:07:58,844
+Four minus one plus two is five, and seven
+minus ten is negative three.
+
+119
+00:07:59,967 --> 00:08:05,810
+Often you distribute first. Simplify three
+times the quantity x plus four, minus two
+
+120
+00:08:05,810 --> 00:08:07,967
+times the quantity x minus one.
+
+121
+00:08:08,417 --> 00:08:13,615
+Distribute both: three x plus twelve,
+minus two x plus two. Watch the sign of
+
+122
+00:08:13,615 --> 00:08:14,561
+the last term.
+
+123
+00:08:15,011 --> 00:08:16,781
+Combine: x plus fourteen.
+
+124
+00:08:17,231 --> 00:08:22,471
+Check with a number. If x is one, the
+original is fifteen minus zero, and x plus
+
+125
+00:08:22,471 --> 00:08:23,781
+fourteen is fifteen.
+
+126
+00:08:24,900 --> 00:08:28,804
+Here's a worked example that distributes
+and combines like terms.
+
+127
+00:08:30,233 --> 00:08:35,627
+Simplify five times the quantity two x
+minus three, minus the quantity four x
+
+128
+00:08:35,627 --> 00:08:39,129
+minus seven, plus three x squared minus x
+squared.
+
+129
+00:08:40,267 --> 00:08:42,848
+Distribute the five: ten x minus fifteen.
+
+130
+00:08:43,967 --> 00:08:49,108
+The minus in front of the parentheses
+flips both signs: minus four x plus seven.
+
+131
+00:08:50,233 --> 00:08:53,604
+Group the x squared terms, the x terms,
+and the constants.
+
+132
+00:08:54,733 --> 00:09:00,705
+Three x squared minus x squared is two x
+squared. Ten x minus four x is six x.
+
+133
+00:09:00,705 --> 00:09:04,227
+Negative fifteen plus seven is negative
+eight.
+
+134
+00:09:05,367 --> 00:09:09,591
+The simplified expression is two x squared
+plus six x minus eight.
+
+135
+00:09:10,733 --> 00:09:11,565
+Watch out.
+
+136
+00:09:12,015 --> 00:09:15,471
+x squared and x are not like terms, so
+keep them apart.
+
+137
+00:09:15,921 --> 00:09:19,313
+Distribute a minus sign to every term in
+the parentheses.
+
+138
+00:09:19,763 --> 00:09:22,835
+And write your final answer from the
+highest power down.
+
+139
+00:09:23,967 --> 00:09:29,708
+Your turn. Simplify two times the quantity
+y squared plus three y, minus four times
+
+140
+00:09:29,708 --> 00:09:33,375
+the quantity y minus two. Pause the video
+and try it.
+
+141
+00:09:37,900 --> 00:09:44,037
+Distribute: two y squared plus six y minus
+four y plus eight. Combine: two y squared
+
+142
+00:09:44,037 --> 00:09:45,644
+plus two y plus eight.
+
+143
+00:09:46,766 --> 00:09:50,947
+Word problems become easy once you can
+translate words into math.
+
+144
+00:09:51,397 --> 00:09:55,237
+Let's learn the key phrases and turn
+sentences into expressions.
+
+145
+00:09:56,866 --> 00:09:59,938
+Words like sum, more than, and increased
+by mean add.
+
+146
+00:10:00,388 --> 00:10:03,460
+Difference, less than, and decreased by
+mean subtract.
+
+147
+00:10:03,910 --> 00:10:09,009
+Product, times, and of mean multiply.
+Quotient and divided by mean divide.
+
+148
+00:10:10,133 --> 00:10:15,231
+Order matters with subtraction. Five less
+than a number means the number minus five.
+
+149
+00:10:15,681 --> 00:10:19,479
+But five minus a number means five minus
+n. They're different.
+
+150
+00:10:19,929 --> 00:10:22,766
+The phrase less than flips the order you
+read it in.
+
+151
+00:10:23,899 --> 00:10:27,697
+Twice the sum of a number and three means
+add first, then double.
+
+152
+00:10:28,147 --> 00:10:31,987
+The sum of twice a number and three means
+double first, then add.
+
+153
+00:10:32,437 --> 00:10:36,589
+When the words say the sum of or the
+difference of, group that part in
+
+154
+00:10:36,589 --> 00:10:37,301
+parentheses.
+
+155
+00:10:38,433 --> 00:10:44,073
+A gym charges a thirty dollar sign up fee
+plus twenty two dollars a month. The cost
+
+156
+00:10:44,073 --> 00:10:46,859
+for m months is thirty plus twenty two m.
+
+157
+00:10:47,309 --> 00:10:52,837
+A pizza is cut into eight slices and
+shared by p people. Each person gets eight
+
+158
+00:10:52,837 --> 00:10:53,816
+over p slices.
+
+159
+00:10:54,266 --> 00:10:59,365
+A number of quarters q and dimes d are
+worth twenty five q plus ten d cents.
+
+160
+00:11:00,500 --> 00:11:04,297
+Let's turn a real situation into an
+expression, and then use it.
+
+161
+00:11:05,733 --> 00:11:10,843
+A phone plan costs twenty five dollars a
+month, plus ten cents for each text over
+
+162
+00:11:10,843 --> 00:11:11,600
+two hundred.
+
+163
+00:11:12,050 --> 00:11:16,910
+Write an expression for the monthly cost
+when you send t texts, with t more than
+
+164
+00:11:16,910 --> 00:11:17,639
+two hundred.
+
+165
+00:11:18,089 --> 00:11:20,927
+Then find the cost for three hundred forty
+texts.
+
+166
+00:11:22,067 --> 00:11:26,141
+First, how many texts are over the limit?
+That's t minus two hundred.
+
+167
+00:11:27,267 --> 00:11:32,925
+Each extra text costs ten cents, so the
+extra cost is zero point one zero times
+
+168
+00:11:32,925 --> 00:11:35,288
+the quantity t minus two hundred.
+
+169
+00:11:36,433 --> 00:11:38,183
+Add the twenty five dollar fee.
+
+170
+00:11:39,300 --> 00:11:41,839
+Now substitute three hundred forty for t.
+
+171
+00:11:42,967 --> 00:11:46,593
+Three hundred forty minus two hundred is
+one hundred forty.
+
+172
+00:11:47,043 --> 00:11:50,435
+Ten cents times one hundred forty is
+fourteen dollars.
+
+173
+00:11:50,885 --> 00:11:52,805
+Plus twenty five is thirty nine.
+
+174
+00:11:53,933 --> 00:11:59,372
+The expression is twenty five plus zero
+point one zero times the quantity t minus
+
+175
+00:11:59,372 --> 00:12:03,939
+two hundred, and three hundred forty texts
+cost thirty nine dollars.
+
+176
+00:12:05,067 --> 00:12:06,133
+Here are the tips.
+
+177
+00:12:06,583 --> 00:12:09,058
+Say exactly what the variable stands for.
+
+178
+00:12:09,508 --> 00:12:12,239
+Group the amount over the limit in
+parentheses.
+
+179
+00:12:12,689 --> 00:12:16,699
+And test your expression with a real
+number to make sure it makes sense.
+
+180
+00:12:17,833 --> 00:12:18,623
+Your turn.
+
+181
+00:12:19,073 --> 00:12:22,721
+A taxi charges three fifty plus two twenty
+five per mile.
+
+182
+00:12:23,171 --> 00:12:27,160
+Write an expression for m miles, and find
+the cost of eight miles.
+
+183
+00:12:27,610 --> 00:12:29,146
+Pause the video and try it.
+
+184
+00:12:33,667 --> 00:12:36,931
+The expression is three fifty plus two
+twenty five m.
+
+185
+00:12:37,381 --> 00:12:42,151
+For eight miles, two twenty five times
+eight is eighteen, plus three fifty is
+
+186
+00:12:42,151 --> 00:12:43,205
+twenty one fifty.
+
+187
+00:12:44,333 --> 00:12:48,066
+Let's put the whole unit together with a
+garden design problem.
+
+188
+00:12:49,500 --> 00:12:55,089
+A rectangular garden is three x plus two
+meters long and x minus one meters wide.
+
+189
+00:12:55,539 --> 00:12:58,568
+Write and simplify an expression for its
+perimeter.
+
+190
+00:12:59,018 --> 00:13:04,266
+If fencing costs six dollars a meter and x
+is five, how much does the fencing cost?
+
+191
+00:13:05,400 --> 00:13:08,962
+The perimeter of a rectangle is two
+lengths plus two widths.
+
+192
+00:13:10,100 --> 00:13:13,598
+Distribute: six x plus four, plus two x
+minus two.
+
+193
+00:13:14,733 --> 00:13:17,058
+Combine like terms: eight x plus two.
+
+194
+00:13:18,200 --> 00:13:23,149
+When x is five, the perimeter is eight
+times five plus two, forty two meters.
+
+195
+00:13:24,266 --> 00:13:28,256
+Fencing costs forty two times six, two
+hundred fifty two dollars.
+
+196
+00:13:29,400 --> 00:13:34,361
+The perimeter is eight x plus two meters,
+and the fencing costs two hundred fifty
+
+197
+00:13:34,361 --> 00:13:35,096
+two dollars.
+
+198
+00:13:36,233 --> 00:13:37,556
+Here's what to remember.
+
+199
+00:13:38,006 --> 00:13:41,099
+Write the formula first, then put in the
+expressions.
+
+200
+00:13:41,549 --> 00:13:43,725
+Simplify before you plug in numbers.
+
+201
+00:13:44,175 --> 00:13:48,442
+And check with the real side lengths:
+seventeen by four gives forty two.
+
+202
+00:13:49,566 --> 00:13:50,356
+Your turn.
+
+203
+00:13:50,806 --> 00:13:55,371
+A triangle has sides x plus four, two x
+minus one, and three x.
+
+204
+00:13:55,821 --> 00:13:58,552
+Write the perimeter, and find it when x is
+three.
+
+205
+00:13:59,002 --> 00:14:00,538
+Pause the video and try it.
+
+206
+00:14:05,066 --> 00:14:09,902
+Adding the sides gives six x plus three.
+When x is three, that's eighteen plus
+
+207
+00:14:09,902 --> 00:14:11,018
+three, twenty one.
+
+208
+00:14:12,166 --> 00:14:13,617
+That completes this unit.
+
+209
+00:14:14,067 --> 00:14:17,160
+Next up: Unit 6: Equations and
+Inequalities.
+
+210
+00:14:17,610 --> 00:14:22,480
+If this helped, subscribe to School STEM,
+Explained, and turn on notifications so
+
+211
+00:14:22,480 --> 00:14:23,562
+you don't miss it.
+

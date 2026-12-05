@@ -1,0 +1,1116 @@
+1
+00:00:00,000 --> 00:00:00,960
+Quick challenge.
+
+2
+00:00:01,410 --> 00:00:06,408
+A one hundred twenty dollar coat is twenty
+five percent off, and then five percent
+
+3
+00:00:06,408 --> 00:00:08,663
+tax is added. What's the final price?
+
+4
+00:00:09,800 --> 00:00:15,555
+One hundred twenty times zero point seven
+five is ninety. Ninety times one point
+
+5
+00:00:15,555 --> 00:00:19,080
+zero five is ninety four dollars and fifty
+cents.
+
+6
+00:00:19,530 --> 00:00:23,541
+By the end of this video, you'll solve
+problems like this on your own.
+
+7
+00:00:24,667 --> 00:00:25,627
+Here's the plan.
+
+8
+00:00:26,077 --> 00:00:30,809
+We'll cover Operations with Decimals,
+Fractions, Decimals and Percents, The
+
+9
+00:00:30,809 --> 00:00:34,973
+Percent Equation, and Percent Change,
+Discounts, Tax and Interest.
+
+10
+00:00:35,423 --> 00:00:40,557
+Every topic gets a step-by-step worked
+example, and we finish with a real-world
+
+11
+00:00:40,557 --> 00:00:42,441
+problem: comparing two deals.
+
+12
+00:00:42,891 --> 00:00:44,001
+Let's get started.
+
+13
+00:00:45,533 --> 00:00:49,693
+Decimals are everywhere: prices,
+measurements, and sports statistics.
+
+14
+00:00:50,143 --> 00:00:54,090
+Let's master adding, subtracting,
+multiplying, and dividing them.
+
+15
+00:00:55,733 --> 00:01:00,208
+Each place to the right of the decimal
+point is ten times smaller: tenths,
+
+16
+00:01:00,208 --> 00:01:01,962
+hundredths, then thousandths.
+
+17
+00:01:02,412 --> 00:01:07,303
+So in three point four seven five, the
+four means four tenths, the seven means
+
+18
+00:01:07,303 --> 00:01:10,690
+seven hundredths, and the five means five
+thousandths.
+
+19
+00:01:11,140 --> 00:01:17,045
+Zeros on the end don't change the value.
+Zero point five and zero point five zero
+
+20
+00:01:17,045 --> 00:01:17,774
+are equal.
+
+21
+00:01:18,900 --> 00:01:23,990
+To add or subtract decimals, line up the
+decimal points, so each place lines up
+
+22
+00:01:23,990 --> 00:01:25,278
+with the same place.
+
+23
+00:01:25,728 --> 00:01:30,738
+For twelve point five plus three point
+zero eight, write twelve point five as
+
+24
+00:01:30,738 --> 00:01:32,235
+twelve point five zero.
+
+25
+00:01:32,685 --> 00:01:38,114
+For subtraction, it's the same. Ten minus
+two point three six: write ten as ten
+
+26
+00:01:38,114 --> 00:01:39,213
+point zero zero.
+
+27
+00:01:40,333 --> 00:01:45,346
+To multiply, ignore the decimal points at
+first and multiply the whole numbers.
+
+28
+00:01:45,796 --> 00:01:51,061
+Then count the decimal places in both
+factors. Two point four has one, zero
+
+29
+00:01:51,061 --> 00:01:54,010
+point one five has two, so three in total.
+
+30
+00:01:54,460 --> 00:01:59,989
+Put three decimal places in the answer:
+zero point three six zero, which is zero
+
+31
+00:01:59,989 --> 00:02:01,094
+point three six.
+
+32
+00:02:01,544 --> 00:02:06,973
+Check with an estimate. Two point four is
+about two, and two times zero point one
+
+33
+00:02:06,973 --> 00:02:09,118
+five is zero point three. Close.
+
+34
+00:02:10,266 --> 00:02:14,994
+To divide by a decimal, first make the
+divisor a whole number by moving its
+
+35
+00:02:14,994 --> 00:02:15,877
+decimal point.
+
+36
+00:02:16,327 --> 00:02:21,874
+Move both decimal points the same number
+of places. Here, one place each way gives
+
+37
+00:02:21,874 --> 00:02:23,836
+seventy two divided by three.
+
+38
+00:02:24,286 --> 00:02:27,060
+Seventy two divided by three is twenty
+four.
+
+39
+00:02:27,510 --> 00:02:31,756
+This works because multiplying both
+numbers by ten doesn't change the
+
+40
+00:02:31,756 --> 00:02:32,310
+quotient.
+
+41
+00:02:33,433 --> 00:02:39,119
+Multiplying by ten moves the decimal point
+one place right. Multiplying by a hundred
+
+42
+00:02:39,119 --> 00:02:40,473
+moves it two places.
+
+43
+00:02:40,923 --> 00:02:43,376
+Dividing by ten moves it one place left.
+
+44
+00:02:43,826 --> 00:02:48,784
+This is the trick behind converting units,
+like centimeters to meters, and behind
+
+45
+00:02:48,784 --> 00:02:50,376
+percents, which come next.
+
+46
+00:02:51,500 --> 00:02:56,151
+Let's work through a shopping problem that
+uses all four decimal operations.
+
+47
+00:02:57,600 --> 00:03:02,504
+You buy three notebooks at two dollars
+forty five each, and a pen for one dollar
+
+48
+00:03:02,504 --> 00:03:02,933
+eighty.
+
+49
+00:03:03,383 --> 00:03:05,175
+You pay with a twenty dollar bill.
+
+50
+00:03:05,625 --> 00:03:07,161
+How much change do you get?
+
+51
+00:03:07,611 --> 00:03:11,153
+And how many thirty five cent stickers
+could that change buy?
+
+52
+00:03:12,300 --> 00:03:15,223
+Three notebooks cost three times two forty
+five.
+
+53
+00:03:15,673 --> 00:03:20,548
+Three times two hundred forty five is
+seven hundred thirty five, with two
+
+54
+00:03:20,548 --> 00:03:22,819
+decimal places: seven thirty five.
+
+55
+00:03:23,967 --> 00:03:27,807
+Add the pen. Seven thirty five plus one
+eighty is nine fifteen.
+
+56
+00:03:28,933 --> 00:03:34,309
+Your change is twenty dollars minus nine
+fifteen, which is ten dollars eighty five.
+
+57
+00:03:35,433 --> 00:03:39,465
+For the stickers, divide ten eighty five
+by zero point three five.
+
+58
+00:03:39,915 --> 00:03:45,413
+Move both decimal points two places: one
+thousand eighty five divided by thirty
+
+59
+00:03:45,413 --> 00:03:45,761
+five.
+
+60
+00:03:46,900 --> 00:03:48,457
+That's exactly thirty one.
+
+61
+00:03:49,600 --> 00:03:54,694
+You get ten dollars and eighty five cents
+in change, which buys exactly thirty one
+
+62
+00:03:54,694 --> 00:03:55,253
+stickers.
+
+63
+00:03:56,400 --> 00:03:58,341
+Remember the three decimal moves.
+
+64
+00:03:58,791 --> 00:04:00,925
+Line up the points to add or subtract.
+
+65
+00:04:01,375 --> 00:04:03,529
+Count decimal places to multiply.
+
+66
+00:04:03,979 --> 00:04:06,731
+And move both points the same amount to
+divide.
+
+67
+00:04:07,867 --> 00:04:12,999
+Your turn. Gas costs three dollars sixty
+per gallon. How many gallons can you buy
+
+68
+00:04:12,999 --> 00:04:16,357
+for twenty seven dollars? Pause the video
+and try it.
+
+69
+00:04:20,900 --> 00:04:26,313
+Divide twenty seven by three point six.
+Move both points one place: two hundred
+
+70
+00:04:26,313 --> 00:04:30,287
+seventy divided by thirty six is seven
+point five gallons.
+
+71
+00:04:31,433 --> 00:04:35,572
+A fraction, a decimal, and a percent can
+all describe the same amount.
+
+72
+00:04:36,022 --> 00:04:39,179
+In this lesson, we'll switch between all
+three quickly.
+
+73
+00:04:40,800 --> 00:04:45,515
+Percent means per hundred. Thirty five
+percent means thirty five out of every
+
+74
+00:04:45,515 --> 00:04:46,005
+hundred.
+
+75
+00:04:46,455 --> 00:04:51,170
+On a hundred square grid, thirty five
+percent is thirty five shaded squares.
+
+76
+00:04:51,620 --> 00:04:55,374
+One hundred percent is the whole grid, and
+fifty percent is half.
+
+77
+00:04:56,500 --> 00:05:01,962
+To change a percent to a decimal, divide
+by a hundred: move the decimal point two
+
+78
+00:05:01,962 --> 00:05:02,772
+places left.
+
+79
+00:05:03,222 --> 00:05:08,534
+To change a decimal to a percent, multiply
+by a hundred: move it two places right.
+
+80
+00:05:08,984 --> 00:05:14,382
+Watch the small ones. Seven percent is
+zero point zero seven, not zero point
+
+81
+00:05:14,382 --> 00:05:14,808
+seven.
+
+82
+00:05:15,933 --> 00:05:21,468
+To change a fraction to a decimal, divide
+the top by the bottom. Three eighths is
+
+83
+00:05:21,468 --> 00:05:25,021
+three divided by eight, zero point three
+seven five.
+
+84
+00:05:25,471 --> 00:05:30,824
+If the denominator goes into a hundred,
+rewrite it over a hundred instead. Seven
+
+85
+00:05:30,824 --> 00:05:33,300
+twentieths is thirty five hundredths.
+
+86
+00:05:33,750 --> 00:05:39,608
+Some fractions repeat. Two thirds is zero
+point six six six, and so on, about sixty
+
+87
+00:05:39,608 --> 00:05:41,302
+six point seven percent.
+
+88
+00:05:42,433 --> 00:05:46,742
+To change a percent to a fraction, put it
+over a hundred and simplify.
+
+89
+00:05:47,192 --> 00:05:51,971
+For a decimal percent, like twelve point
+five percent, clear the decimal first.
+
+90
+00:05:53,100 --> 00:05:56,961
+A few conversions come up so often that
+they're worth memorizing.
+
+91
+00:05:57,411 --> 00:06:02,489
+One half is fifty percent, one fourth is
+twenty five percent, and three fourths is
+
+92
+00:06:02,489 --> 00:06:03,790
+seventy five percent.
+
+93
+00:06:04,240 --> 00:06:09,451
+One fifth is twenty percent, one tenth is
+ten percent, and one third is about thirty
+
+94
+00:06:09,451 --> 00:06:10,320
+three percent.
+
+95
+00:06:11,466 --> 00:06:15,050
+Here's a worked example where all three
+forms appear together.
+
+96
+00:06:16,566 --> 00:06:21,223
+Order from least to greatest: five
+eighths, zero point six, sixty two
+
+97
+00:06:21,223 --> 00:06:24,395
+percent, three fifths, and zero point six
+five.
+
+98
+00:06:25,533 --> 00:06:30,863
+Change everything to decimals. Five
+eighths is five divided by eight, zero
+
+99
+00:06:30,863 --> 00:06:32,231
+point six two five.
+
+100
+00:06:33,366 --> 00:06:36,054
+Sixty two percent is zero point six two.
+
+101
+00:06:37,199 --> 00:06:41,189
+Three fifths is zero point six, the same
+as zero point six.
+
+102
+00:06:42,333 --> 00:06:45,362
+Now pad each decimal to three places and
+compare.
+
+103
+00:06:46,499 --> 00:06:52,412
+Zero point six and three fifths are equal
+and smallest. Then sixty two percent, then
+
+104
+00:06:52,412 --> 00:06:56,142
+five eighths, and zero point six five is
+the largest.
+
+105
+00:06:57,266 --> 00:07:01,298
+The trick is to convert everything to one
+form, usually decimals.
+
+106
+00:07:01,748 --> 00:07:07,039
+Pad with zeros so every decimal has the
+same number of places. And watch for ties.
+
+107
+00:07:08,166 --> 00:07:12,874
+Your turn. Order zero point three, one
+third, twenty eight percent, and three
+
+108
+00:07:12,874 --> 00:07:15,014
+tenths. Pause the video and try it.
+
+109
+00:07:19,533 --> 00:07:23,031
+Twenty eight percent is zero point two
+eight, the smallest.
+
+110
+00:07:23,481 --> 00:07:26,084
+Zero point three and three tenths are
+equal.
+
+111
+00:07:26,534 --> 00:07:29,969
+One third, zero point three three three,
+is the largest.
+
+112
+00:07:31,100 --> 00:07:34,855
+Most percent problems are really the same
+problem in disguise.
+
+113
+00:07:35,305 --> 00:07:39,593
+One equation handles all of them: part
+equals percent times whole.
+
+114
+00:07:41,233 --> 00:07:45,713
+Every percent problem has three pieces:
+the part, the percent, and the whole.
+
+115
+00:07:46,163 --> 00:07:51,057
+The whole is the total amount, usually
+after the word of. The part is a piece of
+
+116
+00:07:51,057 --> 00:07:51,241
+it.
+
+117
+00:07:51,691 --> 00:07:55,211
+Always write the percent as a decimal
+before you calculate.
+
+118
+00:07:56,333 --> 00:08:00,195
+What is fifteen percent of eighty? The
+percent and the whole are known.
+
+119
+00:08:00,645 --> 00:08:03,290
+Zero point one five times eighty is
+twelve.
+
+120
+00:08:03,740 --> 00:08:08,517
+A mental shortcut: ten percent of eighty
+is eight, and five percent is half of
+
+121
+00:08:08,517 --> 00:08:10,844
+that, four. Eight plus four is twelve.
+
+122
+00:08:11,967 --> 00:08:16,041
+Eighteen is what percent of seventy two?
+Now the percent is unknown.
+
+123
+00:08:16,491 --> 00:08:22,588
+Divide both sides by seventy two. Eighteen
+divided by seventy two is zero point two
+
+124
+00:08:22,588 --> 00:08:22,955
+five.
+
+125
+00:08:23,405 --> 00:08:26,115
+Zero point two five is twenty five
+percent.
+
+126
+00:08:27,233 --> 00:08:31,095
+Thirty is forty percent of what number?
+Now the whole is unknown.
+
+127
+00:08:31,545 --> 00:08:36,811
+Divide thirty by zero point four. That's
+three hundred divided by four, which is
+
+128
+00:08:36,811 --> 00:08:37,667
+seventy five.
+
+129
+00:08:38,117 --> 00:08:41,125
+Check it: forty percent of seventy five is
+thirty.
+
+130
+00:08:42,267 --> 00:08:46,990
+On a test, you got forty two questions
+right, which was eighty four percent. How
+
+131
+00:08:46,990 --> 00:08:48,880
+many questions were on the test?
+
+132
+00:08:49,330 --> 00:08:54,471
+The whole is unknown, so divide: forty two
+divided by zero point eight four.
+
+133
+00:08:54,921 --> 00:08:56,329
+That's fifty questions.
+
+134
+00:08:57,466 --> 00:09:01,967
+Let's solve a percent word problem using
+part equals percent times whole.
+
+135
+00:09:03,399 --> 00:09:07,894
+In a survey, one hundred fifty six
+students chose pizza as their favorite
+
+136
+00:09:07,894 --> 00:09:08,263
+lunch.
+
+137
+00:09:08,713 --> 00:09:11,657
+That was sixty five percent of the
+students surveyed.
+
+138
+00:09:12,107 --> 00:09:14,390
+How many students did not choose pizza?
+
+139
+00:09:15,533 --> 00:09:20,361
+One hundred fifty six is the part, and
+sixty five percent is the percent. The
+
+140
+00:09:20,361 --> 00:09:22,743
+whole, the total surveyed, is unknown.
+
+141
+00:09:23,866 --> 00:09:26,639
+Divide both sides by zero point six five.
+
+142
+00:09:27,766 --> 00:09:33,125
+Move both decimal points two places:
+fifteen thousand six hundred divided by
+
+143
+00:09:33,125 --> 00:09:35,382
+sixty five is two hundred forty.
+
+144
+00:09:36,499 --> 00:09:42,073
+Two hundred forty students were surveyed.
+Subtract the pizza fans: two hundred forty
+
+145
+00:09:42,073 --> 00:09:44,926
+minus one hundred fifty six is eighty
+four.
+
+146
+00:09:46,066 --> 00:09:48,583
+Eighty four students did not choose pizza.
+
+147
+00:09:49,733 --> 00:09:50,799
+Here are the tips.
+
+148
+00:09:51,249 --> 00:09:55,537
+First decide which piece is unknown: the
+part, the percent, or the whole.
+
+149
+00:09:55,987 --> 00:09:57,694
+Write the percent as a decimal.
+
+150
+00:09:58,144 --> 00:10:02,347
+And reread the question, because it may
+ask for the part that's left over.
+
+151
+00:10:03,466 --> 00:10:04,255
+Your turn.
+
+152
+00:10:04,705 --> 00:10:09,798
+A basketball player made twenty seven free
+throws, which was seventy five percent of
+
+153
+00:10:09,798 --> 00:10:11,980
+her attempts. How many did she miss?
+
+154
+00:10:12,430 --> 00:10:13,966
+Pause the video and try it.
+
+155
+00:10:18,499 --> 00:10:24,254
+Twenty seven divided by zero point seven
+five is thirty six attempts. Thirty six
+
+156
+00:10:24,254 --> 00:10:27,203
+minus twenty seven means she missed nine.
+
+157
+00:10:28,333 --> 00:10:32,770
+Now let's use percents where they matter
+most: shopping, prices, and money.
+
+158
+00:10:33,220 --> 00:10:37,786
+We'll cover discounts, sales tax, tips,
+percent change, and simple interest.
+
+159
+00:10:39,433 --> 00:10:44,637
+A jacket costs sixty dollars and is twenty
+five percent off. The discount is twenty
+
+160
+00:10:44,637 --> 00:10:47,646
+five percent of sixty, which is fifteen
+dollars.
+
+161
+00:10:48,096 --> 00:10:51,915
+So the sale price is sixty minus fifteen,
+forty five dollars.
+
+162
+00:10:52,365 --> 00:10:57,621
+A faster way: if you save twenty five
+percent, you pay seventy five percent.
+
+163
+00:10:57,621 --> 00:11:00,941
+Zero point seven five times sixty is forty
+five.
+
+164
+00:11:02,066 --> 00:11:07,498
+Sales tax and tips are added on top. A
+forty dollar meal with an eight percent
+
+165
+00:11:07,498 --> 00:11:10,493
+tax costs forty times one point zero
+eight.
+
+166
+00:11:10,943 --> 00:11:13,332
+That's forty three dollars and twenty
+cents.
+
+167
+00:11:13,782 --> 00:11:18,720
+For a fifteen percent tip on fifty
+dollars, find ten percent, five dollars,
+
+168
+00:11:18,720 --> 00:11:22,209
+plus half of that, two fifty. The tip is
+seven fifty.
+
+169
+00:11:23,333 --> 00:11:26,789
+Percent change compares the change to the
+original amount.
+
+170
+00:11:27,239 --> 00:11:32,627
+A game's price went from forty dollars to
+fifty dollars. The change is ten, and ten
+
+171
+00:11:32,627 --> 00:11:34,834
+over forty is twenty five percent.
+
+172
+00:11:35,284 --> 00:11:39,890
+If the answer is negative, it's a
+decrease. From fifty down to forty is
+
+173
+00:11:39,890 --> 00:11:43,198
+negative ten over fifty, a twenty percent
+decrease.
+
+174
+00:11:43,648 --> 00:11:48,159
+Notice it's not the same percent both
+ways, because the original amount is
+
+175
+00:11:48,159 --> 00:11:48,768
+different.
+
+176
+00:11:49,900 --> 00:11:55,201
+Simple interest is money paid for
+borrowing or saving. The formula is I
+
+177
+00:11:55,201 --> 00:11:56,172
+equals P r t.
+
+178
+00:11:56,622 --> 00:12:02,181
+P is the principal, the starting amount. r
+is the yearly rate as a decimal. t is the
+
+179
+00:12:02,181 --> 00:12:03,107
+time in years.
+
+180
+00:12:03,557 --> 00:12:06,906
+Save five hundred dollars at four percent
+for three years.
+
+181
+00:12:07,356 --> 00:12:12,381
+The interest is five hundred times zero
+point zero four times three, sixty
+
+182
+00:12:12,381 --> 00:12:12,924
+dollars.
+
+183
+00:12:13,374 --> 00:12:16,425
+So the account ends with five hundred
+sixty dollars.
+
+184
+00:12:17,566 --> 00:12:21,965
+Here's a worked example that stacks a
+discount and sales tax on the same
+
+185
+00:12:21,965 --> 00:12:22,515
+purchase.
+
+186
+00:12:23,933 --> 00:12:25,661
+Sneakers cost eighty dollars.
+
+187
+00:12:26,111 --> 00:12:30,971
+They're thirty percent off, and then six
+percent sales tax is added. What is the
+
+188
+00:12:30,971 --> 00:12:31,700
+final price?
+
+189
+00:12:32,150 --> 00:12:34,987
+And what percent of the original price do
+you pay?
+
+190
+00:12:36,133 --> 00:12:41,468
+Thirty percent off means you pay seventy
+percent. Eighty times zero point seven is
+
+191
+00:12:41,468 --> 00:12:42,639
+fifty six dollars.
+
+192
+00:12:43,766 --> 00:12:49,683
+Six percent tax means you pay one hundred
+six percent of the sale price, so multiply
+
+193
+00:12:49,683 --> 00:12:51,233
+by one point zero six.
+
+194
+00:12:52,366 --> 00:12:57,358
+Fifty six times one point zero six is
+fifty nine dollars thirty six cents.
+
+195
+00:12:58,499 --> 00:13:03,717
+To compare with the original, divide fifty
+nine thirty six by eighty. That's zero
+
+196
+00:13:03,717 --> 00:13:05,070
+point seven four two.
+
+197
+00:13:06,199 --> 00:13:11,226
+The final price is fifty nine dollars and
+thirty six cents, which is seventy four
+
+198
+00:13:11,226 --> 00:13:13,709
+point two percent of the original price.
+
+199
+00:13:14,833 --> 00:13:15,665
+Watch out.
+
+200
+00:13:16,115 --> 00:13:20,211
+For a discount, multiply by one hundred
+percent minus the discount.
+
+201
+00:13:20,661 --> 00:13:24,031
+For tax, multiply by one hundred percent
+plus the tax.
+
+202
+00:13:24,481 --> 00:13:29,307
+Apply each one to the newest price,
+because percents in a row don't simply add
+
+203
+00:13:29,307 --> 00:13:30,049
+or subtract.
+
+204
+00:13:31,199 --> 00:13:31,989
+Your turn.
+
+205
+00:13:32,439 --> 00:13:37,437
+A one hundred twenty dollar coat is twenty
+five percent off, and then five percent
+
+206
+00:13:37,437 --> 00:13:39,692
+tax is added. What's the final price?
+
+207
+00:13:40,142 --> 00:13:41,678
+Pause the video and try it.
+
+208
+00:13:46,199 --> 00:13:51,954
+One hundred twenty times zero point seven
+five is ninety. Ninety times one point
+
+209
+00:13:51,954 --> 00:13:55,479
+zero five is ninety four dollars and fifty
+cents.
+
+210
+00:13:56,600 --> 00:14:00,803
+Let's put the whole unit together and
+decide which deal is really better.
+
+211
+00:14:02,233 --> 00:14:06,223
+Store A sells a two hundred fifty dollar
+bike at twenty percent off.
+
+212
+00:14:06,673 --> 00:14:11,303
+Store B sells the same bike for two
+hundred thirty dollars and takes fifteen
+
+213
+00:14:11,303 --> 00:14:13,009
+dollars off at the register.
+
+214
+00:14:13,459 --> 00:14:15,272
+Both charge eight percent tax.
+
+215
+00:14:15,722 --> 00:14:17,706
+Which is cheaper, and by how much?
+
+216
+00:14:18,833 --> 00:14:23,695
+At Store A, twenty percent off means
+paying eighty percent. Two hundred fifty
+
+217
+00:14:23,695 --> 00:14:26,599
+times zero point eight is two hundred
+dollars.
+
+218
+00:14:27,733 --> 00:14:32,320
+At Store B, two hundred thirty minus
+fifteen is two hundred fifteen dollars.
+
+219
+00:14:33,467 --> 00:14:38,501
+Add the tax. Two hundred times one point
+zero eight is two hundred sixteen dollars.
+
+220
+00:14:39,633 --> 00:14:44,683
+Two hundred fifteen times one point zero
+eight is two hundred thirty two dollars
+
+221
+00:14:44,683 --> 00:14:45,756
+and twenty cents.
+
+222
+00:14:46,900 --> 00:14:50,185
+Store A is cheaper by sixteen dollars and
+twenty cents.
+
+223
+00:14:51,333 --> 00:14:56,314
+Without any sale, the bike would cost two
+hundred seventy with tax. At Store A you
+
+224
+00:14:56,314 --> 00:14:59,291
+save fifty four dollars, which is twenty
+percent.
+
+225
+00:15:00,433 --> 00:15:05,349
+Store A is cheaper, by sixteen dollars and
+twenty cents, and you save twenty percent
+
+226
+00:15:05,349 --> 00:15:07,047
+compared with the full price.
+
+227
+00:15:08,167 --> 00:15:09,489
+Here's what to remember.
+
+228
+00:15:09,939 --> 00:15:13,182
+Turn every deal into a final price before
+you compare.
+
+229
+00:15:13,632 --> 00:15:16,725
+For a percent off, multiply by one minus
+the rate.
+
+230
+00:15:17,175 --> 00:15:21,357
+And the percent saved is the savings
+divided by the original price.
+
+231
+00:15:22,500 --> 00:15:27,536
+Your turn. A forty dollar game is either
+fifteen percent off, or five dollars off.
+
+232
+00:15:27,536 --> 00:15:30,607
+Which deal is cheaper? Pause the video and
+try it.
+
+233
+00:15:35,133 --> 00:15:40,220
+Fifteen percent off gives forty times zero
+point eight five, which is thirty four
+
+234
+00:15:40,220 --> 00:15:40,723
+dollars.
+
+235
+00:15:41,173 --> 00:15:43,221
+Five dollars off gives thirty five.
+
+236
+00:15:43,671 --> 00:15:46,551
+The fifteen percent deal is cheaper by one
+dollar.
+
+237
+00:15:47,700 --> 00:15:49,151
+That completes this unit.
+
+238
+00:15:49,601 --> 00:15:52,822
+Next up: Unit 4: Ratios, Rates and
+Proportions.
+
+239
+00:15:53,272 --> 00:15:58,142
+If this helped, subscribe to School STEM,
+Explained, and turn on notifications so
+
+240
+00:15:58,142 --> 00:15:59,224
+you don't miss it.
+
